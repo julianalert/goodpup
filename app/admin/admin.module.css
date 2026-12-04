@@ -129,6 +129,12 @@
 .badgeGood { background: var(--green-light); color: var(--green); }
 .badgeBad { background: var(--red-light); color: var(--red); }
 .badgeNeutral { background: var(--amber-light); color: var(--amber); }
+/* Why a plan attempt failed: the newest line of the log, the rest on hover */
+.planError {
+  margin-top: 4px; max-width: 320px;
+  font-size: 12px; line-height: 1.4; color: var(--ink-light);
+  overflow-wrap: anywhere;
+}
 
 /* ── Stat lists (dl) ────────────────────────────────────────────────────── */
 .statList { display: flex; flex-direction: column; gap: 0; margin: 0; }

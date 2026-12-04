@@ -66,6 +66,9 @@ interface Row {
   // Which quiz, and a focused quiz's answers (migration 009) — undefined until it has run
   quiz?: string | null
   quiz_answers?: Record<string, unknown> | null
+  // Generation attempts and the log of failed ones (migrations 004 and 010) — undefined until 010 has run
+  plan_attempts?: number | null
+  plan_error?: string | null
 }
 
 const ROW_COLUMNS =
@@ -75,6 +78,7 @@ const ROW_COLUMNS =
 
 const TRAFFIC_COLUMNS = 'utm_source, utm_medium, utm_campaign, referrer, landing_page'
 const QUIZ_COLUMNS = 'quiz, quiz_answers'
+const PLAN_LOG_COLUMNS = 'plan_attempts, plan_error'
 
 const PAGE_SIZE = 1000
 const MAX_ROWS = 20000
@@ -84,7 +88,11 @@ async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic:
   const rows: Row[] = []
   let hasTraffic = true
   let hasQuiz = true
-  const columns = () => [ROW_COLUMNS, hasTraffic ? TRAFFIC_COLUMNS : '', hasQuiz ? QUIZ_COLUMNS : ''].filter(Boolean).join(', ')
+  let hasPlanLog = true
+  const columns = () =>
+    [ROW_COLUMNS, hasTraffic ? TRAFFIC_COLUMNS : '', hasQuiz ? QUIZ_COLUMNS : '', hasPlanLog ? PLAN_LOG_COLUMNS : '']
+      .filter(Boolean)
+      .join(', ')
 
   for (let from = 0; from < MAX_ROWS; from += PAGE_SIZE) {
     const fetchPage = (columns: string) => {
@@ -100,6 +108,11 @@ async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic:
 
     let { data, error } = await fetchPage(columns())
 
+    // Before migration 010 there is no failure log: the orders just don't show one
+    if (error && hasPlanLog && from === 0) {
+      hasPlanLog = false
+      ;({ data, error } = await fetchPage(columns()))
+    }
     // Before migration 009 the quiz columns don't exist: every row is a general-quiz row
     if (error && hasQuiz && from === 0) {
       hasQuiz = false
@@ -279,6 +292,10 @@ export interface OrderRow {
   dog_breed: string | null
   email: string | null
   plan_status: Row['plan_status']
+  /** How many generation runs the plan took; null when not recorded */
+  plan_attempts: number | null
+  /** Failed attempts, one per line, newest last; null when there were none */
+  plan_error: string | null
   stripe_payment_intent_id: string | null
 }
 
@@ -719,6 +736,8 @@ export async function getAdminStats(range: RangeKey, quiz: QuizFilter = 'all'): 
     dog_breed: r.dog_breed,
     email: r.email,
     plan_status: r.plan_status,
+    plan_attempts: r.plan_attempts ?? null,
+    plan_error: r.plan_error?.trim() || null,
     stripe_payment_intent_id: r.stripe_payment_intent_id,
   }))
 

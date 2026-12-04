@@ -46,6 +46,7 @@ export interface SubmissionRow {
   plan_json?: unknown              // structured plan (migration 005); absent until that migration has run
   plan_status?: PlanStatus | null
   plan_attempts?: number | null   // generation attempts so far (migration 004)
+  plan_error?: string | null      // log of failed attempts, newest last (migration 010); absent until it has run
   // Training space (migration 006); absent until that migration has run
   plan_ready_at?: string | null
   reminders_enabled?: boolean | null

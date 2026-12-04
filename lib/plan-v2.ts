@@ -318,10 +318,20 @@ export async function callJson<T>(opts: {
   })
 
   const startedAt = Date.now()
-  const timer = setTimeout(() => stream.abort(), opts.timeoutMs)
+  let timedOut = false
+  const timer = setTimeout(() => {
+    timedOut = true
+    stream.abort()
+  }, opts.timeoutMs)
   let message: Anthropic.Message
   try {
     message = await stream.finalMessage()
+  } catch (err) {
+    // Say which step failed and how: this is what ends up in the failure log
+    // (submissions.plan_error), where "Request was aborted" would explain nothing.
+    const seconds = Math.round((Date.now() - startedAt) / 1000)
+    if (timedOut) throw new Error(`${opts.label}: timed out after ${seconds} s (limit ${Math.round(opts.timeoutMs / 1000)} s)`)
+    throw new Error(`${opts.label}: ${err instanceof Error ? err.message : String(err)} (after ${seconds} s)`)
   } finally {
     clearTimeout(timer)
   }
@@ -333,14 +343,20 @@ export async function callJson<T>(opts: {
   })
 
   if (message.stop_reason === 'refusal') throw new Error(`${opts.label}: model declined`)
-  if (message.stop_reason === 'max_tokens') throw new Error(`${opts.label}: cut off at max_tokens`)
+  if (message.stop_reason === 'max_tokens') {
+    throw new Error(`${opts.label}: cut off at max_tokens (${message.usage.output_tokens} of ${opts.maxTokens})`)
+  }
 
   const text = message.content
     .filter((block): block is Anthropic.TextBlock => block.type === 'text')
     .map((block) => block.text)
     .join('')
 
-  return JSON.parse(text) as T
+  try {
+    return JSON.parse(text) as T
+  } catch {
+    throw new Error(`${opts.label}: the answer was not valid JSON (stop_reason ${message.stop_reason})`)
+  }
 }
 
 // ── Checks ─────────────────────────────────────────────────────────────────

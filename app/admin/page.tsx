@@ -333,6 +333,13 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                     <td className={s.mono}>{o.email ?? '—'}</td>
                     <td>
                       <PlanBadge status={o.plan_status} />
+                      {(o.plan_attempts ?? 0) > 1 && <span className={s.muted}> · {o.plan_attempts} runs</span>}
+                      {/* Why an attempt failed (migration 010): the newest line, the whole log on hover */}
+                      {o.plan_error && (
+                        <div className={s.planError} title={o.plan_error}>
+                          {o.plan_error.split('\n').pop()}
+                        </div>
+                      )}
                     </td>
                     <td className={s.nowrap}>
                       <a href={`/plan/${o.session_id}?view=admin`} target="_blank" rel="noreferrer" className={s.link}>Plan</a>

@@ -215,6 +215,31 @@ export function countDayRows(html: string): number {
     .reduce((total, tbody) => total + (tbody.match(/<tr[\s>]/gi) ?? []).length, 0)
 }
 
+// How much of the failure log is kept on a row (the newest lines win)
+const PLAN_ERROR_MAX_CHARS = 4000
+
+/**
+ * Add this run's failures to the row's log (submissions.plan_error, migration 010).
+ * Best-effort and on its own UPDATE, so it can never get in the way of the plan:
+ * before the migration the column is not there and nothing is written.
+ */
+async function recordFailures(submission: SubmissionRow, failures: string[], recovered: boolean): Promise<void> {
+  if (!('plan_error' in submission)) return
+  const line =
+    `${new Date().toISOString()} · run ${submission.plan_attempts ?? '?'}: ${failures.join(' | ')}` +
+    (recovered ? ' → plan written on a later try of the same run' : '')
+  const log = [submission.plan_error, line].filter(Boolean).join('\n').slice(-PLAN_ERROR_MAX_CHARS)
+  try {
+    const { error } = await createServerClient()
+      .from('submissions')
+      .update({ plan_error: log })
+      .eq('session_id', submission.session_id)
+    if (error) console.warn('[generate-plan] could not record the failure:', submission.session_id, error.message)
+  } catch (err) {
+    console.warn('[generate-plan] could not record the failure:', submission.session_id, err)
+  }
+}
+
 /**
  * Generate, save and email the plan for a row already claimed with claimGeneration().
  * Never throws: a failure is recorded as plan_status 'failed', which the retry sweep
@@ -231,6 +256,9 @@ export async function runGeneration(submission: SubmissionRow): Promise<void> {
 
   let plan: { plan_json: unknown } | { plan_html: string } | null = null
   let lastError: unknown = null
+  // What went wrong in this run, try by try, for the failure log
+  const failures: string[] = []
+  const describe = (err: unknown) => (err instanceof Error ? err.message : String(err))
 
   // Up to two tries in this run: a second one only if enough of the budget is left
   // (a quick API error leaves plenty; a timeout leaves none).
@@ -243,6 +271,7 @@ export async function runGeneration(submission: SubmissionRow): Promise<void> {
         : { plan_html: await generatePlanHtml(submission, remaining) }
     } catch (err) {
       lastError = err
+      failures.push(`try ${attempt}, ${Math.round((Date.now() - startedAt) / 1000)} s in: ${describe(err)}`)
       console.error(`[generate-plan] attempt ${attempt} failed:`, sessionId, err)
     }
   }
@@ -259,10 +288,15 @@ export async function runGeneration(submission: SubmissionRow): Promise<void> {
       .eq('session_id', sessionId)
     if (error) {
       lastError = new Error(`saving plan: ${error.message}`)
+      failures.push(`saving the plan: ${error.message}`)
       console.error('[generate-plan] could not save the plan:', sessionId, error.message)
       plan = null
     }
   }
+
+  // Keep the reason on the row, including when a second try in this run went
+  // through: it is the only place a failure can be read outside the server logs.
+  if (failures.length > 0) await recordFailures(submission, failures, plan !== null)
 
   if (plan === null) {
     try {
