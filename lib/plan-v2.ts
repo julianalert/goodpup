@@ -482,12 +482,15 @@ export async function generatePlanV2(submission: SubmissionRow, budgetMs: number
       system,
       prompt: blueprintPrompt(submission, dog, breedContext),
       schema: BLUEPRINT_SCHEMA,
-      maxTokens: 20000,
+      // Thinking counts toward this, and a blueprint has been seen to use close to 16k
+      maxTokens: 28000,
       // The blueprint is where the thinking happens: the arc of the month, what
       // each day builds on, how the minutes are spent.
       effort: 'medium',
-      // Leave the weeks at least two minutes
-      timeoutMs: Math.min(left() - 120_000, 140_000),
+      // It usually takes 45 to 120 s, so 140 s cut some off and cost a whole second
+      // run. The four weeks are written side by side in about 35 s: 100 s left for
+      // them still covers one retry of a week.
+      timeoutMs: Math.min(left() - 100_000, 170_000),
     }),
     dog,
     safetyBlockRequired,
