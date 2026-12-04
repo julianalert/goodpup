@@ -4,9 +4,14 @@
  * Mobile-first, like that file.
  */
 
-/* The question is the screen's heading. It keeps its distance from the answers
-   whether or not a line of help sits between them. */
-.question { margin: 0 0 16px; text-wrap: balance; }
+/* INTRO — one weight for the whole headline, and a wider line under it than the
+   general quiz's. The doubled class outweighs that stylesheet's `.hero h1`. */
+.heroTitle.heroTitle { font-weight: 400; }
+.heroSub.heroSub { max-width: 640px; margin-bottom: 4px; }
+
+/* The question is the screen's heading: it runs the full width of the card. It keeps
+   its distance from the answers whether or not a line of help sits between them. */
+.question { margin: 0 0 16px; }
 .questionSub { margin: -10px 0 16px; text-wrap: pretty; }
 
 /* ANSWERS — one full-width row each: the sentences are too long for a grid */

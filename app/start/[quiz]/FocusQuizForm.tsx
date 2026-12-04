@@ -516,13 +516,8 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
 
       {/* On a phone the intro only shows with the first question, so later ones start at the top of the screen */}
       <div className={`${s.hero} ${index > 0 ? s.heroCollapsed : ''}`}>
-        <h1>{quiz.hero.lead} <em>{quiz.hero.emphasis}</em></h1>
-        <p className={s.heroSub}>{quiz.hero.sub}</p>
-        <div className={s.trustRow}>
-          {quiz.hero.trust.map((t) => (
-            <div key={t} className={s.trustItem}><span className={s.trustDot} />{t}</div>
-          ))}
-        </div>
+        <h1 className={q.heroTitle}>{quiz.hero.title}</h1>
+        <p className={`${s.heroSub} ${q.heroSub}`}>{quiz.hero.sub}</p>
       </div>
 
       <div className={s.formWrap}>

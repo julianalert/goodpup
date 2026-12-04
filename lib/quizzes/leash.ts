@@ -8,109 +8,109 @@ import type { QuizAnswers, QuizBreakdownDef, QuizNote, QuizOption, QuizScreen } 
 // ── Options ────────────────────────────────────────────────────────────────
 
 export const GOAL_OPTIONS: QuizOption[] = [
-  { value: 'first_minutes', label: 'Get through the first few minutes without being pulled', short: 'Calm first minutes' },
-  { value: 'relaxed_leash', label: 'Walk down the street with a relaxed leash', short: 'Relaxed leash on the street' },
-  { value: 'attention_back', label: 'Get my dog’s attention back when something catches their eye', short: 'Attention back' },
-  { value: 'sniff_move_on', label: 'Let my dog sniff, and still move on together when it’s time', short: 'Sniff, then move on' },
-  { value: 'pass_calmly', label: 'Pass other dogs or people more calmly', short: 'Pass dogs and people calmly' },
-  { value: 'other', label: 'Something else', short: 'Something else', textKey: 'goalOther', textPlaceholder: 'In a few words, what would you like to make easier?' },
+  { value: 'first_minutes', label: 'The first few minutes of a walk', full: 'Get through the first few minutes without being pulled', short: 'Calm first minutes' },
+  { value: 'relaxed_leash', label: 'Walking with a relaxed leash', full: 'Walk down the street with a relaxed leash', short: 'Relaxed leash on the street' },
+  { value: 'attention_back', label: 'Getting my dog’s attention back', full: 'Get my dog’s attention back when something catches their eye', short: 'Attention back' },
+  { value: 'sniff_move_on', label: 'Moving on after a sniff', full: 'Let my dog sniff, and still move on together when it’s time', short: 'Sniff, then move on' },
+  { value: 'pass_calmly', label: 'Passing dogs or people calmly', full: 'Pass other dogs or people more calmly', short: 'Pass dogs and people calmly' },
+  { value: 'other', label: 'Something else', short: 'Something else', textKey: 'goalOther', textPlaceholder: 'What would you like to make easier?' },
 ]
 
 export const LOOSE_WHERE_OPTIONS: QuizOption[] = [
-  { value: 'home', label: 'Inside our home, hallway or garden', short: 'At home' },
-  { value: 'quiet_route', label: 'On a quiet stretch of our usual route', short: 'Quiet stretch of the route' },
-  { value: 'street', label: 'On a typical neighborhood street with things going on', short: 'Neighborhood street' },
-  { value: 'until_trigger', label: 'Even around distractions, until one particular thing catches their attention', short: 'Anywhere, until one trigger' },
-  { value: 'nowhere', label: 'We haven’t found a place where this reliably happens yet', short: 'Nowhere yet' },
-  { value: 'not_tried', label: 'I haven’t tried or paid attention to this yet', short: 'Hasn’t tried' },
+  { value: 'home', label: 'At home or in the garden', full: 'Inside our home, hallway or garden', short: 'At home' },
+  { value: 'quiet_route', label: 'On a quiet part of our route', full: 'On a quiet stretch of our usual route', short: 'Quiet stretch of the route' },
+  { value: 'street', label: 'On an ordinary street', full: 'On a typical neighborhood street with things going on', short: 'Neighborhood street' },
+  { value: 'until_trigger', label: 'Anywhere, until one thing sets them off', full: 'Even around distractions, until one particular thing catches their attention', short: 'Anywhere, until one trigger' },
+  { value: 'nowhere', label: 'Nowhere yet', full: 'We haven’t found a place where this reliably happens yet', short: 'Nowhere yet' },
+  { value: 'not_tried', label: 'I’m not sure', full: 'I haven’t tried or paid attention to this yet', short: 'Hasn’t tried' },
 ]
 
 export const TRIGGER_OPTIONS: QuizOption[] = [
-  { value: 'start', label: 'We had just stepped outside, or started walking again', short: 'Start of the walk' },
-  { value: 'scent', label: 'My dog caught a scent or wanted to reach a particular spot', short: 'A scent or a spot' },
-  { value: 'dog_person', label: 'Another dog or person appeared', short: 'Another dog or person' },
-  { value: 'motion', label: 'A bike, runner, car or animal moved past us', short: 'Something moving past' },
-  { value: 'destination', label: 'We turned toward somewhere my dog wanted to go, like the park or home', short: 'Heading somewhere exciting' },
-  { value: 'gradual', label: 'Nothing obvious. My dog gradually walked faster than me', short: 'Gradually speeds up' },
-  { value: 'several', label: 'It happens in several situations, and I haven’t spotted a pattern', short: 'Several situations' },
+  { value: 'start', label: 'We’ve just set off', full: 'We had just stepped outside, or started walking again', short: 'Start of the walk' },
+  { value: 'scent', label: 'A scent, or a spot my dog wants', full: 'My dog caught a scent or wanted to reach a particular spot', short: 'A scent or a spot' },
+  { value: 'dog_person', label: 'Another dog or person appears', full: 'Another dog or person appeared', short: 'Another dog or person' },
+  { value: 'motion', label: 'A bike, runner, car or animal goes by', full: 'A bike, runner, car or animal moved past us', short: 'Something moving past' },
+  { value: 'destination', label: 'We head somewhere exciting', full: 'We turned toward somewhere my dog wanted to go, like the park or home', short: 'Heading somewhere exciting' },
+  { value: 'gradual', label: 'Nothing obvious, my dog just speeds up', full: 'Nothing obvious. My dog gradually walked faster than me', short: 'Gradually speeds up' },
+  { value: 'several', label: 'Several of these, no clear pattern', full: 'It happens in several situations, and I haven’t spotted a pattern', short: 'Several situations' },
 ]
 
 export const TRIED_OPTIONS: QuizOption[] = [
-  { value: 'stop', label: 'I stop walking', short: 'Stops walking' },
-  { value: 'turn', label: 'I turn and walk the other way', short: 'Turns around' },
-  { value: 'treats', label: 'I use treats or call my dog back to me', short: 'Treats or calling back' },
-  { value: 'keep_walking', label: 'I usually keep walking', short: 'Keeps walking' },
-  { value: 'other', label: 'I’ve tried something else, or several things', short: 'Something else / several' },
-  { value: 'none', label: 'I haven’t tried a particular approach yet', short: 'Nothing yet' },
+  { value: 'stop', label: 'I stop', full: 'I stop walking', short: 'Stops walking' },
+  { value: 'turn', label: 'I turn around', full: 'I turn and walk the other way', short: 'Turns around' },
+  { value: 'treats', label: 'I use treats or call my dog back', full: 'I use treats or call my dog back to me', short: 'Treats or calling back' },
+  { value: 'keep_walking', label: 'I keep walking', full: 'I usually keep walking', short: 'Keeps walking' },
+  { value: 'other', label: 'Something else, or several things', full: 'I’ve tried something else, or several things', short: 'Something else / several' },
+  { value: 'none', label: 'Nothing in particular', full: 'I haven’t tried a particular approach yet', short: 'Nothing yet' },
 ]
 
-/** The follow-up to "what have you tried": its question and answers, per approach */
+/** The follow-up to "what do you do": its question and answers, per approach */
 export const TRIED_FOLLOW_UPS: Record<string, { title: string; options: QuizOption[] }> = {
   stop: {
-    title: 'When you stop, what does your dog usually do?',
+    title: 'When you stop, what does your dog do?',
     options: [
       { value: 'leans', label: 'Keeps leaning into the leash', short: 'Keeps leaning' },
-      { value: 'back_then_pulls', label: 'Comes back, then pulls again as soon as I move', short: 'Comes back, pulls again' },
-      { value: 'back_walks', label: 'Comes back and walks with me for a while', short: 'Comes back and walks' },
-      { value: 'sniffs', label: 'Sniffs or circles around me', short: 'Sniffs or circles' },
+      { value: 'back_then_pulls', label: 'Comes back, then pulls again', full: 'Comes back, then pulls again as soon as I move', short: 'Comes back, pulls again' },
+      { value: 'back_walks', label: 'Comes back and walks with me', full: 'Comes back and walks with me for a while', short: 'Comes back and walks' },
+      { value: 'sniffs', label: 'Sniffs or circles', full: 'Sniffs or circles around me', short: 'Sniffs or circles' },
       { value: 'varies', label: 'It varies', short: 'Varies' },
     ],
   },
   turn: {
     title: 'What happens after the turn?',
     options: [
-      { value: 'follows_settles', label: 'Follows and settles beside me', short: 'Follows and settles' },
-      { value: 'follows_rushes', label: 'Follows, then rushes ahead again', short: 'Follows, rushes ahead' },
-      { value: 'excited', label: 'Gets more excited and bounces around', short: 'Gets more excited' },
-      { value: 'plants', label: 'Plants their feet or keeps looking back', short: 'Plants feet / looks back' },
+      { value: 'follows_settles', label: 'Follows and settles', full: 'Follows and settles beside me', short: 'Follows and settles' },
+      { value: 'follows_rushes', label: 'Follows, then rushes ahead', full: 'Follows, then rushes ahead again', short: 'Follows, rushes ahead' },
+      { value: 'excited', label: 'Gets more excited', full: 'Gets more excited and bounces around', short: 'Gets more excited' },
+      { value: 'plants', label: 'Stops, or keeps looking back', full: 'Plants their feet or keeps looking back', short: 'Plants feet / looks back' },
       { value: 'varies', label: 'It varies', short: 'Varies' },
     ],
   },
   treats: {
-    title: 'With treats or a call back, what usually happens?',
+    title: 'What does your dog do then?',
     options: [
-      { value: 'checks_in', label: 'Checks in and stays with me for a few steps', short: 'Checks in for a few steps' },
-      { value: 'takes_pulls', label: 'Takes the treat and immediately pulls again', short: 'Takes treat, pulls again' },
-      { value: 'quiet_only', label: 'Responds in quiet places but ignores me around distractions', short: 'Only in quiet places' },
-      { value: 'rarely', label: 'Rarely responds outside', short: 'Rarely responds outside' },
+      { value: 'checks_in', label: 'Stays with me for a few steps', full: 'Checks in and stays with me for a few steps', short: 'Checks in for a few steps' },
+      { value: 'takes_pulls', label: 'Takes the treat, then pulls again', full: 'Takes the treat and immediately pulls again', short: 'Takes treat, pulls again' },
+      { value: 'quiet_only', label: 'Listens in quiet places only', full: 'Responds in quiet places but ignores me around distractions', short: 'Only in quiet places' },
+      { value: 'rarely', label: 'Rarely listens outside', full: 'Rarely responds outside', short: 'Rarely responds outside' },
       { value: 'varies', label: 'It varies', short: 'Varies' },
     ],
   },
   keep_walking: {
-    title: 'If you keep going, what usually happens?',
+    title: 'If you keep going, what happens?',
     options: [
-      { value: 'settles', label: 'My dog settles after the first few minutes', short: 'Settles after a few minutes' },
-      { value: 'tight', label: 'The leash stays tight most of the walk', short: 'Tight most of the walk' },
-      { value: 'loosens', label: 'It loosens once we pass or reach a particular thing', short: 'Loosens past the trigger' },
+      { value: 'settles', label: 'Settles after a few minutes', full: 'My dog settles after the first few minutes', short: 'Settles after a few minutes' },
+      { value: 'tight', label: 'The leash stays tight', full: 'The leash stays tight most of the walk', short: 'Tight most of the walk' },
+      { value: 'loosens', label: 'Loosens once we pass something', full: 'It loosens once we pass or reach a particular thing', short: 'Loosens past the trigger' },
       { value: 'unsure', label: 'I’m not sure', short: 'Not sure' },
     ],
   },
 }
 
 export const SAFETY_OPTIONS: QuizOption[] = [
-  { value: 'manageable', label: 'My dog pulls, and I can hold the leash and move away when I need to', short: 'Pulls, but manageable' },
-  { value: 'lunges', label: 'My dog barks or lunges, and I struggle to get us away', short: 'Barks or lunges' },
-  { value: 'bolts', label: 'My dog freezes, tries to bolt, or tries to slip out of their equipment', short: 'Freezes, bolts or slips out' },
-  { value: 'pulled_over', label: 'I’ve been pulled over, dragged, or lost hold of the leash', short: 'Owner pulled over / lost leash' },
-  { value: 'bitten', label: 'My dog has snapped at or bitten a person or another dog on a walk', short: 'Snapped or bitten' },
-  { value: 'sudden_change', label: 'My dog has suddenly started walking differently or seems uncomfortable', short: 'Sudden change / discomfort' },
+  { value: 'manageable', label: 'My dog pulls, but I stay in control', full: 'My dog pulls, and I can hold the leash and move away when I need to', short: 'Pulls, but manageable' },
+  { value: 'lunges', label: 'My dog barks or lunges, and it’s hard to get away', full: 'My dog barks or lunges, and I struggle to get us away', short: 'Barks or lunges' },
+  { value: 'bolts', label: 'My dog freezes, bolts or slips the harness', full: 'My dog freezes, tries to bolt, or tries to slip out of their equipment', short: 'Freezes, bolts or slips out' },
+  { value: 'pulled_over', label: 'I’ve been pulled over or lost the leash', full: 'I’ve been pulled over, dragged, or lost hold of the leash', short: 'Owner pulled over / lost leash' },
+  { value: 'bitten', label: 'My dog has snapped at or bitten someone', full: 'My dog has snapped at or bitten a person or another dog on a walk', short: 'Snapped or bitten' },
+  { value: 'sudden_change', label: 'My dog suddenly walks differently', full: 'My dog has suddenly started walking differently or seems uncomfortable', short: 'Sudden change / discomfort' },
   { value: 'none', label: 'None of these', short: 'None of these', exclusive: true },
 ]
 
 export const PRACTICE_PLACE_OPTIONS: QuizOption[] = [
-  { value: 'indoors', label: 'Inside my home or building', short: 'Indoors' },
-  { value: 'private_outdoor', label: 'In a private garden, driveway or courtyard', short: 'Garden, driveway or courtyard' },
-  { value: 'quiet_street', label: 'On a quiet street or outdoor path', short: 'Quiet street or path' },
-  { value: 'busy_route', label: 'On my usual route, which is busy from the start', short: 'Busy usual route' },
-  { value: 'varies', label: 'It varies. I’d like an indoor option as well', short: 'Varies, wants an indoor option' },
+  { value: 'indoors', label: 'Indoors', full: 'Inside my home or building', short: 'Indoors' },
+  { value: 'private_outdoor', label: 'A garden, driveway or courtyard', full: 'In a private garden, driveway or courtyard', short: 'Garden, driveway or courtyard' },
+  { value: 'quiet_street', label: 'A quiet street or path', full: 'On a quiet street or outdoor path', short: 'Quiet street or path' },
+  { value: 'busy_route', label: 'My usual route, busy from the start', full: 'On my usual route, which is busy from the start', short: 'Busy usual route' },
+  { value: 'varies', label: 'It varies, so add an indoor option', full: 'It varies. I’d like an indoor option as well', short: 'Varies, wants an indoor option' },
 ]
 
 export const PRACTICE_TIME_OPTIONS: QuizOption[] = [
-  { value: 'walk_2', label: '2 minutes during a walk I’m already taking', short: '2 min during a walk' },
-  { value: 'walk_5', label: '5 minutes during one walk', short: '5 min during a walk' },
-  { value: 'two_short', label: 'Two short sessions spread across the day', short: 'Two short sessions' },
-  { value: 'focused_10', label: 'About 10 minutes of focused practice', short: 'About 10 min focused' },
-  { value: 'varies', label: 'My schedule changes. Give me a short version each day', short: 'Schedule varies, short version' },
+  { value: 'walk_2', label: '2 minutes during a walk', full: '2 minutes during a walk I’m already taking', short: '2 min during a walk' },
+  { value: 'walk_5', label: '5 minutes during a walk', full: '5 minutes during one walk', short: '5 min during a walk' },
+  { value: 'two_short', label: 'Two short sessions a day', full: 'Two short sessions spread across the day', short: 'Two short sessions' },
+  { value: 'focused_10', label: 'About 10 minutes in one go', full: 'About 10 minutes of focused practice', short: 'About 10 min focused' },
+  { value: 'varies', label: 'It varies, give me a short version', full: 'My schedule changes. Give me a short version each day', short: 'Schedule varies, short version' },
 ]
 
 // ── Screens, in order ──────────────────────────────────────────────────────
@@ -130,18 +130,18 @@ function safetyNotes(answers: QuizAnswers): QuizNote[] {
   if (picked.includes('sudden_change')) {
     notes.push({
       tone: 'care',
-      text: 'A sudden change in how a dog walks is often physical. Please have your vet take a look before you start. Your plan will say so too.',
+      text: 'A sudden change is often physical. Please see your vet before you start.',
     })
   }
   if (picked.includes('bitten')) {
     notes.push({
       tone: 'care',
-      text: 'Thank you for telling us. After a snap or a bite, we recommend working with a certified behavior consultant alongside this plan. Your plan keeps distance from other dogs and people throughout, and includes safety steps.',
+      text: 'After a snap or a bite, we recommend a certified behavior consultant alongside this plan. Your plan keeps distance from dogs and people throughout.',
     })
   } else if (picked.some((v) => v === 'lunges' || v === 'bolts' || v === 'pulled_over')) {
     notes.push({
       tone: 'info',
-      text: 'Thanks, that helps. Your plan will start in quiet places and include equipment and safety steps for this.',
+      text: 'Noted. Your plan will start somewhere quiet and include safety steps for this.',
     })
   }
   return notes
@@ -152,8 +152,8 @@ export const LEASH_SCREENS: QuizScreen[] = [
     key: 'goal',
     step: 1,
     kind: 'single',
-    title: () => 'What’s the one thing you’d most like to make easier?',
-    sub: 'Think about your last few walks. Your answers help us choose a starting exercise and a goal that fits your daily life.',
+    title: () => 'What would you most like to make easier?',
+    sub: 'Think about your last few walks.',
     options: () => GOAL_OPTIONS,
     clears: ['goalOther'],
   },
@@ -161,23 +161,23 @@ export const LEASH_SCREENS: QuizScreen[] = [
     key: 'looseWhere',
     step: 2,
     kind: 'single',
-    title: () => 'Where can your dog already take a few steps beside you with the leash loose?',
-    sub: 'Choose the most distracting place where this usually goes well.',
+    title: () => 'Where does your dog already walk on a loose leash?',
+    sub: 'A few steps count. Pick the hardest place where it works.',
     options: () => LOOSE_WHERE_OPTIONS,
   },
   {
     key: 'trigger',
     step: 3,
     kind: 'single',
-    title: () => 'Think about the last time the leash went tight. What happened just before?',
-    sub: 'Choose the one that happens most often.',
+    title: () => 'What happens just before the leash goes tight?',
+    sub: 'Pick the most common one.',
     options: () => TRIGGER_OPTIONS,
   },
   {
     key: 'tried',
     step: 4,
     kind: 'single',
-    title: () => 'What have you tried most often when your dog pulls?',
+    title: () => 'What do you usually do when your dog pulls?',
     options: () => TRIED_OPTIONS,
     clears: ['triedResult', 'triedOther'],
   },
@@ -194,7 +194,7 @@ export const LEASH_SCREENS: QuizScreen[] = [
     step: 4,
     kind: 'text',
     showIf: (a) => str(a, 'tried') === 'other',
-    title: () => 'What have you tried, and what does your dog do next?',
+    title: () => 'What have you tried, and what happened?',
     sub: 'A sentence or two is plenty.',
     placeholder: 'e.g. A front-clip harness helped for a week, then the pulling came back.',
     optional: true,
@@ -203,8 +203,8 @@ export const LEASH_SCREENS: QuizScreen[] = [
     key: 'safety',
     step: 5,
     kind: 'multi',
-    title: () => 'Which of these have happened on walks recently?',
-    sub: 'Select all that apply. It tells us whether a plan is the right place to start, or whether one-to-one support would serve you better.',
+    title: () => 'Have any of these happened recently?',
+    sub: 'Select all that apply.',
     options: () => SAFETY_OPTIONS,
     notes: safetyNotes,
   },
@@ -212,15 +212,15 @@ export const LEASH_SCREENS: QuizScreen[] = [
     key: 'practicePlace',
     step: 6,
     kind: 'single',
-    title: () => 'Where could you realistically practice on most days?',
-    sub: 'Choose the easiest place you actually have access to.',
+    title: () => 'Where can you practice most days?',
+    sub: 'Pick the easiest place you have.',
     options: () => PRACTICE_PLACE_OPTIONS,
   },
   {
     key: 'practiceTime',
     step: 7,
     kind: 'single',
-    title: () => 'How much practice would fit into a normal day?',
+    title: () => 'How much practice fits in a normal day?',
     options: () => PRACTICE_TIME_OPTIONS,
   },
 ]
@@ -307,8 +307,11 @@ export function cleanLeashAnswers(value: unknown): QuizAnswers {
   return out
 }
 
-const labelOf = (options: QuizOption[], value: string): string =>
-  options.find((o) => o.value === value)?.label ?? ''
+// The answer as a full sentence: what the plan's writer reads, not the short label on screen
+const labelOf = (options: QuizOption[], value: string): string => {
+  const option = options.find((o) => o.value === value)
+  return option ? option.full ?? option.label : ''
+}
 
 /** Minutes of practice a day the owner signed up for */
 const PRACTICE_MINUTES: Record<string, number> = {

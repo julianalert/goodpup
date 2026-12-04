@@ -25,11 +25,8 @@ export interface FocusQuiz {
   /** Browser tab title */
   pageTitle: string
   hero: {
-    /** The h1 is `lead` followed by `emphasis` in italics */
-    lead: string
-    emphasis: string
+    title: string
     sub: string
-    trust: string[]
   }
   /** Pill in the header */
   badge: string
@@ -52,15 +49,13 @@ export const FOCUS_QUIZZES: Record<FocusQuizId, FocusQuiz> = {
     slug: 'leash-pulling',
     pageTitle: 'Make walks with your dog easier in 30 days',
     hero: {
-      lead: 'Make walks with your dog',
-      emphasis: 'easier in 30 days.',
+      title: 'Make walks with your dog easier in 30 days.',
       sub: 'Tell us what happens when your dog pulls. Get a plan built around your walks, with short daily exercises that adjust as you go.',
-      trust: ['Built around your walks', 'Short daily exercises', 'Adjusts as you go'],
     },
     badge: 'Takes 2 minutes',
     screens: LEASH_SCREENS,
     questionSteps: LEASH_QUESTION_STEPS,
-    dogSub: 'Breed and age change which exercises we choose, and how fast the plan moves.',
+    dogSub: 'Breed and age shape the exercises.',
     cleanAnswers: cleanLeashAnswers,
     rowFields: (raw) => {
       const answers = readLeashAnswers(raw)

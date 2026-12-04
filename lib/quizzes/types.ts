@@ -6,8 +6,10 @@ export type QuizAnswers = Record<string, string | string[]>
 
 export interface QuizOption {
   value: string
-  /** The answer as the owner reads it */
+  /** The answer as the owner reads it: a few words */
   label: string
+  /** The same answer spelled out, for whoever writes the plan. Defaults to the label. */
+  full?: string
   /** Short form for the admin report and summaries */
   short: string
   /** Multi-select only: picking it clears the others, and picking another clears it */
