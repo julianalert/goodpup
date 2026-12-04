@@ -39,6 +39,8 @@ export interface QuizScreen {
   showIf?: (answers: QuizAnswers) => boolean
   /** Answers that stop making sense when this one changes */
   clears?: string[]
+  /** Multi-select only: the most answers that can be picked (an exclusive one aside) */
+  max?: number
   /** Text screens */
   placeholder?: string
   /** Text screens: may be left empty */

@@ -45,6 +45,7 @@ export const PROBLEM_LABELS: Record<string, string> = {
   biting: 'biting and mouthing',
   stealing: 'stealing food or items',
   fearful: 'fear and anxiety',
+  crate_sleep: 'crying at night or in the crate',
 }
 
 const LIVING_LABELS: Record<string, string> = {
@@ -113,9 +114,12 @@ export function safetyRules(row: SubmissionRow, name: string): { rules: string[]
   const focus = planFocus(row, name)
   const isPuppy = row.dog_age === 'puppy_under6' || row.dog_age === 'puppy_6to12'
   const isSenior = row.dog_age === 'senior'
-  const aggression = problems.includes('aggression') || Boolean(focus?.risk.bite)
-  const biting = problems.includes('biting')
-  const fearful = problems.includes('fearful') || Boolean(focus?.risk.fear)
+  // A focused quiz asks about risk itself, so its row's problem ids don't switch these
+  // on a second time: "biting" from the puppy quiz is ordinary mouthing, and what is
+  // more than that comes through focus.risk and the quiz's own safety rules.
+  const aggression = focus ? focus.risk.bite : problems.includes('aggression')
+  const biting = focus ? false : problems.includes('biting')
+  const fearful = focus ? focus.risk.fear : problems.includes('fearful')
   const risky = aggression || biting || fearful || Boolean(focus?.risk.reactive)
 
   const rules: string[] = []

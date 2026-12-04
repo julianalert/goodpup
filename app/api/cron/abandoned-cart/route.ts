@@ -7,16 +7,18 @@ import {
   type RecoveryEmailData,
 } from '@/lib/recovery-emails'
 import { SITE_URL, SITE_EMAIL } from '@/lib/site'
-import { quizIdOf } from '@/lib/quizzes'
+import { quizIdOf, type QuizId } from '@/lib/quizzes'
 import { LEASH_RECOVERY_SEQUENCE } from '@/lib/quizzes/leash-emails'
+import { PUPPY_RECOVERY_SEQUENCE } from '@/lib/quizzes/puppy-emails'
 import type { RecoveryEmailFn } from '@/lib/recovery-emails'
 
 // Each quiz has its own four emails, sent on the same schedule. A leash-quiz row
 // whose answers were never stored (before migration 009) reads as a general row,
 // and gets the general sequence about its problem.
-const SEQUENCES: Record<string, RecoveryEmailFn[]> = {
+const SEQUENCES: Record<QuizId, RecoveryEmailFn[]> = {
   general: RECOVERY_EMAIL_SEQUENCE,
   leash: LEASH_RECOVERY_SEQUENCE,
+  puppy: PUPPY_RECOVERY_SEQUENCE,
 }
 
 // Vercel Cron sends `Authorization: Bearer <CRON_SECRET>` — we verify it.

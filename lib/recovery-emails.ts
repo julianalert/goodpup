@@ -40,6 +40,7 @@ const PROBLEM_LABELS: Record<string, string> = {
   biting:           'biting / mouthing',
   stealing:         'stealing food',
   fearful:          'fear & anxiety',
+  crate_sleep:      'crying at night',
 }
 
 // Reads after the dog's name: "Why Milo pulls on the leash"
@@ -56,6 +57,7 @@ const PROBLEM_PHRASES: Record<string, string> = {
   biting:           'bites and mouths',
   stealing:         'steals food',
   fearful:          'gets so scared',
+  crate_sleep:      'cries at night',
 }
 
 const AGE_LABELS: Record<string, string> = {

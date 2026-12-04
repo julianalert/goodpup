@@ -329,7 +329,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                       <strong>{o.dog_name ?? '—'}</strong>
                       {o.dog_breed && <span className={s.muted}> · {o.dog_breed}</span>}
                     </td>
-                    <td className={s.nowrap}>{QUIZ_SHORT[o.quiz]}</td>
+                    <td className={s.nowrap}>{QUIZZES[o.quiz].short}</td>
                     <td className={s.mono}>{o.email ?? '—'}</td>
                     <td>
                       <PlanBadge status={o.plan_status} />
@@ -388,7 +388,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                       <strong>{a.dog_name ?? '—'}</strong>
                       {a.dog_breed && <span className={s.muted}> · {a.dog_breed}</span>}
                     </td>
-                    <td className={s.nowrap}>{QUIZ_SHORT[a.quiz]}</td>
+                    <td className={s.nowrap}>{QUIZZES[a.quiz].short}</td>
                     <td className={s.mono}>{a.email ?? '—'}</td>
                     <td className={s.nowrap}>{a.checkout_started ? 'Checkout' : 'Order page'}</td>
                     <td className={s.num}>
@@ -421,12 +421,10 @@ const FUNNEL_HINTS: Record<QuizId, string> = {
     'The funnel starts when /start/leash-pulling loads; a returning visitor resumes their existing row. One ' +
     'question per step. Step 4 counts once the first "what have you tried" answer is in: its follow-up question ' +
     'is part of the same step.',
-}
-
-// The quiz as one word, in the order and lead tables
-const QUIZ_SHORT: Record<QuizId, string> = {
-  general: 'General',
-  leash: 'Leash pulling',
+  puppy:
+    'The funnel starts when /start/puppy-training loads; a returning visitor resumes their existing row. One ' +
+    'question per step. Step 2 counts once the hardest thing is picked: its follow-up question is part of the ' +
+    'same step. The age is asked in step 1, so the last step only asks for name and breed.',
 }
 
 function TrafficTable({ heading, rows, empty }: { heading: string; rows: TrafficRow[]; empty: string }) {

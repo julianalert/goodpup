@@ -14,6 +14,20 @@ import {
   startSummary,
   timePhrase,
 } from './leash'
+import {
+  PUPPY_QUESTION_STEPS,
+  PUPPY_SCREENS,
+  agePhrase,
+  alsoSummary,
+  cleanPuppyAnswers,
+  hardestSummary,
+  puppyAgeBracket,
+  puppyAnswerLines,
+  puppyDailyMinutes,
+  puppyProblems,
+  readPuppyAnswers,
+  timePhrase as puppyTimePhrase,
+} from './puppy'
 import type { QuizAnswers, QuizScreen } from './types'
 
 export type FocusQuizId = Exclude<QuizId, 'general'>
@@ -37,8 +51,20 @@ export interface FocusQuiz {
   dogSub: string
   /** Keeps only answers the quiz could have produced */
   cleanAnswers: (value: unknown) => QuizAnswers
+  /**
+   * Set when the quiz asks the dog's age itself: the age bracket (submissions.dog_age)
+   * its answers give, or null before that question is answered. The dog's-details
+   * screen then asks for name and breed only.
+   */
+  dogAge?: (answers: QuizAnswers) => string | null
   /** Columns of the row that are worked out from the answers */
-  rowFields: (answers: QuizAnswers) => { problems: string[]; daily_time: number | null; problem_context: string | null }
+  rowFields: (answers: QuizAnswers) => {
+    problems: string[]
+    daily_time: number | null
+    problem_context: string | null
+    /** Only from a quiz with `dogAge`, once the age is known */
+    dog_age?: string
+  }
   /** What the plan will be built on, shown above the email field */
   summary: (answers: QuizAnswers, dogName: string) => { key: string; value: string }[]
 }
@@ -72,6 +98,43 @@ export const FOCUS_QUIZZES: Record<FocusQuizId, FocusQuiz> = {
       return [
         { key: 'Goal', value: goalSummary(answers, dogName) },
         { key: 'Starting point', value: startSummary(answers, dogName) },
+        { key: 'Daily practice', value: practice.charAt(0).toUpperCase() + practice.slice(1) },
+      ]
+    },
+  },
+  puppy: {
+    id: 'puppy',
+    slug: 'puppy-training',
+    pageTitle: 'Get your puppy off to a great start in 30 days',
+    hero: {
+      title: 'Get your puppy off to a great start in 30 days.',
+      sub: 'Tell us what life with your puppy is like. Get a plan built around your days, with short daily exercises that adjust as you go.',
+    },
+    badge: 'Takes 2 minutes',
+    screens: PUPPY_SCREENS,
+    questionSteps: PUPPY_QUESTION_STEPS,
+    dogSub: 'Breed shapes the exercises.',
+    cleanAnswers: cleanPuppyAnswers,
+    dogAge: (raw) => puppyAgeBracket(readPuppyAnswers(raw)),
+    rowFields: (raw) => {
+      const answers = readPuppyAnswers(raw)
+      const lines = puppyAnswerLines(answers)
+      const age = puppyAgeBracket(answers)
+      return {
+        problems: puppyProblems(answers),
+        daily_time: puppyDailyMinutes(answers),
+        problem_context: lines.length > 0 ? lines.join('\n') : null,
+        ...(age ? { dog_age: age } : {}),
+      }
+    },
+    summary: (raw) => {
+      const answers = readPuppyAnswers(raw)
+      const also = alsoSummary(answers)
+      const practice = puppyTimePhrase(answers)
+      return [
+        ...(agePhrase(answers) ? [{ key: 'Age', value: agePhrase(answers).charAt(0).toUpperCase() + agePhrase(answers).slice(1) }] : []),
+        { key: 'First', value: hardestSummary(answers) },
+        ...(also ? [{ key: 'Then', value: also }] : []),
         { key: 'Daily practice', value: practice.charAt(0).toUpperCase() + practice.slice(1) },
       ]
     },

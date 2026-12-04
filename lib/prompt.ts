@@ -21,6 +21,7 @@ const PROBLEM_LABELS: Record<string, string> = {
   biting: 'biting and mouthing',
   stealing: 'stealing food or items',
   fearful: 'fear and anxiety',
+  crate_sleep: 'crying at night or in the crate',
 }
 
 const LIVING_LABELS: Record<string, string> = {

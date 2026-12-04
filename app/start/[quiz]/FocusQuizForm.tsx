@@ -187,7 +187,8 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
       quiz: quizId,
       dogName: d.dogName,
       dogBreed: d.dogBreed,
-      dogAge: storedAge(d.dogAge) ?? '',
+      // A quiz that asks the age itself gives the bracket; otherwise it's the tile picked here
+      dogAge: quiz.dogAge ? quiz.dogAge(a) ?? '' : storedAge(d.dogAge) ?? '',
       problems: row.problems,
       problemContext: '',
       experience: '',
@@ -292,7 +293,8 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
   const dogPayload = (d: Details) => ({
     dog_name: d.dogName.trim(),
     dog_breed: d.dogBreed.trim(),
-    dog_age: storedAge(d.dogAge),
+    // When the quiz asks the age itself, the server works dog_age out from the answers
+    ...(quiz.dogAge ? {} : { dog_age: storedAge(d.dogAge) }),
   })
 
   /** Background save when a screen is left: never blocks, never shows a spinner */
@@ -368,7 +370,11 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
     let next: string[]
     if (had.includes(option.value)) next = had.filter((v) => v !== option.value)
     else if (option.exclusive) next = [option.value]
-    else next = [...had.filter((v) => !exclusive.has(v)), option.value]
+    else {
+      next = [...had.filter((v) => !exclusive.has(v)), option.value]
+      // Past the limit, the new pick takes the place of the oldest one
+      if (screen.max && next.length > screen.max) next = next.slice(-screen.max)
+    }
     setAnswers({ ...answers, [screen.key]: next })
     clearError(screen.key)
   }
@@ -397,7 +403,7 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
     if (slot.kind === 'dog') {
       if (!details.dogName.trim()) e.dogName = 'Please enter your dog’s name'
       if (!details.dogBreed.trim()) e.dogBreed = 'Please enter the breed'
-      if (!details.dogAge) e.dogAge = 'Please choose an age'
+      if (!quiz.dogAge && !details.dogAge) e.dogAge = 'Please choose an age'
     }
     if (slot.kind === 'email' && !EMAIL_REGEX.test(details.email.trim())) e.email = 'Please enter a valid email address'
 
@@ -438,7 +444,7 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
       quiz: quizId,
       session_id: sessionId.current,
       dog_breed: d.dogBreed,
-      dog_age: d.dogAge,
+      dog_age: quiz.dogAge ? quiz.dogAge(answers) ?? '' : d.dogAge,
       problem_count: row.problems.length,
       problems: row.problems,
       daily_time: row.daily_time,
@@ -652,7 +658,12 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
                     placeholder="e.g. Labrador, or mixed breed"
                     value={details.dogBreed}
                     onChange={(e) => setDetail('dogBreed', e.target.value)}
-                    onKeyDown={(e) => { if (e.key === 'Enter') (e.target as HTMLInputElement).blur() }}
+                    onKeyDown={(e) => {
+                      if (e.key !== 'Enter') return
+                      // With no age tiles under it, Enter on the last field moves on
+                      if (quiz.dogAge) goNext()
+                      else (e.target as HTMLInputElement).blur()
+                    }}
                     autoComplete="off"
                     autoCapitalize="words"
                     enterKeyHint="done"
@@ -661,6 +672,8 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
                 </div>
               </div>
 
+              {/* A quiz that asks the age as one of its questions doesn't ask it again here */}
+              {!quiz.dogAge && (
               <div className={s.field}>
                 <div className={s.fieldLabel} id="quiz-dog-age">Age <span className={s.required}>*</span></div>
                 <div className={`${s.optionGrid} ${s.optionGridCols3}`} role="radiogroup" aria-labelledby="quiz-dog-age">
@@ -685,6 +698,7 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
                 </div>
                 {errors.dogAge && <div className={s.fieldError}>{errors.dogAge}</div>}
               </div>
+              )}
             </div>
           )}
 

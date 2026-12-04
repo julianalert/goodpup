@@ -180,6 +180,8 @@ export async function POST(req: NextRequest) {
     delete payload.problems
     delete payload.problem_context
     delete payload.daily_time
+    // A quiz that asks the age as a question: the bracket comes from that answer
+    if (focusQuiz.dogAge) delete payload.dog_age
     if (body.quiz_answers !== undefined) {
       const answers = focusQuiz.cleanAnswers(body.quiz_answers)
       payload.quiz_answers = answers

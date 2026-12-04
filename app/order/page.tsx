@@ -18,6 +18,15 @@ import {
   triggerMoment,
   triggerSummary,
 } from '@/lib/quizzes/leash'
+import {
+  agePhrase as puppyAgePhrase,
+  alsoPhrase,
+  alsoSummary,
+  hardestPhrase,
+  hardestSummary,
+  readPuppyAnswers,
+  timePhrase as puppyTimePhrase,
+} from '@/lib/quizzes/puppy'
 import type { QuizAnswers } from '@/lib/quizzes/types'
 import s from './page.module.css'
 
@@ -34,6 +43,7 @@ const PROBLEM_LABELS: Record<string, string> = {
   biting: 'Biting / mouthing',
   stealing: 'Stealing food',
   fearful: 'Fear / anxiety',
+  crate_sleep: 'Nights & crate',
 }
 
 const LIVING_LABELS: Record<string, string> = {
@@ -75,6 +85,7 @@ const PROBLEM_PHRASES: Record<string, string> = {
   biting: 'biting and mouthing',
   stealing: 'food stealing',
   fearful: 'fear and anxiety',
+  crate_sleep: 'crying at night',
 }
 
 const LIVING_PHRASES: Record<string, string> = {
@@ -280,10 +291,49 @@ export default function OrderPage() {
   const leash = quiz === 'leash' ? readLeashAnswers(data.answers) : null
   const leashPlace = leash ? placePhrase(leash) : ''
 
+  // The puppy quiz, read the same way
+  const puppy = quiz === 'puppy' ? readPuppyAnswers(data.answers) : null
+  const puppyAge = puppy ? puppyAgePhrase(puppy) : ''
+  const puppyAlso = puppy ? alsoPhrase(puppy) : ''
+
   const planName = QUIZZES[quiz].planName
   const editHref = `${QUIZZES[quiz].path}?edit=1`
 
-  const insideItems = leash ? [
+  // A focused quiz's own lines in "Your plan summary", under the dog, breed and age
+  const focusRows: { key: string; value: string }[] | null = leash ? [
+    { key: 'Goal', value: goalSummary(leash, name) },
+    { key: 'Starting point', value: startSummary(leash, name) },
+    { key: 'Leash goes tight', value: triggerSummary(leash) },
+    { key: 'Daily practice', value: capitalize(timePhrase(leash)) },
+    ...(leashPlace ? [{ key: 'Where you practice', value: capitalize(leashPlace) }] : []),
+  ] : puppy ? [
+    { key: 'First', value: hardestSummary(puppy) },
+    ...(alsoSummary(puppy) ? [{ key: 'Then', value: alsoSummary(puppy) }] : []),
+    { key: 'Daily practice', value: capitalize(puppyTimePhrase(puppy)) },
+  ] : null
+
+  const insideItems = puppy ? [
+    {
+      title: `A daily routine for ${name}`,
+      body: `When ${puppyAge ? `a puppy of ${puppyAge}` : 'a puppy of this age'} needs to sleep, go out, eat, play and train, set out on Day 1. Each exercise hangs off a moment of that day.`,
+    },
+    {
+      title: `What to do about ${hardestPhrase(puppy)}`,
+      body: `Why it happens at this age, what is normal, and step-by-step work on it from Day 1${puppyAlso ? `. Then ${puppyAlso}` : ''}.`,
+    },
+    {
+      title: `Practice that fits ${puppyTimePhrase(puppy)}`,
+      body: `Sessions of a minute or two with a built-in timer. Each one says what ready-for-more looks like, and what to drop back to on a bad day.`,
+    },
+    {
+      title: 'Progress you can see',
+      body: `Weekly milestones to tick off, and your own rating of each thing you asked about from week to week.`,
+    },
+    {
+      title: 'A toolkit for the hard moments',
+      body: `"What to do when…" scripts, house rules for everyone at home, and the mistakes that are easy to make with a puppy.`,
+    },
+  ] : leash ? [
     {
       title: `Why ${name} pulls`,
       body: `What is behind it ${triggerMoment(leash)}${leash.tried && leash.tried !== 'none' ? ", why what you've tried hasn't stuck" : ''}, and a temperament snapshot: drive, trainability, need for mental work and reactivity.`,
@@ -441,33 +491,15 @@ export default function OrderPage() {
                 </div>
                 <div className={s.summaryRow}>
                   <span className={s.sumKey}>Breed &amp; age</span>
-                  <span className={s.sumVal}>{data.dogBreed}{AGE_LABELS[data.dogAge] ? ` · ${AGE_LABELS[data.dogAge]}` : ''}</span>
+                  <span className={s.sumVal}>{data.dogBreed}{puppyAge ? ` · ${capitalize(puppyAge)}` : AGE_LABELS[data.dogAge] ? ` · ${AGE_LABELS[data.dogAge]}` : ''}</span>
                 </div>
-                {leash ? (
-                  <>
-                    <div className={s.summaryRow}>
-                      <span className={s.sumKey}>Goal</span>
-                      <span className={s.sumVal}>{goalSummary(leash, name)}</span>
+                {focusRows ? (
+                  focusRows.map((row) => (
+                    <div key={row.key} className={s.summaryRow}>
+                      <span className={s.sumKey}>{row.key}</span>
+                      <span className={s.sumVal}>{row.value}</span>
                     </div>
-                    <div className={s.summaryRow}>
-                      <span className={s.sumKey}>Starting point</span>
-                      <span className={s.sumVal}>{startSummary(leash, name)}</span>
-                    </div>
-                    <div className={s.summaryRow}>
-                      <span className={s.sumKey}>Leash goes tight</span>
-                      <span className={s.sumVal}>{triggerSummary(leash)}</span>
-                    </div>
-                    <div className={s.summaryRow}>
-                      <span className={s.sumKey}>Daily practice</span>
-                      <span className={s.sumVal}>{capitalize(timePhrase(leash))}</span>
-                    </div>
-                    {leashPlace && (
-                      <div className={s.summaryRow}>
-                        <span className={s.sumKey}>Where you practice</span>
-                        <span className={s.sumVal}>{capitalize(leashPlace)}</span>
-                      </div>
-                    )}
-                  </>
+                  ))
                 ) : (
                 <>
                 <div className={s.summaryRow}>
@@ -520,7 +552,7 @@ export default function OrderPage() {
 
             <div className={s.orderBoxBody}>
               <div className={s.orderLine}>
-                <span className={s.orderLineLabel}>{leash ? '30-day personalized walking plan' : '30-day personalized plan'}</span>
+                <span className={s.orderLineLabel}>{QUIZZES[quiz].orderLine}</span>
                 <span className={s.orderLineValue}>{LIST_PRICE_LABEL}.00</span>
               </div>
               <div className={s.orderLine}>

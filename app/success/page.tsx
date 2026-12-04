@@ -5,28 +5,12 @@ import { useRouter } from 'next/navigation'
 import { trackEvent } from '@/lib/mixpanel-client'
 import { measureOrderCreated } from '@/lib/oaiq'
 import { trackPurchaseConversion } from '@/lib/gtag'
+import { QUIZZES, isQuizId } from '@/lib/quizzes'
 import s from './page.module.css'
 
-const GEN_STEPS = [
-  'Analysing breed profile & temperament',
-  'Identifying root causes of issues',
-  'Building week-by-week program',
-  'Writing daily exercises & schedules',
-  'Compiling mistakes to avoid',
-  'Sending to your inbox ✓',
-]
-
-// The same six moments, in the words of a focused quiz's plan
-const GEN_STEPS_BY_QUIZ: Record<string, string[]> = {
-  leash: [
-    'Reading what happens on your walks',
-    'Working out why the leash goes tight',
-    'Choosing the starting exercise',
-    'Writing 30 short daily sessions',
-    'Preparing the toolkit for hard moments',
-    'Sending to your inbox ✓',
-  ],
-}
+// The six moments shown while the plan is written: each quiz has them in its own
+// words (lib/quizzes), and the general quiz's are what shows until we know which.
+const GEN_STEPS = QUIZZES.general.generationSteps
 
 // How long to show each step label (ms) — purely cosmetic, polling drives the real transition
 const GEN_DELAYS = [0, 4000, 8000, 12000, 17000, 22000]
@@ -124,7 +108,8 @@ export default function SuccessPage() {
       if (stored) {
         const form = JSON.parse(stored)
         setDogName(form.dogName ?? null)
-        if (typeof form.quiz === 'string' && GEN_STEPS_BY_QUIZ[form.quiz]) setGenSteps(GEN_STEPS_BY_QUIZ[form.quiz])
+        const quiz: unknown = form.quiz
+        if (isQuizId(quiz)) setGenSteps(QUIZZES[quiz].generationSteps)
       }
     } catch { /* ignore */ }
 

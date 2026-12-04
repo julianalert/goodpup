@@ -53,9 +53,7 @@ export async function POST(req: NextRequest) {
     ? `PawCraft · ${dogName}'s ${planName}`
     : `PawCraft · Personalized ${planName}`
 
-  const contents = quiz === 'leash'
-    ? 'why the leash goes tight, 30 short daily sessions with step-by-step exercises, progress tracking and a toolkit for the hard moments on a walk'
-    : 'temperament profile, 30 daily sessions with step-by-step exercises, progress tracking and a toolkit for the hard moments'
+  const contents = QUIZZES[quiz].checkoutContents
   const description = dogName
     ? `Built for ${dogName}${dogBreed ? `, your ${dogBreed}` : ''}: ${contents}.`
     : `${contents.charAt(0).toUpperCase()}${contents.slice(1)}.`
