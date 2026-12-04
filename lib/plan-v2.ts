@@ -1,6 +1,7 @@
 import Anthropic from '@anthropic-ai/sdk'
 import type { SubmissionRow } from './supabase'
 import { getBreedContext } from './breed-context'
+import { planFocus, type PlanFocus } from './quizzes/plan-focus'
 import {
   daysOfWeek,
   properName,
@@ -75,39 +76,47 @@ export interface Dog {
   dailyTime: number
   problems: string[]
   profileText: string
+  /** Set when the row comes from a focused quiz: what its answers change about the plan */
+  focus: PlanFocus | null
 }
 
 export function describeDog(row: SubmissionRow): Dog {
   const name = properName(row.dog_name, 'the dog')
   const breed = row.dog_breed?.trim() || null
   const age = AGE_LABELS[row.dog_age ?? ''] ?? 'age unknown'
-  const dailyTime = Math.min(60, Math.max(10, row.daily_time ?? 20))
+  const focus = planFocus(row, name)
+  // A focused quiz asks for its own practice time, which can be a couple of minutes
+  const dailyTime = focus ? focus.dailyTime : Math.min(60, Math.max(10, row.daily_time ?? 20))
   const problems = (row.problems ?? []).map((p) => PROBLEM_LABELS[p] ?? p)
 
   const profileText = [
     `Name: ${name}`,
     `Breed: ${breed ?? 'unknown (not provided — never guess one)'}`,
     `Age: ${age}`,
-    `Problems the owner wants solved, in their order: ${problems.join('; ') || 'general training'}`,
-    `In the owner's words: ${row.problem_context?.trim() || '(nothing added)'}`,
-    `Training time available: ${dailyTime} minutes a day`,
-    `Home: ${LIVING_LABELS[row.living ?? ''] ?? 'not specified'}`,
-    `Owner: ${EXPERIENCE_LABELS[row.experience ?? ''] ?? 'experience not specified'}`,
-    `Training so far: ${HISTORY_LABELS[row.training_history ?? ''] ?? 'not specified'}`,
+    ...(focus ? focus.profileLines : [
+      `Problems the owner wants solved, in their order: ${problems.join('; ') || 'general training'}`,
+      `In the owner's words: ${row.problem_context?.trim() || '(nothing added)'}`,
+      `Training time available: ${dailyTime} minutes a day`,
+      `Home: ${LIVING_LABELS[row.living ?? ''] ?? 'not specified'}`,
+      `Owner: ${EXPERIENCE_LABELS[row.experience ?? ''] ?? 'experience not specified'}`,
+      `Training so far: ${HISTORY_LABELS[row.training_history ?? ''] ?? 'not specified'}`,
+    ]),
   ].join('\n')
 
-  return { name, breed, age, dailyTime, problems, profileText }
+  return { name, breed, age, dailyTime, problems, profileText, focus }
 }
 
 /** Extra rules for plans where a mistake can get a person or a dog hurt. */
 export function safetyRules(row: SubmissionRow, name: string): { rules: string[]; safetyBlockRequired: boolean } {
   const problems = row.problems ?? []
+  // A focused quiz asks about risk in its own words: the same rules follow from it
+  const focus = planFocus(row, name)
   const isPuppy = row.dog_age === 'puppy_under6' || row.dog_age === 'puppy_6to12'
   const isSenior = row.dog_age === 'senior'
-  const aggression = problems.includes('aggression')
+  const aggression = problems.includes('aggression') || Boolean(focus?.risk.bite)
   const biting = problems.includes('biting')
-  const fearful = problems.includes('fearful')
-  const risky = aggression || biting || fearful
+  const fearful = problems.includes('fearful') || Boolean(focus?.risk.fear)
+  const risky = aggression || biting || fearful || Boolean(focus?.risk.reactive)
 
   const rules: string[] = []
 
@@ -134,7 +143,9 @@ export function safetyRules(row: SubmissionRow, name: string): { rules: string[]
     )
   }
 
-  return { rules, safetyBlockRequired: risky || isSenior }
+  if (focus) rules.push(...focus.safetyRules)
+
+  return { rules, safetyBlockRequired: risky || isSenior || Boolean(focus?.safetyBlockRequired) }
 }
 
 function systemPrompt(row: SubmissionRow, dog: Dog): string {
@@ -159,18 +170,19 @@ ${rules.length ? `\nSafety rules — these override every other instruction\n${r
 
 function blueprintPrompt(row: SubmissionRow, dog: Dog, breedContext: string | null): string {
   const { safetyBlockRequired } = safetyRules(row, dog.name)
+  const { focus } = dog
 
   return `<dog>
 ${dog.profileText}
 </dog>
-${breedContext ? `\n<breed_reference>\n${breedContext}\n</breed_reference>\n` : ''}
+${breedContext ? `\n<breed_reference>\n${breedContext}\n</breed_reference>\n` : ''}${focus ? `\n<program_rules>\n${focus.blueprintRules}\n</program_rules>\n` : ''}
 Design ${dog.name}'s 30-day program. Fill every field of the response:
 
 profile
 - headline: one sentence describing daily life with ${dog.name} once these 30 days have worked. Honest: what a month can really change.
 - scores: exactly four, labelled "Drive", "Trainability", "Mental stimulation need" and "Reactivity baseline". level is one or two words (e.g. "Very high"). percent is 0–100${breedContext ? '; base it on the reference scores, adjusted for this dog' : ''}. why is one sentence about this dog.
 - strengths: 3–5 short phrases you will build on. watchouts: 3–5 short phrases to plan around.
-- rootCauses: one entry per problem the owner listed, in their order. problem is a short label (2–4 words). explanation is 3–5 sentences on why ${dog.name} does this, using what the owner told you.
+- ${focus ? focus.rootCausesRule : `rootCauses: one entry per problem the owner listed, in their order. problem is a short label (2–4 words). explanation is 3–5 sentences on why ${dog.name} does this, using what the owner told you.`}
 - safety: ${safetyBlockRequired
     ? `required for this dog. management = how to stop ${dog.name} rehearsing the behavior while training is under way (distance, barriers, leash, avoiding known triggers). vet = when a vet check comes before training. professional = the exact signs that mean stop and bring in a certified behaviorist or veterinary behaviorist (a bite that broke skin, aggression toward a child, escalation, no improvement after two weeks). Two to four sentences each, calm, not alarming.`
     : 'null for this dog.'}
@@ -182,7 +194,7 @@ weeks: exactly four. Week 1 = Days 1–7, Week 2 = Days 8–14, Week 3 = Days 15
 
 outline: exactly 30 days, numbered 1 to 30.
 - title: at most 6 words, naming the day's main skill. focus: one sentence on what today is for and what it builds on.
-- exercises: 1 to 3 per day, each with a name and whole minutes. A day's minutes add up to between ${Math.max(5, Math.round(dog.dailyTime * 0.7))} and ${dog.dailyTime}. Never more than ${dog.dailyTime}.
+- ${focus ? `${focus.exercisesRule} Each has a name and whole minutes.` : `exercises: 1 to 3 per day, each with a name and whole minutes. A day's minutes add up to between ${Math.max(5, Math.round(dog.dailyTime * 0.7))} and ${dog.dailyTime}. Never more than ${dog.dailyTime}.`}
 - Keep the same exercise name whenever a skill continues on a later day, so the owner recognises it.
 - Every problem the owner listed gets work in every week.
 - Day 1 includes something ${dog.name} can succeed at within five minutes. Days 7, 14 and 21 are lighter review days. Day 30 reviews the month and sets up what comes next.
@@ -226,7 +238,7 @@ For each exercise:
 - success: what the owner should see by the end of today, with a number.
 - ifStuck: the most likely way this goes wrong for ${dog.name}, and exactly what to change. 1–3 sentences.
 
-An exercise that also appears on an earlier day must move forward today: a harder criterion, a new place or more distraction. Say what is different. Never write "repeat yesterday" or "as before"; the owner only sees today's card.`
+An exercise that also appears on an earlier day must move forward today: a harder criterion, a new place or more distraction. Say what is different. Never write "repeat yesterday" or "as before"; the owner only sees today's card.${dog.focus ? `\n\nFor this program\n${dog.focus.weekRules}` : ''}`
 }
 
 // ── Response schemas (structured outputs) ──────────────────────────────────
@@ -363,7 +375,7 @@ function checkBlueprint(raw: Blueprint, dog: Dog, safetyRequired: boolean): Blue
   const outline = Array.from({ length: TOTAL_DAYS }, (_, i) => {
     const d = raw.outline.find((x) => x.day === i + 1)
     if (!d) throw new Error(`blueprint: day ${i + 1} is missing`)
-    const exercises = d.exercises.filter((e) => clean(e.name)).slice(0, 3)
+    const exercises = d.exercises.filter((e) => clean(e.name)).slice(0, dog.focus?.maxExercises ?? 3)
     if (exercises.length === 0) throw new Error(`blueprint: day ${i + 1} has no exercise`)
     const minutes = fitMinutes(exercises.map((e) => e.minutes), dog.dailyTime)
     return {
@@ -441,7 +453,8 @@ function checkWeek(raw: WeekDetail, blueprint: Blueprint, week: number): PlanDay
         minutes: outlineExercise.minutes,
         why: clean(e.why),
         needs: cleanList(e.needs).slice(0, 5),
-        steps: steps.slice(0, 7),
+        // Room for the extra closing steps a focused quiz can ask for (short version, indoor version)
+        steps: steps.slice(0, 8),
         success: clean(e.success),
         ifStuck: clean(e.ifStuck),
       }

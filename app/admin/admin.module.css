@@ -67,6 +67,8 @@
   font-family: var(--font-playfair), serif;
   font-size: 22px; font-weight: 600; margin: 12px 0 -8px;
 }
+/* A quiz's set of answer breakdowns: heading + grid, spaced like the page's other blocks */
+.quizBreakdowns { display: flex; flex-direction: column; gap: 20px; }
 .empty { font-size: 13px; color: var(--ink-light); margin: 0; }
 
 .grid2 { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 20px; }

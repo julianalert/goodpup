@@ -232,7 +232,8 @@ export default function FormPage({ searchParams }: { searchParams: SearchParams 
     }
     setReady(true)
 
-    trackEvent('form_started', { session_id: sessionId.current, resumed: Boolean(saved), resumed_step: saved?.step, looks_finished: looksFinished })
+    // `quiz` is on every quiz's events, so any Mixpanel report can be split by quiz
+    trackEvent('form_started', { quiz: 'general', session_id: sessionId.current, resumed: Boolean(saved), resumed_step: saved?.step, looks_finished: looksFinished })
 
     registerOpen(sessionId.current).then((status) => {
       if (cancelled) return
@@ -392,6 +393,7 @@ export default function FormPage({ searchParams }: { searchParams: SearchParams 
 
     identifyUser(sessionId.current, { $email: form.email })
     trackEvent('form_completed', {
+      quiz: 'general',
       session_id: sessionId.current,
       dog_breed: form.dogBreed,
       dog_age: form.dogAge,

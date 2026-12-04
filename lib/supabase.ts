@@ -38,6 +38,9 @@ export interface SubmissionRow {
   email?: string | null
   current_step: number
   status: SubmissionStatus
+  // Which quiz the row comes from (migration 009); absent until that migration has run
+  quiz?: string | null             // 'general' | 'leash' (see lib/quizzes)
+  quiz_answers?: unknown           // a focused quiz's own answers
   // Plan generation
   plan_html?: string | null
   plan_json?: unknown              // structured plan (migration 005); absent until that migration has run

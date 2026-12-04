@@ -4,6 +4,16 @@ import type Stripe from 'stripe'
 import { createServerClient } from './supabase'
 import { stripe } from './stripe'
 import { RECOVERY_EMAIL_SEQUENCE } from './recovery-emails'
+import { QUIZZES, QUIZ_IDS, emailStepOf, isQuizId, quizIdOf, type QuizId } from './quizzes'
+
+// ── Quiz filter ────────────────────────────────────────────────────────────
+
+/** The whole site, or one quiz */
+export type QuizFilter = 'all' | QuizId
+
+export function isQuizFilter(value: unknown): value is QuizFilter {
+  return value === 'all' || isQuizId(value)
+}
 
 // ── Ranges ─────────────────────────────────────────────────────────────────
 
@@ -53,6 +63,9 @@ interface Row {
   utm_campaign?: string | null
   referrer?: string | null
   landing_page?: string | null
+  // Which quiz, and a focused quiz's answers (migration 009) — undefined until it has run
+  quiz?: string | null
+  quiz_answers?: Record<string, unknown> | null
 }
 
 const ROW_COLUMNS =
@@ -61,14 +74,17 @@ const ROW_COLUMNS =
   'recovery_emails_sent, recovery_suppressed, created_at'
 
 const TRAFFIC_COLUMNS = 'utm_source, utm_medium, utm_campaign, referrer, landing_page'
+const QUIZ_COLUMNS = 'quiz, quiz_answers'
 
 const PAGE_SIZE = 1000
 const MAX_ROWS = 20000
 
-async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic: boolean }> {
+async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic: boolean; hasQuiz: boolean }> {
   const supabase = createServerClient()
   const rows: Row[] = []
   let hasTraffic = true
+  let hasQuiz = true
+  const columns = () => [ROW_COLUMNS, hasTraffic ? TRAFFIC_COLUMNS : '', hasQuiz ? QUIZ_COLUMNS : ''].filter(Boolean).join(', ')
 
   for (let from = 0; from < MAX_ROWS; from += PAGE_SIZE) {
     const fetchPage = (columns: string) => {
@@ -82,12 +98,17 @@ async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic:
       return query
     }
 
-    let { data, error } = await fetchPage(hasTraffic ? `${ROW_COLUMNS}, ${TRAFFIC_COLUMNS}` : ROW_COLUMNS)
+    let { data, error } = await fetchPage(columns())
 
+    // Before migration 009 the quiz columns don't exist: every row is a general-quiz row
+    if (error && hasQuiz && from === 0) {
+      hasQuiz = false
+      ;({ data, error } = await fetchPage(columns()))
+    }
     // Before migration 007 the traffic columns don't exist: load the report without them
     if (error && hasTraffic && from === 0) {
       hasTraffic = false
-      ;({ data, error } = await fetchPage(ROW_COLUMNS))
+      ;({ data, error } = await fetchPage(columns()))
     }
     if (error) throw new Error(`Supabase: ${error.message}`)
 
@@ -96,7 +117,7 @@ async function fetchRows(since: Date | null): Promise<{ rows: Row[]; hasTraffic:
     if (page.length < PAGE_SIZE) break
   }
 
-  return { rows, hasTraffic }
+  return { rows, hasTraffic, hasQuiz }
 }
 
 // ── Stripe revenue ─────────────────────────────────────────────────────────
@@ -147,10 +168,13 @@ async function fetchCharges(since: Date | null): Promise<ChargeFetch> {
   }
 }
 
-function computeRevenue(fetched: ChargeFetch, paidRows: Row[]): RevenueStats {
-  const wanted = new Set(
-    paidRows.map((r) => r.stripe_payment_intent_id).filter((id): id is string => Boolean(id)),
-  )
+// `paidRows` are the orders being reported on (one quiz, or all of them);
+// `allPaidRows` are every quiz's, so another quiz's charge isn't called unrelated.
+function computeRevenue(fetched: ChargeFetch, paidRows: Row[], allPaidRows: Row[]): RevenueStats {
+  const intents = (list: Row[]) =>
+    new Set(list.map((r) => r.stripe_payment_intent_id).filter((id): id is string => Boolean(id)))
+  const wanted = intents(paidRows)
+  const ours = intents(allPaidRows)
 
   const base: RevenueStats = {
     ok: false,
@@ -178,7 +202,8 @@ function computeRevenue(fetched: ChargeFetch, paidRows: Row[]): RevenueStats {
     const intent =
       typeof charge.payment_intent === 'string' ? charge.payment_intent : charge.payment_intent?.id
     if (!intent || !wanted.has(intent)) {
-      ignored += 1
+      // An order from a quiz outside the current view is ours, just not counted here
+      if (!intent || !ours.has(intent)) ignored += 1
       continue
     }
     matched.add(intent)
@@ -235,8 +260,20 @@ export interface SeriesPoint {
   paid: number
 }
 
+/** One quiz's own numbers: its funnel, step by step, and who is answering it */
+export interface QuizSection {
+  id: QuizId
+  label: string
+  /** Where the quiz lives, e.g. "/start/leash-pulling" */
+  path: string
+  totals: { opens: number; starts: number; emails: number; checkouts: number; paid: number }
+  funnel: FunnelStage[]
+  breakdowns: Breakdown[]
+}
+
 export interface OrderRow {
   session_id: string
+  quiz: QuizId
   created_at: string
   dog_name: string | null
   dog_breed: string | null
@@ -247,6 +284,7 @@ export interface OrderRow {
 
 export interface AbandonedRow {
   session_id: string
+  quiz: QuizId
   created_at: string
   dog_name: string | null
   dog_breed: string | null
@@ -282,9 +320,15 @@ export interface TrafficStats {
 
 export interface AdminStats {
   range: RangeKey
+  /** Everything below except `sections` covers this quiz only ('all' = every quiz) */
+  quiz: QuizFilter
+  /** False until migration 009 has added the quiz columns (every row then counts as general) */
+  quizAvailable: boolean
+  /** The quizzes in view, each with its own funnel and answer breakdowns */
+  sections: QuizSection[]
   generatedAt: string
   totals: {
-    /** Rows created when /start loads (every row) */
+    /** Rows created when a quiz page loads (every row) */
     opens: number
     /** Step 1 submitted */
     starts: number
@@ -295,10 +339,8 @@ export interface AdminStats {
     emailConversion: number  // paid / emails
   }
   revenue: RevenueStats
-  funnel: FunnelStage[]
   series: { bucket: 'day' | 'week'; points: SeriesPoint[] }
   traffic: TrafficStats
-  breakdowns: Breakdown[]
   planHealth: { ready: number; generating: number; pending: number; failed: number }
   recovery: {
     withEmailSent: number
@@ -366,16 +408,22 @@ function ratio(num: number, den: number): number {
   return den > 0 ? num / den : 0
 }
 
-function buildFunnel(rows: Row[]): FunnelStage[] {
+// A quiz's funnel: it opens, each of its steps in turn, the email, checkout, paid.
+function buildFunnel(rows: Row[], quiz: QuizId): FunnelStage[] {
+  const info = QUIZZES[quiz]
+  const emailStep = emailStepOf(quiz)
+
   const defs: { key: string; label: string; hint: string; test: (r: Row) => boolean }[] = [
-    { key: 'open',     label: 'Opened the quiz',          hint: 'Row created when /start loads',         test: () => true },
-    { key: 'step1',    label: 'Step 1 · About the dog',   hint: 'current_step ≥ 1',                      test: (r) => reachedStep(r, 1) },
-    { key: 'step2',    label: 'Step 2 · Problems',        hint: 'current_step ≥ 2',                      test: (r) => reachedStep(r, 2) },
-    { key: 'step3',    label: 'Step 3 · Situation',       hint: 'current_step ≥ 3',                      test: (r) => reachedStep(r, 3) },
-    { key: 'step4',    label: 'Step 4 · Time & history',  hint: 'current_step ≥ 4',                      test: (r) => reachedStep(r, 4) },
-    { key: 'email',    label: 'Step 5 · Email captured',  hint: 'status completed or email present',    test: hasEmail },
-    { key: 'checkout', label: 'Checkout started',         hint: 'Stripe Checkout session created',       test: (r) => Boolean(r.stripe_session_id) || r.status === 'paid' },
-    { key: 'paid',     label: 'Paid',                     hint: 'Stripe webhook marked the row paid',    test: (r) => r.status === 'paid' },
+    { key: 'open', label: 'Opened the quiz', hint: `Row created when ${info.path} loads`, test: () => true },
+    ...info.steps.map((label, i) => ({
+      key: `step${i + 1}`,
+      label: `Step ${i + 1} · ${label}`,
+      hint: `current_step ≥ ${i + 1}`,
+      test: (r: Row) => reachedStep(r, i + 1),
+    })),
+    { key: 'email',    label: `Step ${emailStep} · Email captured`, hint: 'status completed or email present',  test: hasEmail },
+    { key: 'checkout', label: 'Checkout started',                   hint: 'Stripe Checkout session created',     test: (r) => Boolean(r.stripe_session_id) || r.status === 'paid' },
+    { key: 'paid',     label: 'Paid',                               hint: 'Stripe webhook marked the row paid',  test: (r) => r.status === 'paid' },
   ]
 
   const counts = defs.map((d) => rows.filter(d.test).length)
@@ -567,27 +615,80 @@ function buildSeries(rows: Row[], since: Date | null): AdminStats['series'] {
 
 // ── Public entry point ─────────────────────────────────────────────────────
 
-export async function getAdminStats(range: RangeKey): Promise<AdminStats> {
+const isCheckout = (r: Row) => Boolean(r.stripe_session_id) || r.status === 'paid'
+
+/** Who is answering a quiz: the dog, then the quiz's own questions */
+function quizBreakdowns(rows: Row[], quiz: QuizId): Breakdown[] {
+  const dog = [
+    breakdown('Breeds', rows, (r) => normaliseBreed(r.dog_breed), null, { limit: 8 }),
+    breakdown('Dog age', rows, (r) => r.dog_age, AGE_LABELS, { keepOrder: Object.keys(AGE_LABELS) }),
+  ]
+
+  if (quiz === 'general') {
+    return [
+      dog[0],
+      breakdown('Problems selected', rows, (r) => r.problems, PROBLEM_LABELS),
+      dog[1],
+      breakdown('Living situation', rows, (r) => r.living, LIVING_LABELS, { keepOrder: Object.keys(LIVING_LABELS) }),
+      breakdown('Owner experience', rows, (r) => r.experience, EXPERIENCE_LABELS, { keepOrder: Object.keys(EXPERIENCE_LABELS) }),
+      breakdown('Training history', rows, (r) => r.training_history, TRAINING_LABELS, { keepOrder: Object.keys(TRAINING_LABELS) }),
+    ]
+  }
+
+  // A focused quiz: one breakdown per question, from its stored answers
+  const answer = (r: Row, key: string): string | string[] | null => {
+    const value = r.quiz_answers?.[key]
+    if (typeof value === 'string') return value
+    return Array.isArray(value) ? value.filter((v): v is string => typeof v === 'string') : null
+  }
+  return [
+    ...dog,
+    ...QUIZZES[quiz].breakdowns.map((def) =>
+      breakdown(
+        def.title,
+        rows,
+        (r) => answer(r, def.key),
+        Object.fromEntries(def.options.map((o) => [o.value, o.short])),
+        { keepOrder: def.options.map((o) => o.value) },
+      ),
+    ),
+  ]
+}
+
+function buildSection(rows: Row[], quiz: QuizId): QuizSection {
+  return {
+    id: quiz,
+    label: QUIZZES[quiz].label,
+    path: QUIZZES[quiz].path,
+    totals: {
+      opens: rows.length,
+      starts: rows.filter((r) => reachedStep(r, 1)).length,
+      emails: rows.filter(hasEmail).length,
+      checkouts: rows.filter(isCheckout).length,
+      paid: rows.filter((r) => r.status === 'paid').length,
+    },
+    funnel: buildFunnel(rows, quiz),
+    breakdowns: quizBreakdowns(rows, quiz),
+  }
+}
+
+export async function getAdminStats(range: RangeKey, quiz: QuizFilter = 'all'): Promise<AdminStats> {
   const since = rangeStart(range)
 
-  const [{ rows, hasTraffic }, chargeFetch] = await Promise.all([fetchRows(since), fetchCharges(since)])
+  const [{ rows: allRows, hasTraffic, hasQuiz }, chargeFetch] = await Promise.all([fetchRows(since), fetchCharges(since)])
+
+  // Everything below is about the quiz in view; `allRows` is only used to tell
+  // another quiz's Stripe charge from a charge that isn't ours at all.
+  const rows = quiz === 'all' ? allRows : allRows.filter((r) => quizIdOf(r) === quiz)
+  const sections = (quiz === 'all' ? QUIZ_IDS : [quiz]).map((id) =>
+    buildSection(allRows.filter((r) => quizIdOf(r) === id), id),
+  )
 
   const paidRows = rows.filter((r) => r.status === 'paid')
   const startedRows = rows.filter((r) => reachedStep(r, 1))
-  const revenue = computeRevenue(chargeFetch, paidRows)
+  const revenue = computeRevenue(chargeFetch, paidRows, allRows.filter((r) => r.status === 'paid'))
   const emailRows = rows.filter(hasEmail)
-  const checkoutRows = rows.filter((r) => Boolean(r.stripe_session_id) || r.status === 'paid')
-
-  const funnel = buildFunnel(rows)
-
-  const breakdowns: Breakdown[] = [
-    breakdown('Breeds', rows, (r) => normaliseBreed(r.dog_breed), null, { limit: 8 }),
-    breakdown('Problems selected', rows, (r) => r.problems, PROBLEM_LABELS),
-    breakdown('Dog age', rows, (r) => r.dog_age, AGE_LABELS, { keepOrder: Object.keys(AGE_LABELS) }),
-    breakdown('Living situation', rows, (r) => r.living, LIVING_LABELS, { keepOrder: Object.keys(LIVING_LABELS) }),
-    breakdown('Owner experience', rows, (r) => r.experience, EXPERIENCE_LABELS, { keepOrder: Object.keys(EXPERIENCE_LABELS) }),
-    breakdown('Training history', rows, (r) => r.training_history, TRAINING_LABELS, { keepOrder: Object.keys(TRAINING_LABELS) }),
-  ]
+  const checkoutRows = rows.filter(isCheckout)
 
   const planHealth = { ready: 0, generating: 0, pending: 0, failed: 0 }
   for (const row of paidRows) {
@@ -611,6 +712,7 @@ export async function getAdminStats(range: RangeKey): Promise<AdminStats> {
 
   const recentOrders: OrderRow[] = paidRows.slice(0, 15).map((r) => ({
     session_id: r.session_id,
+    quiz: quizIdOf(r),
     created_at: r.created_at,
     dog_name: r.dog_name,
     dog_breed: r.dog_breed,
@@ -624,6 +726,7 @@ export async function getAdminStats(range: RangeKey): Promise<AdminStats> {
     .slice(0, 15)
     .map((r) => ({
       session_id: r.session_id,
+      quiz: quizIdOf(r),
       created_at: r.created_at,
       dog_name: r.dog_name,
       dog_breed: r.dog_breed,
@@ -636,6 +739,9 @@ export async function getAdminStats(range: RangeKey): Promise<AdminStats> {
 
   return {
     range,
+    quiz,
+    quizAvailable: hasQuiz,
+    sections,
     generatedAt: new Date().toISOString(),
     totals: {
       opens: rows.length,
@@ -647,10 +753,8 @@ export async function getAdminStats(range: RangeKey): Promise<AdminStats> {
       emailConversion: ratio(paidRows.length, emailRows.length),
     },
     revenue,
-    funnel,
     series: buildSeries(rows, since),
     traffic: buildTraffic(rows, hasTraffic),
-    breakdowns,
     planHealth,
     recovery,
     recentOrders,

@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createServerClient } from '@/lib/supabase'
+import { quizIdOf } from '@/lib/quizzes'
+import { FOCUS_QUIZZES, isFocusQuizId } from '@/lib/quizzes/focus'
 
 const UUID_REGEX = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
 
@@ -22,7 +24,9 @@ export async function GET(req: NextRequest) {
 
     const { data, error } = await supabase
       .from('submissions')
-      .select('dog_name, dog_breed, dog_age, problems, problem_context, experience, living, daily_time, training_history, email, status')
+      // Every column: the quiz columns (migration 009) may not exist yet, and naming
+      // a missing one would fail the whole request
+      .select('*')
       .eq('session_id', sessionId)
       .maybeSingle()
 
@@ -40,6 +44,8 @@ export async function GET(req: NextRequest) {
       return NextResponse.json({ error: 'Already paid' }, { status: 409 })
     }
 
+    const quiz = quizIdOf(data)
+
     return NextResponse.json({
       dogName: data.dog_name ?? '',
       dogBreed: data.dog_breed ?? '',
@@ -51,6 +57,9 @@ export async function GET(req: NextRequest) {
       dailyTime: data.daily_time ?? 20,
       trainingHistory: data.training_history ?? '',
       email: data.email ?? '',
+      // Which quiz these answers come from, and a focused quiz's own answers
+      quiz,
+      answers: isFocusQuizId(quiz) ? FOCUS_QUIZZES[quiz].cleanAnswers(data.quiz_answers) : {},
     })
   } catch (err) {
     console.error('[api/submission-data] Unexpected error:', err)

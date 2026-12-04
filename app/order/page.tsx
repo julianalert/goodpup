@@ -6,6 +6,19 @@ import Link from 'next/link'
 import { trackEvent } from '@/lib/mixpanel-client'
 import { DISCOUNT_LABEL, LIST_PRICE_LABEL, PRICE_CENTS, PRICE_LABEL } from '@/lib/pricing'
 import { ADDONS, addonDog, cleanAddonIds, formatPrice, type AddonId } from '@/lib/addons'
+import { QUIZZES, quizIdOf } from '@/lib/quizzes'
+import {
+  goalPhrase,
+  goalSummary,
+  placePhrase,
+  readLeashAnswers,
+  startPhrase,
+  startSummary,
+  timePhrase,
+  triggerMoment,
+  triggerSummary,
+} from '@/lib/quizzes/leash'
+import type { QuizAnswers } from '@/lib/quizzes/types'
 import s from './page.module.css'
 
 const PROBLEM_LABELS: Record<string, string> = {
@@ -110,7 +123,13 @@ interface FormData {
   dailyTime: number
   trainingHistory: string
   email: string
+  /** Which quiz the answers come from; absent for the general quiz */
+  quiz?: string
+  /** A focused quiz's own answers */
+  answers?: QuizAnswers
 }
+
+const capitalize = (text: string) => text.charAt(0).toUpperCase() + text.slice(1)
 
 const DEFAULT_DATA: FormData = {
   dogName: 'Max',
@@ -185,10 +204,11 @@ export default function OrderPage() {
   const toggleAddon = (id: AddonId) => {
     const on = !selected.includes(id)
     setSelected(on ? [...selected, id] : selected.filter((x) => x !== id))
-    trackEvent('addon_toggled', { addon: id, selected: on, session_id: sessionId ?? undefined })
+    trackEvent('addon_toggled', { addon: id, selected: on, quiz: quizIdOf(data), session_id: sessionId ?? undefined })
   }
 
   // Add-ons: only the offered ones that still make sense for the answers on screen
+  const quiz = quizIdOf(data)
   const dog = addonDog(data.dogName, data.dogBreed)
   const shownAddons = offers.filter((id) => ADDONS[id].available(dog))
   const chosen = shownAddons.filter((id) => selected.includes(id))
@@ -213,6 +233,7 @@ export default function OrderPage() {
     trackEvent('checkout_started', {
       source,
       session_id: sessionId ?? undefined,
+      quiz,
       dog_breed: data.dogBreed,
       problem_count: data.problems.length,
       addons: chosen.join(','),
@@ -252,7 +273,38 @@ export default function OrderPage() {
     body: 'Wording and difficulty adjusted to your experience.',
   }
 
-  const insideItems = [
+  const breedPlural = breed.includes(' ') || !data.dogBreed.trim() ? 'this breed' : breed + 's'
+
+  // The leash quiz: its own answers, read the same way the plan reads them
+  // (lib/quizzes/plan-focus.ts), so each line below is something the plan does.
+  const leash = quiz === 'leash' ? readLeashAnswers(data.answers) : null
+  const leashPlace = leash ? placePhrase(leash) : ''
+
+  const planName = QUIZZES[quiz].planName
+  const editHref = `${QUIZZES[quiz].path}?edit=1`
+
+  const insideItems = leash ? [
+    {
+      title: `Why ${name} pulls`,
+      body: `What is behind it ${triggerMoment(leash)}${leash.tried && leash.tried !== 'none' ? ", why what you've tried hasn't stuck" : ''}, and a temperament snapshot: drive, trainability, need for mental work and reactivity.`,
+    },
+    {
+      title: `A starting exercise at ${name}'s level`,
+      body: `Day 1 starts ${startPhrase(leash, name)}. From there it gets one small step harder at a time, toward ${goalPhrase(leash, name)}.`,
+    },
+    {
+      title: `Practice that fits ${timePhrase(leash)}`,
+      body: `Step-by-step sessions with a built-in timer${leashPlace ? `, set up for ${leashPlace}` : ''}. Each one says what ready-for-more looks like, and what to drop back to when it isn't working.`,
+    },
+    {
+      title: 'Progress you can see',
+      body: `Weekly milestones to tick off, and your own rating of ${name}'s pulling from week to week.`,
+    },
+    {
+      title: 'A toolkit for the hard moments',
+      body: `"What to do when…" scripts for the walk, rules for everyone who holds the leash, and the mistakes that keep pulling going with ${breedPlural}.`,
+    },
+  ] : [
     {
       title: problemPhrases.length > 0 ? `Why ${name} does it` : `${breed} temperament snapshot`,
       body: problemPhrases.length > 0
@@ -271,7 +323,7 @@ export default function OrderPage() {
     },
     {
       title: 'A toolkit for the hard moments',
-      body: `"What to do when…" scripts, house rules for everyone at home, and the mistakes that silently kill progress with ${breed.includes(' ') || !data.dogBreed.trim() ? 'this breed' : breed + 's'}.`,
+      body: `"What to do when…" scripts, house rules for everyone at home, and the mistakes that silently kill progress with ${breedPlural}.`,
     },
     {
       title: experienceFit.title,
@@ -343,28 +395,43 @@ export default function OrderPage() {
             </div>
           </div>
 
-          {/* TESTIMONIAL */}
-          <div className={`${s.miniTestimonial} ${s.secQuote}`}>
-            <div className={s.miniStars}>★★★★★</div>
-            <div className={s.miniQuote}>&ldquo;A trainer quoted me $600 for six sessions. I tried PawCraft first for {PRICE_LABEL}, and it gave me everything I needed to train Nala myself.&rdquo;</div>
-            <div className={s.miniAuthor}>
-              <div className={s.miniAvatar}>
-                <Image src="/images/carine.jpeg" alt="Carine P." width={120} height={120} />
-              </div>
-              <div>
-                <div className={s.miniName}>Carine P.</div>
-                <div className={s.miniDog}>Nala · Dogue de Bordeaux · 6 months</div>
+          {/* TESTIMONIAL — the leash quiz shows the owner whose problem was pulling
+              (her words exactly as on the homepage, app/page.tsx) */}
+          {leash ? (
+            <div className={`${s.miniTestimonial} ${s.secQuote}`}>
+              <div className={s.miniStars}>★★★★★</div>
+              <div className={s.miniQuote}>&ldquo;I&apos;ve spent $400 on group classes and nothing clicked. This plan finally explained WHY Koda does what he does, and within 2 weeks the leash pulling has dropped by like 80%.&rdquo;</div>
+              <div className={s.miniAuthor}>
+                <div className={`${s.miniAvatar} ${s.miniInitials}`} aria-hidden="true">SL</div>
+                <div>
+                  <div className={s.miniName}>Sarah L.</div>
+                  <div className={s.miniDog}>Koda · Husky · 2 years</div>
+                </div>
               </div>
             </div>
-          </div>
+          ) : (
+            <div className={`${s.miniTestimonial} ${s.secQuote}`}>
+              <div className={s.miniStars}>★★★★★</div>
+              <div className={s.miniQuote}>&ldquo;A trainer quoted me $600 for six sessions. I tried PawCraft first for {PRICE_LABEL}, and it gave me everything I needed to train Nala myself.&rdquo;</div>
+              <div className={s.miniAuthor}>
+                <div className={s.miniAvatar}>
+                  <Image src="/images/carine.jpeg" alt="Carine P." width={120} height={120} />
+                </div>
+                <div>
+                  <div className={s.miniName}>Carine P.</div>
+                  <div className={s.miniDog}>Nala · Dogue de Bordeaux · 6 months</div>
+                </div>
+              </div>
+            </div>
+          )}
 
           {/* PLAN SUMMARY */}
           <div className={`${s.card} ${s.secSummary}`}>
             <div className={s.cardHeader}>
               <div className={s.cardHeaderIcon}>📋</div>
               <h2 className={s.cardTitle}>Your plan summary</h2>
-              {/* ?edit=1 stops /start from sending a finished quiz straight back here */}
-              <Link href="/start?edit=1" className={s.cardEdit}>Edit answers</Link>
+              {/* ?edit=1 stops the quiz from sending a finished visitor straight back here */}
+              <Link href={editHref} className={s.cardEdit}>Edit answers</Link>
             </div>
             <div className={s.cardBody}>
               <div className={s.summaryBlock}>
@@ -374,8 +441,35 @@ export default function OrderPage() {
                 </div>
                 <div className={s.summaryRow}>
                   <span className={s.sumKey}>Breed &amp; age</span>
-                  <span className={s.sumVal}>{data.dogBreed}{data.dogAge ? ` · ${AGE_LABELS[data.dogAge]}` : ''}</span>
+                  <span className={s.sumVal}>{data.dogBreed}{AGE_LABELS[data.dogAge] ? ` · ${AGE_LABELS[data.dogAge]}` : ''}</span>
                 </div>
+                {leash ? (
+                  <>
+                    <div className={s.summaryRow}>
+                      <span className={s.sumKey}>Goal</span>
+                      <span className={s.sumVal}>{goalSummary(leash, name)}</span>
+                    </div>
+                    <div className={s.summaryRow}>
+                      <span className={s.sumKey}>Starting point</span>
+                      <span className={s.sumVal}>{startSummary(leash, name)}</span>
+                    </div>
+                    <div className={s.summaryRow}>
+                      <span className={s.sumKey}>Leash goes tight</span>
+                      <span className={s.sumVal}>{triggerSummary(leash)}</span>
+                    </div>
+                    <div className={s.summaryRow}>
+                      <span className={s.sumKey}>Daily practice</span>
+                      <span className={s.sumVal}>{capitalize(timePhrase(leash))}</span>
+                    </div>
+                    {leashPlace && (
+                      <div className={s.summaryRow}>
+                        <span className={s.sumKey}>Where you practice</span>
+                        <span className={s.sumVal}>{capitalize(leashPlace)}</span>
+                      </div>
+                    )}
+                  </>
+                ) : (
+                <>
                 <div className={s.summaryRow}>
                   <span className={s.sumKey}>Focus areas</span>
                   <span className={s.sumVal}>
@@ -398,6 +492,8 @@ export default function OrderPage() {
                   <span className={s.sumKey}>Experience level</span>
                   <span className={s.sumVal}>{data.experience ? EXPERIENCE_LABELS[data.experience] : '-'}</span>
                 </div>
+                </>
+                )}
               </div>
             </div>
           </div>
@@ -419,12 +515,12 @@ export default function OrderPage() {
                 <path d="M51 46c-13 0-25 12-25 24 0 9 7 13 14 13 5 0 7-2 11-2s6 2 11 2c7 0 14-4 14-13 0-12-12-24-25-24z" />
               </svg>
               <div className={s.orderBoxTitle}>Your order</div>
-              <div className={s.orderPlanName}>{data.dogName.trim() ? `${name}'s 30-Day Training Plan` : 'Personalized 30-Day Training Plan'}</div>
+              <div className={s.orderPlanName}>{data.dogName.trim() ? `${name}'s ${planName}` : `Personalized ${planName}`}</div>
             </div>
 
             <div className={s.orderBoxBody}>
               <div className={s.orderLine}>
-                <span className={s.orderLineLabel}>30-day personalized plan</span>
+                <span className={s.orderLineLabel}>{leash ? '30-day personalized walking plan' : '30-day personalized plan'}</span>
                 <span className={s.orderLineValue}>{LIST_PRICE_LABEL}.00</span>
               </div>
               <div className={s.orderLine}>

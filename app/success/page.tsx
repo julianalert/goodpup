@@ -16,6 +16,18 @@ const GEN_STEPS = [
   'Sending to your inbox ✓',
 ]
 
+// The same six moments, in the words of a focused quiz's plan
+const GEN_STEPS_BY_QUIZ: Record<string, string[]> = {
+  leash: [
+    'Reading what happens on your walks',
+    'Working out why the leash goes tight',
+    'Choosing the starting exercise',
+    'Writing 30 short daily sessions',
+    'Preparing the toolkit for hard moments',
+    'Sending to your inbox ✓',
+  ],
+}
+
 // How long to show each step label (ms) — purely cosmetic, polling drives the real transition
 const GEN_DELAYS = [0, 4000, 8000, 12000, 17000, 22000]
 
@@ -78,6 +90,7 @@ function storedEmail(): string | undefined {
 export default function SuccessPage() {
   const router = useRouter()
   const [dogName, setDogName] = useState<string | null>(null)
+  const [genSteps, setGenSteps] = useState(GEN_STEPS)
   const [genState, setGenState] = useState<GenState>('generating')
   const [genStepIndex, setGenStepIndex] = useState(0)
   const sessionIdRef = useRef<string | null>(null)
@@ -111,6 +124,7 @@ export default function SuccessPage() {
       if (stored) {
         const form = JSON.parse(stored)
         setDogName(form.dogName ?? null)
+        if (typeof form.quiz === 'string' && GEN_STEPS_BY_QUIZ[form.quiz]) setGenSteps(GEN_STEPS_BY_QUIZ[form.quiz])
       }
     } catch { /* ignore */ }
 
@@ -282,7 +296,7 @@ export default function SuccessPage() {
 
           {/* Step list */}
           <div className={s.stepList}>
-            {GEN_STEPS.map((label, i) => {
+            {genSteps.map((label, i) => {
               const done = genState === 'ready' || i < genStepIndex
               const active = genState !== 'ready' && i === genStepIndex
               return (

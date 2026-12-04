@@ -30,6 +30,12 @@ CREATE TABLE submissions (
   -- Step 5: Delivery
   email TEXT,
 
+  -- Which quiz the row comes from (see migrations/009 and lib/quizzes). The columns
+  -- above marked "Step 2–4" are the general quiz's; a focused quiz keeps its own
+  -- answers in quiz_answers and fills problems / daily_time from them.
+  quiz         TEXT NOT NULL DEFAULT 'general',   -- 'general' | 'leash'
+  quiz_answers JSONB,
+
   -- Stripe
   stripe_session_id        TEXT,   -- Stripe Checkout Session ID (cs_...)
   stripe_payment_intent_id TEXT,   -- Stripe PaymentIntent ID (pi_...) — set by webhook
@@ -60,8 +66,8 @@ CREATE TABLE submissions (
   landing_page TEXT,   -- first page the visitor landed on
 
   -- Tracking
-  -- current_step: 0 = quiz opened, nothing submitted yet; 1–5 = last step submitted.
-  -- The API route always sets it explicitly (0 when /start loads).
+  -- current_step: 0 = quiz opened, nothing submitted yet; 1–5 = last step submitted
+  -- (1–9 for the leash quiz). The API route always sets it explicitly (0 when the quiz loads).
   current_step  INTEGER      NOT NULL DEFAULT 1,
   status        TEXT         NOT NULL DEFAULT 'partial',
   -- status values: 'partial' | 'completed' | 'paid'
@@ -94,6 +100,7 @@ CREATE INDEX submissions_status_idx        ON submissions (status);
 CREATE INDEX submissions_created_at_idx    ON submissions (created_at DESC);
 CREATE INDEX submissions_stripe_session_idx ON submissions (stripe_session_id) WHERE stripe_session_id IS NOT NULL;
 CREATE INDEX submissions_utm_source_idx     ON submissions (utm_source)        WHERE utm_source IS NOT NULL;
+CREATE INDEX submissions_quiz_idx           ON submissions (quiz);
 
 -- 3b. PLAN PROGRESS (what each customer has done in their training space)
 -- ============================================================

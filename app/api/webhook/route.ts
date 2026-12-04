@@ -8,6 +8,7 @@ import { setUserProfile, trackServerEvent } from '@/lib/mixpanel-server'
 import { claimGeneration, runGeneration } from '@/lib/generate-plan'
 import { grantAddonsFromCheckout, notifyAddonIntake } from '@/lib/addons-store'
 import { startDueAddons } from '@/lib/addons-generate'
+import { quizIdOf } from '@/lib/quizzes'
 
 // Plan generation runs in the background of this request (waitUntil below),
 // so the function must be allowed to outlive the response by a few minutes.
@@ -116,6 +117,8 @@ export async function POST(req: NextRequest) {
       amount: amountTotal / 100,
       currency: session.currency ?? 'usd',
       addons: session.metadata?.addons ?? '',
+      // Which quiz the order came from (set at checkout; older checkouts are the general quiz)
+      quiz: quizIdOf({ quiz: session.metadata?.quiz }),
     })
 
     if (session.customer_email) {

@@ -1,5 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createServerClient, SubmissionRow } from '@/lib/supabase'
+import { isQuizId } from '@/lib/quizzes'
+import { FOCUS_QUIZZES, isFocusQuizId } from '@/lib/quizzes/focus'
 
 // Allowed field names — whitelist to prevent clients injecting arbitrary columns
 const ALLOWED_FIELDS: (keyof SubmissionRow)[] = [
@@ -17,6 +19,19 @@ const ALLOWED_FIELDS: (keyof SubmissionRow)[] = [
   'current_step',
   'status',
 ]
+
+// Which quiz the row comes from, and a focused quiz's own answers (migration 009).
+// Handled apart from the fields above: they are checked against the quiz's own
+// questions, and left out of the write when the columns don't exist yet.
+const QUIZ_FIELDS = ['quiz', 'quiz_answers'] as const
+
+function withoutQuizFields(values: Partial<SubmissionRow>): Partial<SubmissionRow> {
+  const rest = { ...values }
+  for (const key of QUIZ_FIELDS) delete rest[key]
+  return rest
+}
+
+const hasQuizFields = (values: Partial<SubmissionRow>) => QUIZ_FIELDS.some((key) => key in values)
 
 // Traffic source sent by the browser (lib/attribution.ts). Only ever written when
 // the row is created, so a later visit can't rewrite where a lead came from.
@@ -62,6 +77,14 @@ async function insertIfMissing(
 
   let { data, error } = await attempt({ ...row, ...attribution })
 
+  // Before migration 009 the quiz columns don't exist. The row still says what the
+  // quiz was about (its problem and a summary of the answers), so save it without them.
+  if (error && hasQuizFields(row)) {
+    console.warn('[api/submission] saving without quiz columns (run migration 009?):', error.message)
+    row = withoutQuizFields(row)
+    ;({ data, error } = await attempt({ ...row, ...attribution }))
+  }
+
   // Before migration 007 the traffic-source columns don't exist. Losing the source
   // is fine; losing the row is not — so save it without them.
   if (error && Object.keys(attribution).length > 0) {
@@ -95,8 +118,15 @@ export async function POST(req: NextRequest) {
   const sessionId = body.session_id
   const attribution = readAttribution(body.attribution)
 
+  // The general quiz sends no `quiz`. Anything unknown is refused rather than
+  // filed under the wrong quiz.
+  if (body.quiz !== undefined && !isQuizId(body.quiz)) {
+    return NextResponse.json({ error: 'Invalid quiz' }, { status: 400 })
+  }
+  const focusQuiz = isFocusQuizId(body.quiz) ? FOCUS_QUIZZES[body.quiz] : null
+
   // ── Quiz opened ──────────────────────────────────────────────────────────
-  // Sent once when /start loads. Creates the row at current_step 0 so the admin
+  // Sent once when the quiz loads. Creates the row at current_step 0 so the admin
   // funnel can count opens, stamped with the traffic source. A returning visitor reuses their session_id, so the
   // insert is skipped (never a second row, never a reset of their progress) and
   // we report the existing row's status instead.
@@ -106,7 +136,7 @@ export async function POST(req: NextRequest) {
 
       const { created, error } = await insertIfMissing(
         supabase,
-        { session_id: sessionId, current_step: 0 },
+        { session_id: sessionId, current_step: 0, ...(focusQuiz ? { quiz: focusQuiz.id } : {}) },
         attribution,
       )
 
@@ -142,6 +172,21 @@ export async function POST(req: NextRequest) {
     }
   }
 
+  // A focused quiz: its answers are checked against its own questions, and the
+  // columns the rest of the site reads (the problem, the daily minutes, a written
+  // summary) are worked out from them here, never taken from the browser.
+  if (focusQuiz) {
+    payload.quiz = focusQuiz.id
+    delete payload.problems
+    delete payload.problem_context
+    delete payload.daily_time
+    if (body.quiz_answers !== undefined) {
+      const answers = focusQuiz.cleanAnswers(body.quiz_answers)
+      payload.quiz_answers = answers
+      Object.assign(payload, focusQuiz.rowFields(answers))
+    }
+  }
+
   // status can only be 'partial' or 'completed' from the client
   if (payload.status && !['partial', 'completed'].includes(payload.status)) {
     return NextResponse.json({ error: 'Invalid status' }, { status: 400 })
@@ -152,12 +197,21 @@ export async function POST(req: NextRequest) {
 
     // Update the visitor's existing row. Paid rows are never touched: a browser
     // that still remembers an old session must not downgrade a paid order.
-    const { data: updated, error } = await supabase
-      .from('submissions')
-      .update(payload)
-      .eq('session_id', sessionId)
-      .neq('status', 'paid')
-      .select('session_id')
+    const update = (values: Partial<SubmissionRow>) =>
+      supabase
+        .from('submissions')
+        .update(values)
+        .eq('session_id', sessionId)
+        .neq('status', 'paid')
+        .select('session_id')
+
+    let { data: updated, error } = await update(payload)
+
+    // Before migration 009 the quiz columns don't exist: save everything else
+    if (error && hasQuizFields(payload)) {
+      console.warn('[api/submission] saving without quiz columns (run migration 009?):', error.message)
+      ;({ data: updated, error } = await update(withoutQuizFields(payload)))
+    }
 
     if (error) {
       console.error('[api/submission] Supabase error:', error.message)

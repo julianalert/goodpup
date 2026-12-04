@@ -1,12 +1,28 @@
 import Link from 'next/link'
 import { requireAdmin } from '@/lib/admin-auth'
-import { getAdminStats, isRangeKey, MAX_CHARGES, RANGES, type AdminStats, type RangeKey, type TrafficRow } from '@/lib/admin-data'
+import { getAdminStats, isQuizFilter, isRangeKey, MAX_CHARGES, RANGES, type AdminStats, type QuizFilter, type RangeKey, type TrafficRow } from '@/lib/admin-data'
+import { QUIZZES, QUIZ_IDS, type QuizId } from '@/lib/quizzes'
 import { PRICE_CENTS } from '@/lib/pricing'
 import { logout } from './actions'
 import { BreakdownCard, FunnelChart, TrendChart, fmtDateTime, fmtInt, fmtMoney, fmtPct } from './_components/Charts'
 import s from './admin.module.css'
 
 const DEFAULT_RANGE: RangeKey = '30d'
+
+// The report covers every quiz unless one is picked in the header
+const QUIZ_FILTERS: { key: QuizFilter; label: string }[] = [
+  { key: 'all', label: 'All quizzes' },
+  ...QUIZ_IDS.map((id) => ({ key: id, label: QUIZZES[id].label })),
+]
+
+/** Link to the report for a date range and a quiz; the defaults stay out of the URL */
+function adminHref(range: RangeKey, quiz: QuizFilter): string {
+  const params = new URLSearchParams()
+  if (range !== DEFAULT_RANGE) params.set('range', range)
+  if (quiz !== 'all') params.set('quiz', quiz)
+  const query = params.toString()
+  return query ? `/admin?${query}` : '/admin'
+}
 
 export default async function AdminPage({
   searchParams,
@@ -18,11 +34,13 @@ export default async function AdminPage({
   const params = await searchParams
   const rangeParam = Array.isArray(params.range) ? params.range[0] : params.range
   const range: RangeKey = isRangeKey(rangeParam) ? rangeParam : DEFAULT_RANGE
+  const quizParam = Array.isArray(params.quiz) ? params.quiz[0] : params.quiz
+  const quiz: QuizFilter = isQuizFilter(quizParam) ? quizParam : 'all'
 
   let stats: AdminStats | null = null
   let loadError: string | null = null
   try {
-    stats = await getAdminStats(range)
+    stats = await getAdminStats(range, quiz)
   } catch (err) {
     loadError = err instanceof Error ? err.message : 'Failed to load data'
   }
@@ -38,11 +56,23 @@ export default async function AdminPage({
             {(Object.keys(RANGES) as RangeKey[]).map((key) => (
               <Link
                 key={key}
-                href={key === DEFAULT_RANGE ? '/admin' : `/admin?range=${key}`}
+                href={adminHref(key, quiz)}
                 className={`${s.rangeLink} ${key === range ? s.rangeActive : ''}`}
                 aria-current={key === range ? 'page' : undefined}
               >
                 {RANGES[key].label}
+              </Link>
+            ))}
+          </nav>
+          <nav className={s.ranges} aria-label="Quiz">
+            {QUIZ_FILTERS.map(({ key, label }) => (
+              <Link
+                key={key}
+                href={adminHref(range, key)}
+                className={`${s.rangeLink} ${key === quiz ? s.rangeActive : ''}`}
+                aria-current={key === quiz ? 'page' : undefined}
+              >
+                {label}
               </Link>
             ))}
           </nav>
@@ -69,18 +99,29 @@ export default async function AdminPage({
 }
 
 function Dashboard({ stats }: { stats: AdminStats }) {
-  const { totals, revenue, funnel, series, traffic, breakdowns, planHealth, recovery, recentOrders, recentAbandoned } = stats
+  const { totals, revenue, sections, series, traffic, planHealth, recovery, recentOrders, recentAbandoned } = stats
   const rangeLabel = RANGES[stats.range].label.toLowerCase()
+  // One quiz in view: say which. Every quiz: the tables below say it row by row.
+  const oneQuiz = stats.quiz === 'all' ? null : QUIZZES[stats.quiz]
+  const scopeLabel = oneQuiz ? ` · ${oneQuiz.label.toLowerCase()}` : ''
 
   const estimatedRevenue = totals.paid * PRICE_CENTS
   const avgOrder = revenue.ok && revenue.charges > 0 ? revenue.net / revenue.charges : PRICE_CENTS
 
   return (
     <>
+      {!stats.quizAvailable && (
+        <div className={s.errorBox} role="status">
+          <strong>Per-quiz reporting is not on yet.</strong> Run <code>supabase/migrations/009_quizzes.sql</code> in
+          the Supabase SQL Editor. Until then every row counts as a general-quiz row, and the leash quiz&apos;s own
+          answers are not stored.
+        </div>
+      )}
+
       {/* ── Headline ─────────────────────────────────────────────── */}
       <section className={s.kpis} aria-label="Headline numbers">
         <div className={`${s.tile} ${s.tileHero}`}>
-          <p className={s.tileLabel}>Net revenue · {rangeLabel}</p>
+          <p className={s.tileLabel}>Net revenue · {rangeLabel}{scopeLabel}</p>
           {revenue.ok ? (
             <>
               <p className={s.hero}>{fmtMoney(revenue.net, revenue.currency)}</p>
@@ -105,7 +146,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
         </div>
 
         <Tile label="Paid orders" value={fmtInt(totals.paid)} sub={`${fmtMoney(avgOrder)} avg order`} />
-        <Tile label="Quiz opens" value={fmtInt(totals.opens)} sub="Loaded /start" />
+        <Tile label="Quiz opens" value={fmtInt(totals.opens)} sub={oneQuiz ? `Loaded ${oneQuiz.path}` : 'Loaded a quiz page'} />
         <Tile label="Form starts" value={fmtInt(totals.starts)} sub={`Step 1 submitted · ${fmtPct(totals.opens ? totals.starts / totals.opens : 0, 0)} of opens`} />
         <Tile label="Emails captured" value={fmtInt(totals.emails)} sub={`${fmtPct(totals.starts ? totals.emails / totals.starts : 0, 0)} of starts`} />
         <Tile label="Checkouts started" value={fmtInt(totals.checkouts)} sub={`${fmtPct(totals.emails ? totals.checkouts / totals.emails : 0, 0)} of emails`} />
@@ -113,18 +154,61 @@ function Dashboard({ stats }: { stats: AdminStats }) {
         <Tile label="Email → paid" value={fmtPct(totals.emailConversion)} sub="Lead conversion" />
       </section>
 
-      {/* ── Funnel ───────────────────────────────────────────────── */}
-      <section className={s.card}>
-        <div className={s.cardHead}>
-          <h2 className={s.cardTitle}>Sales funnel</h2>
-          <p className={s.cardHint}>
-            The funnel starts when the quiz page (/start) loads; a returning visitor resumes their existing row rather
-            than creating a new one. Opens are recorded from 18 Nov 2026 — before that a row was only created when
-            step 1 was submitted, so older periods show every open as a start.
-          </p>
-        </div>
-        <FunnelChart stages={funnel} />
-      </section>
+      {/* ── Quiz against quiz ────────────────────────────────────── */}
+      {sections.length > 1 && (
+        <section className={s.card}>
+          <div className={s.cardHead}>
+            <h2 className={s.cardTitle}>By quiz</h2>
+            <p className={s.cardHint}>
+              The same five moments for each quiz. Pick a quiz in the header to see the whole report for it alone.
+            </p>
+          </div>
+          <div className={s.tableWrap}>
+            <table className={s.dataTable}>
+              <thead>
+                <tr>
+                  <th scope="col">Quiz</th>
+                  <th scope="col" className={s.num}>Opens</th>
+                  <th scope="col" className={s.num}>Starts</th>
+                  <th scope="col" className={s.num}>Emails</th>
+                  <th scope="col" className={s.num}>Checkouts</th>
+                  <th scope="col" className={s.num}>Paid</th>
+                  <th scope="col" className={s.num}>Start → paid</th>
+                  <th scope="col" className={s.num}>Email → paid</th>
+                </tr>
+              </thead>
+              <tbody>
+                {sections.map((q) => (
+                  <tr key={q.id}>
+                    <td>
+                      <Link href={adminHref(stats.range, q.id)} className={s.link}>{q.label}</Link>
+                      <span className={s.muted}> · {q.path}</span>
+                    </td>
+                    <td className={s.num}>{fmtInt(q.totals.opens)}</td>
+                    <td className={s.num}>{fmtInt(q.totals.starts)}</td>
+                    <td className={s.num}>{fmtInt(q.totals.emails)}</td>
+                    <td className={s.num}>{fmtInt(q.totals.checkouts)}</td>
+                    <td className={`${s.num} ${q.totals.paid > 0 ? '' : s.muted}`}>{fmtInt(q.totals.paid)}</td>
+                    <td className={s.num}>{q.totals.starts > 0 ? fmtPct(q.totals.paid / q.totals.starts) : '—'}</td>
+                    <td className={s.num}>{q.totals.emails > 0 ? fmtPct(q.totals.paid / q.totals.emails) : '—'}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
+
+      {/* ── Funnel, one per quiz ─────────────────────────────────── */}
+      {sections.map((q) => (
+        <section key={q.id} className={s.card}>
+          <div className={s.cardHead}>
+            <h2 className={s.cardTitle}>Sales funnel · {q.label}</h2>
+            <p className={s.cardHint}>{FUNNEL_HINTS[q.id]}</p>
+          </div>
+          <FunnelChart stages={q.funnel} />
+        </section>
+      ))}
 
       {/* ── Trend ────────────────────────────────────────────────── */}
       <section className={s.card}>
@@ -141,7 +225,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
           <h2 className={s.cardTitle}>Traffic sources</h2>
           <p className={s.cardHint}>
             Where each quiz visitor came from: the UTM tags on the link that brought them to the site (any page, not
-            only /start), otherwise the site that referred them. Recorded once, when the quiz first opens. Tracked
+            only the quiz), otherwise the site that referred them. Recorded once, when the quiz first opens. Tracked
             from 21 Nov 2026 — earlier visitors show as &ldquo;Not recorded&rdquo;.
           </p>
         </div>
@@ -204,13 +288,17 @@ function Dashboard({ stats }: { stats: AdminStats }) {
         </div>
       </section>
 
-      {/* ── Breakdowns ───────────────────────────────────────────── */}
-      <h2 className={s.sectionTitle}>Who&apos;s filling the form</h2>
-      <section className={s.grid3}>
-        {breakdowns.map((b) => (
-          <BreakdownCard key={b.title} data={b} />
-        ))}
-      </section>
+      {/* ── Breakdowns, one set per quiz ─────────────────────────── */}
+      {sections.map((q) => (
+        <div key={q.id} className={s.quizBreakdowns}>
+          <h2 className={s.sectionTitle}>Who&apos;s filling the {q.label.toLowerCase()}</h2>
+          <section className={s.grid3}>
+            {q.breakdowns.map((b) => (
+              <BreakdownCard key={b.title} data={b} />
+            ))}
+          </section>
+        </div>
+      ))}
 
       {/* ── Recent orders ────────────────────────────────────────── */}
       <section className={s.card}>
@@ -227,6 +315,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                 <tr>
                   <th scope="col">When (UTC)</th>
                   <th scope="col">Dog</th>
+                  <th scope="col">Quiz</th>
                   <th scope="col">Email</th>
                   <th scope="col">Plan</th>
                   <th scope="col">Links</th>
@@ -240,6 +329,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                       <strong>{o.dog_name ?? '—'}</strong>
                       {o.dog_breed && <span className={s.muted}> · {o.dog_breed}</span>}
                     </td>
+                    <td className={s.nowrap}>{QUIZ_SHORT[o.quiz]}</td>
                     <td className={s.mono}>{o.email ?? '—'}</td>
                     <td>
                       <PlanBadge status={o.plan_status} />
@@ -283,6 +373,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                 <tr>
                   <th scope="col">When (UTC)</th>
                   <th scope="col">Dog</th>
+                  <th scope="col">Quiz</th>
                   <th scope="col">Email</th>
                   <th scope="col">Got to</th>
                   <th scope="col" className={s.num}>Emails sent</th>
@@ -297,6 +388,7 @@ function Dashboard({ stats }: { stats: AdminStats }) {
                       <strong>{a.dog_name ?? '—'}</strong>
                       {a.dog_breed && <span className={s.muted}> · {a.dog_breed}</span>}
                     </td>
+                    <td className={s.nowrap}>{QUIZ_SHORT[a.quiz]}</td>
                     <td className={s.mono}>{a.email ?? '—'}</td>
                     <td className={s.nowrap}>{a.checkout_started ? 'Checkout' : 'Order page'}</td>
                     <td className={s.num}>
@@ -317,6 +409,24 @@ function Dashboard({ stats }: { stats: AdminStats }) {
       </section>
     </>
   )
+}
+
+// What each quiz's funnel card says under its title
+const FUNNEL_HINTS: Record<QuizId, string> = {
+  general:
+    'The funnel starts when the quiz page (/start) loads; a returning visitor resumes their existing row rather ' +
+    'than creating a new one. Opens are recorded from 18 Nov 2026 — before that a row was only created when ' +
+    'step 1 was submitted, so older periods show every open as a start.',
+  leash:
+    'The funnel starts when /start/leash-pulling loads; a returning visitor resumes their existing row. One ' +
+    'question per step. Step 4 counts once the first "what have you tried" answer is in: its follow-up question ' +
+    'is part of the same step.',
+}
+
+// The quiz as one word, in the order and lead tables
+const QUIZ_SHORT: Record<QuizId, string> = {
+  general: 'General',
+  leash: 'Leash pulling',
 }
 
 function TrafficTable({ heading, rows, empty }: { heading: string; rows: TrafficRow[]; empty: string }) {

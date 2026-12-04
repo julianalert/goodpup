@@ -7,6 +7,17 @@ import {
   type RecoveryEmailData,
 } from '@/lib/recovery-emails'
 import { SITE_URL, SITE_EMAIL } from '@/lib/site'
+import { quizIdOf } from '@/lib/quizzes'
+import { LEASH_RECOVERY_SEQUENCE } from '@/lib/quizzes/leash-emails'
+import type { RecoveryEmailFn } from '@/lib/recovery-emails'
+
+// Each quiz has its own four emails, sent on the same schedule. A leash-quiz row
+// whose answers were never stored (before migration 009) reads as a general row,
+// and gets the general sequence about its problem.
+const SEQUENCES: Record<string, RecoveryEmailFn[]> = {
+  general: RECOVERY_EMAIL_SEQUENCE,
+  leash: LEASH_RECOVERY_SEQUENCE,
+}
 
 // Vercel Cron sends `Authorization: Bearer <CRON_SECRET>` — we verify it.
 // In local development (CRON_SECRET unset) the check is skipped so you can
@@ -39,7 +50,9 @@ export async function GET(req: NextRequest) {
 
   const { data: candidates, error } = await supabase
     .from('submissions')
-    .select('session_id, dog_name, dog_breed, dog_age, problems, daily_time, living, email, recovery_emails_sent, created_at')
+    // Every column: the quiz columns (migration 009) may not exist yet, and naming a
+    // missing one would stop every recovery email. Unpaid rows hold no plan, so this is light.
+    .select('*')
     .eq('recovery_suppressed', false)
     .neq('status', 'paid')
     .not('email', 'is', null)
@@ -78,9 +91,11 @@ export async function GET(req: NextRequest) {
       dailyTime:  row.daily_time  ?? null,
       living:     row.living      ?? null,
       email:      row.email!,
+      answers:    row.quiz_answers ?? null,
     }
 
-    const { subject, previewText, html } = RECOVERY_EMAIL_SEQUENCE[emailIndex](data)
+    const sequence = SEQUENCES[quizIdOf(row)] ?? RECOVERY_EMAIL_SEQUENCE
+    const { subject, previewText, html } = sequence[emailIndex](data)
 
     try {
       const sendResult = await resend.emails.send({

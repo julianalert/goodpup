@@ -1,0 +1,98 @@
+/*
+ * What a one-question-per-screen quiz adds to the general quiz's stylesheet
+ * (app/start/page.module.css): the question itself and its list of answers.
+ * Mobile-first, like that file.
+ */
+
+/* The question is the screen's heading. It keeps its distance from the answers
+   whether or not a line of help sits between them. */
+.question { margin: 0 0 16px; text-wrap: balance; }
+.questionSub { margin: -10px 0 16px; text-wrap: pretty; }
+
+/* ANSWERS — one full-width row each: the sentences are too long for a grid */
+.choices { display: flex; flex-direction: column; gap: 8px; }
+
+.choice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 12px 14px;
+  background: var(--cream);
+  border: 1.5px solid var(--border);
+  border-radius: 12px;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 15px;
+  line-height: 1.35;
+  color: var(--ink);
+  text-align: left;
+  cursor: pointer;
+  transition: border-color 0.18s ease, background 0.18s ease, transform 0.1s ease;
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+.choice:active { transform: scale(0.985); }
+.choice:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+.choiceText { min-width: 0; text-wrap: pretty; }
+
+/* Radio dot / checkbox tick */
+.mark {
+  position: relative;
+  flex-shrink: 0;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: white;
+  border: 1.5px solid var(--border-med);
+  transition: border-color 0.18s ease, background 0.18s ease;
+}
+.choiceMulti .mark { border-radius: 6px; }
+
+.choiceOn {
+  border-color: var(--green);
+  background: var(--green-light);
+  color: var(--green);
+  font-weight: 500;
+}
+.choiceOn .mark { background: var(--green); border-color: var(--green); }
+.choiceOn .mark::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 3px;
+  width: 5px;
+  height: 10px;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: rotate(45deg);
+}
+
+/* The few words asked for under "Something else" */
+.freeText { margin-top: 8px; }
+
+/* Age tiles are buttons here: strip the button chrome, keep the tile */
+.ageCard {
+  width: 100%;
+  padding: 0;
+  background: none;
+  border: none;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+}
+.ageCard:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; border-radius: 12px; }
+
+@media (hover: hover) {
+  .choice:hover { border-color: var(--green-mid); background: var(--green-pale); }
+  .choiceOn:hover { border-color: var(--green); background: var(--green-light); }
+}
+
+/* ── Tablet & desktop ─────────────────────────────────────── */
+@media (min-width: 641px) {
+  .question { font-size: 24px; margin-bottom: 22px; }
+  .questionSub { font-size: 14px; margin: -16px 0 22px; }
+  .choice { font-size: 14.5px; min-height: 52px; }
+}

@@ -21,6 +21,8 @@ export interface RecoveryEmailData {
   dailyTime: number | null
   living: string | null
   email: string
+  /** A focused quiz's own answers (submissions.quiz_answers); unused by this sequence */
+  answers?: unknown
 }
 
 // ── Helpers ────────────────────────────────────────────────────────────────
@@ -100,7 +102,7 @@ function getAppUrl(): string {
  * to it in analytics instead of showing up as direct traffic. utm_content says which
  * of the four emails was clicked.
  */
-function orderUrl(sessionId: string, emailNumber: number): string {
+export function orderUrl(sessionId: string, emailNumber: number): string {
   const params = new URLSearchParams({
     session_id: sessionId,
     utm_source: 'email',
@@ -116,8 +118,10 @@ function unsubscribeUrl(sessionId: string): string {
 }
 
 // ── Shared layout wrappers ─────────────────────────────────────────────────
+// Exported: a focused quiz's own sequence (lib/quizzes/leash-emails.ts) is built
+// from the same blocks, so every recovery email looks the same.
 
-function emailShell(dogName: string, sessionId: string, bodyHtml: string): string {
+export function emailShell(dogName: string, sessionId: string, bodyHtml: string): string {
   return `<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -156,7 +160,7 @@ function emailShell(dogName: string, sessionId: string, bodyHtml: string): strin
 </html>`
 }
 
-function ctaButton(url: string, label: string): string {
+export function ctaButton(url: string, label: string): string {
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" style="margin:24px 0 8px;">
     <tr><td style="border-radius:99px;background:#1A6B4A;">
       <a href="${url}" style="display:inline-block;padding:14px 28px;color:white;font-size:14px;font-weight:500;text-decoration:none;border-radius:99px;font-family:'DM Sans',Arial,sans-serif;">${label}</a>
@@ -164,7 +168,7 @@ function ctaButton(url: string, label: string): string {
   </table>`
 }
 
-function dogPill(dogName: string, dogBreed: string, dogAge: string | null, problems: string[]): string {
+export function dogPill(dogName: string, dogBreed: string, dogAge: string | null, problems: string[]): string {
   const parts = [
     '🐾',
     dogName,
@@ -176,7 +180,7 @@ function dogPill(dogName: string, dogBreed: string, dogAge: string | null, probl
   return `<p style="display:inline-block;background:#E8F4EE;border:1px solid rgba(26,107,74,0.15);border-radius:99px;padding:6px 14px;font-size:12px;font-weight:500;color:#1A6B4A;margin:10px 0 16px;">${parts}</p>`
 }
 
-function blockquote(quote: string, attribution: string): string {
+export function blockquote(quote: string, attribution: string): string {
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%" style="margin:18px 0;">
     <tr><td style="border-left:3px solid #1A6B4A;padding:14px 16px;background:#F9F7F3;border-radius:0 8px 8px 0;">
       <p style="font-size:13px;color:#4A4A44;font-style:italic;margin:0 0 8px;line-height:1.65;">"${quote}"</p>
@@ -185,18 +189,18 @@ function blockquote(quote: string, attribution: string): string {
   </table>`
 }
 
-function bulletList(items: string[]): string {
+export function bulletList(items: string[]): string {
   const rows = items.map(
     (item) => `<tr><td style="padding:4px 0;"><p style="margin:0;font-size:14px;color:#4A4A44;line-height:1.6;"><span style="color:#1A6B4A;margin-right:6px;">→</span>${item}</p></td></tr>`
   ).join('')
   return `<table cellpadding="0" cellspacing="0" border="0" role="presentation" width="100%" style="margin:14px 0;">${rows}</table>`
 }
 
-function p(text: string, styles = ''): string {
+export function p(text: string, styles = ''): string {
   return `<p style="font-size:14px;color:#4A4A44;line-height:1.75;margin:0 0 16px;${styles}">${text}</p>`
 }
 
-function sig(): string {
+export function sig(): string {
   return `<p style="font-size:14px;color:#4A4A44;line-height:1.75;margin:20px 0 0;">Julian<br><span style="font-size:12px;color:#8A8A82;">PawCraft</span></p>`
 }
 

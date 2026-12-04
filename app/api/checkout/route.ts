@@ -3,6 +3,7 @@ import { stripe, PRICE_CENTS } from '@/lib/stripe'
 import { createServerClient } from '@/lib/supabase'
 import { ADDONS, addonDog, cleanAddonIds, type AddonId } from '@/lib/addons'
 import { addonOffers, listAddonRows } from '@/lib/addons-store'
+import { QUIZZES, quizIdOf } from '@/lib/quizzes'
 
 export async function POST(req: NextRequest) {
   let session_id: string
@@ -30,24 +31,31 @@ export async function POST(req: NextRequest) {
   const supabase = createServerClient()
 
   // Fetch submission to personalise the product description and pre-fill email
+  // (every column: the quiz column of migration 009 may not exist yet, and naming a
+  // missing one would fail the lookup)
   const { data: submission } = await supabase
     .from('submissions')
-    .select('dog_name, dog_breed, dog_age, email')
+    .select('*')
     .eq('session_id', session_id)
     .maybeSingle()
 
   const dogName  = submission?.dog_name?.trim()  ?? ''
   const dogBreed = submission?.dog_breed?.trim() ?? ''
   const email    = submission?.email     ?? undefined
+  const quiz     = quizIdOf(submission)
 
   // What the buyer reads on Stripe's page, left of the card form.
   // "PawCraft" stays in the name: the Stripe account is shared with other products,
   // so it is what identifies this purchase on the page, the receipt and the dashboard.
+  // The plan is named after the quiz it comes from (a walking plan for the leash quiz).
+  const planName = QUIZZES[quiz].planName
   const productName = dogName
-    ? `PawCraft · ${dogName}'s 30-Day Training Plan`
-    : 'PawCraft · Personalized 30-Day Training Plan'
+    ? `PawCraft · ${dogName}'s ${planName}`
+    : `PawCraft · Personalized ${planName}`
 
-  const contents = 'temperament profile, 30 daily sessions with step-by-step exercises, progress tracking and a toolkit for the hard moments'
+  const contents = quiz === 'leash'
+    ? 'why the leash goes tight, 30 short daily sessions with step-by-step exercises, progress tracking and a toolkit for the hard moments on a walk'
+    : 'temperament profile, 30 daily sessions with step-by-step exercises, progress tracking and a toolkit for the hard moments'
   const description = dogName
     ? `Built for ${dogName}${dogBreed ? `, your ${dogBreed}` : ''}: ${contents}.`
     : `${contents.charAt(0).toUpperCase()}${contents.slice(1)}.`
@@ -103,7 +111,7 @@ export async function POST(req: NextRequest) {
       ...(email ? { customer_email: email } : {}),
       // Link back to our submission row via metadata. `addons` is what the webhook
       // records as paid once the checkout completes.
-      metadata: { session_id, ...(addons.length > 0 ? { addons: addons.join(',') } : {}) },
+      metadata: { session_id, quiz, ...(addons.length > 0 ? { addons: addons.join(',') } : {}) },
       // Stripe replaces {CHECKOUT_SESSION_ID} with the real ID at redirect time
       success_url: `${appUrl}/success?stripe_session_id={CHECKOUT_SESSION_ID}`,
       cancel_url:  `${appUrl}/order`,
