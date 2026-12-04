@@ -107,7 +107,7 @@ export const FOCUS_QUIZZES: Record<FocusQuizId, FocusQuiz> = {
     slug: 'puppy-training',
     pageTitle: 'Get your puppy off to a great start in 30 days',
     hero: {
-      title: 'Get your puppy off to a great start in 30 days.',
+      title: 'What’s the hardest part of life with your puppy right now?',
       sub: 'Tell us what life with your puppy is like. Get a plan built around your days, with short daily exercises that adjust as you go.',
     },
     badge: 'Takes 2 minutes',
