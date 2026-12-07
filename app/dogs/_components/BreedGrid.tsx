@@ -2,6 +2,8 @@
 
 import { useState } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
+import { breedImageSrc } from '@/lib/breed-images'
 
 interface BreedProblem {
   problem: { slug: string; name: string } | null
@@ -79,43 +81,55 @@ export default function BreedGrid({ breeds }: { breeds: Breed[] }) {
             .filter(Boolean)
             .slice(0, 3)
 
+          const photo = breedImageSrc(breed.slug)
+
           return (
             <Link key={breed.slug} href={`/dogs/${breed.slug}`} className="breed-card">
-              <div className="breed-card-top">
-                <span className="breed-emoji">{breed.emoji ?? '🐶'}</span>
-                <span className={`trainability-badge ${badge.cls}`}>{badge.label}</span>
-              </div>
-              <div>
-                <div className="breed-name">{breed.name}</div>
-                <div className="breed-group">{breed.group_name}</div>
-              </div>
-              <div className="breed-scores">
-                <div className="mini-score">
-                  <span className="mini-score-label">Train</span>
-                  <div className="mini-score-bar">
-                    <div className="mini-score-fill" style={{ width: `${breed.score_trainability ?? 0}%` }} />
-                  </div>
-                </div>
-                <div className="mini-score">
-                  <span className="mini-score-label">Energy</span>
-                  <div className="mini-score-bar">
-                    <div className="mini-score-fill" style={{ width: `${breed.score_energy ?? 0}%` }} />
-                  </div>
-                </div>
-                <div className="mini-score">
-                  <span className="mini-score-label">Beginner</span>
-                  <div className="mini-score-bar">
-                    <div className="mini-score-fill" style={{ width: `${breed.score_beginner_friendly ?? 0}%` }} />
-                  </div>
-                </div>
-              </div>
-              {topProblems.length > 0 && (
-                <div className="breed-problems-tags">
-                  {topProblems.map((p) => (
-                    <span key={p} className="problem-tag">{p}</span>
-                  ))}
+              {photo && (
+                <div className="breed-photo">
+                  <Image src={photo} alt="" fill sizes="(max-width: 520px) 100vw, 280px" />
+                  <span className={`trainability-badge ${badge.cls}`}>{badge.label}</span>
                 </div>
               )}
+              <div className="breed-card-body">
+                {!photo && (
+                  <div className="breed-card-top">
+                    <span className="breed-emoji">{breed.emoji ?? '🐶'}</span>
+                    <span className={`trainability-badge ${badge.cls}`}>{badge.label}</span>
+                  </div>
+                )}
+                <div>
+                  <div className="breed-name">{breed.name}</div>
+                  <div className="breed-group">{breed.group_name}</div>
+                </div>
+                <div className="breed-scores">
+                  <div className="mini-score">
+                    <span className="mini-score-label">Train</span>
+                    <div className="mini-score-bar">
+                      <div className="mini-score-fill" style={{ width: `${breed.score_trainability ?? 0}%` }} />
+                    </div>
+                  </div>
+                  <div className="mini-score">
+                    <span className="mini-score-label">Energy</span>
+                    <div className="mini-score-bar">
+                      <div className="mini-score-fill" style={{ width: `${breed.score_energy ?? 0}%` }} />
+                    </div>
+                  </div>
+                  <div className="mini-score">
+                    <span className="mini-score-label">Beginner</span>
+                    <div className="mini-score-bar">
+                      <div className="mini-score-fill" style={{ width: `${breed.score_beginner_friendly ?? 0}%` }} />
+                    </div>
+                  </div>
+                </div>
+                {topProblems.length > 0 && (
+                  <div className="breed-problems-tags">
+                    {topProblems.map((p) => (
+                      <span key={p} className="problem-tag">{p}</span>
+                    ))}
+                  </div>
+                )}
+              </div>
             </Link>
           )
         })}

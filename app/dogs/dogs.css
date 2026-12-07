@@ -168,12 +168,27 @@
 }
 .breed-card {
   background: white; border: 1px solid var(--border);
-  border-radius: 14px; padding: 20px;
+  border-radius: 14px; overflow: hidden;
   text-decoration: none; color: inherit;
   transition: border-color 0.2s, transform 0.15s;
-  display: flex; flex-direction: column; gap: 12px;
+  display: flex; flex-direction: column;
 }
 .breed-card:hover { border-color: var(--green-mid); transform: translateY(-2px); }
+.breed-card-body {
+  padding: 20px; flex: 1;
+  display: flex; flex-direction: column; gap: 12px;
+}
+.breed-photo + .breed-card-body { padding-top: 16px; }
+.breed-photo {
+  position: relative; aspect-ratio: 3 / 2;
+  background: var(--cream-dark);
+}
+.breed-photo img { object-fit: cover; transition: transform 0.3s; }
+.breed-card:hover .breed-photo img { transform: scale(1.03); }
+.breed-photo .trainability-badge {
+  position: absolute; top: 10px; right: 10px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.12);
+}
 .breed-card-top {
   display: flex; align-items: flex-start; justify-content: space-between; gap: 8px;
 }
@@ -235,6 +250,33 @@
   gap: 24px; align-items: start;
 }
 @media (max-width: 640px) { .breed-hero { grid-template-columns: 1fr; } }
+
+/* Breed photo behind the hero: a green wash keeps the text readable on the
+   left and lets the dog show through on the right. */
+.breed-hero.has-photo { position: relative; overflow: hidden; isolation: isolate; min-height: 300px; }
+/* The photos put the dog's head in the top third: anchor the crop near the top. */
+.breed-hero-bg { object-fit: cover; object-position: 68% 8%; z-index: -2; }
+.breed-hero.has-photo::before {
+  content: ''; position: absolute; inset: 0; z-index: -1;
+  background: linear-gradient(90deg,
+    rgba(17, 72, 50, 0.94) 0%,
+    rgba(17, 72, 50, 0.82) 35%,
+    rgba(17, 72, 50, 0.22) 62%,
+    rgba(17, 72, 50, 0.45) 100%);
+}
+.breed-hero.has-photo .scores-card {
+  background: rgba(12, 48, 33, 0.6);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+}
+@media (max-width: 640px) {
+  .breed-hero.has-photo::before {
+    background: linear-gradient(180deg,
+      rgba(17, 72, 50, 0.6) 0%,
+      rgba(17, 72, 50, 0.9) 55%,
+      rgba(17, 72, 50, 0.95) 100%);
+  }
+  .breed-hero-bg { object-position: 68% 0%; }
+}
 .breed-eyebrow {
   font-size: 11px; font-weight: 500; letter-spacing: 0.1em;
   text-transform: uppercase; color: rgba(255,255,255,0.45);
@@ -621,3 +663,52 @@
 }
 .mental-stim-title { font-size: 14px; font-weight: 500; margin-bottom: 4px; color: var(--ink); }
 .mental-stim-body { font-size: 13px; color: var(--ink-mid); line-height: 1.65; }
+
+/* ── Single breed page: every tab panel is in the HTML, the tabs only pick one ── */
+.tab-content,
+.tab-panel,
+.bp-section { scroll-margin-top: 112px; }
+@media (min-width: 741px) {
+  .breed-sidebar { position: sticky; top: 112px; }
+}
+
+/* One section per behaviour problem inside the Behavior Problems tab */
+.bp-section {
+  padding-top: 32px; margin-top: 32px;
+  border-top: 1px solid var(--border);
+}
+.bp-title { display: flex; gap: 10px; align-items: baseline; margin-bottom: 12px; }
+.bp-title h3 {
+  font-family: var(--font-playfair), 'Playfair Display', serif;
+  font-size: 22px; font-weight: 600; color: var(--ink); line-height: 1.25;
+}
+.bp-emoji { font-size: 20px; flex-shrink: 0; }
+.bp-chips { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; margin-bottom: 18px; }
+.bp-chip {
+  font-size: 12px; color: var(--ink-mid);
+  background: white; border: 1px solid var(--border);
+  border-radius: 99px; padding: 3px 10px;
+}
+.bp-section p { font-size: 15px; color: var(--ink-mid); line-height: 1.75; margin-bottom: 14px; }
+.bp-section h4 {
+  font-size: 15px; font-weight: 600; color: var(--ink);
+  margin: 22px 0 8px;
+}
+.bp-list { list-style: none; padding: 0; margin: 0 0 14px; display: flex; flex-direction: column; gap: 10px; }
+.bp-list li {
+  position: relative; padding-left: 24px;
+  font-size: 14px; color: var(--ink-mid); line-height: 1.6;
+}
+.bp-list li strong { color: var(--ink); font-weight: 500; }
+.bp-mistakes li::before { content: '✕'; position: absolute; left: 2px; top: 0; color: var(--red); font-weight: 500; }
+.bp-fixes li::before { content: '✓'; position: absolute; left: 2px; top: 0; color: var(--green); font-weight: 600; }
+.bp-section .bp-age {
+  font-size: 14px; background: var(--green-light);
+  border-radius: 10px; padding: 12px 14px; margin: 18px 0 14px;
+}
+.bp-age strong { color: var(--ink); font-weight: 500; }
+.bp-more {
+  font-size: 13px; font-weight: 500; color: var(--green);
+  text-decoration: none;
+}
+.bp-more:hover { text-decoration: underline; }
