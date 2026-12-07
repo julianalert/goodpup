@@ -1,0 +1,113 @@
+{
+  "breed_slug": "english-springer-spaniel",
+  "breed_name": "English Springer Spaniel",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:56.039Z",
+  "sections": [
+    {
+      "id": "bcbf978b-d50b-4f0e-996b-b5c1294140a1",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "English Springer Spaniels were bred to work closely alongside hunters and other dogs in the field, which typically makes them sociable — however, their intense prey drive and high arousal threshold can cause overstimulation that quickly tips into reactive or aggressive behavior during dog-to-dog interactions. Additionally, Springer Rage Syndrome, a documented neurological condition more prevalent in this breed than most others, can cause sudden unprovoked aggression with no warning signals. Their 'flushing' heritage also instilled a bold, forward-pushing energy that some dogs interpret as a challenge or threat.",
+      "new": "Overstimulation is what usually tips a Springer's dog-to-dog meetings from friendly into reactive or aggressive. Their intense prey drive and high arousal threshold let excitement build quickly, and Springers are typically sociable, so the change can look sudden. Additionally, Springer Rage Syndrome, a documented neurological condition more prevalent in this breed than most others, can cause sudden unprovoked aggression with no warning signals. Their bold, forward-pushing flushing energy is another factor, since some dogs interpret it as a challenge or threat."
+    },
+    {
+      "id": "48988f36-e829-4627-a30c-99d1f74612d7",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "English Springer Spaniels were selectively bred for centuries to work closely with hunters, flushing birds from dense cover and using vocalisation as an instinctive part of their communication toolkit in the field. Their high arousal threshold is naturally low, meaning sights, sounds, and scents trigger excitement and alert barking far more readily than in lower-drive breeds. Additionally, their deeply social nature means they are acutely sensitive to being separated from their people or left understimulated, making demand and anxiety-based barking extremely common in household settings.",
+      "new": "Sights, sounds, and scents set off excited, alert barking in a Springer far more readily than in lower-drive breeds, because their high arousal threshold is naturally low. Vocalizing is also an instinctive part of their communication toolkit, a trait from their work flushing birds from dense cover. Additionally, their deeply social nature makes them acutely sensitive to being separated from their people or left understimulated, so demand and anxiety-based barking is extremely common in household settings."
+    },
+    {
+      "id": "cf7e3759-31cc-4410-8da1-85e6b445ce67",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "English Springer Spaniels were bred for hours of sustained flushing and retrieving work in the field, giving them an exceptionally high drive for oral activity and physical engagement. Their mouths are literally their working tools — carrying game, flushing brush — so chewing is a deeply hardwired outlet for mental and physical energy. When this high-energy, birdy breed doesn't receive adequate exercise and mental stimulation, that oral drive redirects almost immediately onto furniture, shoes, and baseboards.",
+      "new": "Furniture, shoes, and baseboards take the hit when a Springer's exceptionally high drive for oral activity and physical engagement goes unspent. Their mouths are literally their working tools, used for carrying game and flushing brush, so chewing is a deeply hardwired outlet for mental and physical energy. When this high-energy, birdy dog doesn't get adequate exercise and mental stimulation, that oral drive redirects almost immediately onto whatever is within reach."
+    },
+    {
+      "id": "cb27bce5-6158-4d4c-bb29-8de173bc050a",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "English Springer Spaniels were bred for centuries to work in close, constant partnership with a human hunter — spending entire days in the field as a bonded team. This deeply ingrained need for human proximity means confinement and separation feel profoundly unnatural to them, often triggering genuine distress rather than simple stubbornness. Their high energy and stimulation-seeking drives, developed to flush and retrieve game all day, make a static, enclosed space particularly difficult to accept.",
+      "new": "Genuine distress, rather than simple stubbornness, is what a Springer often shows when shut in a crate. A deeply ingrained need for human proximity makes confinement and separation feel profoundly unnatural to them, a need that grew from days spent working as a bonded team with a hunter. Their high energy and stimulation-seeking drives, built for flushing and retrieving all day, make a static, enclosed space particularly difficult to accept."
+    },
+    {
+      "id": "5b7b09b4-fc31-4fa3-8ace-3c911a3f7ddc",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "English Springer Spaniels were selectively bred for centuries to flush game from dense undergrowth, which included pushing through, pawing at, and rooting into brush and ground cover — behaviors that translate directly into digging. Their high-energy, scent-driven nature means they are constantly following their nose, and when an interesting smell disappears underground, their instinct is to excavate it. Combined with a working dog's need for sustained physical and mental outlets, an under-stimulated Springer will readily turn the backyard into a dig site.",
+      "new": "A Springer's backyard can turn into a dig site fast, because pushing through, pawing at, and rooting into brush and ground cover translate directly into digging. Their high-energy, scent-driven nature keeps them constantly following their nose, and when an interesting smell disappears underground, their instinct is to excavate it. Combined with a working dog's need for sustained physical and mental outlets, an under-stimulated Springer will readily start digging."
+    },
+    {
+      "id": "1563d95c-a3cc-4dd8-9ddd-12a159b4de14",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "English Springer Spaniels were bred as flushing and retrieving gun dogs, not herding dogs, so true herding behavior is not deeply hardwired into their genetic makeup the way it is in collies or shepherds. However, their high energy, strong prey drive, and sensitivity to movement can trigger chase-and-nip sequences — particularly in young or under-exercised dogs — that mimic herding behavior. The 'springer' in their name reflects an explosive, action-oriented working style that, without a proper outlet, can redirect onto moving targets like feet, children, and joggers.",
+      "new": "What looks like herding in a Springer usually isn't, since true herding behavior is not deeply hardwired in them the way it is in collies or shepherds. Their high energy, strong prey drive, and sensitivity to movement can still trigger chase-and-nip sequences that mimic it, particularly in young or under-exercised dogs. The 'springer' in their name reflects an explosive, action-oriented working style that, without a proper outlet, can redirect onto moving targets like feet, children, and joggers."
+    },
+    {
+      "id": "927e13f2-5da6-45de-a627-04d99b8aa680",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "English Springer Spaniels were purpose-bred for hours of relentless flushing and retrieving in dense cover, requiring explosive bursts of energy, a hair-trigger prey response, and the stamina to sustain it all day. That hard-wired 'go' switch — bred to activate at the sight of moving birds, rustling grass, or a gunshot — translates directly into a domestic dog that struggles to downregulate arousal even when no hunting is happening. Unlike herding breeds that work with a handler's constant direction, Springers were selected to self-initiate and push forward independently, making impulse control feel fundamentally counter to their genetic blueprint.",
+      "new": "A Springer struggles to downregulate arousal even when nothing is happening, because of a hard-wired 'go' switch that activates at the sight of moving birds, rustling grass, or a gunshot. Explosive bursts of energy, a hair-trigger prey response, and all-day stamina were what hours of relentless flushing and retrieving in dense cover required. Unlike herding breeds that work with a handler's constant direction, Springers were selected to self-initiate and push forward independently, so impulse control feels fundamentally counter to their genetic blueprint."
+    },
+    {
+      "id": "bcc3feb7-cb95-42bf-a936-e516a50bcfc9",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "English Springer Spaniels were selectively bred for centuries to work in close, enthusiastic partnership with hunters, developing an intense drive to make physical contact and maintain proximity with their human handlers. This 'flushing' heritage hardwired them for explosive bursts of excited movement and a near-compulsive need to engage face-to-face with the people they love. Combined with their famously exuberant, tail-wagging temperament, jumping is essentially a deeply instinctual greeting ritual amplified by generations of selective breeding for biddability and human attachment.",
+      "new": "Jumping is essentially a deeply instinctual greeting ritual in a Springer, driven by an intense need to make physical contact and stay close to the people they love. That need comes with a hardwired capacity for explosive bursts of excited movement and a near-compulsive urge to engage face-to-face. Combined with their famously exuberant, tail-wagging temperament, the habit is amplified by generations of selective breeding for biddability and human attachment."
+    },
+    {
+      "id": "7f4495e9-300b-43ec-8bcd-36f760a6b38b",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "English Springer Spaniels were selectively bred for centuries to work far ahead of hunters, flushing game through dense cover with explosive forward drive and an insatiable nose. That ingrained 'cover ground fast and follow every scent' instinct doesn't switch off when a leash clips on — the dog is simply doing what its genetics demand. Combined with their naturally high energy and enthusiasm, Springers approach every walk as a working session, treating the leash as an inconvenient obstacle between them and the next smell.",
+      "new": "Springers approach every walk as a working session, treating the leash as an inconvenient obstacle between them and the next smell. Explosive forward drive and an insatiable nose create a 'cover ground fast and follow every scent' instinct that doesn't switch off when a leash clips on, so the dog is simply doing what its genetics demand. Their naturally high energy and enthusiasm only add to the pull."
+    },
+    {
+      "id": "de731ddb-f6d2-4b63-95e6-c97efbfabfb5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "English Springer Spaniels were selectively bred for centuries to use their mouths with precision — flushing, retrieving, and carrying game requires a dog that is highly mouth-oriented and comfortable with sustained oral engagement. This deep retrieval drive means puppies and young adults default to mouthing as a primary way of interacting with the world, exploring objects, and especially engaging with exciting or moving people. Combined with their characteristically high arousal threshold and boundless enthusiasm, Springers can escalate from gentle mouthing to harder nipping almost instantly when overstimulated.",
+      "new": "Puppies and young adult Springers default to mouthing as a primary way of interacting with the world, exploring objects, and especially engaging with exciting or moving people. A deep retrieval drive makes them highly mouth-oriented and comfortable with sustained oral engagement, a precision-handling trait from carrying game. Combined with their characteristically high arousal threshold and boundless enthusiasm, Springers can escalate from gentle mouthing to harder nipping almost instantly when overstimulated."
+    },
+    {
+      "id": "b09b1ad9-362d-4ffe-b724-0b01c55b55c4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "English Springer Spaniels were bred to work long days in the field, covering vast ground with high-energy bursts, which means they have a naturally excitable nervous system that can override bladder control signals — especially during greetings or play. Their flushing spaniel heritage also means they were selected for strong environmental sensitivity and scent-driven behavior, making them easily distracted from potty cues by outdoor smells and stimuli. Additionally, Springers are known for 'submissive urination,' a breed-common trait linked to their eager-to-please, highly emotionally reactive temperament.",
+      "new": "Accidents often happen in a Springer because a naturally excitable nervous system can override bladder control signals, especially during greetings or play. Their spaniel strong environmental sensitivity and scent-driven behavior also make them easily distracted from potty cues by outdoor smells and stimuli, traits that suit long days covering ground in the field. Additionally, Springers are known for 'submissive urination,' a breed-common trait linked to their eager-to-please, highly emotionally reactive temperament."
+    },
+    {
+      "id": "98a39dea-7e37-4e5c-8e9e-c04488c1f6c9",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "English Springer Spaniels were bred to work in dense, unpredictable field environments where rapid arousal, hyper-vigilance, and intense environmental scanning were essential survival and working traits. Their finely tuned sensory awareness — particularly to movement and sound — means their nervous system escalates quickly from alert to reactive before the owner has even registered a trigger. Compounding this, the breed carries strong 'flush and chase' instincts that can easily mislabel fast-moving dogs, cyclists, or joggers as quarry, igniting a reactive response rooted in prey drive rather than fear.",
+      "new": "Before the owner has even registered a trigger, a Springer's nervous system can escalate from alert to reactive. Their finely tuned sensory awareness, particularly to movement and sound, comes from rapid arousal, hyper-vigilance, and intense environmental scanning, traits that suited dense, unpredictable field environments. Compounding this, strong 'flush and chase' instincts can easily mislabel fast-moving dogs, cyclists, or joggers as quarry, igniting a reactive response rooted in prey drive rather than fear."
+    },
+    {
+      "id": "27b9ec40-6425-41cc-8bd1-1e04edaa8931",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "English Springer Spaniels were selectively bred for centuries to range ahead of hunters, making independent flushing decisions far from the handler — a dog that checked back constantly would have been useless in the field. Their powerful nose and prey drive create a neurological 'lock-on' state when scent is detected, during which the owner's recall cue is effectively drowned out by biological programming. This combination of self-rewarding independent work and explosive environmental responsiveness makes recall one of the most challenging skills to cement in the breed.",
+      "new": "Once a Springer detects scent, a powerful nose and prey drive create a neurological 'lock-on' state in which the owner's recall cue is effectively drowned out by biological programming. Making independent flushing decisions far from the handler was the job, since a dog that checked back constantly would have been useless in the field. This combination of self-rewarding independent work and explosive environmental responsiveness makes recall one of the most challenging skills to cement in the breed."
+    },
+    {
+      "id": "9e5f5bdc-94df-42b6-9e09-989b33f1aa21",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "English Springer Spaniels were bred as close-working hunting dogs expected to retrieve and hold game possessively until delivering it to the hunter — that innate 'hold and keep' instinct translates directly into resource guarding in domestic settings. Their strong retrieving drive means high-value objects, food, and toys trigger the same possessive wiring that once made them effective in the field. Additionally, Springers with 'field' lineage tend to have higher prey and possession drives than show lines, making guarding behaviors more intense in working-bred dogs.",
+      "new": "A strong 'hold and keep' instinct translates directly into resource guarding in a Springer's home. Their strong retrieving drive means high-value objects, food, and toys trigger the same possessive wiring that once made them effective at holding game until delivery to the hunter. Additionally, Springers with 'field' lineage tend to have higher prey and possession drives than show lines, making guarding behaviors more intense in working-bred dogs."
+    },
+    {
+      "id": "d2aa048b-c881-45f8-83d0-2be501bf06a0",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "English Springer Spaniels were selectively bred for centuries to work in constant partnership with a single hunter, reading their handler's every movement and staying within flushing range — typically no more than 20 yards. This deep co-dependency is hardwired into the breed, meaning solitude feels genuinely unnatural and distressing to a Springer rather than simply uncomfortable. Their high arousal threshold and finely tuned social sensitivity mean they escalate from calm to panic far faster than more independent breeds.",
+      "new": "Solitude feels genuinely unnatural and distressing to a Springer rather than simply uncomfortable, because a deep co-dependency is hardwired into the breed. They were built to read a single handler's every movement and stay within flushing range, typically no more than 20 yards. Their high arousal threshold and finely tuned social sensitivity mean they escalate from calm to panic far faster than more independent breeds."
+    }
+  ]
+}

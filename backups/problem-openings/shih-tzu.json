@@ -1,0 +1,113 @@
+{
+  "breed_slug": "shih-tzu",
+  "breed_name": "Shih Tzu",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:19:43.737Z",
+  "sections": [
+    {
+      "id": "7552dd41-ceb7-4322-b8da-e9ce280ec5d6",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap dogs for centuries, meaning they were never developed for cooperative work with other dogs or pack-oriented tasks — making them surprisingly poor at reading and tolerating canine social cues. Their flat-faced (brachycephalic) anatomy distorts their facial expressions, making them nearly unreadable to other dogs who rely on muzzle and lip movements for communication, which frequently triggers misread interactions and conflict. Additionally, centuries of being pampered as royalty has produced a breed with an outsized confidence and self-importance that leads them to challenge dogs many times their size.",
+      "new": "Trouble with other dogs in a Shih Tzu often starts with a communication gap: the flat-faced (brachycephalic) anatomy distorts their facial expressions, making them nearly unreadable to other dogs who rely on muzzle and lip movements, which frequently triggers misread interactions and conflict. On top of that, Shih Tzus are surprisingly poor at reading and tolerating canine social cues, since they were never developed for cooperative work with other dogs or pack-oriented tasks. Add an outsized confidence and self-importance, the result of generations of being pampered like royalty, and you get a dog that will challenge dogs many times its size."
+    },
+    {
+      "id": "d5224553-56d8-4b21-be09-1c624572d1b4",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial court companions, spending centuries in close proximity to humans and alerting their owners to any disturbance within palace walls — making watchdog vocalization deeply embedded in their genetics. Unlike working breeds that bark with purpose-driven intensity, the Shih Tzu's alert bark was rewarded and cultivated for generations simply for sounding the alarm, regardless of threat level. This means the threshold for triggering a bark is extremely low, and the behavior carries an almost reflexive quality that is disconnected from any real environmental danger.",
+      "new": "The trigger threshold for a Shih Tzu bark is extremely low, and the behavior has an almost reflexive quality that is disconnected from any real environmental danger. Watchdog vocalization runs deep in this breed's genetics, because the alert bark was rewarded and cultivated for generations simply for sounding the alarm, regardless of threat level. Unlike working breeds that bark with purpose-driven intensity, the Shih Tzu barks at any disturbance, and that is why the habit feels automatic."
+    },
+    {
+      "id": "55dcf9f8-7e10-41e6-aa37-34ed9281704b",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Shih Tzus were bred exclusively as companion dogs for Chinese royalty, meaning their entire genetic purpose revolves around human closeness — not tasks, work, or independent activity. When left alone or understimulated, they redirect their oral fixation and social frustration onto household objects as a coping mechanism. Additionally, their flat muzzle (brachycephalic structure) creates a persistent need to mouth and chew as a form of sensory engagement and jaw relief.",
+      "new": "Household objects become coping tools when a Shih Tzu is left alone or understimulated, because the dog redirects its oral fixation and social frustration onto whatever is within reach. Human closeness is the center of this breed's genetic purpose, not tasks, work, or independent activity, so time without people hits hard. Their flat muzzle (brachycephalic structure) adds a persistent need to mouth and chew as a form of sensory engagement and jaw relief."
+    },
+    {
+      "id": "75a5797f-f901-4473-a2ab-064249861309",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap dogs, spending centuries sleeping in royal bedchambers and being carried by servants — isolation in a confined space runs directly counter to every instinct their lineage reinforced. Unlike working breeds with denning instincts, the Shih Tzu's entire genetic purpose was close human companionship, making separation from their person feel genuinely threatening rather than just uncomfortable. Their flat-faced anatomy also means they can overheat more quickly in enclosed spaces, which may amplify their anxiety response to the crate environment.",
+      "new": "Isolation in a confined space runs directly counter to the Shih Tzu's instincts, which are built around close human companionship, so being shut in a crate alone feels genuinely threatening rather than just uncomfortable. Unlike working breeds with denning instincts, this is a dog whose lineage of sleeping in bedchambers and being carried reinforced constant contact with people. Their flat-faced anatomy also means they can overheat more quickly in enclosed spaces, which may amplify their anxiety response to the crate environment."
+    },
+    {
+      "id": "568dccee-b5d0-4e1f-970c-7f621b7a3f6c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap dogs with no working, hunting, or earth-dog history, meaning digging is not a deeply hardwired genetic drive for the breed. However, their low boredom threshold and strong desire for human attention can lead to digging as a boredom or attention-seeking outlet, particularly in dogs that are left alone in yards for extended periods. Their flat-faced anatomy also makes them sensitive to heat, so they may dig cool dirt patches as a self-regulating temperature behavior rather than out of any true terrier-like instinct.",
+      "new": "Digging is not a deeply hardwired genetic drive for the Shih Tzu, since the breed has no working, hunting, or earth-dog background. When it does happen, a low boredom threshold and a strong desire for human attention are usually behind it, particularly in dogs left alone in yards for extended periods. Their flat-faced anatomy also makes them sensitive to heat, so they may dig cool dirt patches as a self-regulating temperature behavior rather than out of any true terrier-like instinct."
+    },
+    {
+      "id": "d914af5b-23f1-4c14-8dc9-fd0979d215b4",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap companions with no herding or livestock ancestry whatsoever, making true herding instinct essentially absent from the breed. When ankle nipping does appear in Shih Tzus, it almost always stems from playful overstimulation, undersocialization, or resource-guarding impulses rather than any genuine herding drive. Their status as companion dogs means this behavior is more rooted in attention-seeking and excitement than the deep, instinctual motor patterns seen in true herding breeds.",
+      "new": "True herding instinct is essentially absent in the Shih Tzu, which has no herding or livestock ancestry whatsoever. When ankle nipping does appear, it almost always stems from playful overstimulation, undersocialization, or resource-guarding impulses rather than any genuine herding drive. As a companion dog, the behavior is more rooted in attention-seeking and excitement than in the deep, instinctual motor patterns seen in true herding breeds."
+    },
+    {
+      "id": "ebadeb54-a9c5-49ae-86ef-68b589a6a42f",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap companions, which means their entire genetic purpose was to engage with and delight humans — a role that rewarded animated, attention-seeking behavior. Unlike working breeds, they never developed a 'job' that required sustained focus or calm task completion, leaving them prone to excitement-driven bursts with little natural off-switch. Their deep need for human interaction also means arousal levels spike rapidly whenever people are present, making impulse control especially difficult to build.",
+      "new": "Excitement-driven bursts with little natural off-switch are common in the Shih Tzu, who never had a 'job' that required sustained focus or calm task completion, unlike working breeds. Their deep need for human interaction means arousal levels spike rapidly whenever people are present, making impulse control especially difficult to build. Behind it sits a companion's role of engaging and delighting humans, which rewarded animated, attention-seeking behavior."
+    },
+    {
+      "id": "a93aad6e-0903-42b2-8957-9708e55b8a35",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap companions for centuries, selected specifically to solicit affection and maintain close physical contact with humans. This deep-rooted people-orientation means jumping is a hardwired greeting ritual — they are genetically programmed to get as close to your face as possible. Unlike working breeds that can redirect energy into tasks, the Shih Tzu's entire purpose has always been human connection, making any attention-seeking behavior feel profoundly rewarding to them.",
+      "new": "Jumping is a hardwired greeting ritual for the Shih Tzu, a dog genetically programmed to get as close to your face as possible. That deep-rooted people-orientation comes from selection to solicit affection and maintain close physical contact with humans. Unlike working breeds that can redirect energy into tasks, the Shih Tzu's whole purpose has always been human connection, so any attention-seeking behavior feels profoundly rewarding to them."
+    },
+    {
+      "id": "2125ceb8-d23e-4ca6-82e1-21e0611248b2",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap companions, meaning they were never developed with a working instinct to stay at heel or follow directional cues from a handler. Despite their small size, they carry a surprisingly bold and self-determined temperament — a trait deliberately cultivated in palace dogs who answered to royalty on their own terms. This stubbornness, combined with their intense curiosity about smells and sights at ground level, makes them prone to forging ahead with little regard for leash tension.",
+      "new": "Forging ahead with little regard for leash tension is typical of the Shih Tzu, who combines intense curiosity about smells and sights at ground level with a stubborn streak. Despite their small size, they carry a surprisingly bold and self-determined temperament, one that was cultivated in palace dogs who answered to royalty on their own terms. They also have no working instinct to stay at heel or follow directional cues from a handler."
+    },
+    {
+      "id": "f94786ea-9cb6-4fe5-8254-ca30ab6c2e3d",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Shih Tzus were bred as lap companions for Chinese royalty, meaning they were historically encouraged to solicit attention and physical interaction — behaviors that can easily translate into mouthy, nipping habits when boundaries aren't established early. Despite their small size, they carry a surprisingly bold and assertive temperament that makes them willing to use their mouth to communicate frustration or demand play. Their centuries of close human contact have also made them highly attuned to human reactions, meaning they quickly learn that nipping gets an immediate and dramatic response.",
+      "new": "Mouthy, nipping habits come easily to a Shih Tzu, whose encouraged habit of soliciting attention and physical interaction can easily translate into using teeth when boundaries aren't established early. Despite their small size, they carry a surprisingly bold and assertive temperament that makes them willing to use their mouth to communicate frustration or demand play. Close human contact has also made them highly attuned to human reactions, so they quickly learn that nipping gets an immediate and dramatic response."
+    },
+    {
+      "id": "6db74278-1564-4e54-b0ba-04bfab72ff6f",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Shih Tzus were bred for centuries as pampered Chinese palace companions, living entirely indoors on soft surfaces like rugs and cushions — environments that blur the distinction between living space and elimination space in their minds. Their small bladder size relative to body needs means high elimination frequency, and their independent, low-urgency temperament means they rarely signal distress when they need to go. Unlike working breeds bred to please, Shih Tzus have little historical drive to modify their behavior to satisfy a human handler.",
+      "new": "Small bladder size relative to body needs means a Shih Tzu has to go often, and a low-urgency, independent temperament means they rarely signal distress when they do. Living entirely indoors on soft surfaces like rugs and cushions, as the breed's ancestors did, blurs the distinction between living space and elimination space in their minds. Unlike working breeds bred to please, Shih Tzus have little historical drive to modify their behavior to satisfy a human handler."
+    },
+    {
+      "id": "1fe1ddba-9dfc-4244-a59e-fd8e26c4f599",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Shih Tzus were bred as palace companion dogs in ancient China, spending centuries in close, sheltered environments with minimal exposure to the unpredictable outside world — their baseline is proximity to a single person or household, not the chaos of streets and strangers. This insular breeding history means their threshold for novel stimuli is naturally lower than working or sporting breeds, and they can perceive unfamiliar dogs or people as genuine threats rather than neutral events. Combined with a surprisingly bold, lion-hearted temperament (the name 'Shih Tzu' means 'little lion'), they are far more willing to vocalize and posture than their small size would suggest.",
+      "new": "Unfamiliar dogs and people can register as genuine threats rather than neutral events for a Shih Tzu, whose threshold for novel stimuli is naturally lower than that of working or sporting breeds. Their baseline is proximity to a single person or household, not the chaos of streets and strangers, after centuries in close, sheltered environments. Combined with a surprisingly bold, lion-hearted temperament (the name 'Shih Tzu' means 'little lion'), they are far more willing to vocalize and posture than their small size would suggest."
+    },
+    {
+      "id": "f587ebbe-7528-45fc-ac0d-935c678d074b",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial companion dogs whose entire purpose was to exist alongside humans in palace settings — not to respond to commands or work at a distance. Unlike working breeds, they have no instilled drive to return to a handler on cue, and their deeply independent, self-satisfied temperament means external rewards must compete with simply doing whatever interests them in the moment. Their low prey drive also means the urgency and enthusiasm that makes recall easier in sport breeds is largely absent in the Shih Tzu.",
+      "new": "External rewards must compete with simply doing whatever interests them in the moment for a Shih Tzu, whose deeply independent, self-satisfied temperament makes coming back optional. Unlike working breeds, they have no instilled drive to return to a handler on cue, since responding to commands or working at a distance was never their purpose. Their low prey drive also means the urgency and enthusiasm that makes recall easier in sport breeds is largely absent."
+    },
+    {
+      "id": "aaeac34c-f372-4964-814c-9c05c4728179",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Shih Tzus were bred exclusively as Chinese imperial lap dogs, living a pampered existence where resources — warmth, food, and human attention — were reliably centered around them. This history of being treated as prized possessions created a breed that developed a strong sense of ownership over comfort items, food, and their preferred humans. Unlike working breeds bred to share resources cooperatively, the Shih Tzu's entire domesticated purpose was to receive and hold onto privilege.",
+      "new": "A strong sense of ownership over comfort items, food, and preferred humans is common in the Shih Tzu. It grows from a pampered existence in which warmth, food, and human attention were reliably centered around them, so they were treated as prized possessions. Unlike working breeds bred to share resources cooperatively, the Shih Tzu's role was to receive and hold onto privilege."
+    },
+    {
+      "id": "eae0452b-b291-462f-81b3-84f2b58ff8a9",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Shih Tzus were bred exclusively as companion dogs for Chinese royalty, spending centuries living in close physical proximity to humans with no working purpose beyond providing companionship — their entire genetic identity is wired around human presence. Unlike working breeds that can find satisfaction in independent tasks, a Shih Tzu's baseline psychological state literally centers on being near their person, making solitude feel genuinely threatening rather than merely unpleasant. This means separation anxiety in Shih Tzus isn't a training gap so much as a breed-deep conflict between their hardwired purpose and the realities of modern life.",
+      "new": "A Shih Tzu's baseline psychological state literally centers on being near their person, which makes solitude feel genuinely threatening rather than merely unpleasant. Their entire genetic identity is wired around human presence, with no working purpose beyond companionship, and unlike working breeds they can't find satisfaction in independent tasks. This means separation anxiety in Shih Tzus isn't a training gap so much as a breed-deep conflict between their hardwired purpose and the realities of modern life."
+    }
+  ]
+}

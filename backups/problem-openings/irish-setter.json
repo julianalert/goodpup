@@ -1,0 +1,113 @@
+{
+  "breed_slug": "irish-setter",
+  "breed_name": "Irish Setter",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:06.117Z",
+  "sections": [
+    {
+      "id": "9a990447-b369-4baa-85b4-322108ebafd9",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Irish Setters were bred as wide-ranging bird dogs that worked independently across open fields, developing a high degree of self-confidence and arousal that can translate into reactive or assertive behavior around unfamiliar dogs. Their intense prey drive and exuberant, high-energy temperament means greetings can escalate quickly from enthusiasm to overstimulation, which other dogs read as threatening. Unlike herding or protection breeds, Irish Setter dog aggression is typically rooted in poor impulse control and over-arousal rather than true dominance or territorial instinct.",
+      "new": "Greetings with unfamiliar dogs can tip from friendly to pushy fast when an Irish Setter gets wound up. Self-confidence and high arousal can come across as reactive or assertive behavior, and the breed's intense prey drive and exuberant, high-energy temperament mean enthusiasm escalates into overstimulation, which other dogs read as threatening. Unlike herding or protection breeds, Irish Setter dog aggression is typically rooted in poor impulse control and over-arousal rather than true dominance or territorial instinct."
+    },
+    {
+      "id": "0775ba79-6a3e-4ddc-b816-609c9a5feb70",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Irish Setters were bred as wide-ranging bird dogs that needed to communicate with hunters across open fields, making vocal expression a naturally reinforced trait in their lineage. Their exceptionally high energy and social temperament means that under-stimulation or isolation triggers frustration barking quickly — they were never bred to work alone or stay idle. Unlike terriers or herding breeds, Irish Setter barking is almost always rooted in excitement, boredom, or social distress rather than alerting or guarding instincts.",
+      "new": "Boredom, excitement, and loneliness drive nearly all of an Irish Setter's barking. Vocal expression is a naturally reinforced trait in the breed, and exceptionally high energy plus a social temperament mean under-stimulation or isolation sets off frustration barking quickly, since these dogs were never meant to work alone or stay idle. Unlike terriers or herding breeds, Irish Setter barking is almost always about excitement, boredom, or social distress rather than alerting or guarding instincts."
+    },
+    {
+      "id": "079b55a8-1b5e-49de-8cc2-639d7141f7e7",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Irish Setters were bred as high-endurance bird dogs expected to work for hours across open fields, giving them an energy reservoir that far exceeds what most suburban households can drain. When that physical and mental energy has nowhere to go, chewing becomes a self-soothing, stimulation-seeking outlet rather than a behavioral defect. Their strong retrieving mouth instinct also means they are neurologically wired to carry, mouth, and manipulate objects — a drive that redirects directly onto furniture, baseboards, and shoes when unsatisfied.",
+      "new": "When an Irish Setter's energy has nowhere to go, the chewing that follows is a self-soothing, stimulation-seeking outlet rather than a behavioral defect. The breed carries an energy reservoir, built for hours of field work, that far exceeds what most suburban households can drain. A strong retrieving mouth instinct also means these dogs are neurologically wired to carry, mouth, and manipulate objects, a drive that redirects directly onto furniture, baseboards, and shoes when unsatisfied."
+    },
+    {
+      "id": "43787991-57b8-4cd7-aa99-5a20c56543f7",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Irish Setters were bred as wide-ranging bird dogs expected to work independently across vast open fields for hours at a time, making confinement fundamentally at odds with their genetic programming. Their high energy, exuberant temperament, and strong need for constant movement and social stimulation means a crate can feel like genuine deprivation rather than a neutral resting space. Additionally, Irish Setters bond intensely with their families and are prone to separation distress, which a crate can amplify dramatically if introduced incorrectly.",
+      "new": "A crate can feel like genuine deprivation to an Irish Setter rather than a neutral resting space. High energy, an exuberant temperament, and a strong need for constant movement and social stimulation all work against confinement, which sits at odds with the breed's genetic programming for wide-open, independent work. Irish Setters also bond intensely with their families and are prone to separation distress, which a crate can amplify dramatically if introduced incorrectly."
+    },
+    {
+      "id": "10e3fd6e-5ef6-4a24-a557-5c6c58de3670",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Irish Setters were developed as high-energy bird dogs bred to range widely across fields, using their nose to locate game hidden beneath ground cover — a drive that translates easily into investigative digging when that energy lacks an outlet. Their intense olfactory curiosity means a scent beneath the soil surface is nearly irresistible, triggering the same seeking behavior that made them exceptional hunters. Combined with a famously exuberant and impulsive temperament, Irish Setters rarely pause to reconsider once a dig has begun.",
+      "new": "A scent beneath the soil is nearly irresistible to an Irish Setter, and digging is how that curiosity plays out when energy lacks an outlet. Intense olfactory curiosity triggers the same seeking behavior that made the breed exceptional at locating game hidden under ground cover. Add a famously exuberant and impulsive temperament, and Irish Setters rarely pause to reconsider once a dig has begun."
+    },
+    {
+      "id": "5b4bc87e-ed7c-45d5-aaea-fab1189364cf",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Irish Setters were bred exclusively as bird dogs — specifically to 'set' or freeze when locating game rather than to herd livestock, meaning true herding instinct is largely absent from their genetic makeup. However, their high energy, exuberant puppy drive, and enthusiasm for movement can manifest as chase-and-nip behavior that mimics herding, particularly when children or joggers are running. This is better characterized as predatory play arousal and prey-chase behavior than genuine herding instinct, rooted in their strong bird-finding drive and love of fast-moving stimuli.",
+      "new": "Chase-and-nip behavior around running children or joggers can look like herding in an Irish Setter, but true herding instinct is largely absent from the breed. High energy, an exuberant puppy drive, and enthusiasm for movement are what show up, and this is better described as predatory play arousal and prey-chase behavior. It is rooted in a strong bird-finding drive and a love of fast-moving stimuli, since Setters were bred to 'set' or freeze on game rather than to herd livestock."
+    },
+    {
+      "id": "0270bb72-d8c5-4097-9102-3e44dc6ade16",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Irish Setters were bred to work tirelessly across vast Irish boglands for hours, quartering ground independently and maintaining explosive bursts of speed and enthusiasm throughout a full day's hunt. This heritage hard-wired an exceptionally high arousal ceiling and a brain that essentially runs on full throttle by default. Unlike pointer breeds bred for more methodical stillness, the Setter's job demanded sustained frenetic energy, which means impulsivity and motion are deeply baked into their genetic operating system.",
+      "new": "An Irish Setter's brain runs on full throttle by default, with an exceptionally high arousal ceiling hard-wired into it. Impulsivity and constant motion are deeply baked into the breed's genetic operating system. Unlike pointer breeds bred for more methodical stillness, the Setter's tireless, independent quartering of ground over a full day's hunt called for sustained frenetic energy and explosive bursts of speed and enthusiasm."
+    },
+    {
+      "id": "7ae58961-df2f-483d-aa69-a06d140b8273",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Irish Setters were bred as bird dogs that worked in close, enthusiastic partnership with hunters, developing an intensely people-focused temperament that craves physical and social connection. Their exuberant, high-energy nature means greetings are rarely calm — every arrival is treated as a joyful reunion worthy of full-body celebration. Combined with their lean, athletic build and powerful hindquarters designed for covering open terrain, they can easily launch themselves chest-height on adults with very little effort.",
+      "new": "Every arrival is a joyful reunion to an Irish Setter, and greetings are rarely calm because the breed's exuberant, high-energy nature calls for full-body celebration. An intensely people-focused temperament craves physical and social connection, which pushes the dog toward your face. A lean, athletic build and powerful hindquarters mean a Setter can easily launch itself chest-height on adults with very little effort."
+    },
+    {
+      "id": "dd6193c7-0d02-404a-9c06-13c7f5776574",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Irish Setters were bred as wide-ranging bird dogs, built to cover vast open terrain at a sweeping, rhythmic gallop while hunting upland game — their very genetics reward forward momentum and environmental exploration. Their powerful nose and visually stimulated drive means every walk is, to them, an unfinished hunting expedition where stopping feels biologically wrong. Unlike retrievers who worked closely with hunters, Setters were bred for independent ranging, making them naturally resistant to the concept of staying at a handler's side.",
+      "new": "Forward momentum is its own reward for an Irish Setter, so every walk feels like an unfinished hunting expedition where stopping seems biologically wrong. A powerful nose and a visually stimulated drive keep the dog reaching for the next thing, and the breed's genetics favor a sweeping, rhythmic gallop and exploration. Unlike retrievers who worked closely with hunters, Setters were bred for independent ranging, which makes them naturally resistant to staying at a handler's side."
+    },
+    {
+      "id": "59f351ea-3c27-437a-a193-72a95b0f6537",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Irish Setters were bred as bird dogs requiring sustained, intense engagement with their handlers in the field, which translates to a strong desire for physical interaction and feedback from humans. Their exuberant, high-energy temperament — famously described as 'rollicking' — means they express excitement through their mouths just as they would with a flushed bird. Combined with a slow-to-mature brain (Irish Setters are notorious for extended adolescence lasting 2-3 years), mouthing behaviors persist far longer than in many other breeds.",
+      "new": "An Irish Setter expresses excitement through its mouth, much as it would with a flushed bird, and the breed's exuberant, high-energy temperament, famously described as 'rollicking,' keeps that habit going. A strong desire for physical interaction and feedback from humans adds to it. Combined with a slow-to-mature brain, since Irish Setters are notorious for extended adolescence lasting 2-3 years, mouthing persists far longer than in many other breeds."
+    },
+    {
+      "id": "a3548941-c3e5-4a44-b94c-f268675cd6ac",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Irish Setters were bred as wide-ranging bird dogs that spent entire days hunting in the field, developing an independent streak and a high tolerance for being 'away' from their handler — which translates poorly to the close communication potty training demands. Their exuberant, easily distracted temperament means they can mid-squat forget what they were doing the moment a butterfly crosses their path, genuinely losing track of their own elimination signals. Additionally, the breed matures mentally very slowly, with many Irish Setters behaving like puppies well into their second year, extending the window of unreliable bladder awareness significantly.",
+      "new": "Many Irish Setters behave like puppies well into their second year, because the breed matures mentally very slowly, and that extends the window of unreliable bladder awareness significantly. An exuberant, easily distracted temperament means a Setter can forget what it was doing mid-squat the moment a butterfly crosses its path, genuinely losing track of its own elimination signals. An independent streak and a high tolerance for being 'away' from the handler also translate poorly to the close communication potty training demands."
+    },
+    {
+      "id": "723eac94-5901-42e7-94ce-629e887b92aa",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Irish Setters were bred to quarter fields tirelessly, scanning the environment with intense focus for game birds — this means their nervous systems are wired for heightened environmental awareness and quick arousal. Their sensitive, high-energy temperament means they process stimuli intensely, and frustration builds rapidly when that energy has nowhere to go. Unlike breeds with a stronger 'off switch,' Irish Setters carry sustained excitement that can easily tip into reactive barking and lunging when they encounter triggers on leash.",
+      "new": "Frustration builds rapidly in an Irish Setter when its energy has nowhere to go, and a sensitive, high-energy temperament means the dog processes stimuli intensely. Nervous systems wired for heightened environmental awareness and quick arousal come from a breed that scanned fields with intense focus for game birds. Unlike breeds with a stronger 'off switch,' Irish Setters carry sustained excitement that can easily tip into reactive barking and lunging when they meet triggers on leash."
+    },
+    {
+      "id": "b9c7cea4-0d2a-40e6-8dd8-415b2a467c03",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Irish Setters were selectively bred for centuries to range far ahead of hunters across open fields, using their nose and eyes independently while largely ignoring handler direction — a trait that directly conflicts with reliable recall. Their hunting drive is self-reinforcing, meaning the act of running and scenting is itself the reward, making no human-offered treat or toy easily competitive. Combined with their exuberant, easily distracted temperament and high energy output, once an Irish Setter catches an interesting scent or sight, redirecting their attention back to you becomes exceptionally difficult.",
+      "new": "Once an Irish Setter catches an interesting scent or sight, redirecting its attention back to you becomes exceptionally difficult. The hunting drive is self-reinforcing, so the act of running and scenting is itself the reward, and no human-offered treat or toy is easily competitive. An exuberant, easily distracted temperament and high energy output add to it, as does the breed's centuries of use ranging far ahead of hunters, using nose and eyes independently while largely ignoring handler direction, a trait that directly conflicts with reliable recall."
+    },
+    {
+      "id": "5aae434d-c8f3-4194-972b-2d6391c43f55",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Irish Setters were bred as bird dogs working in close partnership with hunters, which means they developed a strong sense of possession over flushed and retrieved game — a hardwired 'this prize is mine' instinct that can transfer to food, toys, and favored resting spots. Their intense enthusiasm and passion for whatever captures their attention is a hallmark of the breed, and that same exuberance can manifest as fierce, emotionally charged guarding when something holds high value to them. Unlike many sporting breeds, Irish Setters tend toward dramatic, reactive responses rather than silent, calculated guarding, making episodes feel more intense than they actually are.",
+      "new": "When something holds high value, an Irish Setter's guarding tends to be fierce and emotionally charged, because the breed's intense enthusiasm and passion for whatever captures its attention spills over into possession. A hardwired 'this prize is mine' instinct, tied to flushed and retrieved game from close work with hunters, can transfer to food, toys, and favored resting spots. Unlike many sporting breeds, Irish Setters tend toward dramatic, reactive responses rather than silent, calculated guarding, making episodes feel more intense than they actually are."
+    },
+    {
+      "id": "1a1a960f-7470-43d7-9872-7a98a485c202",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Irish Setters were bred for centuries to work in close partnership with a single hunter, reading their handler's movements and staying in constant communication across open fields — solitude is genuinely foreign to their genetic wiring. Their exceptionally high sociability and people-orientation, traits deliberately selected to make them attentive gun dogs, mean they form intense emotional bonds that make alone time feel threatening rather than neutral. Unlike more independent hunting breeds, Irish Setters were never expected to work alone, so the instinct to stay close to their human anchor is deeply hardwired.",
+      "new": "Alone time feels threatening rather than neutral to an Irish Setter, because solitude is genuinely foreign to its genetic wiring. Exceptionally high sociability and people-orientation, traits deliberately selected to make attentive gun dogs, produce intense emotional bonds. Unlike more independent hunting breeds, Irish Setters were never expected to work alone, and centuries of reading a single hunter's movements and staying in constant communication left the instinct to stay close to their human anchor deeply hardwired."
+    }
+  ]
+}

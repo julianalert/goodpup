@@ -1,0 +1,113 @@
+{
+  "breed_slug": "treeing-walker-coonhound",
+  "breed_name": "Treeing Walker Coonhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:20:02.258Z",
+  "sections": [
+    {
+      "id": "94e861db-7360-41e9-b079-d0308604d4f2",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Treeing Walker Coonhounds were bred to hunt in packs, which means they generally tolerate familiar pack-mates well — but their intense prey drive and competition over quarry can trigger reactive aggression toward unknown dogs, especially those that move erratically or act unpredictably. Their hound independence and arousal threshold tied to scent and chase sequences means that once they lock onto a trigger, they escalate quickly and are difficult to redirect. Males in particular carry strong competitive instincts rooted in pack-rank dynamics that historically determined which dog led the tree.",
+      "new": "Most Treeing Walker aggression toward dogs is reactive and aimed at strangers, especially dogs that move erratically or act unpredictably. Familiar pack-mates are generally tolerated well, because the breed is used to working in packs, but intense prey drive and competition over quarry can flip the switch with unknown dogs. Hound independence and an arousal threshold tied to scent and chase sequences mean that once these dogs lock onto a trigger, they escalate quickly and are hard to redirect. Males in particular carry strong competitive instincts rooted in pack-rank dynamics, which historically decided which dog led the tree."
+    },
+    {
+      "id": "281ca227-6d87-47ae-8468-893ac868564f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Treeing Walker Coonhounds were selectively bred for centuries to use their voice as a primary hunting tool — the 'bugle bark' or 'bawl' they emit when trailing and treeing game is literally the trait hunters prized most. This vocalizing instinct is so deeply hardwired that the dog experiences it as a natural, self-rewarding behavior rather than a nuisance. Unlike many working breeds whose jobs required silence, this breed's entire purpose demanded loud, sustained, and enthusiastic vocalization across long distances.",
+      "new": "Voice is the trait that defines this hound: the 'bugle bark' or 'bawl' a Treeing Walker lets out while trailing and treeing game is exactly what hunters prized most. The instinct runs so deep that the dog experiences it as natural and self-rewarding, not as a nuisance. Unlike many working breeds whose jobs required silence, this one was bred for loud, sustained, enthusiastic vocalization across long distances, so the barking you hear is the breed doing what it was built to do."
+    },
+    {
+      "id": "c95b7060-7ae4-4080-b657-8d0136ee9771",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Treeing Walker Coonhounds were bred for long, grueling hunts requiring explosive bursts of physical and mental energy, and when that energy has nowhere to go, it redirects into destructive outlets like chewing. Their scent-driven brain is in near-constant stimulation mode, and without adequate olfactory and physical enrichment, anxiety and frustration escalate quickly. This is a working breed that historically covered miles of terrain daily, so confinement or under-exercise creates a pressure cooker of pent-up drive.",
+      "new": "Pent-up drive with nowhere to go is what usually sends a Treeing Walker to your furniture and shoes. Explosive bursts of physical and mental energy are normal for this hound, and when they have no outlet, they redirect into destructive chewing. A scent-driven brain stays in near-constant stimulation mode, so without enough olfactory and physical enrichment, anxiety and frustration escalate quickly. Add a working dog that once covered miles of terrain daily, and confinement or under-exercise becomes a pressure cooker."
+    },
+    {
+      "id": "47bca8f4-e22c-4340-909f-43864cf809ee",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Treeing Walker Coonhounds were selectively bred for centuries to range freely across vast terrain, following scent trails for hours or days with minimal confinement. Their hound genetics drive a powerful need for physical freedom and sensory stimulation, making the sudden restriction of a crate feel profoundly unnatural. Additionally, the breed's well-documented vocal nature — specifically the deep, resonant baying used to signal treed prey — becomes their primary stress response when confined, leading to intense, prolonged vocalization that owners find extremely difficult to manage.",
+      "new": "A crate can feel profoundly unnatural to a Treeing Walker, whose hound genetics create a powerful need for physical freedom and sensory stimulation, and the sudden restriction clashes with that. The breed's well-documented vocal nature adds to the trouble: the deep, resonant baying that signals treed prey becomes the primary stress response when the dog is confined. The result is intense, prolonged vocalization that owners find extremely difficult to manage, and it comes from a dog whose lineage ranged freely across vast terrain for hours or days on a scent trail."
+    },
+    {
+      "id": "28630c8a-9083-4c80-85ff-460ef04790ec",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Treeing Walker Coonhounds were bred to track game across vast terrain using their powerful nose, and digging is a natural extension of that scent-driven investigation — they'll excavate wherever an interesting smell leads them underground. Their working dog stamina means they can dig with sustained intensity that most breeds simply don't possess, turning a casual scratch into a full excavation project quickly. Historically kept as outdoor kennel dogs with jobs to do, Treeing Walkers were never bred to idle contentedly in a backyard, so digging often emerges as a self-appointed task when real work is absent.",
+      "new": "Following a smell underground is the usual start of Treeing Walker digging, a natural extension of scent-driven investigation, and they will excavate wherever an interesting odor leads. Working-dog stamina lets them dig with a sustained intensity most breeds don't have, so a casual scratch becomes a full excavation project quickly. These are also dogs that were never meant to idle contentedly in a backyard, since they were historically kept as outdoor kennel dogs with jobs to do. When real work is absent, digging often becomes a self-appointed task."
+    },
+    {
+      "id": "1b4827e4-5f10-41c4-a1e9-cd16da3b1df5",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Treeing Walker Coonhounds were selectively bred for centuries as scenthounds and pursuit hunters, not herding dogs, so true herding instinct is essentially absent from their genetic profile. However, their high prey drive and chase-oriented nature can occasionally manifest as ankle nipping when they become overstimulated by fast-moving feet, legs, or running children — essentially treating movement as something to pursue rather than herd. This behavior is rooted in predatory motor sequence rather than herding instinct, making it a prey drive problem wearing a herding costume.",
+      "new": "Ankle nipping in a Treeing Walker can look like herding, but true herding instinct is essentially absent from this scenthound's genetic profile. What you're seeing is high prey drive and a chase-oriented nature, which can show up as nips when the dog gets overstimulated by fast-moving feet, legs, or running children. The dog is treating movement as something to pursue rather than herd. The behavior is rooted in the predatory motor sequence, making it a prey drive problem wearing a herding costume."
+    },
+    {
+      "id": "00a5bb7a-c929-4986-87ab-06669080f764",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Treeing Walker Coonhounds were selectively bred for marathon hunts requiring explosive bursts of energy, relentless drive, and the ability to make independent decisions while pursuing prey across rough terrain for hours. Their nervous system is essentially hardwired for sustained high-arousal states, meaning baseline 'calm' looks dramatically different for this breed compared to most companion dogs. Add an extraordinarily sensitive nose that constantly feeds the brain exciting olfactory data, and impulse control becomes a near-constant battle against millions of years of instinct.",
+      "new": "Calm looks dramatically different in a Treeing Walker than in most companion dogs, because the nervous system is essentially hardwired for sustained high-arousal states. Explosive bursts of energy, relentless drive, and independent decision-making over hours of rough terrain are what marathon hunts demanded. An extraordinarily sensitive nose adds fuel by constantly feeding the brain exciting olfactory data. Impulse control then becomes a near-constant battle against millions of years of instinct."
+    },
+    {
+      "id": "9d72f9e6-4b91-465b-85ce-aa7048f709e8",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Treeing Walker Coonhounds were bred to work in close partnership with hunters, making them intensely people-oriented dogs who thrive on physical contact and enthusiastic greetings. Their natural exuberance and high energy — essential traits for covering rough terrain during long hunts — translates directly into boisterous, full-body hellos when reunited with their people. Unlike breeds selected for more formal or restrained behavior, Treeing Walkers were rewarded for bold, spirited personalities, which means they have little innate inhibition about launching themselves at the people they love.",
+      "new": "Boisterous, full-body hellos come naturally to Treeing Walkers, who are intensely people-oriented dogs that thrive on physical contact and enthusiastic greetings. Their exuberance and high energy, essential for covering rough terrain on long hunts, translates directly into jumping when they're reunited with their people. Because they work in close partnership with hunters and were rewarded for bold, spirited personalities rather than formal or restrained behavior, they have little innate inhibition about launching themselves at the people they love."
+    },
+    {
+      "id": "e0432424-616c-4f23-8290-01231913eaab",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Treeing Walker Coonhounds were selectively bred for centuries to cover vast distances of rugged terrain at speed while following a scent trail, making forward momentum deeply hardwired into their DNA. Their extraordinarily powerful nose — capable of tracking cold trails across miles — means the moment they hit the sidewalk, their brain is hijacked by a cascade of olfactory information that compels them to move toward every scent simultaneously. Unlike herding or sporting breeds that maintain handler awareness, Coonhounds were specifically developed to work independently and far ahead of the hunter, so deferring to a handler on a leash goes against every instinct they have.",
+      "new": "The moment a Treeing Walker hits the sidewalk, a cascade of olfactory information hijacks the brain and compels the dog to move toward every scent at once. An extraordinarily powerful nose, capable of tracking cold trails across miles, makes forward momentum feel deeply hardwired, and these dogs were bred to cover vast distances of rugged terrain at speed. Unlike herding or sporting breeds that maintain handler awareness, Coonhounds were developed to work independently and far ahead of the hunter, so deferring to a handler on a leash goes against every instinct they have."
+    },
+    {
+      "id": "3f0639e1-478a-46ee-8d4b-317091fbb7f6",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Treeing Walker Coonhounds were bred to work in packs, using their mouths to grip and manage prey during hunts — mouth engagement is deeply wired into their working identity. Their high prey drive and arousal threshold means excitement escalates quickly, and mouthing becomes a natural outlet when that energy has nowhere to go. Additionally, pack-bred hounds bond intensely through physical interaction, and mouthing during play is a deeply ingrained social communication tool for this breed.",
+      "new": "Mouth engagement is deeply wired into a Treeing Walker's working identity, since pack hunting meant using the mouth to grip and manage prey. High prey drive and a low arousal threshold mean excitement escalates quickly, and mouthing becomes a natural outlet when that energy has nowhere to go. Pack-bred hounds also bond intensely through physical interaction, so mouthing during play is a deeply ingrained social communication tool for this breed."
+    },
+    {
+      "id": "ee5c91b6-1003-44d7-b8ad-53577823f37c",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Treeing Walker Coonhounds were bred to spend long hours hunting outdoors across vast territories, meaning they have little instilled awareness of — or concern for — indoor cleanliness as a concept. Their exceptionally strong nose means they can detect old scent markers inside the home that prompt repeat elimination in the same spots, making accidents self-reinforcing. Additionally, their high arousal and prey-driven focus means they can become so mentally absorbed by outdoor stimuli during bathroom trips that they forget to eliminate, only to relieve themselves once back inside and calmer.",
+      "new": "Accidents in a Treeing Walker often trace to a dog with little instilled awareness of, or concern for, indoor cleanliness as a concept, since long hours outdoors across vast territories were the norm for the breed. An exceptionally strong nose also detects old scent markers inside the home, which prompt repeat elimination in the same spots and make accidents self-reinforcing. High arousal and prey-driven focus add another wrinkle: dogs can become so absorbed by outdoor stimuli on bathroom trips that they forget to eliminate, only to relieve themselves once back inside and calmer."
+    },
+    {
+      "id": "24dc067a-149b-46e6-b3e7-1a09ede1f532",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Treeing Walker Coonhounds were selectively bred for centuries to work independently in dense forests, tracking and treeing game with explosive arousal and vocal intensity — skills that translate directly into reactive behavior when they encounter dogs, wildlife, or fast-moving stimuli on leash. Their prey drive is exceptionally high, and their nervous systems are wired to escalate quickly from curious to fully engaged without much middle ground. Additionally, their pack-hunting heritage means they can experience intense frustration when restrained from reaching another dog, which manifests as lunging, baying, and apparent aggression that is often frustration-based rather than fear-based.",
+      "new": "Lunging, baying, and apparent aggression on leash are how reactivity tends to look in a Treeing Walker, and it is often frustration-based rather than fear-based. Prey drive is exceptionally high, and the nervous system is wired to escalate quickly from curious to fully engaged without much middle ground. Explosive arousal and vocal intensity come from centuries of independent work tracking and treeing game in dense forests, and they translate directly into reactions to dogs, wildlife, or fast-moving stimuli. A pack-hunting heritage adds intense frustration when the dog is restrained from reaching another dog."
+    },
+    {
+      "id": "c5d281af-b803-4530-833e-f8609a8deb5a",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Treeing Walker Coonhounds were selectively bred for generations to follow a cold trail independently for hours through dense terrain, making autonomous decision-making their default operating mode — not checking in with a handler. When their nose locks onto a scent, a neurological-level drive kicks in that effectively overrides all conditioned behaviors, including even a well-rehearsed recall cue. Their voice bay is a hallmark of their hunting function, meaning they are literally wired to announce their own location rather than return to yours.",
+      "new": "Once a Treeing Walker's nose locks onto a scent, a neurological-level drive kicks in and effectively overrides all conditioned behaviors, including a well-rehearsed recall cue. Autonomous decision-making is the default operating mode here, because generations of following a cold trail independently for hours through dense terrain meant never checking in with a handler. The voice bay is also a hallmark of the hunting function, so these dogs are literally wired to announce their own location rather than return to yours."
+    },
+    {
+      "id": "2f140527-2092-43bb-9b57-bd84cf42c766",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Treeing Walker Coonhounds were selectively bred to hunt independently for hours, tracking and treeing game with minimal human direction — a history that reinforced strong ownership instincts over prey and high-value items. Pack hunting ancestry also means these dogs developed hard-wired competition over food and kills at the end of a hunt, where resources were genuinely scarce and worth defending. This deep-rooted 'I earned it, I keep it' mentality translates directly into the domestic environment, particularly around food bowls, chews, and stolen items.",
+      "new": "An 'I earned it, I keep it' mentality is behind a Treeing Walker's guarding, and it translates directly into the home, particularly around food bowls, chews, and stolen items. Hunting independently for hours with minimal human direction reinforced strong ownership instincts over prey and high-value items. Pack hunting ancestry adds hard-wired competition over food and kills at the end of a hunt, where resources were genuinely scarce and worth defending."
+    },
+    {
+      "id": "a83cba13-63af-4ad3-bbc8-51a1e6ee8124",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Treeing Walker Coonhounds were selectively bred to work in packs, running alongside other hounds and hunters for hours at a time — solitude is essentially foreign to their genetic wiring. Their entire working purpose depended on constant companionship and coordinated social cooperation, meaning isolation triggers a deep, instinctive distress response rather than a simple preference for company. Combined with their high arousal threshold and vocal nature, this breed doesn't quietly cope with being alone — they escalate quickly and loudly.",
+      "new": "Solitude is essentially foreign to a Treeing Walker's genetic wiring, because these hounds were bred to work in packs, running alongside other hounds and hunters for hours at a time. The working purpose depended on constant companionship and coordinated social cooperation, so isolation triggers a deep, instinctive distress response rather than a simple preference for company. Combined with a high arousal threshold and a vocal nature, this means the dog doesn't quietly cope with being alone and instead escalates quickly and loudly."
+    }
+  ]
+}

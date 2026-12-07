@@ -1,0 +1,113 @@
+{
+  "breed_slug": "yorkshire-terrier",
+  "breed_name": "Yorkshire Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:21:57.604Z",
+  "sections": [
+    {
+      "id": "6f83eb1c-544e-4452-a532-c8d9a8e08830",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working terriers to hunt and kill rats in textile mills and mine shafts, giving them a tenacious, confrontational temperament that does not back down from perceived threats. Their terrier heritage hardwires them with a 'kill or be killed' prey-driven confidence that is wildly disproportionate to their physical size, meaning they will square up against dogs ten times their weight without hesitation. Compounding this, their history as prized companion dogs led owners to coddle and carry them, stripping away the natural social correction and boundary-setting that normal dog-to-dog interaction would have provided.",
+      "new": "Yorkies will square up against dogs ten times their weight without hesitation, a confidence wildly disproportionate to their physical size. The cause is a tenacious, confrontational terrier temperament that does not back down from perceived threats; their ratting past hardwired a 'kill or be killed' prey-driven confidence into them. Compounding this, their long history as prized companion dogs led owners to coddle and carry them, which strips away the natural social correction and boundary-setting that normal dog-to-dog interaction would have provided."
+    },
+    {
+      "id": "2474d30b-c17c-4359-b24c-7df2a9a4e966",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working terriers tasked with hunting rats in textile mills and mines, where an alert, vocal nature was a genuine job requirement. Their terrier heritage hardwired them to sound the alarm at any perceived threat or change in environment, and that instinct has not diminished through generations of companion breeding. Yorkies are also notoriously territorial despite their small size, treating their home and their people with the same fierce guarding instinct as a much larger working dog.",
+      "new": "Sounding the alarm at any perceived threat or change in the environment is the Yorkie's default, and that instinct has not diminished through generations of companion breeding. An alert, vocal terrier nature was a genuine job requirement, so the urge to speak up is hardwired into every Yorkie. Yorkies are also notoriously territorial despite their small size, treating their home and their people with the same fierce guarding instinct as a much larger working dog."
+    },
+    {
+      "id": "ab1b771e-1995-4e16-babd-d9925a6f49f2",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Yorkshire Terriers were bred in 19th-century England to hunt and kill rats in textile mills and mine shafts, giving them powerful prey drive and an instinct to grip, shake, and destroy objects with their jaws. This ratting heritage means Yorkies have a deeply wired compulsion to use their mouths purposefully, and without an appropriate outlet, household items become stand-in prey. Their high intelligence and low boredom tolerance compound the issue — an under-stimulated Yorkie will self-assign jobs, and chewing is the most satisfying one available.",
+      "new": "Household items become stand-in prey for a Yorkie without an appropriate outlet for powerful terrier prey drive, which gives them an instinct to grip, shake, and destroy objects with their jaws. That wiring leaves Yorkies with a deeply wired compulsion to use their mouths purposefully. Their high intelligence and low boredom tolerance compound the issue further — an under-stimulated Yorkie will self-assign jobs, and chewing is the most satisfying one available."
+    },
+    {
+      "id": "bd0af0f0-5546-42e9-a14e-7f92b2fbe9b2",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Yorkshire Terriers were bred as tenacious ratting dogs in 19th-century English textile mills, developing an intensely independent and bold temperament that makes them resistant to confinement they didn't choose. Despite their small size, Yorkies carry the mental makeup of a working terrier — they are wired to investigate, patrol, and control their environment, making a locked crate feel psychologically oppressive rather than safe. Their strong bond with owners also means they experience isolation inside a crate as a genuine emotional threat, often escalating quickly into sustained vocalizing and frantic escape attempts.",
+      "new": "Being locked in a crate feels psychologically oppressive to a Yorkie rather than safe, especially confinement they didn't choose. Despite their small size, Yorkies have the mental makeup of a working terrier — they are wired to investigate, patrol, and control their environment, and an intensely independent, bold temperament makes them resist being shut away. Their strong bond with owners also means they experience isolation inside a crate as a genuine emotional threat, often escalating quickly into sustained vocalizing and frantic escape attempts."
+    },
+    {
+      "id": "ddaab996-2672-4582-9b26-cfd3e0435819",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Yorkshire Terriers were bred in 19th-century England specifically to hunt and kill rats and mice in textile mills and mine shafts, which required relentless digging to pursue quarry into burrows and tight spaces. This terrier instinct to 'go to ground' is deeply hardwired — when a Yorkie catches an interesting scent, the genetic directive to dig toward it activates almost involuntarily. Despite their toy-breed status today, Yorkies retain the full prey drive and determination of a working terrier, making their digging far more persistent than most owners expect from such a small dog.",
+      "new": "Almost involuntary digging is what happens once a Yorkie catches an interesting scent, because the genetic directive to dig toward it switches on. This terrier instinct to 'go to ground' is deeply hardwired, a legacy of pursuing rats and mice into burrows and tight spaces in mills and mine shafts, where relentless digging was required. Despite their toy-breed status today, Yorkies retain the full prey drive and determination of a working terrier, making their digging far more persistent than most owners expect from such a small dog."
+    },
+    {
+      "id": "d3902f1c-33ab-4ce1-a9d4-2fb2c21e506a",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working terriers tasked with hunting rats and vermin in textile mills and mine shafts, giving them a strong prey drive and instinct to chase and nip at fast-moving targets. While they were not traditional herding dogs, their terrier heritage hardwired them to react to movement with intense pursuit and bite behaviors — ankles and feet moving across a floor trigger the same predatory sequence as fleeing prey. Their small stature means feet and ankles are literally at eye level, making them a constant and irresistible stimulus.",
+      "new": "Ankles and feet moving across a floor set off the same predatory sequence in a Yorkie as fleeing prey, even though they are not traditional herding dogs. Their terrier heritage hardwires them to react to movement with intense pursuit and bite behaviors, backed by a strong prey drive and an instinct to chase and nip at fast-moving targets. Their small stature makes it worse, since feet and ankles are literally at eye level, a constant and irresistible stimulus for a dog this size."
+    },
+    {
+      "id": "b454114f-e6d2-4a4e-81d3-fdd7d48cddd8",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working terriers tasked with hunting rats in textile mills and mines — environments that demanded relentless energy, quick reactions, and bold independent action. That high-octane working drive is fully intact in the modern Yorkie, packed into a tiny body that owners rarely treat like the working dog it genetically is. Their terrier heritage also means they were selectively bred to act first and think later, making impulse control fundamentally at odds with their original job description.",
+      "new": "Relentless energy, quick reactions, and bold independent action are simply standard equipment in a Yorkie, because that high-octane working drive is fully intact in the modern Yorkie, packed into a tiny, compact body that owners rarely treat like the working dog it genetically is. Their terrier wiring also means they were selectively bred to act first and think later, which makes impulse control fundamentally at odds with what a working terrier is built to do."
+    },
+    {
+      "id": "b9711198-a082-4641-917e-a3ee9ba77e16",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Yorkshire Terriers were bred as tenacious ratting dogs in 19th-century English textile mills, developing an intense, bold personality disproportionate to their tiny frame — they genuinely do not register their own size as a limitation. Their strong attachment drive means they leap upward compulsively to reach human faces, a behavior rooted in the same social boldness that made them effective working terriers in close human quarters. Yorkies also carry the terrier hallmark of high emotional reactivity, meaning greetings trigger an almost explosive burst of excitement that gets physically expressed immediately.",
+      "new": "Leaping upward to reach human faces is close to compulsive in a Yorkie, driven by a strong attachment to people and the same social boldness that defines the terrier temperament. Yorkies also have an intense, bold personality disproportionate to their tiny frame — they genuinely do not register their own size as a limitation. And they carry the terrier hallmark of high emotional reactivity, meaning greetings trigger an almost explosive burst of excitement that gets physically expressed immediately."
+    },
+    {
+      "id": "5def94a3-6feb-4026-84e0-b6f4c848bd93",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Yorkshire Terriers were bred in 19th-century England to hunt and chase rats in textile mills and mine shafts, giving them an intense prey drive and a relentless forward momentum that translates directly into leash pulling. Despite their tiny size, Yorkies carry the tenacity and working determination of a true terrier — they were built to push forward through tight spaces and pursue quarry regardless of obstacles. Their high arousal threshold and independent problem-solving instincts mean they are wired to investigate the environment aggressively rather than defer to a handler's pace.",
+      "new": "Leash pulling in a Yorkie is the direct result of relentless forward momentum and an intense prey drive. Despite their tiny size, Yorkies carry the tenacity and working determination of a true terrier — a drive to push forward through tight spaces and pursue quarry regardless of any obstacles in the way. Their high arousal threshold and independent problem-solving instincts mean they are wired to investigate the environment aggressively rather than defer to a handler's pace."
+    },
+    {
+      "id": "e5a15994-648a-4654-bdf0-2cc23f007c2f",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working ratters in textile mills and mines, meaning their entire genetic purpose revolved around using their mouths to catch and dispatch prey. This tenacious, bite-first instinct is deeply embedded in the breed's DNA despite their modern toy-dog status. Yorkies also have a high-energy, assertive temperament that makes them more likely than many small breeds to use their mouths as a primary communication and interaction tool.",
+      "new": "A tenacious, bite-first instinct is deeply embedded in the Yorkie's DNA despite their modern toy-dog status, because a terrier's genes are built around using the mouth to catch and dispatch prey. On top of that, Yorkies have a high-energy, assertive temperament that makes them more likely than many small breeds to use their mouths as a primary communication and interaction tool."
+    },
+    {
+      "id": "2afa5960-2b32-445d-bbe2-7f833075d77e",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Yorkshire Terriers were bred as ratting dogs in 19th-century Yorkshire mills and mines, giving them an independent, self-sufficient temperament that makes them resistant to deferring to human-set schedules. Their tiny bladder capacity relative to body size means urgency signals arrive fast and with little warning, leaving minimal time between the urge and the act. Yorkies also carry a strong terrier stubbornness — they are not naturally motivated to please in the same way retrieving breeds are, so they don't inherently connect human approval with elimination location.",
+      "new": "Little warning is the first obstacle in potty training a Yorkie, because their tiny bladder capacity relative to body size means urgency signals arrive fast, leaving minimal time between the urge and the act. Their independent, self-sufficient temperament also makes them resistant to deferring to human-set schedules. Add a strong terrier stubbornness — they are not naturally motivated to please in the same way retrieving breeds are, so they don't inherently connect human approval with elimination location."
+    },
+    {
+      "id": "1b309dd4-13cd-4815-8ec3-57d871f7a306",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Yorkshire Terriers were bred as tenacious ratting dogs in 19th-century English textile mills, giving them a hair-trigger alert system and a predatory intensity that far exceeds their body size. Their terrier heritage hardwires them to identify, fixate on, and react aggressively to movement and perceived threats — behaviors that were once job requirements. Combined with a natural suspicion of strangers and a bold, fearless temperament, Yorkies often treat the outside world as a hunting ground full of threats to neutralize.",
+      "new": "Fixating on movement and reacting aggressively to perceived threats is a Yorkie's reflex, backed by a hair-trigger alert system and a predatory intensity that far exceeds their body size. Terrier wiring has them identify, fixate on, and react aggressively to movement and anything that seems threatening. Combined with a natural suspicion of strangers and a bold, fearless temperament, that leads Yorkies to treat the outside world as a hunting ground full of threats to neutralize."
+    },
+    {
+      "id": "11a0bff3-d8de-40b8-ad08-3ff80893a305",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Yorkshire Terriers were bred in 19th-century England as rat-hunting terriers in textile mills and mines, giving them an independent, self-directed work ethic that makes them naturally inclined to follow their nose and instincts rather than their owner's commands. Their terrier heritage means they were specifically selected to make solo decisions when chasing quarry — waiting for human direction would have made them ineffective hunters. This deeply ingrained autonomy means a Yorkie mid-sniff or mid-chase is neurologically wired to tune out recall cues that conflict with their prey drive.",
+      "new": "A Yorkie mid-sniff or mid-chase is neurologically wired to tune out recall cues that conflict with their prey drive. That comes from a deeply ingrained, independent, self-directed work ethic that makes them naturally inclined to follow their nose and instincts rather than their owner's commands. Making solo decisions when chasing quarry is a core terrier trait, because waiting for human direction would make for an ineffective hunter, so a Yorkie has little reason to wait for yours."
+    },
+    {
+      "id": "9b006d4b-c169-411c-925c-15e48bbb9709",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Yorkshire Terriers were bred in 19th-century England as working ratters in textile mills and mines, a role that rewarded possessive, tenacious behavior — finding a rat and refusing to release it was literally the job. This hardwired 'claim and hold' instinct transfers directly onto food, toys, and resting spots in a domestic setting. Compounding this, Yorkies are frequently treated as lap dogs and allowed to dictate access to resources from puppyhood, which reinforces and escalates the underlying genetic tendency.",
+      "new": "Food, toys, and resting spots all get treated as possessions to be held in a Yorkie's home, because a hardwired 'claim and hold' instinct transfers straight into domestic life. Terrier tenacity and possessiveness mean finding something and refusing to release it comes naturally. Compounding this, Yorkies are frequently treated as lap dogs and allowed to dictate access to resources from puppyhood, which reinforces and escalates the underlying genetic tendency."
+    },
+    {
+      "id": "8ba76e89-89a7-4090-adf2-c1b5cb972906",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Yorkshire Terriers were bred as ratting dogs in 19th-century English textile mills, working in close proximity to their human handlers all day — constant companionship was literally part of the job. This deeply ingrained human-bonding drive, combined with their status as a favored Victorian lap dog for decades afterward, has produced a breed that is neurologically wired to treat their owner as the center of their social world. Yorkies are also naturally high-alert and sensitive dogs, meaning they process your absence as a genuine threat rather than a minor inconvenience.",
+      "new": "High-alert and sensitive by nature, Yorkies don't simply miss their people when they leave; they process your absence as a genuine threat rather than a minor inconvenience. Working in close proximity to human handlers all day made constant companionship literally part of the job, and that deeply ingrained human-bonding drive, combined with their decades as a favored Victorian lap dog afterward, has produced a breed neurologically wired to treat their owner as the center of their entire social world."
+    }
+  ]
+}

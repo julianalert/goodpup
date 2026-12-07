@@ -1,0 +1,113 @@
+{
+  "breed_slug": "australian-shepherd",
+  "breed_name": "Australian Shepherd",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:47.369Z",
+  "sections": [
+    {
+      "id": "3bb4a394-1184-4118-95d1-249d4e3da8c7",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Australian Shepherds were selectively bred to control the movement of livestock through intense eye, stalk, and grip behaviors — instincts that translate directly into predatory or controlling behavior toward other dogs. Their herding drive means they feel a compulsive need to manage moving animals, and when other dogs don't respond 'correctly' to their intense stare and pressure tactics, frustration can escalate into aggression. Combined with a high arousal threshold and strong resource and space sensitivity, Aussies can develop reactive or offensive dog-to-dog aggression faster than many other breeds.",
+      "new": "When another dog ignores an Aussie's intense stare and pressure tactics, frustration can escalate into aggression. The eye, stalk, and grip behaviors that make up the herding style translate directly into predatory or controlling behavior toward other dogs, and an Aussie's herding drive gives them a compulsive need to manage anything that moves. If the other dog doesn't respond 'correctly,' the standoff can turn ugly. Add a high arousal threshold and strong resource and space sensitivity, and Aussies can develop reactive or offensive dog-to-dog aggression faster than many other breeds."
+    },
+    {
+      "id": "acfdd0df-748f-4025-8cd3-6b43c534a75b",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Australian Shepherds were bred to control livestock across vast, noisy ranch environments where vocalizing was a functional tool — barking communicated urgency, moved animals, and alerted handlers to threats. This breed carries an extraordinarily strong alert and herding drive, meaning their brain is hardwired to scan the environment for movement, changes, and anything that needs 'managing.' Unlike companion breeds, Aussies were selected over generations to be proactive communicators, so barking isn't misbehavior to them — it's their job.",
+      "new": "To an Aussie, barking isn't misbehavior; it's the job. This breed carries an extraordinarily strong alert and herding drive, so their brain is hardwired to scan the environment for movement, changes, and anything that needs 'managing.' Their ranch-working background, where a bark communicated urgency, moved animals, and alerted handlers to threats, shows up as proactive communication. Unlike companion breeds, Aussies were selected over generations to speak up, and they do."
+    },
+    {
+      "id": "12f12bed-8aeb-4b8b-8bc2-b87824f567f3",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Australian Shepherds were bred for long days of intense herding work requiring constant mental engagement and physical output — a lifestyle most modern pet owners simply cannot replicate. When that drive for occupation goes unmet, the Aussie's brain essentially redirects its working energy into the nearest available outlet, which is often your furniture, baseboards, or shoes. Their exceptionally high intelligence makes this worse, because an under-stimulated Aussie isn't just bored — it's actively problem-solving its environment in ways that rarely end well for your belongings.",
+      "new": "An Aussie whose drive for occupation goes unmet will redirect that working energy into the nearest available outlet, which is often your furniture, baseboards, or shoes. This breed needs constant mental engagement and physical output, a lifestyle most modern pet owners simply cannot replicate. Exceptionally high intelligence makes it worse, because an under-stimulated Aussie isn't just bored; it's actively problem-solving its environment in ways that rarely end well for your belongings."
+    },
+    {
+      "id": "7e339fe7-062d-475e-be59-a38fe772f926",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Australian Shepherds were selectively bred to work alongside humans for 10–12 hours a day, making isolation and confinement deeply contrary to their genetic wiring. Their herding heritage means they are acutely aware of the location of every 'flock member,' and being separated from their people triggers genuine psychological distress rather than simple stubbornness. Combined with an exceptionally high intelligence, Aussies will problem-solve escape attempts, vocalize persistently, and develop stress behaviors in the crate far more intensely than lower-energy, less bonded breeds.",
+      "new": "Being shut away from their people triggers genuine psychological distress in an Aussie, not simple stubbornness. A herding dog is acutely aware of the location of every 'flock member,' and a breed built to work alongside humans for 10 to 12 hours a day finds isolation and confinement deeply contrary to its wiring. Combined with exceptionally high intelligence, that means Aussies will problem-solve escape attempts, vocalize persistently, and develop stress behaviors in the crate far more intensely than lower-energy, less bonded breeds."
+    },
+    {
+      "id": "e697603d-9627-4623-9b7b-9f6dd4a29288",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Australian Shepherds were bred to work long days on ranches, herding livestock across rough terrain with near-constant physical and mental engagement. When that intense drive for activity and purpose goes unmet, digging becomes a self-rewarding outlet for pent-up energy and frustrated problem-solving instincts. Their high intelligence also means they are acutely aware of scents, burrowing prey animals, and environmental changes — making the ground itself an irresistible source of mental stimulation.",
+      "new": "Digging becomes a self-rewarding outlet for an Aussie whose intense drive for activity and purpose goes unmet, channeling pent-up energy and frustrated problem-solving instincts into the dirt. High intelligence plays a part too: these dogs are acutely aware of scents, burrowing prey animals, and environmental changes, which makes the ground itself an irresistible source of mental stimulation. A dog built for long days of near-constant physical and mental engagement has to put that effort somewhere."
+    },
+    {
+      "id": "ea50f1c2-c69a-4aa7-aca0-42796d54acab",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Australian Shepherds were selectively bred for generations to control livestock movement by darting low, nipping at heels, and circling — these are not bad habits but deeply hardwired motor patterns that feel as natural to the dog as breathing. The herding instinct is driven by a modified predatory sequence that stops before the kill, meaning the 'chase and nip' loop is strong, repetitive, and self-reinforcing. Moving targets — joggers, children, cyclists, and yes, your ankles — trigger this instinct automatically, regardless of how well-trained the dog is in other areas.",
+      "new": "Darting low, nipping at heels, and circling are not bad habits in an Aussie but deeply hardwired motor patterns that feel as natural to the dog as breathing. The herding instinct is a modified predatory sequence that stops before the kill, so the 'chase and nip' loop is strong, repetitive, and self-reinforcing. Moving targets like joggers, children, cyclists, and yes, your ankles trigger it automatically, regardless of how well-trained the dog is in other areas."
+    },
+    {
+      "id": "d3b76873-cb61-4512-a27f-9a1904edbb2d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Australian Shepherds were selectively bred for 10–12 hour workdays herding livestock across rugged terrain, requiring explosive energy, constant vigilance, and split-second reactive decision-making — traits that in a family home translate directly into hyperactivity and poor impulse control. Their working heritage hardwired them to stay in a perpetual state of readiness, meaning their nervous system is literally bred to resist settling down. Unlike breeds selected for calm companionship, Aussies carry strong 'eye and gather' instincts that keep their arousal baseline significantly higher than most dogs.",
+      "new": "Hyperactivity and poor impulse control in an Aussie come from a nervous system that is literally bred to resist settling down. The explosive energy, constant vigilance, and split-second reactive decision-making of 10 to 12 hour workdays in rugged terrain translate directly into a perpetual state of readiness in a family home. Unlike breeds selected for calm companionship, Aussies carry strong 'eye and gather' instincts that keep their arousal baseline significantly higher than most dogs."
+    },
+    {
+      "id": "b094588d-29e6-4d97-92d7-506fccea44ce",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Australian Shepherds were bred to work in close physical coordination with their handlers, constantly checking in and making body contact as part of their herding workflow. This creates a dog that is deeply wired to initiate physical touch with humans as a primary form of communication and bonding. Combined with their exceptionally high energy output and intense enthusiasm for human interaction, Aussies jump not out of dominance but out of an almost compulsive need to connect face-to-face with the people they care about.",
+      "new": "Aussies jump not out of dominance but out of an almost compulsive need to connect face-to-face with the people they care about. They are deeply wired to initiate physical touch as a primary form of communication and bonding, a habit rooted in close coordination with handlers, constantly checking in and making body contact as part of the herding workflow. Add exceptionally high energy output and intense enthusiasm for human interaction, and the jump is the natural result."
+    },
+    {
+      "id": "4448612b-27c3-45f4-9678-39139629cd54",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Australian Shepherds were bred to work vast ranches for hours on end, covering far more ground than any human could match — their bodies and brains are literally engineered for sustained, purposeful movement. When an Aussie hits the end of a leash, they are fighting against centuries of selective pressure that rewarded dogs who pushed forward to gather and drive livestock. Combined with their intense environmental awareness and herding 'eye,' every squirrel, cyclist, or blowing leaf becomes a flanking opportunity their genetics are screaming at them to pursue.",
+      "new": "Every squirrel, cyclist, or blowing leaf becomes a flanking opportunity for an Aussie, and their genetics are screaming at them to pursue it. Intense environmental awareness and the herding 'eye' make the walk a constant stream of triggers. Hitting the end of a leash means fighting centuries of selective pressure that rewarded dogs who pushed forward to gather and drive livestock; their bodies and brains are literally engineered for sustained, purposeful movement, covering far more ground than any human could match."
+    },
+    {
+      "id": "b57d2a29-cdf6-4b7f-9ad0-a89bb6441d57",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Australian Shepherds were selectively bred over generations to control livestock movement through precise, deliberate nipping at heels and flanks — it is a deeply hardwired herding behavior, not a puppy phase. Their high prey drive, intense focus, and sensitivity to movement means that running children, flapping hands, or even brisk walking can trigger an instinctual nip response. Unlike breeds that mouth out of playfulness alone, Aussies are often executing a rehearsed genetic behavior with real purpose behind it.",
+      "new": "Running children, flapping hands, or even brisk walking can trigger an instinctual nip response in an Aussie, because high prey drive, intense focus, and sensitivity to movement all point the same way. This is a deeply hardwired herding behavior, the precise, deliberate nipping at heels and flanks used to move livestock, not a puppy phase. Unlike breeds that mouth out of playfulness alone, Aussies are often executing a rehearsed genetic behavior with real purpose behind it."
+    },
+    {
+      "id": "8333a8c0-9e47-437e-b887-dc538a19e4b8",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Australian Shepherds were bred to work long hours on open ranches and pastures, meaning they have no ingrained instinct to keep a confined den space clean — the 'outdoors' was always their bathroom. Their exceptionally high intelligence and sensitivity to handler cues can actually backfire during potty training, as they quickly learn to perform for praise but struggle to generalize the behavior when the owner isn't actively watching. Additionally, Aussies are a high-energy breed with fast metabolisms, meaning they need to eliminate more frequently than calmer, lower-drive breeds, leaving a narrower margin for error.",
+      "new": "Aussies have no ingrained instinct to keep a confined den space clean, since the 'outdoors' was always their bathroom on long working hours across open ranches and pastures. Their exceptionally high intelligence and sensitivity to handler cues can actually backfire, as they quickly learn to perform for praise but struggle to generalize the behavior when the owner isn't actively watching. Additionally, Aussies are a high-energy breed with fast metabolisms, so they need to eliminate more frequently than calmer, lower-drive breeds, leaving a narrower margin for error."
+    },
+    {
+      "id": "c198d15e-6681-40eb-92d9-e72fdc0bbb00",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Australian Shepherds were selectively bred to monitor, assess, and respond to the movement of livestock across vast ranges — a job that required hyper-vigilance and rapid threat assessment. This deeply wired 'scan-and-react' herding instinct means their nervous systems are tuned to notice and respond to environmental stimuli far more intensely than most breeds. Combined with their strong eye-stalk-chase drive, fast-moving or unpredictable triggers like cyclists, dogs, or joggers can short-circuit their thinking brain and activate hard-wired herding responses that look identical to aggression.",
+      "new": "Fast-moving or unpredictable triggers like cyclists, dogs, or joggers can short-circuit an Aussie's thinking brain and activate hard-wired herding responses that look identical to aggression. A deeply wired 'scan-and-react' instinct means their nervous systems are tuned to notice and respond to environmental stimuli far more intensely than most breeds, a legacy of hyper-vigilance and rapid threat assessment in livestock work. Combined with a strong eye-stalk-chase drive, the reaction can come before any thought."
+    },
+    {
+      "id": "8aaf718b-489a-4bf0-b9a6-dec5bde0356e",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Australian Shepherds were bred to work independently at long distances from their handler, making autonomous decision-making a deeply wired trait — when something catches their interest, their herding instinct can override even a well-practiced recall. Their intense prey and chase drives mean that a moving target (a bird, squirrel, or even a running child) can instantly become more rewarding than any human cue. Unlike biddable breeds bred primarily to please, Aussies are problem-solvers who weigh options, and if the environment offers a more compelling 'job' than returning to you, they will take it.",
+      "new": "When something catches an Aussie's interest, their herding instinct can override even a well-practiced recall. Intense prey and chase drives mean that a moving target (a bird, squirrel, or even a running child) can instantly become more rewarding than any human cue. Working independently at long distances from a handler made autonomous decision-making a deeply wired trait, so unlike biddable breeds bred primarily to please, Aussies are problem-solvers who weigh options, and if the environment offers a more compelling 'job' than returning to you, they will take it."
+    },
+    {
+      "id": "469a4bd4-0a19-42bd-86b6-9830e74a4d8b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Australian Shepherds were bred to manage and control livestock, which instilled a deep-seated drive to claim and maintain possession over things within their perceived territory. Their intense herding instinct translates directly into resource guarding — they are wired to keep valuable things where they belong, and in their mind, that means with them. Combined with their high intelligence and strong bond to a single handler or family unit, Aussies often develop a nuanced, targeted form of guarding that can be directed at specific people, other pets, or both.",
+      "new": "A deep-seated drive to claim and maintain possession over things within their perceived territory sits behind an Aussie's guarding. Their herding instinct translates directly into resource guarding: they are wired to keep valuable things where they belong, and in their mind, that means with them. Combined with high intelligence and a strong bond to a single handler or family unit, Aussies often develop a nuanced, targeted form of guarding that can be directed at specific people, other pets, or both."
+    },
+    {
+      "id": "be0f3adb-42a5-4668-a161-5648a5648fdc",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Australian Shepherds were selectively bred over generations to work in constant proximity to a single handler, often spending 10-14 hour days as a working partner on ranches and farms. This deep handler-bonding instinct means Aussies are hardwired to treat human presence as a core biological need, not a preference. Unlike independent breeds, their herding lineage specifically selected against self-sufficiency — an Aussie that wandered off or worked alone was a liability, so the velcro-dog trait is not a personality quirk but a deeply embedded genetic drive.",
+      "new": "For an Aussie, human presence is a core biological need, not a preference. This deep handler-bonding instinct is why the velcro-dog trait is not a personality quirk but a deeply embedded genetic drive. Unlike independent breeds, the herding lineage specifically selected against self-sufficiency, since a dog that wandered off or worked alone was a liability, so being left by their person can feel genuinely destabilizing."
+    }
+  ]
+}

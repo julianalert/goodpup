@@ -27,7 +27,10 @@ const MODEL = 'claude-sonnet-5-5'
 const MAX_TOKENS = 32000 // thinking + 15 paragraphs: a Border Collie run used ~15k
 const CONCURRENCY = 4
 const OPENINGS_SHOWN = 12 // per problem: openings already used on other breed pages
-const LENGTH_TOLERANCE = 0.25 // new paragraph within ±25 % of the old word count
+// Removing the history sentences makes paragraphs shorter (Sonnet often cuts 25–30 %),
+// so allow more room below than above.
+const MAX_SHRINK = 0.4
+const MAX_GROWTH = 0.25
 
 const supabase = createClient(process.env.NEXT_PUBLIC_SUPABASE_URL!, process.env.SUPABASE_SERVICE_ROLE_KEY!)
 const anthropic = new Anthropic({ maxRetries: 2 })
@@ -119,6 +122,10 @@ Rules:
 - Explain why the problem happens; don't add training steps or how-to instructions (other parts of the section cover the fix).
 - Plain, warm, specific American English, the same voice as the original. Use the breed's name naturally; don't stuff it in.`
 
+function firstWords(text: string, n = 3) {
+  return text.trim().toLowerCase().split(/\s+/).slice(0, n).join(' ').replace(/[^a-z' ]/g, '')
+}
+
 function firstSentence(text: string) {
   return text.trim().split(/(?<=[.!?:])\s/)[0].split(/\s+/).slice(0, 12).join(' ')
 }
@@ -141,10 +148,16 @@ async function usedOpenings(out: string) {
 function buildPrompt(breed: Awaited<ReturnType<typeof loadBreed>>, used: Map<string, string[]>) {
   const sections = breed.rows
     .map((r) => {
-      const taken = (used.get(r.problem.slug) ?? []).slice(-OPENINGS_SHOWN)
-      const avoid = taken.length
-        ? `\n<openings_used_on_other_breed_pages>\n${taken.map((t) => `- ${t} …`).join('\n')}\n</openings_used_on_other_breed_pages>`
-        : ''
+      const all = used.get(r.problem.slug) ?? []
+      const taken = all.slice(-OPENINGS_SHOWN)
+      // First words other breeds already start this problem with more than once: off limits.
+      const counts = new Map<string, number>()
+      for (const t of all) counts.set(firstWords(t), (counts.get(firstWords(t)) ?? 0) + 1)
+      const banned = [...counts].filter(([, n]) => n >= 2).map(([w]) => `"${w}"`)
+      const avoid =
+        (taken.length
+          ? `\n<openings_used_on_other_breed_pages>\n${taken.map((t) => `- ${t} …`).join('\n')}\n</openings_used_on_other_breed_pages>`
+          : '') + (banned.length ? `\n<banned_first_words>${banned.join(', ')}</banned_first_words>` : '')
       return `<section problem_slug="${r.problem.slug}" problem="${r.problem.name}" words="${r.why_this_breed!.split(/\s+/).length}">\n${r.why_this_breed}${avoid}\n</section>`
     })
     .join('\n\n')
@@ -158,7 +171,7 @@ ${breed.overview}
 The ${breed.rows.length} paragraphs to rewrite:
 ${sections}
 
-Where a section lists openings already used on other breed pages (X stands for that breed), start this breed's paragraph differently from all of them: not the same first words, not the same sentence pattern.
+Where a section lists openings already used on other breed pages (X stands for that breed), start this breed's paragraph differently from all of them: not the same first words, not the same sentence pattern. Where a section lists banned first words, the paragraph must not begin with those words (for example, if "ankle nipping in" is banned, don't write "Ankle nipping in a Corgi…"). Before answering, check the first three words of each paragraph against its lists.
 
 Return every paragraph, rewritten, with its problem_slug.`
 }
@@ -225,7 +238,7 @@ async function propose(slug: string, out: string, used: Map<string, string[]>) {
     if (!rewritten) throw new Error(`${slug}: no rewrite for ${r.problem.slug}`)
     const before = r.why_this_breed!.split(/\s+/).length
     const after = rewritten.split(/\s+/).length
-    if (Math.abs(after - before) / before > LENGTH_TOLERANCE) {
+    if (after < before * (1 - MAX_SHRINK) || after > before * (1 + MAX_GROWTH)) {
       throw new Error(`${slug}/${r.problem.slug}: length changed too much (${before} → ${after} words)`)
     }
     return { id: r.id, problem_slug: r.problem.slug, problem_name: r.problem.name, old: r.why_this_breed!, new: rewritten }

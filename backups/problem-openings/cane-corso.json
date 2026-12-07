@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cane-corso",
+  "breed_name": "Cane Corso",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:04.028Z",
+  "sections": [
+    {
+      "id": "fb61f281-5b35-4ce2-b267-b20aa032a13c",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Cane Corso was developed in Italy as a guardian, war dog, and big-game hunter — roles that required high threshold for conflict and the physical confidence to back it up. Unlike herding or sporting breeds, the Corso was never selectively bred to defer to or cooperate with unfamiliar dogs; same-sex aggression and territorial dog-dog reactivity are deeply embedded in the breed's working temperament. This is compounded by their pronounced prey drive and the breed's natural tendency to assess unfamiliar animals as potential threats rather than neutral social partners.",
+      "new": "Same-sex aggression and territorial reactivity toward other dogs run deep in the Cane Corso's temperament. Corsos were never selectively bred to defer to or cooperate with unfamiliar dogs, unlike herding or sporting breeds, and their guardian background gave them a high threshold for conflict and the physical confidence to back it up. Add a pronounced prey drive and a natural tendency to assess unfamiliar animals as potential threats rather than neutral social partners, and every new dog on the street becomes a possible rival."
+    },
+    {
+      "id": "da8d49e0-d0ee-4050-a080-87bdba5dd0d2",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Cane Corso was bred for centuries as a guardian of estates, livestock, and families in southern Italy, making territorial alert barking deeply hardwired into their behavioral DNA. Unlike breeds that bark impulsively, Corso barking is almost always purposeful — they are scanning their environment and announcing perceived threats with a booming, authoritative voice that was specifically selected for intimidation. When their guarding instinct is under-stimulated or their territory feels unsecured, they will vocalize persistently to assert control over their perceived domain.",
+      "new": "A booming, authoritative voice is the Cane Corso's alarm system, and it is almost always purposeful. Unlike breeds that bark impulsively, Corsos scan their environment and announce perceived threats, and that deep voice was specifically selected for intimidation. Territorial alert barking is hardwired into their behavioral DNA as a guardian trait, so when the guarding instinct is under-stimulated or their territory feels unsecured, they will vocalize persistently to assert control over their perceived domain."
+    },
+    {
+      "id": "a95b340e-84f6-4837-9177-17f7a06a9d4a",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cane Corsos were bred for centuries as guardian and working dogs in ancient Rome and medieval Italy, requiring both physical endurance and an intense bite-and-hold prey drive that made them effective hunters and estate protectors. That powerful jaw and deeply ingrained need to use it doesn't disappear in a suburban backyard — when a Corso lacks adequate mental stimulation and structured outlets, that bite drive redirects onto furniture, doors, and structural fixtures. Unlike herding or retrieving breeds, Corsos are power-chewers by design, capable of destroying objects that would outlast most other breeds' attempts.",
+      "new": "Power-chewing is the Corso's specialty, and it can destroy objects that would outlast most other breeds' attempts. An intense bite-and-hold prey drive and a powerful jaw don't disappear in a suburban backyard. When a Corso lacks adequate mental stimulation and structured outlets, that bite drive redirects onto furniture, doors, and structural fixtures. Unlike herding or retrieving breeds, Corsos are built for it, and the deeply ingrained need to use that jaw has to go somewhere."
+    },
+    {
+      "id": "90e4ce88-f7f3-47b5-bb0f-7297c3662ea7",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cane Corsos were bred for centuries as estate guardians and close human companions, meaning isolation from their family feels deeply unnatural and threatening to them. Their strong bonding instinct — once directed at Roman soldiers and Italian farmsteads — now attaches intensely to their household, making confinement feel like abandonment rather than rest. Combined with their sheer physical power and stubborn, dominant temperament, a Corso who rejects the crate will make that rejection loudly and destructively known.",
+      "new": "Being shut away from the family feels deeply unnatural and threatening to a Cane Corso, which is why many reject the crate so loudly. Their strong bonding instinct attaches intensely to their household, so confinement feels like abandonment rather than rest. Combined with their sheer physical power and stubborn, dominant temperament, a Corso who objects to the crate will make that rejection loudly and destructively known. It also helps to remember that this is a breed that spent centuries as a close human companion."
+    },
+    {
+      "id": "89c5e368-c42c-4673-a0fe-7bad59dfed89",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cane Corsos were historically bred as versatile working dogs in Italy — hunting large game, guarding property, and patrolling vast rural estates. This estate-guardian background means they are highly territorial and instinctively motivated to investigate, mark, and 'secure' the perimeter of their space through digging. Additionally, their high prey drive and acute sensory awareness make them extremely reactive to underground scents from rodents, insects, or roots, triggering obsessive excavation that other breeds might ignore.",
+      "new": "Digging in a Corso is often about securing territory. These dogs are highly territorial and instinctively motivated to investigate, mark, and 'secure' the perimeter of their space, and digging is one way they do it. Their high prey drive and acute sensory awareness add to the problem, making them extremely reactive to underground scents from rodents, insects, or roots. The result is obsessive excavation that other breeds might ignore, and it's rooted in the estate-guardian and hunting work they were built for."
+    },
+    {
+      "id": "588c0781-82ea-47af-aec8-17dc758813b7",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cane Corsos are ancient Italian guardian and catch dogs, bred specifically to control large livestock like boar and cattle through physical domination — not herding. However, residual predatory motor patterns combined with their strong guarding instincts can occasionally manifest as controlling movement, including chasing and nipping at the heels of fast-moving children or joggers. Unlike true herding breeds, when a Cane Corso engages in this behavior it is more likely rooted in predatory drift or arousal-based reactivity than any inherited herding drive.",
+      "new": "Heel-nipping in a Cane Corso is not herding, even when it looks like it. Residual predatory motor patterns combined with strong guarding instincts can occasionally show up as controlling movement, including chasing and nipping at the heels of fast-moving children or joggers. Unlike true herding breeds, a Corso doing this is more likely acting on predatory drift or arousal-based reactivity than any inherited herding drive, since their old work was controlling large livestock like boar and cattle through physical domination."
+    },
+    {
+      "id": "d16a203d-ea33-4770-869c-7da41773eaf5",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cane Corsos were bred for centuries as working guardian and catch dogs in Italy, requiring explosive bursts of drive, power, and decisive action — traits that translate directly into poor impulse control when that energy has no outlet. Their deep prey drive and guardian instincts create a dog that is constantly scanning the environment for stimuli to react to, making it difficult to 'power down' without structured guidance. Unlike breeds selected for biddability, the Corso was bred to make independent decisions under pressure, which means self-regulation does not come naturally.",
+      "new": "A Cane Corso that can't power down is usually a dog with nowhere to put its drive. Their deep prey drive and guardian instincts create a dog constantly scanning the environment for stimuli to react to, and that makes settling difficult without structured guidance. Poor impulse control follows when that energy has no outlet. Unlike breeds selected for biddability, the Corso was bred to make independent decisions under pressure, and bursts of power and decisive action are part of that design, so self-regulation does not come naturally."
+    },
+    {
+      "id": "3b1c57cc-84f7-478d-95b8-ae639f188e7d",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cane Corsos were bred for centuries as estate guardians and close-working companions to their families, developing an intense bonding drive that manifests as physical, body-contact greetings toward trusted people. Their mastiff heritage wired them to use their substantial body mass assertively — a trait that made them effective property defenders but also means their greetings carry the full weight of a 100–130 lb dog. Unlike breeds that drift toward independence, the Corso craves proximity and will use jumping as a persistent tool to close the physical gap between themselves and the people they're bonded to.",
+      "new": "A Corso's greeting carries the full weight of a 100–130 lb dog, and that is what makes jumping such a problem. Their mastiff build wired them to use substantial body mass assertively, a trait that made them effective property defenders. Underneath it is an intense bonding drive that shows up as physical, body-contact greetings toward trusted people. Unlike breeds that drift toward independence, the Corso craves proximity and will use jumping as a persistent tool to close the physical gap between themselves and the people they're bonded to."
+    },
+    {
+      "id": "af5c3263-2d5b-419e-8198-8c8ee71285af",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cane Corsos were bred for centuries as working guardian and catch dogs in Italy, covering large territories on patrol and requiring the physical drive and momentum to take down large game and intruders. Their muscular, barrel-chested build — often exceeding 110 lbs — means they can generate extraordinary forward force with little effort, making even mild pulling physically overwhelming for most handlers. Combined with a dominant, self-directed temperament that prioritizes their own assessment of the environment over handler cues, they have both the body and the will to pull relentlessly.",
+      "new": "A muscular, barrel-chested frame, often exceeding 110 lbs, is the first reason a Cane Corso pulls so hard. These dogs can generate extraordinary forward force with little effort, making even mild pulling physically overwhelming for most handlers. Add a dominant, self-directed temperament that prioritizes their own assessment of the environment over handler cues, plus the drive and momentum of a catch dog that patrolled large territories, and they have both the body and the will to pull relentlessly."
+    },
+    {
+      "id": "664798a6-c98a-42bd-8413-1fc3c4b413cb",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "The Cane Corso was bred as a catch dog and guardian, with an instinct to use its mouth as a primary tool for controlling livestock and deterring threats — mouth pressure and bite work are literally encoded in their working heritage. As puppies, they explore and assert themselves through mouthing with far more intensity and jaw strength than most breeds, even at 8–12 weeks old. Their high prey drive and physical confidence mean mouthing rarely stays light or accidental; it tends to escalate quickly if left unchecked.",
+      "new": "Corso puppies mouth with far more intensity and jaw strength than most breeds, even at 8–12 weeks old. They explore and assert themselves with their mouths, and the instinct to use mouth pressure as a primary tool for controlling and deterring runs deep, since bite work is literally encoded in their catch-dog heritage. Their high prey drive and physical confidence mean mouthing rarely stays light or accidental; it tends to escalate quickly if left unchecked."
+    },
+    {
+      "id": "eddcaf22-8a8a-48b2-8479-d844f25b01e1",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cane Corsos were bred as estate guardians and working farm dogs in Italy, spending centuries living in close proximity to their territory and developing strong instincts around scent-marking and boundary establishment. Their deeply territorial nature means they are highly motivated to mark and claim spaces, which can conflict directly with house training expectations. Additionally, their sheer size means accidents are voluminous and harder to fully clean, leaving residual odor cues that powerfully reinforce returning to the same indoor spots.",
+      "new": "Size is half the housetraining problem with a Cane Corso. Accidents are voluminous and harder to fully clean, leaving residual odor cues that powerfully reinforce returning to the same indoor spots. The other half is their deeply territorial nature, which makes them highly motivated to mark and claim spaces and can conflict directly with house training expectations. Strong instincts around scent-marking and boundary establishment come from centuries of living close to the territory they guarded."
+    },
+    {
+      "id": "834e62d5-121b-4d92-a757-03b674cc22f3",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cane Corsos were bred for centuries as guardian and protection dogs in Italy, hardwired to assess strangers and unfamiliar animals as potential threats to their family and territory. Their innate suspicion of the unknown — called 'diffidence' in the breed standard — means neutral stimuli that other breeds ignore are processed as potentially dangerous. Combined with a naturally high pain tolerance and a strong prey drive inherited from their Molossian war-dog ancestry, arousal escalates quickly and is physically difficult to interrupt once triggered.",
+      "new": "Neutral stimuli that other breeds ignore get processed as potentially dangerous by a Cane Corso. Their innate suspicion of the unknown, called 'diffidence' in the breed standard, means strangers and unfamiliar animals are assessed as threats to family and territory. Combine that with a naturally high pain tolerance and a strong prey drive inherited from Molossian war-dog ancestry, and arousal escalates quickly and is physically difficult to interrupt once triggered."
+    },
+    {
+      "id": "33e84556-ff2b-4813-be85-60e1f0205047",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cane Corsos were bred for centuries as independent guardian and hunting dogs in rural Italy, expected to make autonomous decisions without constant handler direction — a recall requires the opposite mindset. Their low biddability means they weigh the value of coming back against whatever has captured their attention, and their prey drive combined with territorial instincts means external stimuli frequently win that calculation. Unlike herding or retrieval breeds hardwired to orient toward their handler, a Corso's genetic blueprint prioritizes environmental assessment and self-directed action.",
+      "new": "Low biddability is at the heart of the Corso's recall trouble: they weigh the value of coming back against whatever has captured their attention. Their prey drive combined with territorial instincts means external stimuli frequently win that calculation. A recall asks for the opposite of the independent, autonomous decision-making these guardian and hunting dogs were expected to show. Unlike herding or retrieval breeds hardwired to orient toward their handler, a Corso's genetic blueprint prioritizes environmental assessment and self-directed action."
+    },
+    {
+      "id": "32a3d729-1b63-47c8-a3d2-7524a2429bd0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cane Corsos descend from Roman war dogs and were later used as estate guardians and property protectors in southern Italy, giving them a deeply hardwired instinct to control and defend valued assets. Unlike breeds that guard through bark and bluff, Corsos are silent, calculating guarders who escalate quickly and with little warning — a trait that made them effective working dogs but dangerous in a household resource guarding context. Their strong territorial nature and high pain tolerance mean they don't back down easily once a guarding threshold is crossed.",
+      "new": "Silent, calculating guarding is how Corsos protect what they value, and it makes the problem dangerous. Unlike breeds that guard through bark and bluff, they escalate quickly and with little warning. A deeply hardwired instinct to control and defend valued assets, inherited from Roman war dogs and estate guardians, made them effective working dogs but is hazardous in a household. Their strong territorial nature and high pain tolerance mean they don't back down easily once a guarding threshold is crossed."
+    },
+    {
+      "id": "1d92ec36-d840-4ad7-927a-ad412d012009",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cane Corsos were bred for centuries as close-working guardian and estate dogs in Italy, living and working in constant proximity to their family unit — separation from the pack was never part of their working design. This deep-seated bonding instinct means they form intense attachments to specific individuals and struggle to self-regulate when that anchor person leaves. Unlike independent livestock guardian breeds, the Corso's role demanded emotional attunement to their owner, making solitude feel genuinely threatening to their psychology.",
+      "new": "Corsos form intense attachments to specific individuals and struggle to self-regulate when that anchor person leaves. A deep-seated bonding instinct is behind it: as close-working guardian dogs living in constant proximity to their family unit, separation from the pack was never part of their design. Unlike independent livestock guardian breeds, the Corso's role demanded emotional attunement to their owner, which makes solitude feel genuinely threatening to their psychology."
+    }
+  ]
+}

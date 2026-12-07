@@ -1,0 +1,113 @@
+{
+  "breed_slug": "nova-scotia-duck-tolling-retriever",
+  "breed_name": "Nova Scotia Duck Tolling Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:27:42.715Z",
+  "sections": [
+    {
+      "id": "53bcbfe9-65be-419f-9433-cc2c509191fa",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Tollers were bred to work in tight hunting partnerships with one or two humans, not in packs or multi-dog environments, which means they lack the social buffering instincts that retrievers bred for group work possess. Their intense predatory drive and high arousal threshold — the same qualities that make them explosive, tireless workers — can tip quickly into reactive or offensive behavior when another dog triggers overstimulation. Additionally, Tollers carry a strong resource-guarding and territorial streak rooted in their need to control the hunting space, which can escalate into dog-directed aggression when they feel crowded or challenged.",
+      "new": "Snapping, lunging, or squaring off with another dog usually starts for a Toller at the moment overstimulation kicks in. Their intense predatory drive and high arousal threshold, the same qualities that make them explosive, tireless workers, can tip quickly into reactive or offensive behavior when another dog sets them off. Tollers also lack the social buffering instincts of retrievers bred for group work, because they were developed to hunt in tight partnership with one or two humans rather than in packs or multi-dog environments. Add a strong resource-guarding and territorial streak, rooted in a need to control the hunting space, and dog-directed aggression can escalate when they feel crowded or challenged."
+    },
+    {
+      "id": "ead0cc3e-6d97-46ae-aa01-bc5fde8b9628",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Nova Scotia Duck Tolling Retrievers were selectively bred for centuries to use high-pitched, excited vocalizations as part of their 'tolling' behavior — luring curious ducks toward the shoreline through playful, noisy antics. This means barking and vocalizing is not a behavioral flaw in Tollers but a deeply hardwired, genetically reinforced working behavior that served a specific hunting purpose. Combined with their intense prey drive and high arousal threshold, Tollers are exceptionally quick to escalate into what owners call the infamous 'Toller scream' — a piercing, operatic shriek triggered by excitement, frustration, or overstimulation.",
+      "new": "A piercing, operatic shriek, the infamous 'Toller scream,' is what many owners notice first, and it is triggered by excitement, frustration, or overstimulation. Tollers escalate into it exceptionally quickly because of their intense prey drive and high arousal threshold. Barking and vocalizing is not a behavioral flaw in this breed but a deeply hardwired, genetically reinforced working behavior, since high-pitched, excited vocalizations were part of the 'tolling' that lured curious ducks toward the shoreline and were selectively bred for over centuries."
+    },
+    {
+      "id": "14c63a30-6398-47c9-8691-ed8905ac1f4e",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to perform the exhausting, repetitive work of 'tolling' — sprinting along shorelines to lure curious ducks within gunshot range, then retrieving fallen birds through icy water. This heritage created a dog with an extraordinarily high activity threshold and a compulsive need to have something in their mouth at virtually all times. When a Toller's physical and mental demands go unmet, that powerful oral fixation and pent-up working drive gets redirected straight to your furniture, baseboards, and belongings.",
+      "new": "A compulsive need to have something in their mouth at virtually all times drives most Toller chewing. It comes with an extraordinarily high activity threshold, a holdover from the exhausting, repetitive work of sprinting along shorelines to lure curious ducks within gunshot range and then retrieving fallen birds through icy water. When a Toller's physical and mental demands go unmet, that powerful oral fixation and pent-up working drive gets redirected straight to your furniture, baseboards, and belongings."
+    },
+    {
+      "id": "38021a5e-ba9c-4656-8ef3-f1c735e55440",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to work in close partnership with hunters, spending long days in active, stimulating environments rather than confined spaces — containment runs deeply against their working instincts. Tollers are also known for their signature 'Toller scream,' a high-pitched vocalization triggered by frustration or excitement, which makes crate distress particularly loud and persistent. Additionally, their exceptionally high energy and need for mental engagement means even brief crate sessions can feel intolerable to a dog wired for constant movement and stimulation.",
+      "new": "Loud, persistent crate distress is common in Tollers because of the signature 'Toller scream,' a high-pitched vocalization triggered by frustration or excitement. Containment also runs deeply against their working instincts, since Tollers are suited to active, stimulating environments rather than confined spaces. Additionally, their exceptionally high energy and need for mental engagement mean even brief crate sessions can feel intolerable to a dog wired for constant movement and stimulation."
+    },
+    {
+      "id": "eb056489-1131-4f00-b397-3c095ed91968",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Nova Scotia Duck Tolling Retrievers were developed to work tirelessly along shorelines and marshes, flushing and retrieving waterfowl in demanding terrain — a job that required persistent physical engagement with the ground and earth. Tollers possess an exceptionally high prey drive combined with terrier-like tenacity that was selectively reinforced to help them root out game in dense cover and muddy banks. When this drive has no legitimate outlet, it redirects into digging as a self-reinforcing behavior that satisfies their deep instinct to unearth and investigate.",
+      "new": "Terrier-like tenacity paired with an exceptionally high prey drive is what sends a Toller digging. That combination was selectively reinforced to root out game in dense cover and muddy banks, and it comes with a deep instinct to unearth and investigate. Tollers also thrive on persistent physical engagement with the ground and earth. When the drive has no legitimate outlet, it redirects into digging as a self-reinforcing behavior that satisfies that instinct."
+    },
+    {
+      "id": "ebdb26f1-01b2-44ab-be86-74d4fc317e37",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to perform a hypnotic, repetitive frolicking motion along shorelines to lure curious ducks within shooting range — a behavior called 'tolling' that requires intense focus on moving targets and an instinct to chase and redirect movement. While Tollers are not true herding dogs, this prey-motion sensitivity combined with their high arousal threshold means fast-moving legs and feet can easily trigger a chase-and-nip response identical to herding behavior. Their working-dog intensity and need to interact with movement makes them particularly prone to redirecting this drive toward human ankles when understimulated or overexcited.",
+      "new": "Sensitivity to prey-like motion is what sets off a Toller's chase-and-nip response around ankles. Tollers are not true herding dogs, but intense focus on moving targets and an instinct to chase and redirect movement, combined with a high arousal threshold, mean the fast-moving legs and feet of anyone walking past can easily trigger behavior identical to herding. Their working-dog intensity and need to interact with movement make them particularly prone to redirecting this drive toward human ankles when understimulated or overexcited."
+    },
+    {
+      "id": "b482ef82-c032-4c35-9086-82a6a8ce8006",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Nova Scotia Duck Tolling Retrievers were selectively bred for an extraordinarily specific and demanding job: performing repetitive, high-energy 'tolling' along shorelines to lure curious ducks within range, then executing precise retrieves in cold water. This heritage hardwired an almost compulsive need for sustained arousal, movement, and stimulation that domestic life rarely satisfies. Tollers also carry intense biddability fused with explosive prey drive, meaning their threshold for overstimulation is unusually low — a dog primed to 'switch on' fast and stay there.",
+      "new": "A dog primed to 'switch on' fast and stay there is what owners meet in a Toller, whose threshold for overstimulation is unusually low. Intense biddability fused with explosive prey drive leaves them with an almost compulsive need for sustained arousal, movement, and stimulation, hardwired into them and rarely satisfied by domestic life. The result is a dog whose arousal climbs quickly and seldom finds the outlet it seeks."
+    },
+    {
+      "id": "81a56cb9-c355-4ba7-a8f3-efeb66be6558",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to perform an animated, attention-seeking display along shorelines to lure waterfowl within gunning range — a behavior called 'tolling' that is fundamentally rooted in exuberant, expressive physical movement directed at others. This deeply ingrained drive to engage, excite, and draw a reaction from an audience translates directly into jumping, as Tollers are hardwired to solicit interaction through big, flashy physical gestures. Combined with their high energy, intense emotional sensitivity, and strong human attachment, Tollers are almost compelled to launch themselves at people as a form of enthusiastic social communication.",
+      "new": "Big, flashy physical gestures are how a Toller solicits interaction, and jumping is one of the biggest. A deeply ingrained drive to engage, excite, and draw a reaction from an audience, fundamentally rooted in exuberant, expressive physical movement directed at others, translates directly into leaping at people, because Tollers are hardwired to ask for attention this way. Combined with their high energy, intense emotional sensitivity, and strong human attachment, Tollers are almost compelled to launch themselves at people as a form of enthusiastic social communication."
+    },
+    {
+      "id": "1e26a8e1-8f86-454c-ba75-9a4081f9e7c6",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Nova Scotia Duck Tolling Retrievers were selectively bred to perform an exhausting, high-energy frolicking dance along shorelines to lure curious waterfowl within range — a job that rewarded relentless forward momentum and environmental engagement above all else. This deep-seated drive to move toward stimuli, whether birds, scents, or moving objects, translates directly into a dog that treats a leash walk as a perpetual tolling run. Coupled with their exceptionally high prey drive and acute sensitivity to environmental cues, Tollers are neurologically primed to lock onto the world around them and charge forward rather than check in with their handler.",
+      "new": "A leash walk becomes a perpetual tolling run for a Toller, which is why the pulling tends to be so constant. A deep-seated drive to move toward stimuli, whether birds, scents, or moving objects, puts relentless forward momentum and environmental engagement ahead of everything else. Coupled with an exceptionally high prey drive and acute sensitivity to environmental cues, Tollers are neurologically primed to lock onto the world around them and charge forward at the end of the leash rather than check in with their handler."
+    },
+    {
+      "id": "84662371-671c-45c4-8f09-be085cb7b054",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to perform an energetic, repetitive frolicking motion along the shoreline to lure curious ducks within gunshot range — a behavior that required intense physical engagement and mouth-driven retrieving instincts. Their entire working purpose centered on carrying and fetching, which means oral fixation is deeply hardwired into the breed's DNA. Tollers also retain strong puppy-like energy and play drive well into adulthood, making mouthing a persistent default behavior when they are aroused, frustrated, or seeking interaction.",
+      "new": "Oral fixation is deeply hardwired into the Toller's DNA, a product of mouth-driven retrieving instincts and a nature centered on carrying and fetching. Add strong puppy-like energy and play drive that last well into adulthood, and mouthing becomes a persistent default behavior whenever the dog is aroused, frustrated, or seeking interaction. Intense physical engagement is simply part of how they operate, and nipping is often how that engagement shows up."
+    },
+    {
+      "id": "ea1a9d16-b534-4284-b103-629c12e5e2f5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Nova Scotia Duck Tolling Retrievers were developed to work in the cold, wet marshlands of Nova Scotia, spending extended periods outdoors in unpredictable conditions — meaning eliminating in various outdoor environments was never a concern for the breed. Tollers are also highly sensitive and emotionally attuned dogs, meaning they can develop anxiety-driven accidents indoors when their routine is disrupted or their owner's energy feels inconsistent. Additionally, their intense prey drive and stimulus-seeking nature means they are easily distracted during outdoor potty breaks, cutting elimination sessions short and leading to accidents shortly after coming inside.",
+      "new": "Accidents shortly after coming back inside are common with Tollers, because their intense prey drive and stimulus-seeking nature make them easily distracted during outdoor potty breaks, and elimination sessions get cut short. Tollers are also highly sensitive and emotionally attuned dogs, so anxiety-driven accidents indoors can develop when their routine is disrupted or their owner's energy feels inconsistent. Eliminating outdoors in varied conditions is not what trips them up; the trouble is the distraction and the stress."
+    },
+    {
+      "id": "dd944895-c457-4dba-b51a-f47100ad144e",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Tollers were selectively bred to perform the hypnotic, exaggerated 'tolling' movement along shorelines — a behavior designed to arouse curiosity and draw in waterfowl through intense, stimulating activity. This heritage hardwired them with a hair-trigger arousal system that escalates quickly, making environmental stimuli like passing dogs, cyclists, or squirrels far more electrifying to a Toller than to most breeds. Their high prey drive combined with a sharp, alert temperament — originally needed to detect and respond to birds at distance — means neutral stimuli can be processed as high-value triggers almost instantly.",
+      "new": "Passing dogs, cyclists, and squirrels are far more electrifying to a Toller than to most breeds, thanks to a hair-trigger arousal system that escalates quickly. A high prey drive combined with a sharp, alert temperament, one tuned to detect and respond to things at a distance, means neutral stimuli can be processed as high-value triggers almost instantly. The dog is scanning and ready to react long before the owner has noticed anything worth reacting to."
+    },
+    {
+      "id": "d717776a-a3dc-44fb-9a24-a96e82287125",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Nova Scotia Duck Tolling Retrievers were selectively bred to work at a distance from their handler, independently luring waterfowl through playful, self-directed movement along shorelines — a job that literally required them to ignore distractions and pursue their own instincts without constant human direction. This deeply ingrained independent working drive means that when a Toller catches an interesting scent, spots movement, or enters a high-stimulation environment, their bred-in directive to self-initiate and work autonomously overrides the recall cue entirely. Unlike retrievers bred for closer handler partnership, Tollers have a uniquely high arousal threshold once triggered, making it genuinely difficult for them to disengage from environmental stimuli mid-chase or mid-investigation.",
+      "new": "The recall cue loses out whenever a Toller catches an interesting scent, spots movement, or enters a high-stimulation environment. Their bred-in directive to self-initiate and work autonomously, without constant human direction, overrides the cue entirely, and a dog built to ignore distractions and pursue its own instincts at a distance from the handler has little reason to turn back. Unlike retrievers bred for closer handler partnership, Tollers have a uniquely high arousal threshold once triggered, making it genuinely difficult for them to disengage from environmental stimuli mid-chase or mid-investigation."
+    },
+    {
+      "id": "f2226d66-d0e6-4289-8c6e-da5783a3002f",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Nova Scotia Duck Tolling Retrievers were selectively bred to retrieve waterfowl and work independently along shorelines, developing a strong instinct to possess and hold objects — particularly anything retrieved. Their high prey drive and intense focus on items in their mouth translates naturally into possessive behavior around high-value objects, toys, and food. Unlike Golden or Labrador Retrievers who were bred for softer, handler-dependent temperaments, Tollers carry a more independent, self-reliant streak that makes them more inclined to 'own' what they've acquired.",
+      "new": "High-value objects, toys, and food all tend to get treated as property by a Toller. A strong instinct to possess and hold what they've retrieved combines with high prey drive and an intense focus on items in their mouth, and possessive behavior follows naturally. Unlike Golden or Labrador Retrievers, with their softer, handler-dependent temperaments, Tollers carry a more independent, self-reliant streak that makes them more inclined to 'own' what they've acquired."
+    },
+    {
+      "id": "9c40e8b9-2959-47b3-bd4d-2b61ed019065",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Nova Scotia Duck Tolling Retrievers were bred to work in tight partnership with a single hunter, performing an intricate tolling dance on the shoreline that required constant human direction and feedback — making deep human bonding not just a trait but a functional necessity. This co-dependent working style means Tollers are hardwired to treat their primary person as a working partner, not just a companion, and their absence triggers genuine distress rather than simple boredom. Combined with their high-drive, high-sensitivity temperament, Tollers process emotional states intensely, making the transition from 'working together' to 'left alone' especially difficult for this breed to regulate.",
+      "new": "Tollers treat their primary person as a working partner rather than just a companion, so absence triggers genuine distress rather than simple boredom. This co-dependent style makes deep human bonding a functional necessity, not just a trait, for a dog that expects constant direction and feedback from one person. Combined with their high-drive, high-sensitivity temperament, Tollers process emotional states intensely, which makes the transition from 'working together' to 'left alone' especially difficult for this breed to regulate."
+    }
+  ]
+}

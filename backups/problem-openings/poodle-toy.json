@@ -1,0 +1,113 @@
+{
+  "breed_slug": "poodle-toy",
+  "breed_name": "Toy Poodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:28:36.574Z",
+  "sections": [
+    {
+      "id": "c019ba6f-ded4-4fed-b0e1-02b0cfd4af13",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Toy Poodles were bred down from working retrievers and water dogs, retaining sharp intelligence and high sensitivity to environmental stimuli — traits that can translate into reactive, defensive behavior around unfamiliar dogs. Their small size combined with a surprisingly confident, assertive temperament creates a mismatch where the dog's internal self-assessment doesn't align with their physical vulnerability, often resulting in preemptive aggression as a defensive strategy. Additionally, Toy Poodles form intensely strong bonds with their owners and can develop resource-guarding behaviors that extend to protecting their person from other dogs.",
+      "new": "Sharp intelligence and high sensitivity to environmental stimuli make Toy Poodles quick to react defensively around unfamiliar dogs. Their surprisingly confident, assertive temperament doesn't match their physical vulnerability, because the dog's internal self-assessment runs far bigger than its body, and the result is often preemptive aggression used as a defensive strategy. Additionally, Toy Poodles form intensely strong bonds with their owners and can develop resource-guarding behaviors that extend to protecting their person from other dogs."
+    },
+    {
+      "id": "85dbbe2a-3614-4766-b4f7-5036f9415f55",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Toy Poodles were bred down from working retrievers and circus performers, roles that demanded high alertness, quick responsiveness, and close communication with humans — all traits that translate directly into a hair-trigger bark. Their exceptional intelligence means they are constantly scanning their environment for input, and barking becomes their primary tool for expressing frustration, excitement, or alarm when that mental energy goes unmet. Additionally, decades of being bred as companion dogs has made them acutely attuned to their owners' emotions and routines, making them highly reactive to any deviation from the norm.",
+      "new": "Quick, sharp barking comes naturally to a Toy Poodle, whose high alertness, quick responsiveness, and close communication with humans translate directly into a hair-trigger bark. Their exceptional intelligence means they are constantly scanning their environment for input, and barking becomes their primary tool for expressing frustration, excitement, or alarm when that mental energy goes unmet. Additionally, decades of being bred as companion dogs has made them acutely attuned to their owners' emotions and routines, making them highly reactive to any deviation from the norm."
+    },
+    {
+      "id": "89cdb972-1f1c-4654-bef9-1a9535bed192",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Toy Poodles were bred from working retriever lines, giving them a strong oral fixation and a need to carry and manipulate objects with their mouths — chewing is a natural extension of these deeply rooted retrieving instincts. Despite their small size, Toy Poodles are exceptionally high-energy and highly intelligent dogs who require significant daily mental stimulation; without it, their busy minds turn to destructive outlets like chewing. They are also prone to separation anxiety and emotional attachment to their owners, meaning chewing frequently escalates as a self-soothing behavior when left alone.",
+      "new": "Carrying and handling objects with the mouth is a deeply rooted retrieving instinct, and chewing is a natural extension of it, giving the Toy Poodle a strong oral fixation. Despite their small size, Toy Poodles are exceptionally high-energy and highly intelligent dogs who require significant daily mental stimulation; without it, their busy minds turn to destructive outlets like chewing. They are also prone to separation anxiety and emotional attachment to their owners, meaning chewing frequently escalates as a self-soothing behavior when left alone."
+    },
+    {
+      "id": "5d55c503-ef8d-4013-8521-f8214a6dc2b7",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Toy Poodles were bred as intimate companion dogs who worked and lived in exceptionally close proximity to their owners, making isolation in a crate feel fundamentally unnatural to them. Their high intelligence means they quickly associate the crate with negative emotions and can escalate protest behaviors rapidly and creatively. Combined with a sensitive, emotionally attuned temperament, even brief crating sessions can trigger genuine distress rather than simple stubbornness.",
+      "new": "Living in close proximity to their owners is what Toy Poodles expect from life, so isolation in a crate feels fundamentally unnatural to them. Their high intelligence means they quickly associate the crate with negative emotions and can escalate protest behaviors rapidly and creatively. Combined with a sensitive, emotionally attuned temperament, even brief crating sessions can trigger genuine distress rather than simple stubbornness."
+    },
+    {
+      "id": "40cfef4b-8f0c-4557-8be6-5e4a10f652b3",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Toy Poodles descend from water retrievers and truffle-hunting dogs, giving them a deeply ingrained instinct to use their noses and paws to unearth hidden things beneath surfaces. Their exceptional intelligence means boredom sets in rapidly, and digging becomes a self-rewarding outlet for a mind that isn't sufficiently stimulated. Unlike terrier-type diggers driven by prey drive, Toy Poodle digging is most often rooted in mental frustration and their ancestral foraging heritage.",
+      "new": "An ingrained instinct to use nose and paws to unearth hidden things beneath surfaces sits behind a Toy Poodle's digging. Their exceptional intelligence means boredom sets in rapidly, and digging becomes a self-rewarding outlet for a mind that isn't sufficiently stimulated. Unlike terrier-type diggers driven by prey drive, Toy Poodle digging is most often rooted in mental frustration and their ancestral foraging heritage."
+    },
+    {
+      "id": "5a9f803f-53f3-4566-9900-09219bd750c5",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Toy Poodles are descendants of working retrievers and, less commonly known, were also used as herding dogs in parts of Europe — making chase and nipping instincts a genuine part of their genetic makeup. Despite their glamorous modern reputation, Toy Poodles are high-drive, highly intelligent dogs who will redirect their working energy into herding household members when understimulated. Their keen sensitivity to movement and exceptional problem-solving ability means ankle nipping can quickly become a self-rewarding, patterned behavior rather than a fleeting puppy habit.",
+      "new": "Toy Poodles carry chase and nipping instincts as a genuine part of their genetic makeup, a trace of the herding work some were used for in parts of Europe. Despite their glamorous modern reputation, they are high-drive, highly intelligent dogs who will redirect their working energy into herding household members when understimulated. Their keen sensitivity to movement and exceptional problem-solving ability means ankle nipping can quickly become a self-rewarding, patterned behavior rather than a fleeting puppy habit."
+    },
+    {
+      "id": "2c98f692-cc8b-41c1-9abc-540751f4d93b",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Toy Poodles were bred down from working water retrievers, retaining the high intelligence and drive of their larger ancestors in a compact body that owners routinely underestimate. Their exceptional cognitive capacity means an under-stimulated Toy Poodle generates its own mental activity through frantic, impulsive behavior — essentially a bored genius acting out. Unlike many small breeds, their working-dog heritage gives them a genuine need for purposeful tasks, not just physical exercise.",
+      "new": "Under-stimulated Toy Poodles generate their own mental activity through frantic, impulsive behavior, essentially a bored genius acting out, because their exceptional cognitive capacity needs somewhere to go. That high intelligence and drive sit in a compact body that owners routinely underestimate. Unlike many small breeds, they have a genuine working-dog need for purposeful tasks, not just physical exercise."
+    },
+    {
+      "id": "41c09bc2-47af-4234-a516-4fd5bbea8818",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Toy Poodles were bred as companion dogs with an intense need for human connection, making physical closeness and attention-seeking deeply hardwired into their temperament. Their exceptional intelligence means they learn quickly that jumping triggers an immediate human reaction — even a negative one — which satisfies their craving for engagement. Combined with their naturally exuberant, high-energy personality and small stature that makes jumping feel harmless, this behavior becomes self-reinforcing at an extraordinary rate.",
+      "new": "An intense need for human connection makes physical closeness and attention-seeking deeply hardwired into the Toy Poodle temperament. Their exceptional intelligence means they learn quickly that jumping triggers an immediate human reaction, even a negative one, which satisfies their craving for engagement. Combined with their naturally exuberant, high-energy personality and small stature that makes jumping feel harmless, this behavior becomes self-reinforcing at an extraordinary rate."
+    },
+    {
+      "id": "b2d220e7-f238-4309-92d6-f6c52176dc96",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Toy Poodles descend from working retriever and hunting dogs bred to move quickly through varied terrain alongside hunters, giving them a strong forward-drive and environmental curiosity that translates directly into leash tension. Despite their small size, they were never bred to be passive companions — their high intelligence means they are constantly scanning and processing their environment, often accelerating toward stimuli before their owner has even registered it. This same intelligence also means they quickly learn that forward momentum gets them where they want to go, reinforcing the pulling habit faster than in less cognitively sharp breeds.",
+      "new": "Toy Poodles often accelerate toward something interesting before their owner has even registered it, and that's where leash tension starts. A strong forward drive and environmental curiosity translate directly into pulling, and despite their small size these are not passive walkers: their high intelligence means they are constantly scanning and processing their environment. This same intelligence also means they quickly learn that forward momentum gets them where they want to go, reinforcing the pulling habit faster than in less cognitively sharp breeds."
+    },
+    {
+      "id": "53f6f21b-2a7c-4518-8c43-6d7e79630343",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Toy Poodles were bred down from working retrievers and water dogs, retaining strong oral fixation and mouth-oriented instincts despite their small size. Their exceptional intelligence means they quickly learn that mouthing produces reactions from humans, turning a natural puppy behavior into a reinforced attention-seeking strategy. Additionally, their high sensitivity and emotional attunement to their owners makes them prone to overstimulation during play, which often escalates into nipping.",
+      "new": "Strong oral fixation and mouth-oriented instincts persist in Toy Poodles despite their small size. Their exceptional intelligence means they quickly learn that mouthing produces reactions from humans, turning a natural puppy behavior into a reinforced attention-seeking strategy. Additionally, their high sensitivity and emotional attunement to their owners makes them prone to overstimulation during play, which often escalates into nipping."
+    },
+    {
+      "id": "4e383fd3-56ff-4a39-aef0-a9f734d29dbe",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Toy Poodles were bred down from Standard Poodles specifically for companionship in lap-dog roles, which means centuries of selective pressure toward staying close to humans indoors — an environment where distinguishing 'inside' from 'outside' as a bathroom concept becomes cognitively blurry. Their tiny bladders hold significantly less urine than larger breeds, meaning the urgency-to-accident window is measured in seconds rather than minutes. Additionally, their high intelligence actually works against them here — they quickly learn that eliminating indoors produces no immediate consequence when owners aren't watching, and they catalog that exception with precision.",
+      "new": "Tiny bladders are the first obstacle in Toy Poodle potty training: they hold significantly less urine than larger breeds, so the urgency-to-accident window is measured in seconds rather than minutes. A life spent close to humans indoors also leaves the distinction between 'inside' and 'outside' as a bathroom concept cognitively blurry for them. Additionally, their high intelligence actually works against them here. They quickly learn that eliminating indoors produces no immediate consequence when owners aren't watching, and they catalog that exception with precision."
+    },
+    {
+      "id": "a8e88635-66d6-4198-adea-724cfa4fb2ca",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Toy Poodles were bred down from working water retrievers and circus performers, giving them an unusually high intelligence and acute environmental awareness that makes them hyper-attuned to novel stimuli. Their small size means the world is genuinely more threatening to them proportionally, and their sensitive nervous systems — a hallmark of the breed — cause them to process perceived threats with greater emotional intensity than many larger breeds. Combined with a history of being closely bonded companion dogs, they have learned to rely heavily on their owner's presence, making unfamiliar triggers feel especially alarming when their person cannot physically shield them.",
+      "new": "Acute environmental awareness and unusually high intelligence make Toy Poodles hyper-attuned to novel stimuli. Their small size means the world is genuinely more threatening to them proportionally, and their sensitive nervous systems, a hallmark of the breed, cause them to process perceived threats with greater emotional intensity than many larger breeds. Because they are such closely bonded companions, they have learned to rely heavily on their owner's presence, making unfamiliar triggers feel especially alarming when their person cannot physically shield them."
+    },
+    {
+      "id": "69d65b3b-df44-4563-9833-d8873ec39043",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Toy Poodles were bred as retrievers and circus performers, meaning they are highly intelligent dogs with an independent problem-solving streak — they evaluate whether a command is worth obeying rather than reflexively complying. Their sensitivity to environmental stimulation, combined with a strong 'what's in it for me' cognitive style, means a distraction in the environment can instantly outcompete an owner's recall cue. Unlike biddable herding breeds, Toy Poodles were historically rewarded for initiative and self-directed decision-making, which directly undermines unconditional recall reliability.",
+      "new": "Weighing whether a command is worth obeying comes naturally to the Toy Poodle: highly intelligent, with an independent problem-solving streak, it evaluates rather than reflexively complying. Their sensitivity to environmental stimulation, combined with a strong 'what's in it for me' cognitive style, means a distraction in the environment can instantly outcompete an owner's recall cue. Unlike biddable herding breeds, Toy Poodles show initiative and self-directed decision-making, which directly undermines unconditional recall reliability."
+    },
+    {
+      "id": "09e8c079-0bf8-45cc-9daa-4b4f3e5175e0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Toy Poodles were bred down from working retrievers and water dogs who had strong possession instincts around retrieved game — that ownership drive didn't disappear, it just scaled down in body size. Their exceptional intelligence means they quickly learn that displaying guarding behaviors produces predictable outcomes, making the behavior self-reinforcing faster than in less cognitively sharp breeds. Additionally, Toy Poodles were historically companion dogs to royalty and wealthy households, which often meant being heavily indulged, further amplifying any natural possessive tendencies.",
+      "new": "Ownership drive over retrieved things hasn't disappeared in Toy Poodles; it just scaled down in body size. Their exceptional intelligence means they quickly learn that displaying guarding behaviors produces predictable outcomes, making the behavior self-reinforcing faster than in less cognitively sharp breeds. Additionally, being heavily indulged, as Toy Poodles so often are, further amplifies any natural possessive tendencies."
+    },
+    {
+      "id": "86747db7-e3fc-4028-9993-e2675ba88a3d",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Toy Poodles were bred down from Standard Poodles specifically to be constant human companions, working in close physical proximity to their owners throughout history. This selective breeding for hyper-attunement to human emotion and movement means their nervous systems are literally wired to orient around a person's presence. Combined with their exceptional intelligence, they quickly learn to read pre-departure cues and begin spiraling into anxiety well before you even reach the door.",
+      "new": "Hyper-attunement to human emotion and movement leaves a Toy Poodle's nervous system literally wired to orient around a person's presence, so constant companionship and close physical proximity to their owner are their baseline. Combined with their exceptional intelligence, they quickly learn to read pre-departure cues and begin spiraling into anxiety well before you even reach the door."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "portuguese-water-dog",
+  "breed_name": "Portuguese Water Dog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:28:59.134Z",
+  "sections": [
+    {
+      "id": "97ec9d55-3527-4466-8127-87c71c0b14e0",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Portuguese Water Dogs were bred to work independently alongside fishermen, often as the sole working dog on a vessel, which cultivated a confident, assertive temperament that can translate into pushiness or dominance displays with unfamiliar dogs. Their strong working drive and high energy create a dog that can come across as overwhelming and confrontational during greetings, triggering defensive reactions from other dogs that escalate into conflict. While not naturally aggressive by design, their boldness, tenacity, and history of working without a pack structure means they never developed the finely tuned social deference that more pack-oriented breeds possess.",
+      "new": "Pushy, overwhelming greetings are where a Portuguese Water Dog's trouble with other dogs usually begins. Their confident, assertive temperament, along with strong working drive and high energy, can come across as confrontational with unfamiliar dogs, which triggers defensive reactions that escalate into conflict and can show up as dominance displays. They are not naturally aggressive by design, but their boldness and tenacity are paired with a history of working independently, often as the sole dog on a vessel, so they never developed the finely tuned social deference that more pack-oriented breeds possess."
+    },
+    {
+      "id": "05792ca7-238e-4058-8d78-4c67e39d596e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Portuguese Water Dogs were bred for centuries to work alongside fishermen, using their bark as an active communication tool — alerting crews to obstacles, herding fish into nets, and signaling between boats. This means barking is deeply hardwired as purposeful, working behavior rather than mere reactivity. Combined with their high intelligence and intense need for a 'job,' a bored or under-stimulated PWD will manufacture reasons to vocalize simply to engage their environment.",
+      "new": "A bored or under-stimulated PWD will manufacture reasons to vocalize simply to engage with the environment. Barking in this breed is hardwired as purposeful, working behavior rather than mere reactivity, a communication tool once used for alerting crews to obstacles, herding fish into nets, and signaling between boats. Combined with high intelligence and an intense need for a 'job,' that leaves a dog who always has something to say."
+    },
+    {
+      "id": "44b8d2cb-5796-476e-8cb1-84ec136311b6",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Portuguese Water Dogs were bred for centuries to work long days on fishing boats, retrieving gear, herding fish, and carrying messages between vessels — a job demanding near-constant physical and mental engagement. When that deeply wired need for activity goes unmet, their powerful jaws and oral fixation (developed for retrieving nets and lines) redirect onto whatever is within reach. Unlike many breeds, PWDs experience chewing as a genuine outlet for working drive, not simply boredom or anxiety.",
+      "new": "Unmet working drive sends a PWD's powerful jaws and oral fixation onto whatever is within reach. The need for near-constant physical and mental engagement is deeply wired in this breed, so when it goes unmet, the mouth becomes the outlet. Unlike many breeds, PWDs experience chewing as a genuine outlet for working drive, not simply boredom or anxiety."
+    },
+    {
+      "id": "311b7308-4873-4c30-b0a3-cf6ef0b13b65",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Portuguese Water Dogs were bred for long days working alongside fishermen on boats, spending virtually all their working hours in close physical contact with their human handlers — isolation in a crate is fundamentally at odds with this deeply ingrained cooperative bonding drive. Their high energy and stamina, developed for hauling nets and retrieving gear in the Atlantic Ocean, means confinement without adequate prior exercise feels genuinely intolerable rather than simply inconvenient. Additionally, their exceptional intelligence means they quickly associate the crate with separation anxiety rather than neutral rest if early introductions are mishandled.",
+      "new": "Closing the door on a PWD means isolating a dog whose deeply ingrained cooperative bonding drive craves close physical contact with its people nearly all the time, so a crate is fundamentally at odds with its nature. Their high energy and stamina mean confinement without adequate prior exercise feels genuinely intolerable rather than simply inconvenient. Additionally, their exceptional intelligence means they quickly associate the crate with separation anxiety rather than neutral rest if early introductions are mishandled."
+    },
+    {
+      "id": "7b8c44a2-d3c6-4b66-a4d5-55c45c73f335",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Portuguese Water Dogs were bred for centuries as working fishing dogs along the Portuguese coast, where they dove into water, retrieved gear, and explored rocky shorelines and beaches — environments that naturally involve digging, pawing, and manipulating terrain with their paws. This breed carries an intense physical work drive and sensory curiosity that, without an appropriate outlet, redirects into excavating yards, gardens, and even furniture. Their high intelligence means they problem-solve through physical action, and digging becomes a self-rewarding behavior that fulfills both their need for mental stimulation and physical outlet simultaneously.",
+      "new": "Excavated yards, gardens, and even furniture are the usual result when a PWD's intense physical work drive and sensory curiosity have no appropriate outlet. Pawing at and manipulating terrain comes naturally to the breed. Their high intelligence means they problem-solve through physical action, so digging becomes a self-rewarding behavior that fulfills both their need for mental stimulation and their need for a physical outlet simultaneously."
+    },
+    {
+      "id": "38f46cfa-56b6-4802-9e46-8718aa336ef5",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Portuguese Water Dogs were bred as working fishing dogs who controlled fish movement, dove into water to retrieve gear, and managed nets alongside fishermen — not true herding dogs, but their high prey drive, intense physical engagement style, and need to control moving objects translates easily into ankle nipping behavior. Their naturally exuberant, mouthy communication style is deeply ingrained from centuries of physical, high-contact work. Unlike purpose-bred herding breeds, PWD ankle nipping is less instinctual and more a product of misdirected energy and their strong need to interact physically with anything in motion.",
+      "new": "Nipping at heels in a PWD comes from a high prey drive, an intense physical engagement style, and a need to control moving objects, rather than from true herding instinct. Their naturally exuberant, mouthy communication style is deeply ingrained, so that need translates easily into ankle nipping. Unlike purpose-bred herding breeds, PWD ankle nipping is less instinctual and more a product of misdirected energy and a strong need to interact physically with anything in motion."
+    },
+    {
+      "id": "357fb4e3-59fc-4de5-a109-bf5c4e6c0825",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Portuguese Water Dogs were bred for centuries to work alongside fishermen in the churning Atlantic waters, herding fish into nets, retrieving gear, and carrying messages between boats — a job that demanded near-constant physical exertion and independent decision-making. This heritage hardwired them with an exceptionally high arousal threshold and a drive to stay in perpetual motion, meaning their baseline 'resting' energy level is genuinely elevated compared to most companion breeds. Without a working outlet that matches the intensity of their original purpose, that energy manifests as impulsive, frantic behavior indoors and an inability to self-regulate when stimulated.",
+      "new": "A resting PWD is still a revved-up dog, because their baseline energy level is genuinely elevated compared to most companion breeds. An exceptionally high arousal threshold and a drive to stay in perpetual motion are hardwired in them, along with a need for near-constant physical exertion and independent decision-making. Without a working outlet that matches that intensity, the energy has nowhere to go and manifests as impulsive, frantic behavior indoors and an inability to self-regulate when stimulated."
+    },
+    {
+      "id": "2d2052a6-4563-41c7-abea-d222869d369b",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Portuguese Water Dogs were bred to work in close physical contact with fishermen, leaping between boats and swimming alongside their human partners — physical exuberance and body-to-body contact were literally rewarded traits for centuries. They are intensely people-focused working dogs with high social drive, meaning greeting humans enthusiastically with their entire body feels completely natural and fulfilling to them. Combined with their naturally athletic build and boundless stamina, a PWD's jump is powerful, persistent, and emotionally charged in a way that purely aloof breeds simply don't replicate.",
+      "new": "Greeting people with their whole body feels completely natural and fulfilling to a PWD, an intensely people-focused working dog with high social drive. Physical exuberance and body-to-body contact are traits the breed carries strongly, so jumping up is simply part of how these dogs say hello. Combined with a naturally athletic build and boundless stamina, a PWD's jump is powerful, persistent, and emotionally charged in a way that purely aloof breeds simply don't replicate."
+    },
+    {
+      "id": "6590a059-e89e-4866-871c-078ece723714",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Portuguese Water Dogs were bred for centuries to work alongside fishermen in the open ocean, swimming alongside boats and diving for fish across vast distances — a lifestyle that demanded relentless forward momentum and self-directed movement. This deep-seated drive to cover ground and stay in motion translates directly to the leash, where the breed's high energy and stamina make slow, constrained walking feel fundamentally unnatural. Their working heritage also gave them exceptional independent problem-solving instincts, meaning they are not naturally wired to defer to a human's pace without deliberate, consistent conditioning.",
+      "new": "Slow, constrained walking feels fundamentally unnatural to a PWD, whose high energy and stamina come with a deep-seated drive to cover ground and stay in motion across vast distances. That drive translates directly to the leash, where relentless forward momentum and self-directed movement win out over a human's pace. Their independent problem-solving instincts are exceptional, which means they are not naturally wired to defer to a human's pace, and that deference has to come from deliberate, consistent conditioning."
+    },
+    {
+      "id": "45b9827a-852f-4e18-9b59-94eb992a3881",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Portuguese Water Dogs were bred for centuries to work alongside fishermen, herding fish into nets and retrieving gear from the water — tasks that required persistent use of their mouths. This deeply ingrained oral drive means PWDs are hardwired to grab, carry, and mouth objects and hands as a primary way of interacting with the world. Combined with their high energy, intelligence, and strong desire to engage with their people, mouthing and nipping become a default communication and play behavior that feels completely natural to the dog.",
+      "new": "Grabbing, carrying, and mouthing objects and hands is a primary way a PWD interacts with the world, because a deeply ingrained oral drive makes them hardwired to use their mouths persistently. Combined with their high energy, intelligence, and strong desire to engage with their people, mouthing and nipping become a default communication and play behavior, one that feels completely natural to the dog. For a PWD, hands and objects are simply the easiest things to grab and hold, so the habit shows up constantly."
+    },
+    {
+      "id": "811c8180-a4ae-48eb-a6e1-4188712d0f61",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Portuguese Water Dogs were bred for long days of active work aboard fishing vessels, where eliminating wherever and whenever convenient was simply part of life — there was no designated 'right place' on a working boat. This deeply embedded independence and opportunistic elimination habit means PWDs don't naturally defer to human-designated bathroom spots the way more biddable breeds might. Additionally, their high energy and perpetually stimulated minds mean they are easily distracted during outdoor bathroom trips, often forgetting to finish eliminating before racing back inside to continue playing.",
+      "new": "Wandering off mid-business is typical of a PWD's bathroom trips, since their high energy and perpetually stimulated minds make them easily distracted outdoors, and they often forget to finish eliminating before racing back inside to continue playing. Underneath that is a deeply embedded independence and an opportunistic habit of eliminating wherever and whenever convenient, which means PWDs don't naturally defer to human-designated bathroom spots the way more biddable breeds might."
+    },
+    {
+      "id": "d5d21eb8-463d-4436-b937-c5ad02f2e3f6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Portuguese Water Dogs were bred to work alongside fishermen on boats, alerting the crew to hazards, herding fish into nets, and acting as couriers between vessels — roles that required them to be highly vigilant and vocal about environmental changes. This heritage created a dog with a sharp, scanning alertness to motion, sound, and unusual stimuli that can easily tip into reactive lunging and barking when those instincts are triggered on leash. Their strong working bond with one handler also means they can become hyper-attuned to their owner's tension, amplifying reactive responses when the owner becomes anxious or anticipatory.",
+      "new": "Reactive lunging and barking on leash tend to follow when a PWD's sharp, scanning alertness to motion, sound, and unusual stimuli is triggered. These dogs are naturally vigilant and vocal about environmental changes, which makes that alertness quick to tip over. Their strong working bond with one handler also means they can become hyper-attuned to their owner's tension, amplifying reactive responses when the owner becomes anxious or anticipatory."
+    },
+    {
+      "id": "8e6f0cd1-0688-42d6-b659-3dd2e2eff7c8",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Portuguese Water Dogs were bred for centuries to work independently alongside fishermen, making autonomous decisions about diving, retrieving, and herding fish without constant handler direction. This self-reliance is deeply embedded in their DNA, meaning when something in the environment captures their attention — a scent, a bird, a body of water — their working instinct overrides the human's cue. Unlike herding breeds that stay oriented to their handler, PWDs were bred to range away and problem-solve on their own terms.",
+      "new": "Something capturing their attention, whether a scent, a bird, or a body of water, is usually where a PWD's recall falls apart. Self-reliance is deeply embedded in the breed, so the dog's working instinct overrides the human's cue and they make autonomous decisions about what to do next without constant handler direction. Unlike herding breeds that stay oriented to their handler, PWDs tend to range away and problem-solve on their own terms."
+    },
+    {
+      "id": "c3e237a2-820b-4588-949a-a1486a77d3ae",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Portuguese Water Dogs were bred to work independently on fishing boats, managing and retrieving gear, nets, and fish without constant human direction — this self-sufficient working style cultivated a strong sense of 'ownership' over objects in their possession. Their high food and toy drive, combined with an intense work ethic, means high-value items trigger deeply ingrained possession instincts that were historically rewarded. Unlike herding or guardian breeds, PWDs were bred to hold and deliver catches, making them naturally reluctant to surrender items they've claimed.",
+      "new": "High-value items trigger deeply ingrained possession instincts in a PWD, whose high food and toy drive and intense work ethic make guarding feel natural. A self-sufficient streak gives them a strong sense of 'ownership' over objects in their possession. Unlike herding or guardian breeds, PWDs carry a retriever's instinct to hold and deliver, making them naturally reluctant to surrender items they've claimed."
+    },
+    {
+      "id": "18e506ce-403f-43fb-ad29-570e1809cbef",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Portuguese Water Dogs were selectively bred for centuries to work in close physical contact with fishing crews, spending entire days alongside humans on boats with no option to be alone. This created a breed with an almost hardwired need for constant human presence and a deeply ingrained belief that solitude is both unnatural and dangerous. Their high emotional intelligence and sensitivity, traits that made them exceptional working partners, amplify their distress response when that human connection is severed.",
+      "new": "An almost hardwired need for constant human presence sits behind a PWD's separation anxiety, along with a deeply ingrained belief that solitude is both unnatural and dangerous. These dogs are not built to be alone, and being apart from their person feels threatening rather than restful. Their high emotional intelligence and sensitivity, traits that make them exceptional working partners, amplify their distress response when that human connection is severed."
+    }
+  ]
+}

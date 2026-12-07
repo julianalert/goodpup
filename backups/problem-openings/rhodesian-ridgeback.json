@@ -1,0 +1,113 @@
+{
+  "breed_slug": "rhodesian-ridgeback",
+  "breed_name": "Rhodesian Ridgeback",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:29:16.209Z",
+  "sections": [
+    {
+      "id": "5246214d-0b30-434b-a507-6504410b09ae",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Rhodesian Ridgebacks were selectively bred in Southern Africa to hunt large, dangerous game including lions, relying on pack coordination but also independent assertiveness — a combination that produces dogs with strong same-sex and same-size dog rivalry. Their coursing hound lineage gives them a high prey drive that can easily redirect onto smaller or fast-moving dogs, while their guarding Mastiff heritage contributes a territorial confidence that leaves little room for social deference. Unlike herding or sporting breeds that were bred to work alongside other dogs cooperatively, Ridgebacks were bred to be self-sufficient hunters who could hold their ground against apex predators.",
+      "new": "Rivalry with other dogs, especially same-sex and same-size ones, runs strong in the Ridgeback, and it grows from a mix of pack coordination and independent assertiveness. Their coursing hound lineage gives them a high prey drive that can easily redirect onto smaller or fast-moving dogs, while their guarding Mastiff heritage contributes a territorial confidence that leaves little room for social deference. Unlike herding or sporting breeds that were bred to work alongside other dogs cooperatively, Ridgebacks were bred as self-sufficient lion hunters who could hold their ground against apex predators."
+    },
+    {
+      "id": "d01b50a0-0ac4-462e-a30c-8bbed38834f0",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to track and bay large game — including lions — holding them at distance with sustained vocalizations until hunters arrived. This means purposeful barking is literally hardwired into their hunting heritage. Unlike constant-bark breeds, Ridgebacks are typically selective but intense barkers, triggered by perceived threats, strangers approaching territory, or under-stimulated frustration.",
+      "new": "Selective but intense is how a Ridgeback typically barks, unlike constant-bark breeds, and the triggers are perceived threats, strangers approaching territory, or under-stimulated frustration. Purposeful barking is literally hardwired, because their work once meant tracking and baying large game, holding lions at a distance with sustained vocalizations until hunters arrived."
+    },
+    {
+      "id": "30e669c3-59bc-4629-a76b-f8d688f2ed29",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Rhodesian Ridgebacks were bred in Southern Africa to track and bay lions for hours across vast terrain, giving them extraordinary physical endurance and a jaw strength built for gripping and holding. When this relentless working drive has no outlet, it redirects into destructive oral behavior — chewing becomes their pressure-release valve. Their independence and high pain tolerance also mean they push through deterrents that would stop most other breeds cold.",
+      "new": "Chewing turns destructive in a Ridgeback when extraordinary physical endurance and a relentless working drive have no outlet, and the drive redirects into destructive oral behavior as a pressure-release valve. A jaw built for gripping and holding adds to the damage. Their independence and high pain tolerance also mean they push through deterrents that would stop most other breeds cold."
+    },
+    {
+      "id": "14e27924-806c-4ad9-839a-25cbd717ce84",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to track lions across vast open terrain for hours, which hardwired them for endurance, independence, and freedom of movement — the antithesis of confinement. Their strong-willed, self-sufficient nature means they don't defer easily to human-imposed restrictions, and they experience crate enclosure as a genuine affront to their autonomy rather than simply a novelty. Additionally, their sensitive, emotionally bonded temperament means separation anxiety can amplify crate resistance, particularly when they can hear or smell their owner nearby.",
+      "new": "Resistance to the crate comes from a Ridgeback's hardwired love of endurance, independence, and freedom of movement, which makes enclosure the antithesis of what they are built for. Their strong-willed, self-sufficient nature means they don't defer easily to human-imposed restrictions, and they experience the crate as a genuine affront to their autonomy rather than simply a novelty. Additionally, their sensitive, emotionally bonded temperament means separation anxiety can amplify crate resistance, particularly when they can hear or smell their owner nearby."
+    },
+    {
+      "id": "ad14b0d4-4b29-4a0e-aa65-ccc107169b08",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to track and bay large game — including lions — across vast, rugged terrain, which required explosive bursts of independent problem-solving and physical outlet. This heritage wired them with intense prey drive and a strong instinct to investigate and excavate scent trails underground, particularly when they detect burrowing animals. Combined with their naturally athletic build and remarkable digging power, an under-stimulated Ridgeback will redirect that hunting energy directly into your yard.",
+      "new": "Intense prey drive sends a Ridgeback digging, along with a strong instinct to investigate and excavate scent trails underground, particularly when they detect burrowing animals. That hunting drive comes with a need for explosive bursts of independent problem-solving and physical outlet. Add a naturally athletic build and remarkable digging power, and an under-stimulated Ridgeback will redirect that hunting energy directly into your yard."
+    },
+    {
+      "id": "94a8710f-c5e4-4fca-b68b-96eab773d2dc",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Rhodesian Ridgebacks were developed in southern Africa as big-game hunting dogs, bred to track and bay lions rather than herd livestock — meaning true herding instinct is largely absent from their genetic makeup. However, their intense prey drive and coursing instincts can occasionally manifest as ankle nipping, particularly toward fast-moving targets like running children or joggers, which triggers their chase-and-catch hunting sequence rather than any herding behavior. Puppies especially may redirect their powerful bite inhibition challenges and high arousal into nipping at movement, which can be mistaken for herding by owners unfamiliar with the breed's actual history.",
+      "new": "Ridgeback nips at ankles come from the chase-and-catch hunting sequence, not from herding, and fast-moving targets like running children or joggers are what trigger it. Their intense prey drive and coursing instincts can occasionally show up this way. Herding instinct is largely absent from their genetic makeup, since they were developed as big-game hunting dogs to track and bay lions rather than herd livestock. Puppies especially may redirect their powerful bite inhibition challenges and high arousal into nipping at movement, which owners unfamiliar with the breed's actual history can mistake for herding."
+    },
+    {
+      "id": "2323f9d2-2084-4fea-9901-d90332d4665c",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to track and bay lions across vast, rugged terrain for hours at a time, which means they carry an exceptionally high prey drive, endurance engine, and a hair-trigger arousal system built for explosive action. Unlike many working breeds, Ridgebacks were selected to make independent decisions in the field without constant handler direction, which translates directly into impulsive, self-rewarding behavior at home. This combination of athletic stamina and autonomous thinking makes impulse control feel fundamentally counter-intuitive to the breed's hardwired nature.",
+      "new": "Hair-trigger arousal built for explosive action sits behind the Ridgeback's impulsiveness, along with an exceptionally high prey drive and an endurance engine meant for hours of work. Unlike many working breeds, Ridgebacks were selected to make independent decisions in the field without constant handler direction, which translates directly into impulsive, self-rewarding behavior at home. This combination of athletic stamina and autonomous thinking makes impulse control feel fundamentally counter-intuitive to the breed's hardwired nature."
+    },
+    {
+      "id": "38235716-bad9-4b73-a7f3-fb87dc8bc536",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to hunt lions and large game alongside their hunters, requiring intense physical boldness and close partnership with humans — a drive that translates into highly physical greetings and a strong need to be at face level with their people. Their history as pack-working hounds also means they rely heavily on social bonding rituals, and jumping is a natural canine greeting behavior that this breed employs with full athletic intensity. At 70–90 pounds of lean, powerful muscle, a Ridgeback that jumps is not merely annoying — it is a genuine safety hazard, particularly for children and elderly individuals.",
+      "new": "Highly physical greetings, driven by a strong need to be at face level with their people, are typical of Ridgebacks, and they come from intense physical boldness and a close partnership with humans. Their reliance on social bonding rituals means jumping, a natural canine greeting behavior, gets delivered with full athletic intensity. At 70–90 pounds of lean, powerful muscle, a Ridgeback that jumps is not merely annoying — it is a genuine safety hazard, particularly for children and elderly individuals."
+    },
+    {
+      "id": "8f81deb7-2a52-43ee-b12a-73eaf491a401",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to independently track and bay lions across vast open terrain, which means they are hardwired to cover ground at their own pace with minimal handler direction. Their coursing heritage gives them an exceptionally strong forward drive — they were never selected to work closely alongside a human, unlike herding or heel-focused working breeds. Combined with a powerful, athletic build that can exceed 85 pounds, even moderate pulling creates an immediate and significant physical problem for most owners.",
+      "new": "Pulling comes naturally to a Ridgeback, who is hardwired to cover ground at their own pace with minimal handler direction. Their coursing heritage gives them an exceptionally strong forward drive, and unlike herding or heel-focused working breeds, they aren't built to stay close beside a human. Combined with a powerful, athletic build that can exceed 85 pounds, even moderate pulling creates an immediate and significant physical problem for most owners."
+    },
+    {
+      "id": "7d4d3a90-643a-402c-9748-99f126e7e54e",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Rhodesian Ridgebacks were bred in southern Africa to hunt and hold large, dangerous game — including lions — requiring them to use their mouths with force and persistence as a core working behavior. This heritage means mouthing and biting pressure is deeply wired into their instinct, not simply a puppy habit they casually outgrow. Combined with their high prey drive and physical confidence, Ridgeback puppies and adolescents mouth with significantly more intensity and determination than most companion breeds.",
+      "new": "Biting pressure and persistent mouthing are deeply wired into a Ridgeback's instinct, not simply a puppy habit they casually outgrow. Using the mouth with force and persistence is core working behavior for a dog built to hunt and hold large, dangerous game. Combined with their high prey drive and physical confidence, Ridgeback puppies and adolescents mouth with significantly more intensity and determination than most companion breeds."
+    },
+    {
+      "id": "201d4c96-3afe-4ef1-a50c-24fce68e5cf5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Rhodesian Ridgebacks were developed in Southern Africa to track and bay lions across vast, open terrain — a background that bred extreme independence and self-directed thinking that makes them resistant to human-imposed routines. Their hound heritage means they are highly scent-driven, and they will readily revisit spots marked with their own odor regardless of owner corrections, making thorough enzymatic cleaning non-negotiable. Unlike biddable working breeds, Ridgebacks do not naturally seek approval, so they lack the intrinsic motivation to please that accelerates potty training in other dogs.",
+      "new": "Scent is a big part of the problem, because Ridgebacks are highly scent-driven hounds who will readily revisit spots marked with their own odor regardless of owner corrections, making thorough enzymatic cleaning non-negotiable. Extreme independence and self-directed thinking also make them resistant to human-imposed routines. Unlike biddable working breeds, Ridgebacks do not naturally seek approval, so they lack the intrinsic motivation to please that accelerates potty training in other dogs."
+    },
+    {
+      "id": "dde7c04e-d640-4d93-8fc1-af4008e18875",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Rhodesian Ridgebacks were selectively bred in southern Africa to track and bay large game — including lions — which required them to be intensely vigilant, independent thinkers who assessed threats and acted decisively without human direction. This deeply ingrained predatory surveillance and threat-assessment drive means they are hardwired to notice, evaluate, and respond to anything in their environment that moves, approaches, or feels out of place. Combined with their natural suspicion of strangers and strong territorial instincts, overstimulation on leash — where their fight-or-flight options are restricted — frequently erupts as explosive reactivity.",
+      "new": "Overstimulation on leash, where fight-or-flight options are restricted, frequently erupts into explosive reactivity in a Ridgeback. They are intensely vigilant, independent thinkers who assess threats and act decisively without human direction. That deeply ingrained predatory surveillance and threat-assessment drive means they are hardwired to notice, evaluate, and respond to anything in their environment that moves, approaches, or feels out of place. Add a natural suspicion of strangers and strong territorial instincts, and the reaction gets bigger."
+    },
+    {
+      "id": "b7c71766-81f5-4a38-aa96-68fdfda13c40",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Rhodesian Ridgebacks were selectively bred in southern Africa to independently track and bay large game — including lions — across vast terrain, making autonomous decision-making a core survival trait hardwired into the breed. When a Ridgeback catches an interesting scent or spots prey, their brain essentially locks onto that stimulus with the same intensity their ancestors used to hold a lion at bay, effectively drowning out any human cues. Unlike herding or retrieval breeds bred to constantly check in with a handler, Ridgebacks were purpose-built to work at distance without human input, so ignoring you during high arousal is not disobedience — it is the breed performing exactly as designed.",
+      "new": "Ignoring you during high arousal is not disobedience in a Ridgeback; it is the breed performing exactly as designed. When a Ridgeback catches an interesting scent or spots prey, their brain essentially locks onto that stimulus with enormous intensity, effectively drowning out any human cues. Autonomous decision-making is a core hardwired trait, and unlike herding or retrieval breeds that constantly check in with a handler, Ridgebacks are purpose-built to work at distance without human input."
+    },
+    {
+      "id": "39c5b7fe-9842-4fbf-b3eb-4c65765a90cd",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Rhodesian Ridgebacks were bred in Southern Africa to independently hunt and hold large, dangerous game including lions, often working far from their handlers for extended periods. This self-reliant hunting heritage hardwired them to assess and protect resources — food, prey, and space — without deferring to human direction. Their physical confidence and high pain tolerance mean they rarely back down from a perceived threat to what they consider theirs, making guarding displays more intense and persistent than in many other breeds.",
+      "new": "Guarding displays in a Ridgeback tend to be more intense and persistent than in many other breeds, because physical confidence and high pain tolerance mean they rarely back down from a perceived threat to what they consider theirs. A self-reliant streak hardwires them to assess and protect resources, including food, prey, and space, without deferring to human direction."
+    },
+    {
+      "id": "a9f91811-b8b4-4fef-938d-60cc4887758a",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Rhodesian Ridgebacks were bred in Southern Africa to hunt lions in coordinated packs alongside human hunters, making them deeply bonded to their social group and psychologically wired to function as part of a team — never alone. This pack-hunting heritage means isolation feels genuinely unnatural and threatening to their instincts, not merely uncomfortable. Unlike independent scenthounds, the Ridgeback's job required constant proximity to both dogs and humans, so solitude was never part of their working vocabulary.",
+      "new": "Distress at being apart from the group runs deep in a Ridgeback, a dog deeply bonded to its social group and psychologically wired to function as part of a team, never alone. Isolation feels genuinely unnatural and threatening to their instincts, not merely uncomfortable. Unlike independent scenthounds, the Ridgeback needs constant proximity to both dogs and humans, so solitude simply isn't part of their vocabulary."
+    }
+  ]
+}

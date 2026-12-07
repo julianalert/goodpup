@@ -1,0 +1,113 @@
+{
+  "breed_slug": "weimaraner",
+  "breed_name": "Weimaraner",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:31:02.215Z",
+  "sections": [
+    {
+      "id": "963f9b33-c774-4ee4-b6ad-34c15c84c854",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Weimaraners were developed as versatile German hunting dogs expected to work independently and make their own decisions in the field, which bred in a bold, assertive temperament that doesn't naturally defer to other dogs. Their strong prey drive and territorial instincts — originally directed at game — can easily redirect toward strange dogs, especially those that move erratically or challenge their space. As a breed that historically worked alone rather than in packs like hounds, Weimaraners often lack the social fluency to communicate nuanced warnings and can escalate to outright confrontation faster than more socially wired breeds.",
+      "new": "A bold, assertive temperament means a Weimaraner doesn't naturally defer to other dogs, and that is where most of the trouble starts. Their strong prey drive and territorial instincts can easily redirect toward strange dogs, especially those that move erratically or challenge their space. Weimaraners also often lack the social fluency to communicate nuanced warnings, since they were expected to make their own decisions and work alone rather than in packs like hounds, and they can escalate to outright confrontation faster than more socially wired breeds."
+    },
+    {
+      "id": "e2f15a58-8f38-439d-93ea-29402406e80f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Weimaraners were bred as versatile German hunting dogs expected to work in close contact with their handler all day, making them deeply bonded to their people and highly prone to separation-related barking when left alone. Their strong prey drive and acute senses mean they are constantly scanning and alerting to environmental stimuli — a behavior that was prized in the field but becomes relentless in a suburban home. Unlike scenthounds that vocalize on a trail, Weimaraners bark as a communication and demand behavior, using their voice to express frustration, anxiety, or understimulation.",
+      "new": "Separation-related barking is a big part of the picture, because Weimaraners are deeply bonded to their people and want to stay in close contact with them all day. Their strong prey drive and acute senses mean they are constantly scanning and alerting to environmental stimuli, a behavior that is prized in the field but becomes relentless in a suburban home. Unlike scenthounds that vocalize on a trail, Weimaraners bark as a communication and demand behavior, using their voice to express frustration, anxiety, or understimulation."
+    },
+    {
+      "id": "27849d03-43a9-4a91-a949-303a7483d575",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Weimaraners were bred as relentless, all-day hunting dogs in 19th-century Germany, requiring extraordinary stamina and an obsessive drive to work — a drive that has no natural off-switch when they're confined to a home. Unlike many breeds that settle when physically tired, Weimaraners experience intense mental and emotional frustration when under-stimulated, and destructive chewing becomes their primary outlet for releasing that tension. Their extreme bond with their owners also makes them uniquely prone to separation anxiety, which is one of the most powerful triggers for frantic, whole-room destructive episodes.",
+      "new": "Frustration is what drives a Weimaraner's chewing. When they are under-stimulated they feel intense mental and emotional tension, and destructive chewing becomes their primary outlet for releasing it. Unlike many breeds that settle when physically tired, they have extraordinary stamina and an obsessive drive to work that has no natural off-switch when they're confined to a home. Their extreme bond with their owners also makes them uniquely prone to separation anxiety, which is one of the most powerful triggers for frantic, whole-room destructive episodes."
+    },
+    {
+      "id": "62563a3d-5c60-4598-aef4-97a95ea3fbe4",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Weimaraners were bred in 19th-century Germany as all-day hunting companions working in constant physical and psychological contact with a single handler, earning them the nickname 'the Gray Ghost' for their tendency to shadow their owners everywhere. This intense human-bonding drive means confinement feels genuinely threatening to their psychological makeup — not simply inconvenient. Combined with their high stamina, above-average intelligence, and a prey drive that keeps their nervous system in a state of readiness, Weimaraners experience crate isolation as an acute stress event rather than a neutral resting period.",
+      "new": "Crate isolation registers as an acute stress event for a Weimaraner rather than a neutral resting period. The intense human-bonding drive that earned them the nickname 'the Gray Ghost,' for shadowing their owners everywhere, means confinement feels genuinely threatening to their psychological makeup, not simply inconvenient. Their high stamina, above-average intelligence, and a prey drive that keeps their nervous system in a state of readiness make the stress of being shut in even worse."
+    },
+    {
+      "id": "306b44e7-fbfb-4006-a8be-89be7b68fb18",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Weimaraners were bred in 19th-century Germany as all-purpose hunting dogs expected to track, flush, and retrieve both birds and large game — work that required immense physical endurance and an independent, problem-solving mind. That same high-energy, tireless drive has nowhere to go in a typical suburban backyard, and digging becomes a self-rewarding outlet for pent-up prey drive and mental frustration. Unlike many breeds where digging is opportunistic, Weimaraners dig with focused, almost obsessive intensity because their genetic wiring compels them to investigate scent trails that lead underground — rodents, insects, and root smells trigger their hunting instincts directly.",
+      "new": "Pent-up prey drive and mental frustration find an outlet in digging when a Weimaraner's immense endurance and independent, problem-solving mind have nowhere to go in a typical suburban backyard, and the habit becomes self-rewarding. Unlike many breeds where digging is opportunistic, Weimaraners dig with focused, almost obsessive intensity because their genetic wiring compels them to investigate scent trails that lead underground. Rodents, insects, and root smells trigger their hunting instincts directly, and that high-energy, tireless drive keeps them at it."
+    },
+    {
+      "id": "669aafc3-4cd9-4f0c-84c1-389176a140be",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Weimaraners were bred as all-purpose German hunting dogs with intense prey drive, high energy, and a strong instinct to control and track moving targets. While not a traditional herding breed, their prey drive and motion sensitivity can manifest as nipping and chasing behavior directed at fast-moving legs, children, or joggers. Their exceptional intelligence and need for a job means this behavior quickly becomes self-rewarding and ritualized if left unchecked.",
+      "new": "Nipping and chasing aimed at fast-moving legs, children, or joggers come from a Weimaraner's prey drive and motion sensitivity, along with high energy and a strong instinct to control and track moving targets, even though they are not a traditional herding breed. Their exceptional intelligence and need for a job means this behavior quickly becomes self-rewarding and ritualized if left unchecked."
+    },
+    {
+      "id": "77f6ad91-45dc-4e59-888d-74dbb917a407",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Weimaraners were selectively bred in 19th-century Germany as all-day hunting dogs capable of tracking, pointing, and retrieving large game across vast terrain — a job that demanded near-inexhaustible stamina and explosive, reactive energy. Unlike many sporting breeds that were designed to work at a measured pace, Weimaraners were built for sustained high-intensity output, meaning their arousal threshold is exceptionally low and their 'off switch' is essentially non-existent without significant outlet. Nicknamed 'the Grey Ghost,' they were also bred to work in close partnership with a single hunter, which amplifies their frustration and hyperarousal when mentally or physically under-stimulated.",
+      "new": "A nearly nonexistent 'off switch' is the Weimaraner's problem, and their arousal threshold is exceptionally low without significant outlet. Unlike many sporting breeds that were designed to work at a measured pace, they were built for sustained high-intensity output, with near-inexhaustible stamina and explosive, reactive energy. Nicknamed 'the Grey Ghost,' they also work in close partnership with a single hunter, which amplifies their frustration and hyperarousal when mentally or physically under-stimulated."
+    },
+    {
+      "id": "a22ab83d-ed54-4615-96ab-c45db202ee8a",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Weimaraners were bred as close-working hunting partners who maintained constant physical and visual contact with their handlers in the field — personal space was never part of their working relationship with humans. They are an intensely people-bonded breed nicknamed 'the shadow dog,' and jumping is a direct expression of their compulsive need to be at face level with the people they love. Combined with their athletic build and explosive energy, a jumping Weimaraner is not simply being rude — they are acting out centuries of selective pressure to stay connected to their human at all costs.",
+      "new": "Wanting to be at face level with the people they love drives a Weimaraner's jumping, and the need is close to compulsive in this intensely people-bonded 'shadow dog.' Personal space has never been part of their relationship with humans, since they like to keep constant physical and visual contact. Combined with their athletic build and explosive energy, a jumping Weimaraner is not simply being rude. They are acting on a deep drive to stay connected to their human at all costs."
+    },
+    {
+      "id": "2a39b78a-ed0b-469d-8e47-0f349098d354",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Weimaraners were bred in 19th-century Germany as all-purpose hunting dogs designed to cover vast terrain at speed, tracking large game like boar and deer with relentless forward drive. This means the breed is hardwired to move fast, range wide, and pursue scent and visual targets with intense focus — the leash simply interrupts what their genetics are telling them to do. Compounding this, Weimaraners are exceptionally high-energy dogs with a muscular, athletic build that makes even moderate pulling feel like walking a freight train.",
+      "new": "Moving fast, ranging wide, and pursuing scent and visual targets with intense focus is simply how a Weimaraner is wired, so the leash interrupts what their genetics are telling them to do. That relentless forward drive is compounded by the fact that Weimaraners are exceptionally high-energy dogs with a muscular, athletic build, which makes even moderate pulling feel like walking a freight train."
+    },
+    {
+      "id": "577ef093-3d0a-4c55-821a-ff6c5df9780c",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Weimaraners were bred as all-purpose hunting dogs with exceptionally strong prey drive, mouth sensitivity, and a history of retrieving game — meaning their mouths are hardwired tools for interaction with the world. They are also an intensely people-focused breed with high arousal thresholds that spike quickly during play, making it difficult for them to self-regulate once excitement escalates. Unlike more independent breeds, Weimaraners direct nearly all of their physical and emotional energy toward their human handlers, which means hands, arms, and clothing frequently become the target.",
+      "new": "Hands, arms, and clothing frequently become the target of a Weimaraner's mouth, because they direct nearly all of their physical and emotional energy toward their people, unlike more independent breeds. They are intensely people-focused, with high arousal thresholds that spike quickly during play, making it difficult for them to self-regulate once excitement escalates. Exceptionally strong prey drive, mouth sensitivity, and a retrieving instinct also make their mouths hardwired tools for interacting with the world."
+    },
+    {
+      "id": "fcad4f5d-6ab1-4db6-925c-a4a26a1ac9a4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Weimaraners were bred as high-endurance hunting dogs expected to work independently across vast terrain for hours, which means they developed a strong-willed, self-directed temperament that resists routine compliance unless the owner has established clear authority. Their notoriously sensitive nervous systems make them prone to excitement-induced urination and stress-related accidents, particularly in puppyhood, as they are acutely reactive to environmental changes and emotional triggers. Additionally, their deep pack-bonding instinct means separation from their owner — even briefly during crate training — can trigger anxiety that directly undermines bladder control.",
+      "new": "Excitement-induced urination and stress-related accidents are common in Weimaraners, particularly in puppyhood, because their notoriously sensitive nervous systems make them acutely reactive to environmental changes and emotional triggers. Their strong-willed, self-directed temperament also resists routine compliance unless the owner has established clear authority. Additionally, their deep pack-bonding instinct means separation from their owner, even briefly during crate training, can trigger anxiety that directly undermines bladder control."
+    },
+    {
+      "id": "7fab8824-6057-4a9d-8b11-e735191234de",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Weimaraners were bred in 19th-century Germany as versatile all-day hunting dogs expected to track, point, and retrieve large and dangerous game, which required them to be acutely aware of every movement and change in their environment. This heightened environmental vigilance, combined with their strong prey drive and a deeply bonded one-person temperament, means neutral stimuli like passing dogs, joggers, or bicycles can easily trigger an arousal response that tips into reactive behavior. Their sensitive nervous system and history of working in close partnership with humans also means they are prone to frustration-based reactivity when they cannot investigate or control what they are perceiving.",
+      "new": "Neutral stimuli like passing dogs, joggers, or bicycles can easily trigger an arousal response in a Weimaraner that tips into reactive behavior. Their heightened vigilance, an acute awareness of every movement and change in the environment, combines with a strong prey drive and a deeply bonded one-person temperament to feed it. Their sensitive nervous system and close partnership with humans also make them prone to frustration-based reactivity when they cannot investigate or control what they are perceiving."
+    },
+    {
+      "id": "2f84650c-f47e-4d74-b417-f00e418cca0c",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Weimaraners were purpose-bred as versatile hunting dogs designed to range far from their handler and make independent decisions in the field — a recall is literally the opposite of what their genetics are screaming at them to do. Once they lock onto a scent trail, visual stimulus, or prey animal, their prey drive and tracking instincts create a neurological tunnel vision that overrides conditioned responses. Unlike retrievers bred to maintain handler focus, Weimaraners were selected for bold, self-reliant problem-solving at long distances, making 'check back with the human' a foreign concept to their working brain.",
+      "new": "Tunnel vision takes over when a Weimaraner locks onto a scent trail, visual stimulus, or prey animal, because their prey drive and tracking instincts create a neurological focus that overrides conditioned responses. A recall is literally the opposite of what their genetics are screaming at them to do, since they are built for bold, self-reliant problem-solving at long distances. Unlike retrievers that maintain handler focus, they find 'check back with the human' a foreign concept."
+    },
+    {
+      "id": "c9e3da63-b96c-4e67-8d38-8e2b7429a8f2",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Weimaraners were bred as versatile hunting dogs expected to independently locate, flush, and retrieve game — a role that rewarded strong possessive instincts around the quarry they worked hard to acquire. This deep-rooted 'I caught it, it's mine' drive translates directly into modern resource guarding over food, toys, and high-value objects. Their intense bonding nature also means they can guard resources specifically from strangers or secondary family members while showing little guarding toward their primary person, making the behavior inconsistent and harder to predict.",
+      "new": "'I caught it, it's mine' is the thinking behind a Weimaraner's guarding of food, toys, and high-value objects, a deep-rooted possessive instinct around anything they've worked hard to acquire. Their intense bonding nature also means they can guard resources specifically from strangers or secondary family members while showing little guarding toward their primary person, making the behavior inconsistent and harder to predict."
+    },
+    {
+      "id": "31603c70-01d9-4a68-81e4-573fa2781971",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Weimaraners were bred in 19th-century Germany as all-day hunting companions working in tight synchrony with a single handler, making them genetically hardwired to treat human presence as their baseline state of safety. Unlike scenthounds that hunt independently, Weimaraners were selectively bred to maintain near-constant eye contact and physical proximity with their hunter — a trait so intense they earned the nickname 'the Shadow.' This extreme human-dependency means solitude is not just uncomfortable for a Weimaraner; it registers neurologically as a genuine threat.",
+      "new": "Human presence is a Weimaraner's baseline state of safety, so solitude registers neurologically as a genuine threat, not just discomfort. Unlike scenthounds that hunt independently, Weimaraners were selectively bred to maintain near-constant eye contact and physical proximity with their person, a trait so intense they earned the nickname 'the Shadow.' That extreme human-dependency is genetically hardwired."
+    }
+  ]
+}

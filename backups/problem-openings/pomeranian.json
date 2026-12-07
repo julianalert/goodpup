@@ -1,0 +1,113 @@
+{
+  "breed_slug": "pomeranian",
+  "breed_name": "Pomeranian",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:28:10.367Z",
+  "sections": [
+    {
+      "id": "4f617013-7628-4564-b46e-22988ad85bb5",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Pomeranians descend from large Nordic sled and herding dogs, and despite their small modern size, they retain a bold, self-confident temperament that does not register their own physical limitations around other dogs. Their spitz heritage also includes strong territorial instincts and a predisposition to vocalize and posture as a first response to perceived threats. Compounding this, generations of selective breeding as companion dogs has created a breed that forms intensely bonded hierarchies and can be reflexively reactive toward unfamiliar dogs that enter their perceived space.",
+      "new": "A bold, self-confident temperament that doesn't register its own physical limits is behind most Pomeranian trouble with other dogs, and that confidence stays fully intact despite their small size. Strong territorial instincts, plus a predisposition to vocalize and posture as a first response to perceived threats, add to the problem. Compounding this, they form intensely bonded hierarchies and can be reflexively reactive toward unfamiliar dogs that enter their perceived space."
+    },
+    {
+      "id": "22f37f9b-142a-48af-89d6-dedeb73b4128",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Pomeranians descend from large Nordic sled and herding dogs, where alert barking served a critical function in communicating with handlers over distance and warning of threats. Through the miniaturization process, breeders preserved — and arguably intensified — this vocal watchdog instinct in a small package with a hair-trigger alarm response. Their naturally high vigilance, territorial nature, and strong bond with one person means nearly any environmental stimulus, from a passing car to a leaf blowing by, can register as a genuine threat worth announcing.",
+      "new": "Nearly any stimulus, from a passing car to a leaf blowing by, can register as a genuine threat worth announcing to a Pomeranian. Their naturally high vigilance, territorial nature, and strong bond with one person make the alarm response hair-trigger. Alert barking once served to communicate with handlers over distance and warn of threats, and breeders preserved, even arguably intensified, that vocal watchdog instinct in a small package."
+    },
+    {
+      "id": "a7beaf65-c86c-4bdb-9e18-af9e3b3a2d88",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Pomeranians descend from large Nordic sled and working spitz dogs, meaning they carry a genetic drive for activity and mental engagement that their tiny modern bodies still demand. Despite their lap-dog reputation, Pomeranians have busy, alert minds that become destructive when understimulated — chewing becomes an outlet for pent-up energy and anxiety. Their bold, independent temperament also means they are less inclined to defer to owner disapproval and more likely to self-entertain through destructive behavior.",
+      "new": "Pent-up energy and anxiety find an outlet in chewing whenever a Pomeranian's busy, alert mind is understimulated, whatever the lap-dog reputation suggests. Their drive for activity and mental engagement didn't shrink along with their bodies, and their tiny size still demands it. A bold, independent temperament also makes them less inclined to defer to owner disapproval and more likely to self-entertain through destructive behavior."
+    },
+    {
+      "id": "a3102cd8-3b98-468b-a585-cae1a72d44dc",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Pomeranians descend from large Nordic sled dogs bred to work in close partnership with humans, and centuries of selective miniaturization intensified their bond with their person to an almost pathological degree. This deep social dependency means isolation in a crate can feel genuinely distressing rather than merely inconvenient. Compounding this, Pomeranians are famously vocal dogs — their alert, watchdog temperament means they express frustration and anxiety through persistent, high-pitched barking that can escalate quickly when confined.",
+      "new": "Persistent, high-pitched barking is how a Pomeranian typically expresses frustration and anxiety in a crate, and it can escalate quickly when they're confined. Their alert, watchdog temperament makes them famously vocal dogs. Underneath it is a deep social dependency, a bond with their person intensified to an almost pathological degree, so isolation in there can feel genuinely distressing rather than merely inconvenient."
+    },
+    {
+      "id": "15662b7d-43eb-40c4-a56e-06fa69899629",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Pomeranians descend from large Nordic sled and working Spitz dogs who survived harsh Arctic conditions, and that ancestral drive to dig dens for warmth and shelter is deeply embedded in their DNA despite centuries of miniaturization. Their high intelligence and curiosity means they investigate their environment intensely, and digging becomes a self-rewarding outlet for mental energy that isn't being channeled elsewhere. Additionally, Poms are prone to anxiety and territorial behavior, and digging along fence lines or near entry points is a common stress-response in this alert, vigilant breed.",
+      "new": "Fence lines and entry points are favorite digging spots for anxious, territorial Poms, and the digging is a common stress response in this alert, vigilant breed. High intelligence and curiosity also send them investigating their environment intensely, so digging becomes a self-rewarding outlet for mental energy that isn't being channeled elsewhere. Beneath it all sits an ancestral drive to dig dens for warmth and shelter, still deeply embedded in their DNA despite centuries of miniaturization."
+    },
+    {
+      "id": "d2e7aa6d-2a50-4305-ae0b-91c783385ab1",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Pomeranians descend from large Spitz-type sled and herding dogs of the Arctic, and despite centuries of miniaturization, many retain the ancestral impulse to control movement — including the movement of feet and ankles. The breed's alert, reactive nature and high prey drive mean that fast-moving objects like shuffling feet trigger an instinctive chase-and-nip response that once helped their ancestors manage livestock. Their bold, assertive temperament means this behavior is performed with surprising confidence for such a small dog, and they rarely back down when ignored.",
+      "new": "Fast-moving objects like shuffling feet set off an instinctive chase-and-nip response in a Pomeranian, thanks to an alert, reactive nature and high prey drive. Many also carry a herding drive, the impulse to control movement, including the movement of feet and ankles. A bold, assertive temperament means this behavior is performed with surprising confidence for such a small dog, and they rarely back down when ignored."
+    },
+    {
+      "id": "1c5e2888-c9ca-4453-889d-d108c869d4ea",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Pomeranians descend from large Nordic sled and working spitz dogs, retaining high stamina, alertness, and a strong working drive compressed into a tiny body — a combination that produces intense, buzzy energy that owners rarely anticipate. Their spitz heritage also wired them to be highly reactive to environmental stimuli, meaning sights, sounds, and movement trigger immediate action before any cognitive braking occurs. Because they weigh only 3–7 pounds, owners rarely set firm boundaries, allowing impulsive behaviors to go unchecked until they become deeply ingrained habits.",
+      "new": "Intense, buzzy energy that owners rarely anticipate is the Pomeranian's signature: high stamina, alertness, and a strong working drive compressed into a tiny body. They're also highly reactive to environmental stimuli, so sights, sounds, and movement trigger immediate action before any cognitive braking occurs. Because they weigh only 3–7 pounds, owners rarely set firm boundaries, allowing impulsive behaviors to go unchecked until they become deeply ingrained habits."
+    },
+    {
+      "id": "cb5c03da-a11a-45d8-9361-d5a9e547d82a",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Pomeranians were bred as companion dogs with an intense drive to seek human attention and affection, making jumping a natural extension of their social behavior. Their spitz ancestry also gave them bold, assertive personalities that belie their small size — they genuinely believe they are large dogs and behave accordingly. Combined with their history as lap dogs to European royalty, they have been selectively reinforced for centuries to demand and receive human contact at face level.",
+      "new": "An intense drive to seek human attention and affection makes jumping a natural extension of a Pomeranian's social behavior. Their bold, assertive personalities belie their small size, and they genuinely believe they are large dogs and behave accordingly. They have also been selectively reinforced to demand and receive human contact at face level, which keeps the habit going."
+    },
+    {
+      "id": "f6f73354-1e30-415d-b8c5-925cda4cb88e",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Pomeranians descend from large Nordic sled dogs — the Spitz family — and retain strong forward-drive instincts that once powered dogs through harsh terrain for miles. Despite their toy size, they carry the same high-energy, exploratory temperament as their working ancestors, making them naturally inclined to charge ahead on the leash. Their bold, confident personality also means they rarely defer to human pace without deliberate training, and their small size often causes owners to underestimate how intentional and persistent this pulling behavior actually is.",
+      "new": "Charging ahead on the leash comes naturally to Pomeranians, who carry strong forward-drive instincts and a high-energy, exploratory temperament despite their toy size. Their bold, confident personality also means they rarely defer to human pace without deliberate training. Their small size often causes owners to underestimate how intentional and persistent this pulling behavior actually is."
+    },
+    {
+      "id": "c5f69c6a-0050-41b4-adb7-56b3b3906d02",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Pomeranians descend from large Nordic sled and working spitz dogs, meaning they carry herding and drafting instincts in a dramatically miniaturized body — mouth-based interaction is deeply wired into their behavioral heritage. Their bold, assertive temperament means they default to using their mouths to communicate, control situations, and demand attention with a confidence wildly disproportionate to their size. Compounding this, Poms are highly social and stimulation-seeking dogs, and mouthing becomes a primary outlet when their mental and physical needs aren't met.",
+      "new": "Confidence wildly out of proportion to their size shows up in Poms as a habit of defaulting to the mouth to communicate, control situations, and demand attention. Mouth-based interaction is deeply wired into their behavior, along with herding and drafting instincts in a dramatically miniaturized body. Poms are also highly social, stimulation-seeking dogs, so mouthing becomes a primary outlet when their mental and physical needs aren't met."
+    },
+    {
+      "id": "791fadba-ccda-41e6-b4a9-ce23cab4f8f2",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Pomeranians descend from large Arctic sled dogs that lived and worked outdoors in vast open spaces, meaning the concept of a designated elimination spot is deeply unnatural to their ancestral wiring. Their tiny bladders paired with a high metabolism means they need to eliminate far more frequently than most owners anticipate, creating constant opportunities for accidents before habits are established. Additionally, Pomeranians are intensely independent and strong-willed despite their small size — a trait bred into working spitz dogs — which means they resist compliance on any schedule that isn't their own.",
+      "new": "Frequent bathroom needs catch many owners off guard, because tiny bladders paired with a high metabolism mean a Pomeranian must eliminate far more often than most people anticipate, creating constant opportunities for accidents before habits are established. They are also intensely independent and strong-willed despite their small size, so they resist compliance on any schedule that isn't their own. On top of that, the concept of a designated elimination spot is deeply unnatural to their wiring."
+    },
+    {
+      "id": "67d30c3a-b6f4-45d2-8ffe-4580654e9337",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Pomeranians descend from large Nordic sled and working spitz dogs, and despite generations of size reduction, they retain the bold, alert, and territorial instincts of their ancestors. Their original function required vigilance and vocal alarm-raising, meaning the reactive bark-and-lunge response is deeply embedded in the breed's working DNA. Compounding this, their small size relative to most triggers creates a genuine threat perception that activates a 'big dog in a small body' defensive response almost reflexively.",
+      "new": "Bark-and-lunge outbursts are deeply embedded in the Pomeranian's makeup, which keeps bold, alert, territorial instincts and a vigilant, vocal alarm-raising streak despite its small size. Compounding this, their size relative to most triggers creates a genuine threat perception that activates a 'big dog in a small body' defensive response almost reflexively."
+    },
+    {
+      "id": "0f1c0802-f09a-4175-9c41-e3214ce1dc8e",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Pomeranians descend from large Nordic sled and working spitz dogs, breeds hardwired for independent decision-making and self-directed problem solving far from human supervision. Despite their small size, they retain a bold, confident temperament that makes them genuinely believe their own judgment is superior to yours in any given moment. Their alert, prey-reactive nature means a squirrel, sound, or scent will override any conditioned recall response that hasn't been trained to an extremely high level of reliability.",
+      "new": "A squirrel, sound, or scent can override any conditioned recall response that hasn't been trained to an extremely high level of reliability, because Pomeranians are alert and prey-reactive. They're also hardwired for independent decision-making and self-directed problem solving far from human supervision. Despite their small size, a bold, confident temperament makes them genuinely believe their own judgment is superior to yours in any given moment."
+    },
+    {
+      "id": "eb0925fa-13b5-4d96-84da-ea9028e86a8b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Pomeranians descend from large Arctic Sled dogs that were later miniaturized, but they retained the independent, self-reliant temperament of working spitz breeds who competed for limited resources in harsh environments. Their small size also triggers an instinctive need to protect what little they have, as ancestral dogs their size were genuinely vulnerable to having food and possessions taken by larger animals. Combined with their history as prized lapdog companions to European nobility, Pomeranians developed a strong sense of personal space and ownership that owners often inadvertently reinforce through overindulgence.",
+      "new": "Overindulgence is how owners often reinforce a Pomeranian's strong sense of personal space and ownership, usually without realizing it. Underneath is an independent, self-reliant temperament that treats limited resources as worth competing for. Their small size also triggers an instinctive need to protect what little they have, since dogs their size are genuinely vulnerable to having food and possessions taken by larger animals."
+    },
+    {
+      "id": "249bd022-4d37-40dd-9b14-fc9d38cd1b83",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Pomeranians were bred down from large Nordic sled dogs that worked and lived in tight-knit pack units, making social bonding deeply hardwired into their genetics. Despite their toy size, they retain the intense loyalty and human-focus of a working companion dog, meaning isolation feels genuinely threatening to them at a neurological level. Their centuries-long role as royal lap dogs — bred specifically to be constant human companions — has further amplified this attachment drive to an extreme degree.",
+      "new": "Intense loyalty and human focus, the traits of a working companion dog, survive in Pomeranians despite their toy size, so being apart registers as genuinely threatening at a neurological level. Social bonding is deeply hardwired in their genetics, and their long role as constant human companions has further amplified that attachment drive to an extreme degree."
+    }
+  ]
+}

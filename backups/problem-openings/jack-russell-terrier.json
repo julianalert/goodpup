@@ -1,0 +1,113 @@
+{
+  "breed_slug": "jack-russell-terrier",
+  "breed_name": "Jack Russell Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:22.537Z",
+  "sections": [
+    {
+      "id": "c5231dfb-01e8-497b-b2f9-704326f53c6f",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Jack Russell Terriers were purpose-bred in 19th century England to bolt foxes from dens, which required extreme tenacity, fearlessness, and the willingness to engage with animals larger than themselves — traits that translate directly into confrontational behavior with other dogs. Their high prey drive and 'never back down' mentality means they will readily escalate conflicts that other breeds would de-escalate or avoid entirely. Unlike pack-oriented breeds, JRTs were historically worked alone or in small numbers, reducing their genetic motivation to maintain social harmony with other dogs.",
+      "new": "Confrontation comes easily to a Jack Russell when another dog crosses a line, because extreme tenacity, fearlessness, and a willingness to take on animals larger than themselves translate directly into confrontational behavior. Their high prey drive and 'never back down' mentality means they will readily escalate conflicts that other breeds would de-escalate or avoid entirely. Unlike pack-oriented breeds, JRTs were historically worked alone or in small numbers, which reduces their genetic motivation to maintain social harmony with other dogs."
+    },
+    {
+      "id": "7da25a88-3773-4e0d-b4ef-196ecc11767b",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Jack Russell Terriers were purpose-bred in 19th century England to hunt fox and flush quarry from underground dens, a job that required them to bark relentlessly to locate themselves underground and alert hunters above ground. This vocalization was not a flaw — it was a survival and working tool that was selectively reinforced over generations. Modern Jack Russells retain this hardwired compulsion to vocalize at triggers, movement, sounds, and perceived threats with an intensity that far exceeds most other small breeds.",
+      "new": "A hardwired compulsion to vocalize drives the Jack Russell's barking, and it fires at triggers, movement, sounds, and perceived threats with an intensity that far exceeds most other small breeds. This is not a flaw. Barking was a survival and working tool, selectively reinforced over generations, since a terrier underground had to bark to locate itself and alert hunters above ground."
+    },
+    {
+      "id": "8631c9d0-bc93-4240-95f9-736ebfd57c32",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Jack Russell Terriers were bred in 19th-century England specifically to hunt foxes and other quarry underground, requiring them to dig, bite, and grip with intense, self-reinforcing persistence. That same tenacious jaw drive that made them exceptional working terriers translates directly into compulsive chewing when their prey drive and digging instincts have no legitimate outlet. Unlike many breeds that tire of an object quickly, a Jack Russell's selective breeding for 'gameness' means they will work at a chew target — your furniture, baseboards, or shoes — with extraordinary dedication and without self-interruption.",
+      "new": "Intense, self-reinforcing jaw persistence turns into compulsive chewing in a Jack Russell whose prey drive and digging instincts have no legitimate outlet. The same tenacious grip that made them exceptional working terriers is now aimed at your furniture, baseboards, or shoes. Unlike many breeds that tire of an object quickly, a Jack Russell's selective breeding for 'gameness' means they will work at a chew target with extraordinary dedication and without self-interruption."
+    },
+    {
+      "id": "92bed6b3-fdba-45cd-9631-4ca98c2e99f6",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Jack Russell Terriers were bred to bolt foxes and other quarry from underground dens, which means confinement in a small enclosed space triggers a deeply hardwired panic response — the opposite of what most breeds experience. Their explosive energy levels and independent, high-drive temperament make stillness and restriction feel genuinely intolerable rather than simply uncomfortable. Add in their notorious intelligence and low frustration tolerance, and you have a dog that will vocalize, scratch, and problem-solve its way out of a crate with remarkable persistence.",
+      "new": "Stillness and restriction feel genuinely intolerable, not just uncomfortable, to a Jack Russell, whose explosive energy and independent, high-drive temperament fight against any confinement. Because they were bred to work in small enclosed spaces, being shut in one can also trigger a deeply hardwired panic response, the opposite of what most breeds experience. Add in their notorious intelligence and low frustration tolerance, and you have a dog that will vocalize, scratch, and problem-solve its way out of a crate with remarkable persistence."
+    },
+    {
+      "id": "2ae4cf89-4138-4bc2-add2-e3600ac5ff8c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Jack Russell Terriers were purpose-bred in 19th century England to bolt foxes and other quarry from underground dens, meaning digging is literally hardwired into their genetic blueprint — not a behavioral quirk but a deeply ingrained hunting drive. Their powerful front paws, dense muscle structure, and explosive prey drive make them extraordinarily efficient diggers who can excavate impressive tunnels within minutes. Unlike many breeds where digging is frustration-based, JRTs dig with focused, almost ritualistic intensity because their nervous system is wired to interpret soil disturbance as the presence of prey.",
+      "new": "Digging is literally hardwired into the Jack Russell's genetic blueprint, not a behavioral quirk but a deeply ingrained hunting drive. Powerful front paws, dense muscle, and explosive prey drive make them extraordinarily efficient diggers who can excavate impressive tunnels within minutes. Unlike many breeds where digging is frustration-based, JRTs dig with focused, almost ritualistic intensity because their nervous system is wired to interpret soil disturbance as the presence of prey."
+    },
+    {
+      "id": "39fd69c4-1266-462d-89dd-98f5d623a79b",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Jack Russell Terriers were bred in 19th-century England primarily to bolt foxes from their dens, requiring explosive chase instincts, intense prey drive, and the bold confidence to engage moving targets without hesitation. While not a traditional herding breed, their high-octane prey drive causes them to instinctively react to fast-moving objects at ground level — including human ankles, feet, and the legs of children or joggers — treating them as quarry to be pursued and nipped. This behavior is compounded by their exceptionally high energy and the terrier trait of self-directed, independent action, meaning they act first and look to their owner second.",
+      "new": "Fast-moving things at ground level, including human ankles, feet, and the legs of children or joggers, get treated as quarry by a Jack Russell, which pursues and nips them. It isn't a traditional herding breed; the cause is a high-octane prey drive, explosive chase instincts, and bold confidence about engaging moving targets without hesitation. Exceptionally high energy and the terrier trait of self-directed, independent action compound it, so the dog acts first and looks to its owner second."
+    },
+    {
+      "id": "1cc38299-c9a8-4fec-8533-e6ac092b07ea",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Jack Russell Terriers were purpose-bred in 19th century England to bolt foxes from underground dens, a job requiring explosive speed, relentless determination, and zero hesitation — impulsivity was literally a survival trait. Their working heritage demands a dog that acts first and thinks later, with a hair-trigger arousal threshold designed to engage instantly with any movement or sound. This genetic wiring means their baseline neurological 'idle speed' runs far higher than most breeds, making calm, inhibited behavior genuinely unnatural for them.",
+      "new": "A baseline neurological 'idle speed' that runs far higher than in most breeds is what makes a Jack Russell so hard to settle, and calm, inhibited behavior is genuinely unnatural for them. Explosive speed, relentless determination, and zero hesitation made impulsivity a survival trait in their working heritage. That heritage produced a dog that acts first and thinks later, with a hair-trigger arousal threshold designed to engage instantly with any movement or sound."
+    },
+    {
+      "id": "ec12d5f1-b868-4221-bf08-a8600bade9bc",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Jack Russell Terriers were bred in 19th-century England as high-energy fox hunting dogs, selected specifically for bold, persistent, and attention-demanding behavior to alert hunters and work closely with them. Their intense prey drive and explosive athleticism — capable of jumping several times their own body height — means jumping feels completely natural and effortless for them. Combined with a deeply wired need for human engagement and a low threshold for frustration, JRTs use jumping as their default tool to demand interaction, and they are exceptionally persistent in repeating any behavior that has ever been rewarded even once.",
+      "new": "For a Jack Russell, jumping feels completely natural and effortless, since intense prey drive and explosive athleticism let them jump several times their own body height. Add a deeply wired need for human engagement and a low threshold for frustration, and JRTs use jumping as their default tool to demand interaction. Their bold, persistent, attention-demanding streak, selected in fox-hunting dogs, also makes them exceptionally persistent in repeating any behavior that has ever been rewarded even once."
+    },
+    {
+      "id": "b949d402-b08c-4616-bc30-09f3225ac838",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Jack Russell Terriers were bred in 19th-century England specifically to hunt foxes above and below ground, requiring explosive drive, relentless forward momentum, and the ability to work independently ahead of the hunting party. Their entire genetic makeup rewards charging toward a target without hesitation or deference to a handler's pace. Unlike herding breeds that orient back toward humans, JRTs are hard-wired to pursue, investigate, and push forward — making a loose leash feel completely unnatural to them.",
+      "new": "A loose leash feels completely unnatural to a Jack Russell, because JRTs are hard-wired to pursue, investigate, and push forward. Explosive drive and relentless forward momentum, along with the ability to work independently ahead of the hunting party, mean their entire genetic makeup rewards charging toward a target without hesitation or deference to a handler's pace. Unlike herding breeds that orient back toward humans, they have little built-in pull to check in."
+    },
+    {
+      "id": "0670411c-012b-4e86-bb99-38a31513a03c",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Jack Russell Terriers were purpose-bred in 19th century England to bolt foxes from dens, a job that required intense jaw engagement, tenacity, and a hair-trigger prey response. Their mouths were literally their primary working tool, and generations of selective breeding have hardwired a low threshold for using teeth when aroused, excited, or frustrated. Unlike retrievers bred with a 'soft mouth,' JRTs were selected for gripping and shaking, making mouthing and nipping deeply instinctual rather than simply a puppy phase.",
+      "new": "A low threshold for using teeth when aroused, excited, or frustrated is hardwired into the Jack Russell by generations of selective breeding. Intense jaw engagement, tenacity, and a hair-trigger prey response made the mouth their primary working tool. Unlike retrievers bred with a 'soft mouth,' JRTs were selected for gripping and shaking, making mouthing and nipping deeply instinctual rather than simply a puppy phase."
+    },
+    {
+      "id": "e7fa69c2-2d57-4461-8d66-8e9f089e37ec",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Jack Russell Terriers were bred as working earth dogs, spending long hours outdoors hunting foxes and rodents — the concept of 'inside' versus 'outside' as a bathroom boundary is fundamentally at odds with a dog who was never meant to spend significant time indoors. Their notorious stubbornness and independence, traits deliberately selected to allow them to make decisions without handler input underground, means they resist human-imposed routines far more than biddable breeds. Combined with a small bladder relative to their explosive energy output, Jack Russells simply do not naturally generalize 'go outside' the way a more handler-focused breed like a Golden Retriever might.",
+      "new": "Housetraining runs into a Jack Russell's notorious stubbornness and independence, which means they resist human-imposed routines far more than biddable breeds. Those traits were deliberately selected so a working earth dog could make decisions without handler input underground. The dog also spent long hours outdoors, so 'inside' versus 'outside' as a bathroom boundary is fundamentally at odds with its nature. Combined with a small bladder relative to their explosive energy output, Jack Russells simply do not naturally generalize 'go outside' the way a more handler-focused breed like a Golden Retriever might."
+    },
+    {
+      "id": "a5c03167-e34a-4c94-bcb1-fbcf0006c498",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Jack Russell Terriers were purpose-bred for centuries to bolt foxes from dens, requiring intense prey drive, fearlessness, and the willingness to confront animals much larger than themselves — traits that translate almost directly into reactive behavior on leash. Their working roots demanded independent decision-making and explosive action without waiting for handler instruction, which means they are neurologically wired to react first and check in second. Combined with an exceptionally alert, high-arousal baseline and acute sensory sensitivity developed for hunting, even minor environmental stimuli like a distant dog or bicycle can trigger a full-threshold response.",
+      "new": "Reacting first and checking in second is how a Jack Russell is neurologically wired, which shows up as reactive behavior on leash. Intense prey drive, fearlessness, and a willingness to confront animals much larger than themselves translate almost directly into it. Independent decision-making and explosive action without waiting for handler instruction add to that. Combined with an exceptionally alert, high-arousal baseline and acute sensory sensitivity developed for hunting, even minor stimuli like a distant dog or bicycle can trigger a full-threshold response."
+    },
+    {
+      "id": "aeb908cb-4477-4ff2-816e-7a03efa46051",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Jack Russell Terriers were purpose-bred for independent, below-ground fox hunting, requiring them to make split-second decisions without human direction — deferring to the owner was literally bred out of their working instinct. When a scent trail or moving prey activates their prey drive, centuries of selective breeding override any trained recall, as the dog's brain is essentially hardwired to pursue quarry to completion. Their exceptionally high pain tolerance and stamina mean physical discomfort or distance are not natural deterrents once they're locked onto a target.",
+      "new": "Once a scent trail or moving prey activates a Jack Russell's prey drive, any trained recall gets overridden, as the dog's brain is essentially hardwired to pursue quarry to completion. Deferring to the owner was literally bred out of their working instinct, since below-ground fox hunting demanded split-second decisions without human direction. Their exceptionally high pain tolerance and stamina mean physical discomfort or distance are not natural deterrents once they're locked onto a target."
+    },
+    {
+      "id": "6f4ae7a0-6cd4-40ba-8a6a-6a864d9b688b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Jack Russell Terriers were bred to independently hunt and dispatch quarry in underground dens, which required them to hold ground and defend their catch against both prey and competing dogs without any human direction. This hardwired self-reliance means they naturally treat high-value items — food, toys, bones, even resting spots — as resources worth fighting for. Their exceptionally high prey drive also means the perceived value of any object can escalate instantly, making their guarding response faster and more intense than most other breeds.",
+      "new": "Faster and more intense guarding than most other breeds is typical of a Jack Russell, because their exceptionally high prey drive means the perceived value of any object can escalate instantly. Hardwired self-reliance also leads them to treat high-value items, such as food, toys, bones, and even resting spots, as resources worth fighting for. Holding ground and defending a catch against both prey and competing dogs, without any human direction, is exactly what they were bred to do."
+    },
+    {
+      "id": "b3d42e03-bb29-460a-aefb-ad6975de0a8f",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Jack Russell Terriers were bred to work in tight partnership with huntsmen, requiring intense focus on a human handler while pursuing quarry underground — a job that demanded constant human direction and collaboration. This hunting heritage hardwired them to orbit closely around people, making solitude feel genuinely unnatural and alarming rather than simply unpleasant. Compounding this, their exceptionally high energy output and relentless mental drive means that isolation doesn't just cause emotional distress — it leaves a high-octane working dog with nowhere to direct its considerable horsepower.",
+      "new": "Solitude feels genuinely unnatural and alarming to a Jack Russell, not simply unpleasant, because a hunting heritage of close partnership with huntsmen hardwired them to orbit closely around people. That job demanded intense focus on a human handler and constant direction and collaboration. Compounding this, their exceptionally high energy output and relentless mental drive mean isolation doesn't just cause emotional distress; it leaves a high-octane working dog with nowhere to direct its considerable horsepower."
+    }
+  ]
+}

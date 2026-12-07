@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cavapoo",
+  "breed_name": "Cavapoo",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:08.717Z",
+  "sections": [
+    {
+      "id": "dbc19d8c-ffad-450c-b485-32d4a242a16a",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's sensitivity and emotional reactivity, which means frustration or fear can escalate quickly into defensive displays toward other dogs. The Poodle lineage contributes high intelligence and alertness, which can translate into hyper-awareness of other dogs' body language and a tendency to respond preemptively to perceived threats. Unlike purpose-bred working dogs, neither parent breed was selected to tolerate strange dogs in close quarters, making leash reactivity and social selectivity particularly common as the dog matures.",
+      "new": "Frustration or fear can escalate quickly in a Cavapoo into defensive displays toward other dogs, because the Cavalier King Charles Spaniel side brings sensitivity and emotional reactivity. The Poodle side adds high intelligence and alertness, which can turn into hyper-awareness of other dogs' body language and a habit of responding preemptively to perceived threats. Neither parent breed was selected to tolerate strange dogs in close quarters, unlike purpose-bred working dogs, so leash reactivity and social selectivity are particularly common as the dog matures."
+    },
+    {
+      "id": "5eedb6dd-e39f-4aef-ad74-f70bed635458",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Cavapoos inherit alertness from both parent breeds — Cavalier King Charles Spaniels were bred as companion dogs who monitored their owners' emotional states and environments closely, while Poodles were working retrievers bred to communicate actively with hunters. This combination produces a dog that is hyper-attuned to environmental changes and highly motivated to vocalize those observations. Cavapoos also bond intensely with their families, meaning any perceived threat, absence, or change in routine can trigger a barking response rooted in anxiety rather than territorial instinct.",
+      "new": "Hyper-attunement to every change in the environment, paired with a strong urge to announce it, is what drives a Cavapoo's barking. Both parent breeds contribute alertness: the Cavalier's habit of monitoring its owner's emotional state and surroundings closely, and the Poodle's retriever background of communicating actively with hunters. Cavapoos also bond intensely with their families, so any perceived threat, absence, or change in routine can set off barking rooted in anxiety rather than territorial instinct."
+    },
+    {
+      "id": "6b358d4f-5cfc-45b8-86d0-e614f9132841",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cavapoos inherit the Poodle's high intelligence and the Cavalier King Charles Spaniel's strong attachment to their owners, creating a dog that needs near-constant mental stimulation and human connection. When that stimulation is absent, their Poodle-driven problem-solving instincts redirect toward whatever is within reach — typically furniture, shoes, or baseboards. Unlike working breeds that chew out of frustration, Cavapoos most often chew as a self-soothing response to separation anxiety or boredom, which is deeply wired into their companion-bred temperament.",
+      "new": "Furniture, shoes, and baseboards become targets when a Cavapoo's need for near-constant mental stimulation and human connection goes unmet. The Poodle's high intelligence and the Cavalier's strong attachment to owners combine here, and without stimulation those Poodle problem-solving instincts redirect toward whatever is within reach. Unlike working breeds that chew out of frustration, Cavapoos most often chew to soothe themselves through separation anxiety or boredom, which runs deep in their companion temperament."
+    },
+    {
+      "id": "cce221db-c415-4c2a-bd18-1f795ab9cc6b",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deeply human-attached temperament, a breed historically bred to be a lap companion and emotional comfort dog — solitude feels genuinely distressing to their nervous system, not just inconvenient. The Poodle side adds high emotional sensitivity and intelligence, meaning Cavapoos quickly learn to associate the crate with anticipated separation and can escalate anxiety responses faster than less people-focused breeds. This combination creates a dog that is neurologically wired for close human contact, making any confined isolation feel like an unnatural threat rather than a neutral resting space.",
+      "new": "Solitude feels genuinely distressing to a Cavapoo's nervous system, not just inconvenient, and a crate puts that feeling front and center. The Cavalier side supplies a deeply human-attached temperament, a lap-companion and emotional-comfort trait. The Poodle side adds high emotional sensitivity and intelligence, so Cavapoos quickly link the crate with coming separation and can escalate anxiety faster than less people-focused breeds. The result is a dog wired for close human contact, for whom confined isolation feels like an unnatural threat rather than a neutral resting space."
+    },
+    {
+      "id": "106d5040-435d-467f-ba9a-c3064389c8ad",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cavapoos inherit digging tendencies primarily from their Poodle parent, a breed originally developed for waterfowl retrieval that required pawing through reeds and soft ground to flush and retrieve game. The Cavalier King Charles Spaniel side also contributes a hunting-dog lineage with a history of flushing small prey from the ground and undergrowth. Combined with the Cavapoo's high intelligence — again driven by Poodle genetics — boredom and under-stimulation quickly translate into repetitive self-directed behaviors like digging.",
+      "new": "Boredom and under-stimulation quickly turn into repetitive, self-directed behaviors like digging in a Cavapoo, largely because of its high intelligence, which again comes from the Poodle side. The digging tendency itself comes primarily from the Poodle parent, whose retrieving work meant pawing through reeds and soft ground. The Cavalier King Charles Spaniel side adds its own spaniel instinct for flushing small prey from the ground and undergrowth."
+    },
+    {
+      "id": "eac5bb91-a117-4e15-8b9f-5782956d1290",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cavapoos inherit their Poodle parent's high intelligence and working-dog energy, which can manifest as nipping and chase behaviors when that mental drive isn't adequately channeled. While Cavalier King Charles Spaniels were bred purely as companion dogs with no herding heritage, the Poodle side carries retrieval and working instincts that, in a bored or under-stimulated dog, can surface as ankle nipping during movement. This is less a true herding instinct and more an arousal-driven play behavior amplified by the Poodle's keen responsiveness to motion and stimulation.",
+      "new": "Nipping and chase behavior show up in a Cavapoo when the Poodle's high intelligence and working energy aren't adequately channeled. This is less a true herding instinct and more arousal-driven play, amplified by the Poodle's keen responsiveness to motion and stimulation. The Cavalier King Charles Spaniel side has no herding heritage at all, but the Poodle's retrieval and working instincts can surface as ankle nipping during movement in a bored or under-stimulated dog."
+    },
+    {
+      "id": "dfd530c5-ae10-4d70-b1d5-f686f5f47b15",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deeply social, emotionally reactive temperament alongside the Poodle's high-octane working intelligence and need for constant mental stimulation — a combination that produces a dog whose brain is almost always 'on.' The Poodle side was bred to work all day retrieving in the field, meaning that drive doesn't simply disappear in a smaller companion package; it gets compressed into a smaller body with nowhere productive to go. When that mental and physical energy isn't channeled purposefully, it spills out as zoomies, mouthing, jumping, and an inability to settle even in calm environments.",
+      "new": "A brain that is almost always 'on' defines the Cavapoo, which pairs the Cavalier King Charles Spaniel's deeply social, emotionally reactive temperament with the Poodle's high-octane intelligence and need for constant mental stimulation. The Poodle's all-day field retrieving drive doesn't simply disappear in a smaller companion package; it gets compressed into a smaller body with nowhere productive to go. When that mental and physical energy isn't channeled purposefully, it spills out as zoomies, mouthing, jumping, and an inability to settle even in calm environments."
+    },
+    {
+      "id": "eeb8e961-c546-4abf-bd93-a8aa8b026db8",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deeply ingrained people-orientation and lap-dog affectionate drive, combined with the Poodle's high social intelligence and enthusiasm for human interaction — a pairing that produces a dog almost hardwired to seek face-level contact. Poodles were historically bred to work in close partnership with humans, reinforcing an intense desire to engage directly and immediately with people they encounter. This creates a dog that views jumping as a natural, high-reward greeting strategy rather than an unwanted behavior.",
+      "new": "To a Cavapoo, jumping is a natural, high-reward greeting strategy rather than an unwanted behavior, because the dog is almost hardwired to seek face-level contact. The Cavalier King Charles Spaniel's deeply ingrained people-orientation and lap-dog affection combine with the Poodle's high social intelligence and enthusiasm for human interaction. The Poodle's long partnership with humans reinforces an intense desire to engage directly and immediately with every person it meets."
+    },
+    {
+      "id": "b94198c3-4434-4a82-83cc-da35ea8398d6",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deeply social, forward-moving temperament bred to stay close to humans during leisurely walks, combined with the Poodle's high intelligence and environmental curiosity — a mix that produces a dog intensely motivated to investigate every scent, sound, and person in its path. The Poodle lineage also contributes a working-dog energy level that many owners underestimate in such a small, fluffy package. This combination means Cavapoos are simultaneously people-oriented and stimulus-driven, making loose leash walking feel genuinely counterintuitive to their genetic wiring.",
+      "new": "Loose leash walking feels genuinely counterintuitive to a Cavapoo, which is both people-oriented and stimulus-driven. The Cavalier King Charles Spaniel's social, forward-moving temperament, suited to leisurely walks close to humans, mixes with the Poodle's high intelligence and environmental curiosity, producing a dog intensely motivated to investigate every scent, sound, and person in its path. The Poodle lineage also contributes a working-dog energy level that many owners underestimate in such a small, fluffy package."
+    },
+    {
+      "id": "b553b910-63d3-42c3-99ec-05c1d93de701",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Cavapoos inherit the Poodle's high intelligence and need for mental stimulation, which means an under-stimulated Cavapoo will redirect that energy into mouthing and exploratory nipping. The Cavalier King Charles Spaniel side contributes a soft, people-focused temperament that was historically bred to be a lap companion, but this close human bond also means they use their mouths to initiate and maintain social contact. Poodles were also working retrieving dogs, giving Cavapoos a natural oral fixation that makes mouthing a deeply satisfying default behavior.",
+      "new": "An under-stimulated Cavapoo redirects its energy into mouthing and exploratory nipping, thanks to the Poodle's high intelligence and need for mental stimulation. The Cavalier King Charles Spaniel side adds a soft, people-focused, lap-companion temperament, but that close bond also means the dog uses its mouth to start and maintain social contact. Poodles' retrieving background adds a natural oral fixation, which makes mouthing a deeply satisfying default behavior."
+    },
+    {
+      "id": "9ba5b311-ba73-4a56-9ff6-3755ff4e148d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's history as a pampered lap dog bred to spend nearly all their time indoors close to humans, which means they were never strongly selected for outdoor elimination habits the way working breeds were. The Poodle side contributes high intelligence and sensitivity, which sounds helpful but actually means Cavapoos can learn to hold it just long enough to fool owners — then eliminate the moment supervision lapses. Their small bladder capacity combined with a people-pleasing temperament that masks stress signals makes it easy for owners to miss the early cues that a potty trip is needed.",
+      "new": "Early potty cues are easy to miss in a Cavapoo, thanks to a small bladder and a people-pleasing temperament that masks stress signals. The Cavalier King Charles Spaniel side, a pampered lap dog that spent nearly all its time indoors close to humans, was never strongly selected for outdoor elimination habits the way working breeds were. The Poodle side contributes high intelligence and sensitivity, which sounds helpful but means Cavapoos can learn to hold it just long enough to fool owners, then eliminate the moment supervision lapses."
+    },
+    {
+      "id": "695048b2-0603-4c31-993c-aef3f7a60014",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deep sensitivity to environmental stimuli and emotional attunement to humans, which makes them prone to mirroring owner anxiety and over-arousing quickly. The Poodle side contributes high intelligence and a tendency to catalogue and remember perceived threats, meaning a single frightening encounter can hardwire a lasting reactive response. This combination of emotional sensitivity and sharp memory creates a dog that is simultaneously eager to please and easily overwhelmed by novel triggers.",
+      "new": "Mirroring owner anxiety and over-arousing quickly are the usual signs of reactivity in a Cavapoo, since the Cavalier King Charles Spaniel side brings deep sensitivity to environmental stimuli and emotional attunement to humans. The Poodle side contributes high intelligence and a tendency to catalogue and remember perceived threats, so a single frightening encounter can hardwire a lasting reactive response. Emotional sensitivity plus sharp memory makes a dog that is eager to please yet easily overwhelmed by novel triggers."
+    },
+    {
+      "id": "e2c4ca92-7d93-4754-aaf5-ade352500e7c",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's tendency to follow scent and social curiosity, combined with the Poodle's high intelligence and independent problem-solving drive — a combination that means once something interesting captures their attention, they mentally 'check out' of the owner relationship entirely. The Poodle side in particular was bred to work at a distance from handlers during waterfowl retrieval, giving Cavapoos a genetic comfort with operating independently that surprises owners who expect a purely velcro companion. Despite their affectionate reputation, this hybrid can prioritize environmental stimulation over social compliance when the reward calculus tips in favor of the squirrel, dog, or smell ahead.",
+      "new": "Once something interesting captures a Cavapoo's attention, the dog mentally 'checks out' of the owner relationship entirely. The Cavalier King Charles Spaniel's tendency to follow scent and social curiosity combines with the Poodle's high intelligence and independent problem-solving drive. The Poodle's work at a distance from handlers during waterfowl retrieval also gives Cavapoos a genetic comfort with operating independently that surprises owners expecting a purely velcro companion. Despite their affectionate reputation, this hybrid can prioritize environmental stimulation over social compliance when the reward calculus tips toward the squirrel, dog, or smell ahead."
+    },
+    {
+      "id": "f54c93aa-4e9d-4636-a0a0-e6b86f20dc79",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cavapoos inherit the Cavalier King Charles Spaniel's deeply people-oriented nature, which can paradoxically fuel possessiveness — dogs that bond intensely with their owners often extend that same emotional intensity toward valued objects and food. The Poodle side contributes high intelligence and sensitivity, meaning Cavapoos are acutely aware of human body language and will quickly learn that hovering near their bowl or toy triggers a reaction. Because Cavapoos are rarely bred for working roles with clear resource structure, they can lack the social deference to humans around valued items that working-line breeds often develop naturally.",
+      "new": "Possessiveness in a Cavapoo can paradoxically grow out of its people-oriented nature, since dogs that bond intensely with their owners often extend that same emotional intensity toward valued objects and food. The Cavalier King Charles Spaniel side supplies that devotion, while the Poodle side contributes high intelligence and sensitivity, so Cavapoos are acutely aware of human body language and quickly learn that hovering near their bowl or toy triggers a reaction. Because Cavapoos are rarely bred for working roles with clear resource structure, they can lack the social deference to humans around valued items that working-line breeds often develop naturally."
+    },
+    {
+      "id": "1d690f39-22bf-4295-ae87-8df7e1d0053d",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cavapoos inherit intense human-bonding tendencies from both parent breeds — Cavalier King Charles Spaniels were selectively bred for centuries as lap companions designed to be physically close to their owners at all times, while Poodles are highly emotionally attuned working dogs that read human cues with extraordinary sensitivity. This double-dose of human-dependency means Cavapoos are neurologically wired to treat their owner's presence as a core safety signal, making absence feel genuinely threatening rather than merely inconvenient. Unlike working breeds that can self-occupy, Cavapoos have virtually no independent drive to draw on when left alone.",
+      "new": "A Cavapoo is neurologically wired to treat its owner's presence as a core safety signal, so absence feels genuinely threatening rather than merely inconvenient. Both parent breeds feed this double dose of human-dependency: Cavalier King Charles Spaniels were bred for centuries as lap companions meant to stay physically close to their owners, while Poodles are emotionally attuned dogs that read human cues with extraordinary sensitivity. Unlike working breeds that can self-occupy, Cavapoos have virtually no independent drive to draw on when left alone."
+    }
+  ]
+}

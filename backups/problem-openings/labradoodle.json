@@ -1,0 +1,113 @@
+{
+  "breed_slug": "labradoodle",
+  "breed_name": "Labradoodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:32.063Z",
+  "sections": [
+    {
+      "id": "60f566fb-a1e5-4b1e-befd-a8c309d39137",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Labradoodles are a hybrid of Labrador Retrievers and Poodles — two breeds with strong social drives but also high arousal thresholds that can tip into reactive behavior when those drives are mismanaged. The Poodle lineage in particular contributes a sharp, alert temperament that can manifest as frustration-based reactivity toward other dogs, especially when the dog has been under-socialized during critical development windows. Additionally, the inconsistency in Labradoodle breeding (F1, F2, multigenerational) means temperament varies widely, and some individuals inherit a more intense prey or chase drive that escalates on-leash encounters.",
+      "new": "Frustration-based reactivity toward other dogs is the form this problem most often takes in a Labradoodle, especially when the dog was under-socialized during critical development windows. Both parent breeds have strong social drives but also high arousal thresholds that can tip into reactive behavior when those drives are mismanaged, and the Poodle lineage in particular contributes a sharp, alert temperament. Breeding inconsistency (F1, F2, multigenerational) adds to the trouble, since temperament varies widely and some individuals inherit a more intense prey or chase drive that escalates on-leash encounters."
+    },
+    {
+      "id": "d0d19175-592c-4ad0-9025-5c1579097690",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Labradoodles inherit vocal tendencies from both parent breeds — Labrador Retrievers were bred to communicate with hunters, while Standard Poodles were bred as alert working dogs with a strong watchdog instinct. This combination produces a dog that is highly attuned to environmental changes and socially communicative, meaning they bark both to alert and to engage. Additionally, the high intelligence inherited from the Poodle side means an under-stimulated Labradoodle will invent 'jobs' for itself, and persistent barking often becomes that job.",
+      "new": "A Labradoodle barks both to alert and to engage, because the dog is highly attuned to environmental changes and socially communicative. That comes from both sides of the family: the Labrador's habit of communicating with its people and the Standard Poodle's alert watchdog instinct. The Poodle's high intelligence adds another layer, since an under-stimulated Labradoodle will invent 'jobs' for itself, and persistent barking often becomes that job."
+    },
+    {
+      "id": "3c25cf53-9a31-4667-883e-12bc9a941541",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Labradoodles inherit the Labrador Retriever's powerful oral fixation — a trait selectively bred for generations of carrying game without damaging it, meaning their mouths are constantly seeking stimulation. The Poodle side adds high intelligence and an intense need for mental engagement, so when a Labradoodle is under-stimulated, that restless brain redirects directly into their mouth. This combination creates a dog with both the physical drive to chew and the cognitive frustration that fuels destructive behavior when their needs go unmet.",
+      "new": "A mouth that is constantly seeking stimulation is the starting point for destructive chewing in a Labradoodle, thanks to the Labrador's powerful oral fixation, a trait selected over generations for carrying game without damaging it. The Poodle side adds high intelligence and an intense need for mental engagement, so when the dog is under-stimulated, that restless brain redirects directly into the mouth. The result is a dog with both the physical drive to chew and the cognitive frustration that fuels destructive behavior when needs go unmet."
+    },
+    {
+      "id": "a55db2d7-3175-4b35-9692-eb3234c6d73b",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Labradoodles inherit intense social bonding from both Labrador Retrievers and Poodles — two breeds historically developed to work in close partnership with humans, not to spend time alone or confined. Labradors were bred as constant working companions on fishing boats and in hunting fields, while Poodles were prized for their hyper-attentiveness to their handlers, meaning the Labradoodle is doubly wired to seek proximity and become distressed when isolated. This combination also produces a high-intelligence, high-energy dog whose active mind can quickly turn crate confinement into an anxious, frustrating experience rather than a calm retreat.",
+      "new": "Being shut in a box alone runs against everything a Labradoodle is wired for, since both parent breeds seek close partnership with people rather than time alone or confined. The Labrador's role as a constant working companion and the Poodle's hyper-attentiveness to its handler leave the Labradoodle doubly inclined to seek proximity and become distressed when isolated. High intelligence and high energy add to it, because an active mind can quickly turn crate confinement into an anxious, frustrating experience rather than a calm retreat."
+    },
+    {
+      "id": "cee865ca-b666-4fd8-9975-843d5bddd39f",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Labradoodles inherit digging tendencies from both parent lines — Labrador Retrievers were bred to work in wet, marshy environments and use their paws actively during retrieval work, while Standard Poodles were originally water retrievers and hunting dogs with high environmental engagement drives. The hybrid's exceptional intelligence and energy output means an under-stimulated Labradoodle will redirect that working drive into self-directed behaviors like excavation. Their typically high prey drive, again inherited from both sporting breed parents, also makes them highly motivated to dig after scents, burrowing insects, or small animals they detect underground.",
+      "new": "Excavation shows up in Labradoodles when exceptional intelligence and energy have no outlet, so an under-stimulated dog redirects that working drive into self-directed behaviors like digging. Both parent lines contribute: Labradors use their paws actively in wet, marshy retrieval work, and Standard Poodles bring a water retriever's high environmental engagement drive. A typically high prey drive, again from both sporting parents, also motivates them to dig after scents, burrowing insects, or small animals they detect underground."
+    },
+    {
+      "id": "ab5bbe73-6d32-425f-b499-8609124236c1",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Labradoodles are a cross between Labrador Retrievers and Poodles, neither of which are traditional herding breeds — however, many Australian Labradoodle lines include Cocker Spaniel or Irish Water Spaniel genetics that can introduce low-level herding and chasing instincts. More commonly, the ankle nipping in Labradoodles stems from their high play drive and mouthy retriever heritage combined with the Poodle's sharp intelligence and need for mental stimulation, which can manifest as nipping when under-stimulated or over-aroused. Puppies especially will redirect their strong chase-and-grab impulses toward moving feet and ankles as a substitute outlet.",
+      "new": "Ankle nipping in a Labradoodle most commonly stems from high play drive and mouthy retriever heritage, combined with the Poodle's sharp intelligence and need for mental stimulation, and it surfaces when the dog is under-stimulated or over-aroused. True herding isn't part of the picture, since neither Labradors nor Poodles are herding breeds, though many Australian Labradoodle lines include Cocker Spaniel or Irish Water Spaniel genetics that can introduce low-level herding and chasing instincts. Puppies especially will redirect their strong chase-and-grab impulses toward moving feet and ankles as a substitute outlet."
+    },
+    {
+      "id": "f19c02e4-0e78-42fd-b65d-473eea2a7246",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Labradoodles inherit high-octane working drives from two purpose-bred retriever lines — the Labrador Retriever's relentless enthusiasm for fetch and physical output, and the Standard Poodle's sharp, reactive intelligence that demands constant mental engagement. This combination creates a dog whose brain and body are both wired for sustained, purposeful activity, meaning idle time quickly converts into frantic, uncontrolled energy. Unlike single-breed dogs with predictable drive levels, the hybrid nature of Labradoodles means individual puppies can land anywhere on a wide spectrum of intensity, making impulse control unpredictable even within the same litter.",
+      "new": "Idle time quickly converts into frantic, uncontrolled energy in a Labradoodle, because brain and body are both wired for sustained, purposeful activity. The Labrador contributes relentless enthusiasm for fetch and physical output, and the Standard Poodle adds a sharp, reactive intelligence that demands constant mental engagement. Unlike single-breed dogs with predictable drive levels, individual Labradoodle puppies can land anywhere on a wide spectrum of intensity, making impulse control unpredictable even within the same litter."
+    },
+    {
+      "id": "a4745827-1b52-475e-afb3-78853aeec099",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Labradoodles inherit an intense people-orientation from both the Labrador Retriever and Poodle sides of their lineage — two breeds historically selected to work in close physical partnership with humans. Labradors were bred to return eagerly to their handler, while Poodles were bred for attentive, responsive interaction, meaning the Labradoodle is essentially double-dosed with a drive to make physical contact with people. This combination produces a dog that experiences greeting rituals as deeply rewarding, and jumping is their most instinctive way of closing the distance and reaching a human's face.",
+      "new": "Greetings feel deeply rewarding to a Labradoodle, and jumping is the most instinctive way to close the distance and reach a human's face. The dog is essentially double-dosed with a drive for physical contact with people, since Labradors eagerly return to their handlers and Poodles are attentive and responsive in their interactions. Both parent breeds were selected to work in close physical partnership with humans, and that people-orientation shows up at the front door."
+    },
+    {
+      "id": "1937905b-57b6-44f9-8567-3cd6569929c3",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Labradoodles inherit powerful forward-drive from both the Labrador Retriever — a breed selectively developed to surge ahead of hunters and retrieve at distance — and the Standard Poodle, an athletic working dog bred for active field and water work. This combination produces a dog with exceptional stamina, high environmental curiosity, and a deeply ingrained instinct to move forward with purpose rather than pace themselves beside a handler. The hybrid's typically high intelligence and sensory sensitivity also mean the world is a constant source of stimulation, making leash restraint feel counterintuitive to their core drives.",
+      "new": "Walking beside a handler at a measured pace cuts against the forward-driving instincts of a Labradoodle. The Labrador side surges ahead and retrieves at distance, while the Standard Poodle is an athletic field and water worker, so the combination brings exceptional stamina, high environmental curiosity, and a deeply ingrained urge to move forward with purpose. The hybrid's typically high intelligence and sensory sensitivity make the world a constant source of stimulation, so leash restraint feels counterintuitive to their core drives."
+    },
+    {
+      "id": "a977025c-bbd7-4fb4-abcc-8fc235008798",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Labradoodles inherit a double dose of mouthy genetics — the Labrador Retriever's deeply ingrained 'soft mouth' retrieve drive and the Poodle's high-stimulation play style that frequently involves using their mouth to engage. Labradors were selectively bred for centuries to carry game in their mouths, meaning oral interaction with the world is literally hardwired into their DNA. When this retriever instinct meets the Poodle's intense mental energy and desire for interaction, the result is a breed that defaults to mouthing as a primary communication and play tool.",
+      "new": "Mouthing is a primary communication and play tool for a Labradoodle, which gets a double dose of mouthy genetics. The Labrador's deeply ingrained 'soft mouth' retrieve drive, shaped by centuries of carrying game, makes oral interaction with the world literally hardwired. The Poodle adds a high-stimulation play style that frequently involves using the mouth to engage, and when that meets the Poodle's intense mental energy and desire for interaction, mouthing becomes the default."
+    },
+    {
+      "id": "0b422148-6ac6-4836-a1ff-39228f8668f3",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Labradoodles inherit the Labrador Retriever's people-pleasing eagerness but also the Poodle's sensitivity and tendency to become anxious when routines are inconsistent, which can disrupt bladder signal reliability. As a hybrid with varying generational genetics (F1, F1b, multigenerational), individual Labradoodles can differ wildly in temperament and trainability, meaning some pick up potty training quickly while others — particularly those leaning toward the more sensitive Poodle side — struggle with stress-related accidents. Their high social drive also means separation from their owner, even briefly, can trigger submissive urination or anxiety-based accidents that owners often misread as a training failure.",
+      "new": "Stress-related accidents are common in Labradoodles because the Labrador's people-pleasing eagerness comes paired with the Poodle's sensitivity and tendency to become anxious when routines are inconsistent, which can disrupt bladder signal reliability. Varying generational genetics (F1, F1b, multigenerational) mean individuals differ wildly in temperament and trainability: some pick up potty training quickly, while others, particularly those leaning toward the sensitive Poodle side, struggle. High social drive adds to it, since even brief separation from the owner can trigger submissive urination or anxiety-based accidents that owners often misread as a training failure."
+    },
+    {
+      "id": "1e1ce7df-8fad-40e9-96b5-f3573bd2a070",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Labradoodles inherit the Labrador's high social arousal and excitement-driven energy combined with the Poodle's intense environmental sensitivity and tendency to notice and process every stimulus in their surroundings. This hybrid often ends up with the worst of both worlds for reactivity: the Labrador's impulse to charge toward things and the Poodle's hair-trigger nervous system that escalates arousal rapidly. Additionally, the wide variation in Labradoodle genetics means some individuals inherit more Poodle-driven anxiety while others express more Labrador-style frustrated greeter reactivity, making the presentation highly unpredictable.",
+      "new": "The worst of both worlds is how reactivity often shows up in a Labradoodle: the Labrador's high social arousal and impulse to charge toward things, plus the Poodle's intense environmental sensitivity and hair-trigger nervous system, which notices and processes every stimulus and escalates arousal rapidly. Wide variation in Labradoodle genetics makes the presentation highly unpredictable, since some individuals inherit more Poodle-driven anxiety while others express more Labrador-style frustrated greeter reactivity."
+    },
+    {
+      "id": "4aec2af3-4bcf-4338-8177-6aced659bd11",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Labradoodles inherit the Labrador Retriever's intense environmental curiosity and scenting drive alongside the Poodle's sharp, independent problem-solving intelligence — a combination that makes the outside world enormously rewarding to investigate on their own terms. The Labrador side in particular was bred to range away from handlers while working, meaning self-directed movement away from people is literally in their DNA. When a Labradoodle catches a scent trail or spots movement, their dual-breed reward circuitry fires so intensely that owner cues simply cannot compete.",
+      "new": "The outside world is enormously rewarding to a Labradoodle to investigate on its own terms, which is why owner cues so often lose. The Labrador's intense environmental curiosity and scenting drive pair with the Poodle's sharp, independent problem-solving intelligence, and the Labrador side was bred to range away from handlers while working, so self-directed movement away from people is literally in the DNA. When the dog catches a scent trail or spots movement, its dual-breed reward circuitry fires so intensely that owner cues simply cannot compete."
+    },
+    {
+      "id": "6339fa47-694d-4267-afc5-a76064f071cc",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Labradoodles inherit retriever instincts from their Labrador lineage, which includes a deeply ingrained drive to possess and carry objects — a trait originally selected to hold retrieved game without releasing it prematurely. The Poodle side contributes high intelligence and sensitivity, meaning these dogs quickly learn that guarding a resource produces a predictable human response, reinforcing the behavior through pattern recognition. When this retriever possessiveness combines with Poodle-level environmental awareness, some Labradoodles become highly attuned to any perceived threat to their valued items.",
+      "new": "A deeply ingrained drive to possess and carry objects is what underlies guarding in a Labradoodle, a Labrador trait originally selected to hold retrieved game without releasing it prematurely. The Poodle side contributes high intelligence and sensitivity, so these dogs quickly learn that guarding a resource produces a predictable human response, and pattern recognition reinforces the behavior. When retriever possessiveness combines with Poodle-level environmental awareness, some Labradoodles become highly attuned to any perceived threat to their valued items."
+    },
+    {
+      "id": "5a855c79-0445-41d1-a70b-33ca547d7368",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Labradoodles inherit intense human-bonding drives from both parent breeds — Labradors were selectively bred for constant handler proximity during retrieving work, while Poodles were bred as attentive working companions who read human emotion with exceptional sensitivity. This double-dose of human-focused genetics means Labradoodles are neurologically wired to treat their owner's presence as a core part of their emotional regulation system. The breed's high intelligence also amplifies the problem, as they quickly learn departure cues and begin anticipating absence far earlier than lower-drive breeds.",
+      "new": "Neurologically, a Labradoodle treats the owner's presence as a core part of its emotional regulation system, a result of intense human-bonding drives from both parent breeds. Labradors were selectively bred for constant handler proximity during retrieving work, while Poodles were attentive working companions who read human emotion with exceptional sensitivity. High intelligence amplifies the problem, as these dogs quickly learn departure cues and begin anticipating absence far earlier than lower-drive breeds."
+    }
+  ]
+}

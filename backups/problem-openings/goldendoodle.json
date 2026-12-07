@@ -1,0 +1,113 @@
+{
+  "breed_slug": "goldendoodle",
+  "breed_name": "Goldendoodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:49.276Z",
+  "sections": [
+    {
+      "id": "468758db-e9d7-492f-acf5-ca3fd37128b5",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Goldendoodles inherit conflicting social drives from their Golden Retriever and Poodle lineage — Goldens were bred for cooperative pack work while Poodles carry a more alert, reactive temperament that can translate to dog-selective behavior. As a designer breed with inconsistent generational genetics, individual Goldendoodles can swing dramatically toward either parent's social profile, making some dogs unexpectedly reactive or assertive with unfamiliar dogs despite the breed's friendly reputation. The high arousal and enthusiasm bred into both parent lines can also cause greetings to escalate quickly into over-the-top excitement that other dogs read as rude or threatening, triggering conflict.",
+      "new": "Some Goldendoodles turn unexpectedly reactive or assertive with unfamiliar dogs, despite the breed's friendly reputation. The cause is conflicting social drives: the Golden Retriever side is cooperative and pack-friendly, while the Poodle side carries a more alert, reactive temperament that can translate to dog-selective behavior. Because this is a designer breed with inconsistent generational genetics, individual dogs can swing dramatically toward either parent's social profile. High arousal and enthusiasm from both lines add to the risk, since greetings can escalate quickly into over-the-top excitement that other dogs read as rude or threatening, and that triggers conflict."
+    },
+    {
+      "id": "6b5ff078-9306-4ce5-9210-0adaf3bc3629",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Goldendoodles inherit alert-barking tendencies from their Poodle lineage, a breed historically used for hunting and retrieving who was expected to communicate with handlers. The Golden Retriever side adds emotional expressiveness and a strong need for social connection, meaning Goldendoodles are wired to vocalize when bored, anxious, or seeking attention. This combination creates a dog that is both highly intelligent and highly communicative — a pairing that produces persistent barking when mental and social needs go unmet.",
+      "new": "Persistent barking in a Goldendoodle usually means mental and social needs have gone unmet. The Poodle side contributes alert-barking tendencies, and a retrieving background in which the dog was expected to communicate with handlers. The Golden Retriever side adds emotional expressiveness and a strong need for social connection, so these dogs are wired to vocalize when bored, anxious, or seeking attention. Pair that with high intelligence and a talkative nature, and you get a dog that is both smart and highly communicative."
+    },
+    {
+      "id": "00035633-e6c1-4b9e-bc9f-f22ddc244138",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Goldendoodles inherit a powerful retrieving mouth instinct from their Golden Retriever lineage — these dogs were literally bred to carry and hold objects for hours in the field. Combined with the Poodle's high intelligence and need for mental stimulation, an under-stimulated Goldendoodle has both the biological drive to use its mouth and the cognitive frustration to act out destructively. This hybrid also tends to bond intensely with their families, meaning isolation or boredom triggers anxiety-based chewing at a higher rate than many other breeds.",
+      "new": "An under-stimulated Goldendoodle has both a biological urge to use its mouth and the frustration of a bright mind with nothing to do, and that is what turns into destructive chewing. The Golden Retriever side supplies a powerful retrieving mouth instinct, the kind of dog that carries and holds objects for hours, while the Poodle side brings high intelligence and a need for mental stimulation. These dogs also tend to bond intensely with their families, so isolation or boredom triggers anxiety-based chewing at a higher rate than in many other breeds."
+    },
+    {
+      "id": "e128e626-c4aa-41d2-9bf5-efc2e5e2c65d",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Goldendoodles inherit an intense human-bonding drive from both the Golden Retriever and Poodle sides of their lineage — both breeds were historically bred to work in close partnership with people, making prolonged physical separation feel genuinely distressing to them. Poodles in particular were bred for constant handler engagement and are highly sensitive to environmental changes, which translates into a dog that reads confinement as social rejection rather than a neutral resting state. This combination produces a dog that is emotionally dysregulated by isolation in ways that more independent breeds simply are not.",
+      "new": "A Goldendoodle tends to read a crate as social rejection rather than a neutral place to rest. Both parent lines carry an intense human-bonding drive, from a history of close partnership with people, so prolonged physical separation feels genuinely distressing. The Poodle side adds constant handler engagement and high sensitivity to environmental changes. The result is a dog that is emotionally dysregulated by isolation in ways that more independent breeds simply are not."
+    },
+    {
+      "id": "d24b4dc9-092c-4391-a6e1-9f23c09dbe64",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Goldendoodles inherit digging tendencies from both parent breeds — Poodles were historically used as water retrievers who pawed through reeds and earth to flush game, while Golden Retrievers have strong prey-drive instincts tied to ground-level scent work. The combination creates a dog with high environmental curiosity, excellent scenting ability, and enough energy to act on every interesting smell detected underground. Their intelligence amplifies the problem because they quickly learn that digging produces rewarding outcomes like cool soil, hidden smells, or even attention from their owner.",
+      "new": "High environmental curiosity, an excellent nose, and plenty of energy to act on every interesting smell underground are what put holes in a Goldendoodle owner's yard. Both parent breeds contribute: the Poodle's water-retrieving past had it pawing through reeds and earth to flush game, and the Golden Retriever brings strong prey-drive instincts tied to ground-level scent work. Intelligence amplifies the problem, because these dogs quickly learn that digging pays off with cool soil, hidden smells, or even attention from their owner."
+    },
+    {
+      "id": "374731ce-a79f-4993-80a0-d78bead56194",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Goldendoodles are a cross between Golden Retrievers and Poodles — neither of which are herding breeds — so true herding instinct is not deeply wired into their DNA. However, Poodles were originally working dogs with high prey drive and reactivity to movement, and that sensitivity to fast-moving stimuli can surface as ankle nipping in under-stimulated or adolescent Goldendoodles. The behavior is less about herding instinct and more about arousal, play drive, and impulse control challenges that are common in high-energy hybrid breeds.",
+      "new": "Ankle nipping in a Goldendoodle is less about herding and more about arousal, play drive, and impulse control, all common challenges in high-energy hybrid breeds. Neither Golden Retrievers nor Poodles are herding breeds, so true herding instinct is not deeply wired into their DNA. Still, the Poodle's working background brings high prey drive and reactivity to movement, and that sensitivity to fast-moving stimuli can surface as nipping in under-stimulated or adolescent Goldendoodles."
+    },
+    {
+      "id": "a7177102-e098-4ccf-960d-49923fc3ad46",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Goldendoodles inherit high-energy working drives from both the Golden Retriever and Standard Poodle — two breeds historically selected for sustained physical labor like retrieving waterfowl and performing complex tasks. The Poodle side contributes exceptional intelligence and sensitivity to stimulation, meaning Goldendoodles process environmental input intensely and respond with full-body enthusiasm. This genetic cocktail produces a dog that is mentally quick, physically energetic, and deeply social — a combination that manifests as near-constant motion and difficulty self-regulating when excited.",
+      "new": "Near-constant motion and trouble self-regulating when excited are the hallmarks of a Goldendoodle that is mentally quick, physically energetic, and deeply social. Both the Golden Retriever and the Standard Poodle bring high-energy drives suited to sustained physical labor, such as retrieving waterfowl and performing complex tasks. The Poodle side adds exceptional intelligence and sensitivity to stimulation, so Goldendoodles process environmental input intensely and respond with full-body enthusiasm."
+    },
+    {
+      "id": "ea4ad744-825e-4cc3-be91-f4df082c83f7",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Goldendoodles inherit an intense people-orientation from both Golden Retrievers and Poodles — two breeds historically selected to work in close physical partnership with humans, making proximity and tactile contact deeply rewarding for them. Golden Retrievers were bred to deliver game directly into a handler's hands, while Poodles were prized companion dogs who thrived on enthusiastic human interaction, meaning both parent breeds were genetically rewarded for initiating and sustaining contact. The result is a hybrid with an almost compulsive drive to get face-to-face with people, and jumping is simply the most direct route to the greeting they crave.",
+      "new": "Getting face-to-face with people is close to a compulsion for a Goldendoodle, and jumping is simply the most direct route to the greeting they crave. Both parent breeds were selected to work in close physical partnership with humans, so proximity and tactile contact are deeply rewarding. Golden Retrievers delivered game directly into a handler's hands, while Poodles were prized companions who thrived on enthusiastic human interaction. Both lines were genetically rewarded for initiating and sustaining contact."
+    },
+    {
+      "id": "b55f899a-88c7-4805-a115-799433508e19",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Goldendoodles inherit powerful forward momentum drives from both Golden Retrievers and Poodles — two working breeds historically bred to move enthusiastically toward targets, whether game birds or retrieving tasks. Golden Retrievers were specifically developed to cover ground eagerly and independently in the field, creating a dog that is hardwired to surge forward without waiting for human direction. Combined with the Poodle's high energy, intelligence, and eagerness to engage with the environment, Goldendoodles experience the world as endlessly stimulating and have strong genetic motivation to reach it quickly.",
+      "new": "Strong forward momentum is what drives a Goldendoodle to pull, because both parent breeds were built to move enthusiastically toward targets, whether game birds or retrieving tasks. Golden Retrievers in particular were developed to cover ground eagerly and independently, which makes a dog hardwired to surge ahead without waiting for human direction. Add the Poodle's high energy, intelligence, and eagerness to engage with the environment, and a Goldendoodle experiences the world as endlessly stimulating, with strong genetic motivation to reach it quickly."
+    },
+    {
+      "id": "f441cde5-1b8a-46b6-9f19-aabc04abdfeb",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Goldendoodles inherit strong mouthy tendencies from both parent breeds — Golden Retrievers were bred to carry game with a soft mouth, meaning oral engagement is deeply wired into their genetics, while Poodles are highly tactile, stimulus-seeking dogs that use their mouths to explore and interact. This combination produces a dog that is enthusiastic, fast-learning, and socially driven, but one that defaults to mouthing as a primary form of communication and play. Add in the breed's characteristic high energy and people-focused nature, and you have a dog that is almost constantly seeking physical interaction, often through nipping.",
+      "new": "Mouthing is a Goldendoodle's default way to communicate and play, and it comes from both sides of the family. Oral engagement is deeply wired into Golden Retrievers, who carry game with a soft mouth, while Poodles are highly tactile, stimulus-seeking dogs that use their mouths to explore and interact. The result is an enthusiastic, fast-learning, socially driven dog. Add the breed's characteristic high energy and people-focused nature, and you have a dog almost constantly seeking physical interaction, often through nipping."
+    },
+    {
+      "id": "b89714d5-2416-43e9-93e6-3266dfbeb954",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Goldendoodles are a cross between Golden Retrievers and Poodles — two highly people-oriented breeds that were selectively bred to work closely alongside humans, making them eager to please but also highly distracted by social stimulation. This social drive means a Goldendoodle puppy is far more focused on engaging with people, sights, and smells than on developing bathroom habits, causing them to forget mid-outing why they went outside. Additionally, the wide variation in coat type, size, and temperament across Goldendoodle generations (F1, F1B, F2) creates inconsistent bladder maturation rates, making it genuinely harder to predict when a given puppy is physically ready to hold it reliably.",
+      "new": "A Goldendoodle puppy is often more focused on people, sights, and smells than on bathroom habits, and may forget mid-outing why it went outside. Two highly people-oriented parent breeds make these puppies eager to please but easily distracted by social stimulation. Housetraining is also harder to time because coat type, size, and temperament vary widely across generations (F1, F1B, F2), which creates inconsistent bladder maturation rates and makes it genuinely difficult to predict when a given puppy is physically ready to hold it reliably."
+    },
+    {
+      "id": "01559f87-7b77-426c-8380-13373e89c78e",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Goldendoodles inherit high emotional sensitivity from both the Golden Retriever and Poodle lines — Poodles were bred as working dogs requiring intense environmental awareness, while Golden Retrievers were selectively bred for soft, biddable temperaments that can tip into over-arousal when understimulated. The wildcard of hybrid genetics means puppies from the same litter can vary dramatically in nerve strength, making some individuals prone to threshold reactivity that looks like aggression but is rooted in anxiety and frustrated social drive.",
+      "new": "Threshold reactivity in a Goldendoodle can look like aggression but is rooted in anxiety and frustrated social drive. High emotional sensitivity comes from both lines: Poodles needed intense environmental awareness as working dogs, while Golden Retrievers were selected for soft, biddable temperaments that can tip into over-arousal when understimulated. Hybrid genetics add a wildcard, since puppies from the same litter can vary dramatically in nerve strength, leaving some individuals far more prone to reacting than others."
+    },
+    {
+      "id": "fb5435e5-3090-4e28-99bd-9eb17f009815",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Goldendoodles inherit two distinct working dog lineages — the Golden Retriever's magnetic social attraction to people and strangers, and the Poodle's sharp environmental awareness and independent problem-solving intelligence. This combination means a Goldendoodle is simultaneously drawn toward every exciting stimulus in the environment AND mentally capable of deciding that the distraction is more rewarding than the owner's recall cue. Unlike pure hunting breeds with a strong 'check in' instinct, Goldendoodles can become so overstimulated by social or environmental novelty that the owner effectively ceases to exist.",
+      "new": "A Goldendoodle can become so overstimulated by social or environmental novelty that the owner effectively ceases to exist. The Golden Retriever's magnetic attraction to people and strangers pulls the dog toward every exciting thing around it, while the Poodle's sharp awareness and independent problem-solving mean it is mentally capable of deciding the distraction beats the owner's recall cue. Unlike pure hunting breeds with a strong 'check in' instinct, this mix has no built-in habit of looking back to you."
+    },
+    {
+      "id": "fc9ddc5a-4703-41de-8919-6b04a752e7d8",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Goldendoodles inherit retriever instincts from both Golden Retriever and Poodle lineage — retrievers were specifically bred to possess and hold objects, making item guarding a deeply ingrained genetic tendency. The Poodle side contributes high intelligence and sensitivity, which means a Goldendoodle that has learned guarding works will rehearse and refine the behavior quickly. Additionally, inconsistent breeding practices across generations (F1, F1b, multigenerational) mean individual dogs can inherit varying degrees of retriever possessiveness with unpredictable intensity.",
+      "new": "Item guarding is a deeply ingrained tendency in a Goldendoodle, thanks to retriever instincts passed down from both Golden Retriever and Poodle lineage, since retrievers were specifically bred to possess and hold objects. The Poodle side contributes high intelligence and sensitivity, so a Goldendoodle that has learned guarding works will rehearse and refine the behavior quickly. Inconsistent breeding practices across generations (F1, F1b, multigenerational) also mean individual dogs can inherit varying degrees of retriever possessiveness with unpredictable intensity."
+    },
+    {
+      "id": "931e9aae-3ede-4b1e-a801-1f2c6b87b2c6",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Goldendoodles inherit intense human-bonding drives from both parent breeds — Golden Retrievers were selectively bred for centuries to work in close cooperation with a single handler, while Poodles are highly emotionally attuned dogs that read human cues with remarkable sensitivity. This double dose of human-dependency means Goldendoodles are wired to treat their owner's presence as their primary source of safety and emotional regulation. Unlike more independent working breeds, a Goldendoodle's entire behavioral baseline is built around human proximity, making true alone-time feel neurologically alarming rather than simply inconvenient.",
+      "new": "True alone-time feels neurologically alarming to a Goldendoodle rather than simply inconvenient. Intense human-bonding drives come from both parent lines: Golden Retrievers were selectively bred for centuries to work in close cooperation with a single handler, while Poodles are highly emotionally attuned and read human cues with remarkable sensitivity. This double dose of human-dependency means the owner's presence becomes the dog's primary source of safety and emotional regulation. Unlike more independent working breeds, a Goldendoodle's entire behavioral baseline is built around human proximity."
+    }
+  ]
+}

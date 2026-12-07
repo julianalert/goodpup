@@ -1,0 +1,113 @@
+{
+  "breed_slug": "poodle-miniature",
+  "breed_name": "Miniature Poodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:18:50.315Z",
+  "sections": [
+    {
+      "id": "15fef1fa-9885-4a86-bc7e-98b8aecdf93d",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Miniature Poodles were bred as active working retrievers and later as companion dogs, giving them a sharp, highly sensitive intelligence that makes them acutely aware of social dynamics and perceived threats. Their small stature combined with a confident, self-assured temperament often produces a dog that compensates for size through reactive displays — a trait sometimes called 'small dog syndrome' but rooted in genuine breed boldness. Additionally, their strong bonding tendencies mean they can become territorially possessive of their owner's space, triggering aggression when unfamiliar dogs approach.",
+      "new": "A Miniature Poodle's sharp, sensitive intelligence leaves it acutely aware of social dynamics and perceived threats, and that awareness often shows up as reactive displays toward other dogs. Pair a confident, self-assured temperament with a small body and you get a dog that compensates for size, a trait sometimes called 'small dog syndrome' but rooted in genuine breed boldness. Their strong bonding tendencies add another layer: they can become territorially possessive of their owner's space, triggering aggression when unfamiliar dogs approach."
+    },
+    {
+      "id": "9ce86010-dbdb-4b68-9cbd-5fe99de25869",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Miniature Poodles were bred as retrieving water dogs and later as highly attentive companion and performance dogs, selecting heavily for alertness and communication with their human handlers. This keen environmental awareness means they notice — and vocalize — every subtle change in their surroundings, from a distant car door to a shift in household routine. Their exceptional intelligence amplifies the problem because they quickly learn that barking produces results, turning an instinctive alert into a finely rehearsed demand behavior.",
+      "new": "Keen environmental awareness means a Miniature Poodle notices, and vocalizes, every subtle change around it, from a distant car door to a shift in household routine. Selection for alertness and communication with handlers, as retrieving and performance dogs, built that trait in. Exceptional intelligence amplifies the problem, because these dogs quickly learn that barking produces results, which turns an instinctive alert into a finely rehearsed demand behavior."
+    },
+    {
+      "id": "9f79ee23-d38b-4e1b-833e-0685958ad16d",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Miniature Poodles were bred as active retrieving and working dogs with exceptional intelligence, meaning their brains demand constant stimulation or they will self-entertain — often destructively. Their high working drive means an under-stimulated Miniature Poodle doesn't simply nap; it problem-solves its boredom by targeting furniture, shoes, and household items. Unlike lower-energy breeds, a Poodle's brain generates destructive solutions quickly and with surprising creativity.",
+      "new": "Furniture, shoes, and household items become targets when a Miniature Poodle's brain goes without constant stimulation, because this is a dog that self-entertains, often destructively. Exceptional intelligence and a high working drive mean an under-stimulated one doesn't simply nap; it problem-solves its boredom. Unlike lower-energy breeds, a Poodle's brain generates destructive solutions quickly and with surprising creativity."
+    },
+    {
+      "id": "1cc21e60-4a5b-408f-9285-1566dba24c70",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Miniature Poodles were bred as close working companions and retrievers, developing an intense attachment to their human handlers that makes physical separation genuinely distressing rather than merely inconvenient. Their exceptional intelligence means they quickly understand that the crate represents isolation, and they are cognitively sophisticated enough to resist or protest in highly persistent, creative ways. This same sensitivity that makes them exceptional at reading human emotion also means they pick up on owner anxiety around crating, escalating their own distress in response.",
+      "new": "Physical separation feels genuinely distressing to a Miniature Poodle rather than merely inconvenient, because the breed forms an intense attachment to its handlers, a legacy of its close working partnership with people. Exceptional intelligence means the dog quickly understands that the crate represents isolation, and it is cognitively sophisticated enough to resist or protest in highly persistent, creative ways. The same sensitivity that makes them so good at reading human emotion also means they pick up on owner anxiety around crating, escalating their own distress in response."
+    },
+    {
+      "id": "3df729c7-7cfc-4dbc-b4ba-a46089629ccd",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Miniature Poodles were originally bred from Standard Poodles, which were working water retrievers and hunters who used their intelligence to solve problems independently — including digging out burrowing prey. Their exceptionally high intelligence means they dig purposefully and strategically, often as a self-directed activity when their mental needs go unmet. Unlike terriers who dig on pure instinct, Miniature Poodles dig because they are bored, understimulated, or have learned that digging produces interesting results.",
+      "new": "Purposeful, strategic digging is the Miniature Poodle's style, often a self-directed activity when mental needs go unmet. Exceptionally high intelligence drives it, along with a problem-solving streak inherited from Standard Poodle ancestors that worked independently, even digging out burrowing prey. Unlike terriers who dig on pure instinct, Miniature Poodles dig because they are bored, understimulated, or have learned that digging produces interesting results."
+    },
+    {
+      "id": "cf1ef18d-dfda-44ec-8776-1a56773969bf",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Miniature Poodles were originally bred as working retrievers and later as highly intelligent performers, but their keen herding-like tendencies stem from a sharp predatory motor pattern and an extraordinary sensitivity to movement. Unlike true herding breeds, Miniature Poodles nip at ankles primarily as an outlet for frustrated mental energy and arousal rather than deeply ingrained stock-working instinct. Their high intelligence means they quickly learn that nipping produces a reaction, turning an impulsive behavior into a practiced, self-reinforcing habit.",
+      "new": "When a Miniature Poodle nips at ankles, it can look like herding, but the cause is a sharp predatory motor pattern and an extraordinary sensitivity to movement. Unlike true herding breeds, Miniature Poodles nip primarily as an outlet for frustrated mental energy and arousal rather than deeply ingrained stock-working instinct. High intelligence makes it stick, since they quickly learn that nipping produces a reaction, turning an impulsive behavior into a practiced, self-reinforcing habit."
+    },
+    {
+      "id": "f627bc9c-aa2a-42b2-b2c4-37d0d3aa3387",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Miniature Poodles were bred as retrieving water dogs and later as highly responsive circus and performance dogs, meaning generations of selective breeding rewarded quick reactions, mental alertness, and physical readiness. Their intelligence is a double-edged sword — they process and respond to stimuli at an unusually fast rate, which can manifest as frantic, impulsive behavior when that brain isn't sufficiently directed. Unlike calmer companion breeds, Miniature Poodles retain genuine working-dog energy compressed into a small frame, making their hyperactivity feel disproportionate to their size.",
+      "new": "Frantic, impulsive behavior shows up in a Miniature Poodle when its fast-processing brain isn't sufficiently directed. Intelligence is a double-edged sword here: these dogs respond to stimuli at an unusually fast rate, thanks to generations of selection for quick reactions, mental alertness, and physical readiness. Unlike calmer companion breeds, Miniature Poodles retain genuine working-dog energy compressed into a small frame, making their hyperactivity feel disproportionate to their size."
+    },
+    {
+      "id": "e04f90e0-deee-41fa-bdfe-9feb14354d69",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Miniature Poodles were bred as highly social companion and working dogs with an exceptional drive to engage directly with humans, making face-level contact a deeply ingrained impulse. Their athleticism — originally developed for retrieving in water — gives them the spring and physical ability to jump repeatedly without tiring, unlike heavier breeds that self-limit. Combined with their above-average emotional sensitivity and need for human attention, greeting rituals become highly charged, enthusiastic events that naturally escalate into jumping.",
+      "new": "Face-level contact is a deeply ingrained impulse for a Miniature Poodle, which has an exceptional drive to engage directly with humans. Athleticism gives it the spring to jump repeatedly without tiring, unlike heavier breeds that self-limit, a trait that traces back to retrieving in water. Add above-average emotional sensitivity and a need for human attention, and greeting rituals become highly charged, enthusiastic events that naturally escalate into jumping."
+    },
+    {
+      "id": "bc1f7a14-9b45-4049-9ec8-aba19a3fc215",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Miniature Poodles were originally bred as retrieving water dogs and later as highly alert, quick-moving companion and performance dogs — traits that translate into a forward-driven, environmentally engaged walking style. Their exceptional intelligence means they are constantly scanning, processing, and reacting to stimuli faster than most breeds, making the environment itself a powerful magnet that overrides leash pressure. Unlike low-energy or biddable breeds, Mini Poodles have a working dog's momentum combined with a curious, social temperament that compels them to chase every scent, sound, and movement ahead of them.",
+      "new": "A forward-driven, environmentally engaged walking style is natural for a Mini Poodle, a dog that is alert and quick-moving by design. Exceptional intelligence means it is constantly scanning, processing, and reacting to stimuli faster than most breeds, so the environment itself becomes a powerful magnet that overrides leash pressure. Unlike low-energy or biddable breeds, Mini Poodles have a working dog's momentum combined with a curious, social temperament that compels them to chase every scent, sound, and movement ahead of them."
+    },
+    {
+      "id": "a06497b4-cb82-4fb6-a5ad-7179f8e4e5d9",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Miniature Poodles were originally bred as retrieving water dogs, meaning their mouths were their primary working tools — carrying and holding game was deeply rewarded behavior over centuries. This retrieval heritage means mouthing and oral engagement with hands, clothing, and objects is a deeply wired instinct, not simple rudeness. Combined with their exceptional intelligence and sensitivity, Mini Poodles often discover early that mouthing triggers immediate human reactions, making it an effective attention-seeking strategy that self-reinforces quickly.",
+      "new": "Mouthing hands, clothing, and objects is a deeply wired instinct in Miniature Poodles, not simple rudeness. Retrieving made the mouth their primary working tool, and carrying and holding game was deeply rewarded over centuries. Exceptional intelligence and sensitivity add to it, since Mini Poodles often discover early that mouthing triggers immediate human reactions, making it an effective attention-seeking strategy that self-reinforces quickly."
+    },
+    {
+      "id": "e07d92ae-adc5-458e-b56b-fb82a4968631",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Miniature Poodles were bred as highly sensitive working dogs with acute environmental awareness, meaning they notice — and are easily distracted by — every stimulus during outdoor bathroom trips, often forgetting why they went outside in the first place. Their small bladder capacity combined with a nervous temperament means anxiety, excitement, or even a sudden noise can trigger an accident indoors moments after an uneventful outdoor outing. Additionally, their intelligence works against owners early on, as Mini Poodles quickly learn to 'perform' outside just long enough to get back indoors, rather than fully emptying.",
+      "new": "Outdoor bathroom trips go sideways for a Miniature Poodle because it notices every stimulus and is easily distracted, often forgetting why it went outside in the first place. That acute environmental awareness is a working-dog sensitivity. A small bladder combined with a nervous temperament means anxiety, excitement, or even a sudden noise can trigger an accident indoors moments after an uneventful outing. Intelligence also works against owners early on, as Mini Poodles quickly learn to 'perform' outside just long enough to get back indoors, rather than fully emptying."
+    },
+    {
+      "id": "6d30b693-fbf0-4d3d-92b0-9e03f259af04",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Miniature Poodles were bred as working retrievers with highly attuned environmental awareness — they were selected to notice everything in their surroundings, which today manifests as a hair-trigger alert system that easily tips into reactivity. Their exceptional intelligence means they form strong associative memories quickly, so a single bad experience with a dog, person, or object can become a deeply encoded trigger. Combined with a sensitive nervous system common to the breed, they are wired to react first and calm down second.",
+      "new": "A hair-trigger alert system lies behind a Miniature Poodle's reactivity, since these dogs were selected as working retrievers to notice everything in their surroundings. Exceptional intelligence means they form strong associative memories quickly, so a single bad experience with a dog, person, or object can become a deeply encoded trigger. Combined with a sensitive nervous system common to the breed, they are wired to react first and calm down second."
+    },
+    {
+      "id": "657244e6-6b6d-4ee8-a410-c6bf2927de78",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Miniature Poodles were bred as working retrievers and later as highly responsive companion dogs, giving them an independent problem-solving intelligence that allows them to quickly calculate whether returning to you is worth their while. Their keen nose and sharp environmental awareness means a distracting scent trail or interesting stimulus can override their recall almost instantly, as their brain is wired to investigate and engage with the world around them. Unlike breeds bred purely for handler focus, Miniature Poodles are self-directed thinkers who will reliably recall only when the training value consistently outcompetes their own agenda.",
+      "new": "Calculating whether coming back is worth their while comes easily to a Miniature Poodle, thanks to an independent problem-solving intelligence. A keen nose and sharp environmental awareness mean a distracting scent trail or interesting stimulus can override recall almost instantly, as the brain is wired to investigate and engage with the world. Unlike breeds bred purely for handler focus, Miniature Poodles are self-directed thinkers who will reliably recall only when the training value consistently outcompetes their own agenda."
+    },
+    {
+      "id": "59533052-72fd-4d9c-8a7c-665f20b16f6d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Miniature Poodles were bred as versatile working retrievers and companions, giving them a strong sense of ownership over objects they've 'retrieved' or claimed as their own. Their high intelligence means they quickly learn that guarding behaviors produce results, and they are exceptionally adept at reading human body language to refine and escalate those tactics over time. Additionally, their history as companion dogs has created a breed that forms intense bonds with specific people, which can translate into guarding prized resources from anyone perceived as an outsider — including other pets and unfamiliar family members.",
+      "new": "A strong sense of ownership over objects they've 'retrieved' or claimed as their own is what fuels guarding in a Miniature Poodle, a leftover of its retrieving background. High intelligence means they quickly learn that guarding behaviors produce results, and they are exceptionally adept at reading human body language to refine and escalate those tactics over time. Additionally, as companion dogs they form intense bonds with specific people, which can translate into guarding prized resources from anyone perceived as an outsider, including other pets and unfamiliar family members."
+    },
+    {
+      "id": "1ecf7c05-b70e-47e3-b185-6420338541a0",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Miniature Poodles were bred as close working companions and retrievers, selected specifically for hyper-attunement to their handler's movements, moods, and presence. This intense human-bonding drive that makes them exceptionally trainable also makes solo time feel biologically unnatural to them. Unlike more independent breeds, Mini Poodles read human body language with almost unsettling accuracy, meaning they detect departure cues — keys jingling, shoes going on — earlier and more intensely than most other breeds.",
+      "new": "Solo time feels biologically unnatural to a Miniature Poodle, because the same intense human-bonding drive that makes it exceptionally trainable also makes it hyper-attuned to its handler's movements, moods, and presence. Unlike more independent breeds, Mini Poodles read human body language with almost unsettling accuracy, meaning they detect departure cues, like keys jingling or shoes going on, earlier and more intensely than most other breeds."
+    }
+  ]
+}

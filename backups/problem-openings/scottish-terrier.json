@@ -1,0 +1,113 @@
+{
+  "breed_slug": "scottish-terrier",
+  "breed_name": "Scottish Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:30:12.047Z",
+  "sections": [
+    {
+      "id": "006b31d8-8b61-4be5-85cc-17972116c647",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Scottish Terriers were bred for centuries as independent, tenacious hunters of vermin and badgers in the Scottish Highlands, requiring a dog bold enough to engage quarry without backing down — a trait that translates directly into dog-on-dog confrontation. Their strong territorial instinct, bred to patrol and defend a working area, makes them view unfamiliar dogs as intruders rather than companions. The Scottie's characteristically low pain threshold combined with a 'never yield' working drive means that once an altercation begins, they are physiologically and temperamentally wired to escalate rather than disengage.",
+      "new": "Fights with other dogs escalate quickly in a Scottie, because a bold, never-yield attitude leaves little room for backing down. That boldness comes from a dog bred to face badgers without flinching, and it translates directly into dog-on-dog confrontation. A strong territorial instinct, a holdover from patrolling and defending a working area, makes unfamiliar dogs look like intruders rather than companions. Add a characteristically low pain threshold, and once an altercation begins, a Scottie is physiologically and temperamentally wired to escalate rather than disengage."
+    },
+    {
+      "id": "e81281df-3770-449d-abb0-6dce0112a321",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Scottish Terriers were bred in the Scottish Highlands to hunt and bolt vermin — foxes, badgers, and rats — from dens and burrows, often working independently of their handler. This solo hunting heritage hardwired them to use their voice as a primary tool: to alert, to intimidate prey, and to communicate their location underground. Unlike retrievers or herding dogs who look to humans for direction, Scotties are deeply self-reliant thinkers who bark first and check in second.",
+      "new": "Scotties bark first and check in second, and the voice is their primary tool for alerting, intimidating, and announcing where they are. Unlike retrievers or herding dogs who look to humans for direction, they are deeply self-reliant thinkers who see no reason to wait for a cue. That hardwired habit comes from working vermin out of dens independently, where the voice served to alert, to intimidate prey, and to communicate location underground."
+    },
+    {
+      "id": "b94872e0-7eb9-48a5-9069-78626c10ad18",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Scottish Terriers were bred for centuries to hunt and dig out vermin from underground burrows in the Scottish Highlands, which required intense jaw strength, persistent gnawing through root systems and soil, and self-directed problem-solving with no human guidance. This independent hunting heritage means Scotties have a deeply hardwired compulsion to use their mouths on objects, particularly anything with texture, resistance, or interesting scent. Unlike retrieving breeds that chew incidentally, the Scottie's terrier jaw drive is a primary working instinct — chewing and gnawing is how they engage with their environment.",
+      "new": "A Scottie's terrier jaw drive makes chewing a primary working instinct rather than an incidental habit, unlike retrieving breeds that chew in passing. They have a deeply hardwired compulsion to use their mouths on objects, particularly anything with texture, resistance, or interesting scent. Intense jaw strength, persistent gnawing, and self-directed problem-solving with no human guidance all feed into it, so chewing and gnawing is how they engage with their environment."
+    },
+    {
+      "id": "adaa0d13-91fe-4523-8736-a5b3bcb8ab64",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Scottish Terriers were bred for centuries to work independently in underground burrows, making decisions without human direction — a trait that creates a deeply self-reliant, stubborn temperament that resists confinement on principle. Unlike herding or sporting breeds that look to humans for cues, Scotties are hardwired to trust their own judgment, and being locked in a crate can feel like an affront to that autonomy. Their terrier tenacity means they will protest confinement with remarkable persistence, often outlasting owners who expect quick compliance.",
+      "new": "Remarkable persistence in protesting confinement is what owners notice first, because terrier tenacity means a Scottie will often outlast anyone expecting quick compliance. The deeply self-reliant, stubborn temperament makes decisions without human direction and resists confinement on principle. Unlike herding or sporting breeds that look to humans for cues, Scotties are hardwired to trust their own judgment, and being locked in a crate can feel like an affront to that autonomy."
+    },
+    {
+      "id": "9de275f7-48d9-451e-8209-7750e9a5c73e",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Scottish Terriers were purpose-bred in the Scottish Highlands to hunt and bolt badgers, foxes, and vermin from underground dens, making digging an deeply hardwired instinct rather than a behavioral quirk. Their compact, muscular forequarters and powerful front paws are literally anatomically designed for earth work, giving them exceptional digging ability. The prey drive that makes them pursue scents and sounds underground is centuries of selective breeding in action — a Scottie's nose telling it to dig is essentially an irresistible genetic command.",
+      "new": "Earth work is what a Scottie's body is literally designed for, with compact, muscular forequarters and powerful front paws that give exceptional digging ability. Centuries of selective breeding to bolt badgers, foxes, and vermin from underground dens made digging a deeply hardwired instinct rather than a behavioral quirk. The same prey drive that pursues scents and sounds underground is at work too, and a Scottie's nose telling it to dig is essentially an irresistible genetic command."
+    },
+    {
+      "id": "b4bc40e3-21dd-4b38-bd4a-acbb5b60865c",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Scottish Terriers were bred in the Scottish Highlands specifically to hunt and bolt vermin — badgers, foxes, and rats — from rocky dens, requiring intense independent prey drive and tenacious pursuit of moving targets. While not a herding breed at all, Scotties occasionally redirect this hard-wired prey drive toward fast-moving feet and ankles, especially in young or understimulated dogs whose hunting instincts have no appropriate outlet. Unlike true herding breeds, this behavior in Scotties is rooted in predatory chase instinct rather than livestock control, which changes both why it happens and how stubbornly the dog defends the behavior.",
+      "new": "Not a herding breed at all, Scotties still occasionally redirect hard-wired prey drive toward fast-moving feet and ankles, especially young or understimulated dogs whose hunting instincts have no appropriate outlet. The root is a tenacious, independent chase instinct aimed at moving targets rather than livestock control, unlike true herding breeds, and that changes both why it happens and how stubbornly the dog defends the behavior."
+    },
+    {
+      "id": "8281edb6-c32f-4aae-9a39-cac06e18d77b",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Scottish Terriers were bred for centuries to hunt and bolt vermin from underground dens in the Scottish Highlands, a job requiring explosive bursts of energy, tenacious self-directed decision-making, and the ability to act independently without human guidance. This deep-rooted autonomy means Scotties are hardwired to react first and check in second — the exact opposite of impulse control. Unlike high-energy sporting breeds whose activity is sustained and rhythmic, Scotties express their drive in intense, unpredictable bursts that can look like hyperactivity but is really prey-triggered arousal cycling rapidly on and off.",
+      "new": "Intense, unpredictable bursts are how a Scottie shows its drive, unlike high-energy sporting breeds whose activity is sustained and rhythmic. What can look like hyperactivity is really prey-triggered arousal cycling rapidly on and off, with explosive bursts of energy coming and going. Deep-rooted autonomy and tenacious, self-directed decision-making mean Scotties are hardwired to react first and check in second, the exact opposite of impulse control, and they act without waiting for human guidance."
+    },
+    {
+      "id": "dc252a63-9a33-4036-be2b-46ab6d5332c0",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Scottish Terriers were bred as independent, tenacious hunters who worked alone in the Scottish Highlands, developing a strong-willed personality that doesn't naturally defer to human social conventions. Their compact, low-to-the-ground build means jumping is one of the few ways they can physically demand eye-level attention from people they consider equals rather than superiors. Scotties form intense bonds with specific people and express that loyalty through assertive, persistent greeting behaviors that are difficult to extinguish because the dog genuinely does not believe it is doing anything wrong.",
+      "new": "Compact and low to the ground, a Scottie has few ways to demand eye-level attention from people it considers equals rather than superiors, and jumping is one of them. Tenacious and strong-willed, the breed doesn't naturally defer to human social conventions. Scotties form intense bonds with specific people and express that loyalty through assertive, persistent greetings that are difficult to extinguish because the dog genuinely does not believe it is doing anything wrong."
+    },
+    {
+      "id": "3bbd7d91-d2ea-4347-82ac-f16a1ab8fc32",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Scottish Terriers were bred for centuries to independently hunt and pursue quarry through dense Scottish terrain, meaning they were hardwired to move purposefully toward targets without human direction. Their low-slung, muscular build gives them surprising forward torque for their size, and their instinct to investigate and pursue scent trails overrides social cues that might slow other breeds. Unlike herding or sporting dogs bred to watch their handler, Scotties were selected specifically to work away from and ahead of humans.",
+      "new": "Surprising forward torque for such a small dog comes from the Scottie's low-slung, muscular build. Their instinct to investigate and pursue scent trails overrides social cues that might slow other breeds. Unlike herding or sporting dogs that watch their handler, Scotties are hardwired to move purposefully toward targets without human direction, working away from and ahead of the person on the other end of the leash."
+    },
+    {
+      "id": "88096c64-2dd6-47d8-b53f-720ad9a97889",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Scottish Terriers were bred for centuries to independently hunt and dispatch vermin in the rocky Scottish Highlands, work that required a strong grip, tenacious jaw use, and self-directed decision-making. This heritage means mouthing and nipping are deeply ingrained motor patterns tied to predatory drive, not simple puppy exploration. Scotties also communicate assertively and have a lower threshold for using their mouths to express frustration, overstimulation, or a desire to control an interaction.",
+      "new": "Predatory drive sits behind most Scottie nipping and mouthing, deeply ingrained motor patterns rather than simple puppy exploration. Their strong, tenacious grip and habit of self-directed decision-making both feed those patterns. Scotties also communicate assertively and have a lower threshold for using their mouths to express frustration, overstimulation, or a desire to control an interaction."
+    },
+    {
+      "id": "9c98f184-9f8f-460c-bc25-5566ab5f4806",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Scottish Terriers were bred for centuries as independent hunters who worked alone in the Scottish Highlands, making decisions without human direction — a trait that directly conflicts with the compliance required for reliable potty training. Their legendary stubbornness is not a behavioral flaw but a deeply embedded breed characteristic; Scotties simply do not feel compelled to defer to human schedules or preferences. Combined with a naturally strong-willed temperament and low sensitivity to correction, they tend to hold out far longer than other breeds before accepting house rules as their own.",
+      "new": "Stubbornness is the main obstacle in potty training a Scottie, and it is a deeply embedded breed characteristic rather than a behavioral flaw. Scotties simply do not feel compelled to defer to human schedules or preferences, and an independent, self-directed temperament directly conflicts with the compliance reliable potty training requires. Add a strong-willed nature and low sensitivity to correction, and they tend to hold out far longer than other breeds before accepting house rules as their own."
+    },
+    {
+      "id": "5315ee86-5496-473a-bcee-80a8308a2a15",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Scottish Terriers were bred for centuries to work independently in the Scottish Highlands, hunting vermin and badgers with zero human direction — a history that hardwired them to assess and respond to threats entirely on their own terms. This fierce self-reliance means Scotties do not instinctively defer to their owner when something alarms them; they make their own call, loudly and with conviction. Their disproportionately powerful jaw, bold temperament, and strong territorial instinct amplify reactive displays well beyond what their small frame might suggest.",
+      "new": "Fierce self-reliance means a Scottie doesn't instinctively defer to its owner when something alarms it; it makes its own call, loudly and with conviction. That independence has them assessing and responding to threats entirely on their own terms. A disproportionately powerful jaw, bold temperament, and strong territorial instinct amplify reactive displays well beyond what the small frame might suggest."
+    },
+    {
+      "id": "293be197-5d83-4010-bb66-b86f983cf586",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Scottish Terriers were bred for centuries to hunt vermin independently in the Scottish Highlands, pursuing quarry into underground dens without any handler direction or reinforcement. This deeply embedded independence means the Scottie brain is literally wired to make autonomous decisions and ignore competing inputs — including a human calling their name. When their nose or prey drive activates, the owner simply becomes irrelevant background noise.",
+      "new": "Calling a Scottie's name often gets no response at all, because deeply embedded independence leaves the brain literally wired to make autonomous decisions and ignore competing inputs, a human calling their name included. When the nose or prey drive activates, the owner simply becomes irrelevant background noise."
+    },
+    {
+      "id": "65cfa7cc-176a-4ca8-9506-b0b04f8eb2f8",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Scottish Terriers were bred for centuries to work independently in the Scottish Highlands, hunting and dispatching vermin without human direction — a job that required fierce ownership of their quarry and den spaces. This deeply ingrained self-sufficiency means Scotties instinctively view valued items as hard-won resources to be defended, not shared. Their famously stubborn, tenacious temperament means they do not easily yield possessions under pressure and will escalate rather than back down when challenged.",
+      "new": "Valued items register as hard-won resources to be defended rather than shared, thanks to a deeply ingrained self-sufficiency and a fierce sense of ownership. Scotties instinctively treat what they have as theirs. Their famously stubborn, tenacious temperament means they do not easily yield possessions under pressure and will escalate rather than back down when challenged."
+    },
+    {
+      "id": "be345006-24a3-47ce-b4b7-ee0f7076e1d2",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Scottish Terriers were bred for centuries as solo hunters in the Scottish Highlands, working independently in rocky terrain to pursue vermin without human direction — yet always returning to one specific handler at the end of the day. This creates a paradoxical temperament: fierce independence masking an intense, deeply singular bond with their primary person. Unlike pack-oriented breeds, a Scottie's attachment concentrates on one individual rather than a household, making the absence of that specific person acutely distressing despite their outward stoicism.",
+      "new": "Fierce independence masks an intense, deeply singular bond with a Scottie's primary person, and that paradox is what makes time apart so hard. Unlike pack-oriented breeds, a Scottie's attachment concentrates on one individual rather than a household, so the absence of that specific person is acutely distressing despite the dog's outward stoicism. The self-reliant temperament seen day to day does not mean the bond is shallow."
+    }
+  ]
+}

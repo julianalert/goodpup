@@ -1,0 +1,113 @@
+{
+  "breed_slug": "shar-pei",
+  "breed_name": "Shar Pei",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:30:25.021Z",
+  "sections": [
+    {
+      "id": "f8d0b38d-de9a-416b-9a9b-2fbda7b07e25",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Shar Peis were bred in ancient China as multipurpose farm dogs used for hunting, herding, and dog fighting — a history that hardwired same-species rivalry and territorial dominance deeply into their genetics. Unlike breeds selectively softened for pack cooperation, the Shar Pei was deliberately selected for independence and combativeness toward other dogs, traits that remain strong even in modern show and companion lines. Their high pain tolerance, a feature prized in the fighting pit, also means they do not back down from confrontations the way more socially flexible breeds would.",
+      "new": "Combativeness toward other dogs comes built into the Shar Pei, with same-species rivalry and territorial dominance hardwired deeply into their genetics. Unlike breeds selectively softened for pack cooperation, they were deliberately selected for independence and combativeness toward other dogs, traits that remain strong even in modern show and companion lines. Their high pain tolerance, a feature prized in the fighting pit, also means they do not back down from confrontations the way more socially flexible breeds would."
+    },
+    {
+      "id": "29e63077-3c2a-4d10-a15d-715ec734f85f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Shar Peis were bred in ancient China as multipurpose guard and hunting dogs, giving them a strong territorial instinct that manifests as alert barking at perceived intruders or strangers near their home. Their deeply ingrained suspicion of unfamiliar people and animals — a prized trait in their working history — means they are hardwired to vocally announce threats to their territory. Unlike chronically noisy breeds, Shar Peis bark with purpose and intent, making each episode feel urgent and difficult to interrupt.",
+      "new": "Alert barking at perceived intruders or strangers near their home is the Shar Pei's signature noise, and it grows out of a strong territorial instinct that kicks in the moment something seems out of place. Their deeply ingrained suspicion of unfamiliar people and animals means they are hardwired to vocally announce threats to their territory. Unlike chronically noisy breeds, Shar Peis bark with purpose and intent, making each episode feel urgent and difficult to interrupt."
+    },
+    {
+      "id": "ffb43c24-be13-4984-93a1-e01825af2671",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Shar Peis were bred in ancient China as versatile working dogs used for hunting, herding, and guarding, meaning they have a deeply ingrained need for purposeful mental and physical engagement. When that need goes unmet, destructive chewing becomes a self-appointed job. Their notoriously stubborn, independent temperament also means they are less motivated by owner approval than other breeds, making boredom-driven behaviors harder to redirect through praise alone.",
+      "new": "Boredom is what turns a Shar Pei's chewing destructive, because they have a deeply ingrained need for purposeful mental and physical engagement. When that need goes unmet, destructive chewing becomes a self-appointed job. Their notoriously stubborn, independent temperament also means they are less motivated by owner approval than other breeds, making boredom-driven behaviors harder to redirect through praise alone."
+    },
+    {
+      "id": "1bdce351-ed0f-4e02-8863-66660242a60f",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Shar Peis were bred in ancient China as independent, self-sufficient farm and fighting dogs who made their own decisions without human direction — this deeply ingrained autonomy makes confinement feel fundamentally unnatural to them. Unlike retrievers or herding breeds wired to seek human approval, Shar Peis have low people-pleasing motivation, meaning they won't comply with crate training simply to make their owner happy. Their stoic, stubborn temperament means they can sustain protest behaviors — including prolonged silence followed by explosive resistance — far longer than most other breeds.",
+      "new": "Being asked to stay put in a box runs against the Shar Pei's deeply ingrained autonomy, which makes confinement feel fundamentally unnatural to them. Unlike retrievers or herding breeds wired to seek human approval, Shar Peis have low people-pleasing motivation, meaning they won't comply with crate training simply to make their owner happy. Their stoic, stubborn temperament means they can sustain protest behaviors, including prolonged silence followed by explosive resistance, far longer than most other breeds."
+    },
+    {
+      "id": "daef7d52-19cf-4a6e-b8c8-62d4b02c8822",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Shar Peis were historically bred in rural China as multipurpose farm dogs used for hunting, herding, and guarding — all roles that required independent problem-solving and self-directed behavior. This deeply ingrained autonomy means they don't rely on human direction to entertain themselves, making unsupervised digging a natural outlet. Additionally, Shar Peis are prone to overheating due to their dense skin folds and compact build, and digging to reach cool earth is a hardwired thermoregulation instinct in the breed.",
+      "new": "Overheating drives much of a Shar Pei's digging, since their dense skin folds and compact build make them prone to it, and digging to reach cool earth is a hardwired thermoregulation instinct in the breed. Their deeply ingrained autonomy adds to the problem: they don't rely on human direction to entertain themselves, and their self-directed, independent problem-solving makes unsupervised digging a natural outlet."
+    },
+    {
+      "id": "6da4474c-007a-4e72-9aec-124103ebd191",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Shar Pei was bred in ancient China as a multi-purpose working dog used for hunting, herding, and guarding, meaning some herding instinct does exist in the breed's heritage — though it is far less dominant than in dedicated herding breeds. When herding or ankle nipping does appear, it is typically an expression of the breed's strong territorial and control-oriented temperament rather than a true herding drive. Shar Peis are naturally dominant, assertive dogs who may use nipping as a means of directing movement or asserting control over perceived 'herd members,' including family members and children.",
+      "new": "Control, not true herding drive, is usually behind a Shar Pei's nipping at heels, since herding instinct is far less dominant here than in dedicated herding breeds, even though some does exist in the heritage of a multi-purpose working dog. When herding or ankle nipping does appear, it is typically an expression of the breed's strong territorial and control-oriented temperament. Shar Peis are naturally dominant, assertive dogs who may use nipping as a means of directing movement or asserting control over perceived 'herd members,' including family members and children."
+    },
+    {
+      "id": "4e252e02-a339-4de3-9044-55b2ae58af28",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Shar Peis were bred in ancient China as multipurpose working dogs — hunting, herding, and dog fighting — requiring bursts of intense, explosive energy followed by long periods of stillness. This boom-bust energy pattern can manifest as sudden zoomies, reactive outbursts, and difficulty settling when under-stimulated, which owners often misread as constant hyperactivity. Additionally, their strong-willed, independent nature means impulse control does not come naturally; Shar Peis were bred to make autonomous decisions in the field rather than defer to a handler's cues.",
+      "new": "Boom-and-bust energy defines the Shar Pei: sudden zoomies, reactive outbursts, and difficulty settling when under-stimulated, which owners often misread as constant hyperactivity. The pattern comes from a body suited to bursts of intense, explosive energy followed by long periods of stillness. Additionally, their strong-willed, independent nature means impulse control does not come naturally; Shar Peis tend to make autonomous decisions rather than defer to a handler's cues."
+    },
+    {
+      "id": "158d8d75-68b9-4b4e-87de-19ac75079218",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Shar Peis were bred in ancient China as multipurpose farm dogs — hunting, herding, and guarding — which developed in them a strong desire to engage directly with humans on their own terms. Unlike overtly eager-to-please breeds, when a Shar Pei does jump, it stems from a confident, self-directed personality rather than anxious excitement, making the behavior feel more assertive and deliberate. Their deep loyalty to their family can also create an intense greeting ritual where jumping becomes their chosen expression of bonding with people they trust.",
+      "new": "Confident, self-directed greetings are behind a Shar Pei's jumping, which stems from personality rather than anxious excitement, making the behavior feel more assertive and deliberate. Unlike overtly eager-to-please breeds, they have a strong desire to engage directly with humans on their own terms. Their deep loyalty to their family can also create an intense greeting ritual where jumping becomes their chosen expression of bonding with people they trust."
+    },
+    {
+      "id": "a5e2ae35-116f-4b47-b15e-7312c0d76f2f",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Shar Peis were bred in ancient China as multipurpose working dogs — hunting, herding, and guarding — which instilled a strong independent streak and self-directed decision-making that makes them resistant to human-led navigation. Their guarding heritage means they are highly alert to environmental stimuli and will move toward perceived threats or points of interest with deliberate, stubborn momentum. Unlike biddable breeds, Shar Peis do not have an ingrained desire to stay in sync with their handler, so loose-leash walking requires them to suppress deeply rooted autonomous instincts.",
+      "new": "Deliberate, stubborn momentum toward anything interesting or threatening is what leash pulling looks like in a Shar Pei. Their guarding instinct keeps them highly alert to environmental stimuli, and they will move toward perceived threats or points of interest without hesitation. A strong independent streak makes them resistant to human-led navigation, and unlike biddable breeds they have no ingrained desire to stay in sync with their handler, so loose-leash walking requires them to suppress deeply rooted autonomous instincts."
+    },
+    {
+      "id": "fd6da664-a2a6-412e-8aa3-191d2163d4ca",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Shar Peis were originally bred in China as multipurpose working dogs used for hunting, herding, and dog fighting, meaning mouth-based interaction and assertive physical engagement are deeply embedded in the breed's DNA. Their loose, wrinkled skin was specifically evolved to allow them to twist and bite back if grabbed, which reinforces a strong oral defense instinct. Combined with their naturally dominant and stubborn temperament, Shar Peis are prone to using their mouths as a primary communication and control tool, especially when they feel their boundaries are being tested.",
+      "new": "Mouth-based interaction and assertive physical engagement are deeply embedded in the Shar Pei's DNA. Combined with a naturally dominant and stubborn temperament, that makes them prone to using their mouths as a primary communication and control tool, especially when they feel their boundaries are being tested. Their loose, wrinkled skin, which evolved to allow them to twist and bite back if grabbed, reinforces a strong oral defense instinct."
+    },
+    {
+      "id": "b8ebf787-3e22-442a-a4c0-7db2ce882f03",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Shar Peis were bred as independent, self-reliant working dogs in ancient China, used for hunting, herding, and guarding — roles that required them to make decisions without human direction. This deep-seated independence means they are not naturally inclined to look to their owner for cues, making the communication required for potty training inherently more challenging. Additionally, Shar Peis are notoriously stubborn and have a low motivation to please compared to biddable breeds, so they may understand what is expected but simply choose not to comply on their own schedule.",
+      "new": "Weak attention to owner cues is the first hurdle in potty training a Shar Pei, since deep-seated, self-reliant independence means they are not naturally inclined to look to their owner, making the communication required inherently more challenging. Additionally, Shar Peis are notoriously stubborn and have a low motivation to please compared to biddable breeds, so they may understand what is expected but simply choose not to comply on their own schedule."
+    },
+    {
+      "id": "57d8a4c6-d616-42b7-9fb4-707d0e18f2c3",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Shar Peis were bred in China as all-purpose farm dogs with a strong secondary role in dog fighting, which selectively reinforced dog-directed aggression and a hair-trigger threat response. Their naturally low socialization drive and independent, aloof temperament means they do not seek reassurance from humans during stressful encounters, making redirecting their attention far harder than in people-pleasing breeds. Compounding this, the breed carries a genetic predisposition to chronic pain from Familial Shar Pei Fever and skin conditions, meaning underlying discomfort frequently amplifies reactive outbursts that owners mistake for purely behavioral problems.",
+      "new": "Hair-trigger threat responses and dog-directed aggression are built into the Shar Pei. Their naturally low socialization drive and independent, aloof temperament means they do not seek reassurance from humans during stressful encounters, making redirecting their attention far harder than in people-pleasing breeds. Compounding this, the breed carries a genetic predisposition to chronic pain from Familial Shar Pei Fever and skin conditions, meaning underlying discomfort frequently amplifies reactive outbursts that owners mistake for purely behavioral problems."
+    },
+    {
+      "id": "979f8ccb-5249-4b9b-9be6-535ca44b6422",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Shar Peis were bred in ancient China as independent hunting, herding, and guarding dogs who made autonomous decisions without human direction — a recall-resistant combination by design. Unlike retrievers or herding breeds who look to humans for guidance, Shar Peis were selectively developed to assess situations and act on their own judgment, making compliance with a recall feel genuinely optional to them. Their deep territorial instincts also mean that once something captures their attention — a perceived threat, an unfamiliar dog, or an interesting scent — their self-directed nature overrides any conditioned response to return.",
+      "new": "Compliance with a recall feels genuinely optional to a Shar Pei, a dog inclined to assess situations and act on its own judgment rather than look to humans for guidance the way retrievers or herding breeds do. That makes recall resistance almost a built-in feature, since autonomous decisions come naturally. Their deep territorial instincts also mean that once something captures their attention, whether a perceived threat, an unfamiliar dog, or an interesting scent, their self-directed nature overrides any conditioned response to return."
+    },
+    {
+      "id": "8583ec4d-ee66-4955-9993-62ed0630df8c",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Shar Peis were developed in ancient China as independent farm guardians and fighting dogs who needed to make autonomous decisions about threats to territory and possessions without human direction. This self-reliant, 'owner of their domain' mindset hardwires them to perceive valued resources as theirs to defend, not to share. Unlike retrieving or herding breeds bred for cooperative human interaction, the Shar Pei's genetic programming rewards possession and persistence over yielding.",
+      "new": "Anything valuable tends to be treated as the Shar Pei's own, to defend rather than share, because of a self-reliant, 'owner of their domain' mindset. That mindset hardwires them to decide on their own about threats to territory and possessions, without waiting for human direction. Unlike retrieving or herding breeds built for cooperative human interaction, the Shar Pei's genetic programming rewards possession and persistence over yielding."
+    },
+    {
+      "id": "1a61911a-b1ef-46cc-a898-8b926d8544bc",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Shar Peis were bred in ancient China as loyal, one-person guardian dogs, which means they form intensely selective bonds with their primary handler and struggle to cope emotionally when that person disappears. Unlike pack-oriented breeds, the Shar Pei's deeply independent yet owner-focused temperament creates a paradox — they don't naturally seek comfort from other people or dogs, leaving them with no emotional buffer when left alone. Their stoic exterior often masks the depth of their distress, meaning anxiety has frequently escalated significantly before owners even recognize the problem.",
+      "new": "Stoic calm hides the depth of a Shar Pei's distress when left alone, so anxiety has frequently escalated significantly before owners even recognize the problem. These dogs form intensely selective bonds with their primary handler and struggle to cope emotionally when that person disappears. Unlike pack-oriented breeds, the Shar Pei's deeply independent yet owner-focused temperament creates a paradox: they don't naturally seek comfort from other people or dogs, leaving them with no emotional buffer."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "doberman-pinscher",
+  "breed_name": "Doberman Pinscher",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:30.924Z",
+  "sections": [
+    {
+      "id": "d25254ca-b147-4a5b-b4e7-0ea17ed91b9f",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Dobermans were selectively bred in the late 1800s by Karl Friedrich Louis Dobermann as a personal protection dog, meaning intense territorial drive and reactive alertness are baked into their genetic blueprint. Their working-dog lineage includes herding, scent hound, and guardian breeds — all contributing to high prey drive and a naturally dominant social posture toward other dogs. Unlike breeds bred to work alongside other dogs in packs, Dobermans were designed to be a one-person or one-family guardian, making same-sex dog aggression and resource-related confrontations particularly pronounced.",
+      "new": "Intense territorial drive and reactive alertness make other dogs a frequent flashpoint for Dobermans. Their lineage of herding, scent hound, and guardian breeds adds high prey drive and a naturally dominant social posture toward other dogs. Because Dobermans are built to guard one person or one family rather than work alongside a pack of other dogs, same-sex aggression and resource-related confrontations are especially pronounced."
+    },
+    {
+      "id": "e34d79ad-81c2-4f14-adfd-529ddf2acce0",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Dobermans were specifically bred by Karl Friedrich Louis Dobermann in the 1890s to be alert, protective personal guard dogs — barking at threats was a core function of the job. Their heightened environmental awareness and strong territorial drive means they process and react to stimuli that most breeds would ignore entirely. Combined with an intense bond to their owner and family, they are wired to vocalize perceived threats to their 'pack' as both a warning and a call to action.",
+      "new": "Alarm barking is second nature to a Doberman, who notices and reacts to stimuli that most breeds would ignore entirely. That heightened environmental awareness and strong territorial drive, together with an intense bond to the owner and family, means Dobermans are wired to vocalize perceived threats to their 'pack' as both a warning and a call to action. Guard work made barking at threats a core function, and it still shows."
+    },
+    {
+      "id": "d760af26-6c7f-4ad1-9f23-7c3d7df61bad",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Dobermans were developed in the late 1800s as personal protection dogs requiring intense focus, high energy, and constant mental engagement — drives that don't simply switch off at home. When their need for both physical exertion and cognitive stimulation goes unmet, destructive chewing becomes a self-directed outlet for pent-up arousal and frustration. They are also highly bonded working dogs prone to separation anxiety, meaning solo time in the house can trigger stress-chewing that targets owner-scented items specifically.",
+      "new": "Pent-up arousal and frustration drive most Doberman chewing, because intense focus, high energy, and a need for constant mental engagement don't simply switch off at home. When physical exertion and cognitive stimulation go unmet, chewing becomes a self-directed outlet. Dobermans are also highly bonded dogs prone to separation anxiety, so solo time in the house can trigger stress-chewing that targets owner-scented items specifically."
+    },
+    {
+      "id": "0075808f-ad78-4e4a-bcb5-4d52ce6de053",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Dobermans were bred by Karl Friedrich Louis Dobermann in the 1890s to be close, vigilant personal protection companions — a breed literally engineered to remain physically bonded to a single handler at all times. This deep-wired need for human proximity makes spatial confinement feel like a profound violation of their core instinct, not merely an inconvenience. Add to this their exceptionally high intelligence and emotional sensitivity, and you get a dog that not only resists the crate but actively problem-solves ways to escape it while vocalizing distress loudly.",
+      "new": "Few dogs object to a closed door as deeply as a Doberman, whose need to stay physically close to a single handler makes spatial confinement feel like a profound violation of core instinct, not merely an inconvenience. Add exceptionally high intelligence and emotional sensitivity, and you get a dog that not only resists the crate but actively problem-solves ways to escape it while vocalizing distress loudly."
+    },
+    {
+      "id": "465783b6-db1f-4020-9bba-2a8152374876",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Dobermans were bred by Karl Friedrich Louis Dobermann in the 1880s as personal protection dogs requiring intense mental engagement and physical stamina, which means an under-stimulated Doberman will self-direct that energy destructively. Unlike scent hounds or terriers, Dobermans don't dig from a deeply wired prey or burrowing instinct — their digging is almost always a symptom of boredom, frustration, or anxiety rather than a breed-specific compulsion. Their high working intelligence means they will problem-solve their own entertainment when their cognitive needs aren't met, and excavating the yard becomes a reliable outlet.",
+      "new": "Boredom, frustration, or anxiety is almost always what sends a Doberman to the flower bed. Unlike scent hounds or terriers, Dobermans don't dig from a deeply wired prey or burrowing instinct, so this is a symptom rather than a breed-specific compulsion. An under-stimulated dog with high working intelligence and plenty of physical stamina will self-direct that energy destructively and problem-solve its own entertainment, and excavating the yard becomes a reliable outlet. Their personal-protection background demanded that mental engagement."
+    },
+    {
+      "id": "0e47b655-950b-4ee7-82ac-9027138811e6",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Dobermans were purpose-bred by Karl Friedrich Louis Dobermann in the 1880s as personal protection dogs, not herding dogs, so true herding behavior is atypical for the breed. However, their high prey drive, intense focus, and strong working-dog energy can occasionally manifest as chase-and-nip behavior directed at moving feet, children, or joggers — driven by predatory motor patterns rather than any herding instinct. Adolescent Dobermans with insufficient mental and physical stimulation are the most likely culprits, as their powerful working drive has to go somewhere when it lacks a proper outlet.",
+      "new": "Chasing and nipping at moving feet, children, or joggers is atypical for a Doberman as true herding, but it does happen. High prey drive, intense focus, and strong working-dog energy can occasionally show up as chase-and-nip behavior driven by predatory motor patterns rather than any herding instinct. Adolescent Dobermans with insufficient mental and physical stimulation are the most likely culprits, as their powerful working drive has to go somewhere when it lacks a proper outlet."
+    },
+    {
+      "id": "a860aab2-10c7-459b-b71d-1a8aa76708b3",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Dobermans were purpose-bred by Karl Friedrich Louis Dobermann in the 1890s as personal protection dogs requiring explosive reactivity, intense drive, and the ability to act decisively without hesitation — traits that are the genetic opposite of calm impulse control. Their working lineage demands high arousal thresholds and a hair-trigger response system, meaning their nervous systems are literally wired to escalate quickly. Unlike many working breeds that have a clear 'off switch,' Dobermans carry a persistent alertness and mental charge that makes settling difficult without structured outlets.",
+      "new": "Calm impulse control runs against the Doberman's genetic grain. Explosive reactivity, intense drive, and decisive action without hesitation are the opposite of restraint, and they come with a high arousal threshold and a hair-trigger response system, so the nervous system is literally wired to escalate quickly. Unlike many working breeds with a clear 'off switch,' Dobermans carry a persistent alertness and mental charge that makes settling difficult without structured outlets."
+    },
+    {
+      "id": "993e981f-a3cb-442c-91dd-4519b0ed4c54",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Dobermans were bred by Karl Friedrich Louis Dobermann in the 1880s as personal protection dogs requiring an intense bond with a single handler, which means physical closeness and contact-seeking behavior is literally hardwired into the breed. Their working heritage as guard and police dogs demanded high social sensitivity and the need to be 'in sync' with their person at all times, making jumping a natural expression of greeting and bonding. Combined with their powerful, athletic build and explosive energy levels, a Doberman jumping up isn't just an annoyance — it's a 70-pound missile of affection that can knock adults off their feet.",
+      "new": "A Doberman jumping up is expressing a hardwired need for physical closeness and contact with a favorite person. High social sensitivity and the urge to be 'in sync' with their person make jumping a natural expression of greeting and bonding, a trait rooted in guard and police work. Add a powerful, athletic build and explosive energy, and it's not just an annoyance: it's a 70-pound missile of affection that can knock adults off their feet."
+    },
+    {
+      "id": "47079ba6-25a8-48cc-8e15-aa178976ba05",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Dobermans were purpose-bred by Karl Friedrich Louis Dobermann in the 1890s as personal protection dogs requiring both physical endurance and a strong forward drive — qualities that translate directly into powerful, determined leash pulling. Their muscular, athletic build combined with a working dog's need to cover ground efficiently means they naturally accelerate ahead of their handler rather than matching human pace. The Doberman's high intelligence and sensitivity to environmental stimuli means they lock onto interesting sights, smells, and sounds with intense focus, further amplifying the urge to surge forward.",
+      "new": "Powerful, determined pulling is the Doberman's natural walking style. A muscular, athletic build, physical endurance, and a strong forward drive mean they accelerate ahead of their handler rather than matching human pace, much like a working dog covering ground efficiently. High intelligence and sensitivity to the environment also make them lock onto interesting sights, smells, and sounds with intense focus, which amplifies the urge to surge forward."
+    },
+    {
+      "id": "29885369-c2ad-4eb6-9ad4-101386607c7a",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Dobermans were developed in the 1890s by Karl Friedrich Louis Dobermann specifically as personal protection dogs, selectively bred for bold engagement and mouth-based deterrence — meaning biting behavior is deeply wired into their working heritage. They are also highly intelligent, touch-sensitive dogs that use their mouths as a primary tool for interaction, exploration, and communication. Combined with their exceptional jaw strength and a strong drive to engage physically with people they bond to, mouthing in Dobermans carries significantly more force and urgency than in most companion breeds.",
+      "new": "Mouthing from a Doberman carries significantly more force and urgency than in most companion breeds. Exceptional jaw strength and a strong drive to engage physically with the people they bond to combine with an intelligent, touch-sensitive nature, so the mouth becomes a primary tool for interaction, exploration, and communication. Bold engagement and mouth-based deterrence were bred in as part of their protection work, so biting behavior is deeply wired."
+    },
+    {
+      "id": "5c802410-ac0c-46d6-a36b-b5528ac47e70",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Dobermans were purpose-bred as personal protection dogs requiring intense human bonding, which makes them highly attuned to their owner's emotional states — but this same sensitivity means stress, schedule disruption, or an unclear household hierarchy can trigger regression in housetraining. Their lean, low-body-fat physique also means faster digestion and metabolism than many breeds, producing more frequent and urgent elimination needs than owners anticipate. Additionally, Dobermans mature mentally later than they physically appear to, meaning a six-month-old Doberman looks like an adult dog but still has the impulse control of a puppy.",
+      "new": "Stress, schedule disruption, or an unclear household hierarchy can set back a Doberman's housetraining, because the same intense human bonding that makes them so attuned to their owner's emotional states also leaves them sensitive to upheaval. Their lean, low-body-fat physique means faster digestion and metabolism than many breeds, producing more frequent and urgent elimination needs than owners anticipate. Dobermans also mature mentally later than they physically appear to, so a six-month-old looks like an adult dog but still has the impulse control of a puppy."
+    },
+    {
+      "id": "89782c16-20fa-4cf6-ab14-725104e16297",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Dobermans were purpose-bred in the 1890s by Karl Friedrich Louis Dobermann as personal protection dogs, selecting intensely for alertness, suspicion of strangers, and a hair-trigger threat-assessment system. Their working lineage hardwires them to scan the environment constantly and assign threat status to novel stimuli — a trait that served protection work brilliantly but translates directly into reactive behavior on leash. Combined with an exceptionally high drive and emotional intensity, a Doberman's reaction to a perceived trigger is rarely subtle or brief.",
+      "new": "A Doberman's reaction to a perceived trigger is rarely subtle or brief. Exceptionally high drive and emotional intensity sit on top of a hair-trigger threat-assessment system, with alertness and suspicion of strangers selected for intensely. Dobermans are hardwired to scan the environment constantly and assign threat status to novel stimuli, a trait that served protection work brilliantly but translates directly into reactive behavior on leash."
+    },
+    {
+      "id": "87851136-a3b7-4d41-87e3-c26b19872b40",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Dobermans were bred by Karl Friedrich Louis Dobermann in the 1890s as personal protection dogs requiring intense situational awareness and independent threat assessment — traits that directly compete with reliable recall. Their working heritage demands they process environmental information autonomously rather than defer immediately to handler cues, meaning a Doberman's brain is constantly prioritizing and re-prioritizing stimuli. Combined with their exceptional athleticism and prey drive inherited from breeds like the Greyhound and Rottweiler in their lineage, a Doberman that decides to pursue something can cover enormous ground before an owner even processes what happened.",
+      "new": "Independent threat assessment and intense situational awareness compete directly with reliable recall in a Doberman. These dogs process environmental information autonomously rather than deferring immediately to handler cues, so the brain is constantly prioritizing and re-prioritizing stimuli. Add exceptional athleticism and prey drive, inherited from breeds like the Greyhound and Rottweiler in their lineage, and a Doberman that decides to pursue something can cover enormous ground before an owner even processes what happened."
+    },
+    {
+      "id": "5cf5d89a-9674-4738-bc72-663649428b39",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Dobermans were selectively bred by Karl Friedrich Louis Dobermann in 1890s Germany as personal protection dogs, with a core job of controlling access and defending valuables — instincts that translate directly into resource guarding behavior in a domestic setting. Their high intelligence and intense loyalty to a single handler means they form strong possessive associations around food, toys, and even favored people. Unlike scavenger-type breeds, Dobermans guard with deliberate, escalating intent, making their warnings calculated and their threshold for escalation tighter than many other breeds.",
+      "new": "Deliberate, escalating intent sets Doberman guarding apart from that of scavenger-type breeds, making the warnings calculated and the threshold for escalation tighter than in many other breeds. High intelligence and intense loyalty to a single handler create strong possessive associations around food, toys, and even favored people. Controlling access and defending valuables was a core part of the protection job, and those instincts translate directly into resource guarding in a domestic setting."
+    },
+    {
+      "id": "632c856b-b36c-48bc-aa7d-90c0bb66f90f",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Doberman Pinschers were selectively bred by Karl Friedrich Louis Dobermann in the 1880s to work in constant, intimate partnership with a single handler — alertness, loyalty, and human-bonding were literally engineered into the breed's foundation. This extreme human-orientation means Dobermans do not experience solitude as neutral; they experience it as a biological misalignment with their core working drive. Unlike more independent breeds, a Doberman's nervous system is primed to monitor and protect their person, so absence triggers a genuine physiological stress response rather than simple boredom.",
+      "new": "Absence hits a Doberman as a genuine physiological stress response rather than simple boredom. Extreme human-orientation means they don't experience solitude as neutral; they experience it as a biological misalignment with their core drive. Unlike more independent breeds, a Doberman's nervous system is primed to monitor and protect their person, a legacy of working in constant, intimate partnership with a single handler, where alertness, loyalty, and human-bonding were engineered in."
+    }
+  ]
+}

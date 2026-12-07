@@ -1,0 +1,113 @@
+{
+  "breed_slug": "pomsky",
+  "breed_name": "Pomsky",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:18:47.321Z",
+  "sections": [
+    {
+      "id": "3a9b766c-e3d5-4edb-a0e3-cc547cd0956d",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Pomskies inherit prey drive and territorial instincts from both the Siberian Husky and Pomeranian sides — the Husky's pack-hierarchy sensitivity combined with the Pomeranian's notorious 'small dog boldness' creates a dog that frequently challenges or reacts aggressively toward unfamiliar dogs. Huskies historically ran in competitive sled teams where same-sex rivalry and resource-based tension were common, and Pomeranians were bred as alert watchdogs who perceived strangers — including other dogs — as threats to their territory. The Pomsky often inherits both the Pomeranian's reactive threshold and the Husky's intensity, a particularly volatile combination in a small but high-energy package.",
+      "new": "Unfamiliar dogs often get challenged or snapped at by a Pomsky, who combines prey drive and territorial instincts from both sides of the family. The Husky's sensitivity to pack hierarchy meets the Pomeranian's notorious 'small dog boldness', and the result is a dog that frequently reacts aggressively to strangers of its own species. Sled-team Huskies saw same-sex rivalry and resource-based tension as routine, and the Pomeranian's watchdog habit of treating strangers, other dogs included, as threats to territory adds to it. The Pomsky often ends up with both the Pomeranian's reactive threshold and the Husky's intensity, a particularly volatile mix in a small but high-energy package."
+    },
+    {
+      "id": "746e686d-f9d5-4559-b06a-e5a928c6f48c",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Pomskies inherit vocal tendencies from both parent breeds — Huskies are famously communicative working dogs bred to vocalize in sled teams, while Pomeranians were developed as alert watchdogs with a strong instinct to sound alarms. This double-barreled genetic inheritance means Pomskies often treat barking as a primary communication tool rather than an occasional response. Their high intelligence and alertness, also inherited from both lines, means they are constantly scanning their environment for stimuli worth announcing.",
+      "new": "Pomskies tend to treat barking as a primary communication tool rather than an occasional response. Both parent breeds contribute: Huskies are famously communicative dogs that vocalize freely, and Pomeranians carry a strong instinct to sound alarms. That double-barreled inheritance is only part of it. High intelligence and alertness, also inherited from both lines, keep these dogs constantly scanning their environment for stimuli worth announcing."
+    },
+    {
+      "id": "e6cfd87b-6928-4caa-885a-abdc53f1305c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Pomskies inherit high-energy working drives from both the Siberian Husky and Pomeranian lineages — Huskies were bred to run for hours across tundra, while Pomeranians were once larger sled dogs themselves. When that physical and mental energy has nowhere to go, destructive chewing becomes a self-rewarding outlet for boredom and frustration. Additionally, Huskies are notorious chewers by nature, and that trait passes reliably into Pomsky offspring, often amplified by the breed's sharp intelligence demanding constant stimulation.",
+      "new": "When a Pomsky's physical and mental energy has nowhere to go, destructive chewing becomes a self-rewarding outlet for boredom and frustration. Both parent lines carry high-energy working drives, since Huskies can run for hours and Pomeranians trace back to larger sled dogs. Huskies are also notorious chewers by nature, and that trait passes reliably into Pomsky offspring, often amplified by a sharp intelligence that demands constant stimulation."
+    },
+    {
+      "id": "af7a5f1a-6af7-4dd2-b717-3bf58217480c",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Pomskies inherit the Husky's deeply ingrained pack mentality and vocal nature, meaning isolation in a crate triggers genuine distress rather than simple stubbornness. The Pomeranian side contributes a velcro-dog attachment style that amplifies separation anxiety, making confinement feel threatening even for short durations. Both parent breeds were historically bred to work closely alongside humans or in pack groups, leaving the Pomsky with almost no genetic predisposition for tolerating solitude.",
+      "new": "Real distress, not simple stubbornness, is what a Pomsky feels when shut in a crate alone. The Husky's deeply ingrained pack mentality and vocal nature turn isolation into a crisis, and the Pomeranian side contributes a velcro-dog attachment style that amplifies separation anxiety, so confinement feels threatening even for short stretches. With both parents having worked closely alongside humans or in pack groups, the Pomsky has almost no genetic predisposition for tolerating solitude."
+    },
+    {
+      "id": "4297dd93-2c5f-4e1d-9c11-6da1325f517b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Pomskies inherit strong digging instincts from both parent breeds — Siberian Huskies historically dug dens in frozen tundra for warmth and shelter, while Pomeranians descend from Nordic Spitz dogs bred to work in harsh climates where burrowing was a survival behavior. This combination means Pomskies often dig with a focused, purposeful intensity that goes beyond typical boredom-based digging. Their high prey drive, also inherited from both lines, adds a hunting dimension where they'll excavate obsessively after scents, rodents, or insects beneath the surface.",
+      "new": "A Pomsky digs with a focused, purposeful intensity that goes beyond typical boredom-based digging. Both parent breeds contribute: Siberian Huskies dug dens in frozen ground for warmth and shelter, and Pomeranians descend from Nordic Spitz dogs for whom burrowing was a survival behavior in harsh climates. Prey drive, also inherited from both lines, adds a hunting dimension, so they'll excavate obsessively after scents, rodents, or insects beneath the surface."
+    },
+    {
+      "id": "560b22f2-6900-4fb1-b499-1b144599cfe0",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Pomskies inherit strong herding instincts from their Siberian Husky lineage, which historically worked in coordinated pack movement, as well as prey-drive and chase reflexes that make moving targets—like ankles and feet—irresistible triggers. The Pomeranian side adds an alert, reactive temperament with a tendency toward impulsive, fast-twitch behaviors that amplify the nipping response. This combination creates a dog that is both highly motion-sensitive and bold enough to act on that impulse without much hesitation.",
+      "new": "Moving targets like ankles and feet are nearly irresistible to a Pomsky, thanks to chase reflexes and prey drive plus herding instincts from the Husky side, a lineage that moved in coordinated packs. The Pomeranian side adds an alert, reactive temperament with a tendency toward impulsive, fast-twitch behavior that amplifies the nipping response. The result is a dog that is both highly motion-sensitive and bold enough to act on the impulse without much hesitation."
+    },
+    {
+      "id": "13ffcd52-e2ed-4324-928a-090ae3228f17",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Pomskies inherit high-octane working drives from both parent breeds — the Siberian Husky was selectively bred to run 100+ miles per day, while the Pomeranian descended from larger sled-pulling Spitz dogs and retains a sharp, alert temperament. This combination produces a dog with a powerful need for physical and mental stimulation packed into a compact, often underestimated body. Without outlets that match these inherited drives, the excess energy expresses itself as zoomies, demand barking, jumping, and an inability to settle.",
+      "new": "Zoomies, demand barking, jumping, and an inability to settle are what the excess energy turns into when a Pomsky's outlets don't match its inherited drives. Both parent breeds supply high-octane working drive: the Husky was selectively bred to run 100+ miles per day, while the Pomeranian descends from larger sled-pulling Spitz dogs and retains a sharp, alert temperament. The result is a powerful need for physical and mental stimulation packed into a compact, often underestimated body."
+    },
+    {
+      "id": "c4e922a0-202b-4cce-8096-3f69365b7290",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Pomskies inherit the Husky's exuberant, high-energy social style and the Pomeranian's bold, attention-demanding personality — a combination that virtually guarantees enthusiastic jumping as a greeting ritual. Huskies were bred to work in close pack cooperation with both dogs and humans, making physical contact and expressive greetings deeply ingrained behaviors. The Pomeranian side adds a confident, 'I demand your attention' energy that makes these dogs genuinely believe jumping is the most logical way to connect with a person at face level.",
+      "new": "Enthusiastic jumping as a greeting ritual is close to guaranteed in a Pomsky, who blends the Husky's exuberant, high-energy social style with the Pomeranian's bold, attention-demanding personality. Huskies work in close cooperation with both dogs and humans, so physical contact and expressive greetings are deeply ingrained. The Pomeranian side adds a confident 'I demand your attention' energy, which leaves these dogs genuinely believing that jumping is the most logical way to connect with a person at face level."
+    },
+    {
+      "id": "127c7c5f-c61a-47b5-ad7c-f619e1baa3b4",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Pomskies inherit strong forward-drive genetics from both the Siberian Husky and Pomeranian — two breeds historically selected to move purposefully and with independence. Huskies were bred to run long distances in harness, meaning pulling against resistance is literally hardwired into their muscle memory and reward system. The Pomeranian side, originally a spitz-type sled dog before miniaturization, contributes alertness and a reactive temperament that amplifies leash tension whenever the environment gets stimulating.",
+      "new": "Pulling against resistance comes naturally to a Pomsky, because strong forward-drive genetics arrive from both the Siberian Husky and the Pomeranian, two breeds selected to move purposefully and with independence. Huskies were bred to run long distances in harness, so leaning into pressure is literally hardwired into their muscle memory and reward system. The Pomeranian side, a spitz-type sled dog before miniaturization, contributes alertness and a reactive temperament that amplifies leash tension whenever the environment gets stimulating."
+    },
+    {
+      "id": "69022b42-36b0-4110-be01-6dfca06ad8c7",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Pomskies inherit strong herding and predatory chase instincts from the Siberian Husky side combined with the Pomeranian's history as a spitz-type working dog — both lineages used their mouths as communication and control tools. Huskies in particular were bred to work in coordinated packs and use mouthing as social feedback, meaning mouth-to-skin contact is deeply hardwired into their behavioral repertoire. The Pomeranian ancestry adds a sharp, reactive temperament that can escalate mouthing into nipping when the dog is overstimulated or frustrated.",
+      "new": "Mouth-to-skin contact is deeply hardwired in the Pomsky's behavioral repertoire. Strong herding and predatory chase instincts from the Husky side combine with the Pomeranian's spitz-type working heritage, and both lineages used their mouths as communication and control tools. Huskies in particular use mouthing as social feedback within coordinated packs. The Pomeranian ancestry adds a sharp, reactive temperament that can escalate mouthing into nipping when the dog is overstimulated or frustrated."
+    },
+    {
+      "id": "deb3f915-bc89-4367-a2c8-3bf74a4d3372",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Pomskies inherit the independent, stubborn streak of both the Pomeranian and Siberian Husky, two breeds that were not selectively bred for close human compliance or eager-to-please behavior. Huskies historically operated as working sled dogs with minimal human micromanagement, giving them a self-directed mindset that makes them resistant to owner-imposed schedules. The Pomeranian side adds a small-dog confidence and territorial marking tendency, which can compound housebreaking challenges significantly.",
+      "new": "An independent, stubborn streak from both the Pomeranian and the Siberian Husky is what makes housebreaking a Pomsky hard, since neither parent breed was selected for close human compliance or eager-to-please behavior. The Husky side brings a self-directed mindset that resists owner-imposed schedules, reflecting a dog that works with minimal micromanagement. The Pomeranian side adds a small-dog confidence and a territorial marking tendency, which can compound the challenges significantly."
+    },
+    {
+      "id": "96f99f63-6217-40f6-b131-ce9f2a8339df",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Pomskies inherit a potent combination of the Siberian Husky's high environmental sensitivity and the Pomeranian's sharp, alert watchdog instincts — both breeds were historically bred to notice and react to changes in their surroundings with urgency. Huskies are pack-oriented working dogs accustomed to communicating loudly and dramatically, while Pomeranians were developed as alarm dogs, meaning reactivity is essentially baked into both sides of the genetic equation. This double-dose of vigilance and vocal expressiveness makes the Pomsky primed to over-respond to dogs, strangers, bikes, and novel stimuli even with consistent socialization efforts.",
+      "new": "Over-responding to dogs, strangers, bikes, and novel stimuli is what a Pomsky is primed to do, even with consistent socialization. The Siberian Husky's high environmental sensitivity combines with the Pomeranian's sharp, alert watchdog instincts, and both breeds notice and react to changes in their surroundings with urgency. Huskies communicate loudly and dramatically, and Pomeranians act as alarm dogs, so reactivity is essentially baked into both sides of the genetic equation. The double dose of vigilance and vocal expressiveness does the rest."
+    },
+    {
+      "id": "142306a1-6394-48e0-b3a4-ab620760f258",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Pomskies inherit strong independent and predatory drives from both Siberian Husky and Pomeranian ancestry — Huskies were bred to run vast distances with minimal handler direction, while Pomeranians retain a bold, self-sufficient terrier-like confidence that makes them selectively responsive. When a Pomsky catches a scent, spots movement, or simply decides the environment is more rewarding than you, their genetic programming actively overrides learned recall commands. Unlike biddable sporting breeds, neither parent breed was developed to defer to human cues under distraction, making reliable recall a fundamentally uphill battle.",
+      "new": "Reliable recall is a fundamentally uphill battle with a Pomsky, because their genetic programming actively overrides learned commands the moment they catch a scent, spot movement, or simply decide the environment is more rewarding than you. Strong independent and predatory drives come from both sides: Huskies run vast distances with minimal handler direction, while Pomeranians retain a bold, self-sufficient, terrier-like confidence that makes them selectively responsive. Unlike biddable sporting breeds, neither parent was developed to defer to human cues under distraction."
+    },
+    {
+      "id": "dabe60b8-579e-462d-b2d8-892a94bf6ae8",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Pomskies inherit strong resource-possessive instincts from both parent breeds — Siberian Huskies are competitive scavengers bred to compete for limited food in harsh arctic conditions, while Pomeranians are notorious 'big dog in a small body' personalities with outsized territorial confidence. This hybrid frequently produces a dog that combines the Husky's food-driven competitiveness with the Pomeranian's bold, reactive threshold, creating a dog that guards with intensity disproportionate to its size. The genetic unpredictability of first and second-generation Pomskies means resource guarding severity can vary wildly even within the same litter.",
+      "new": "Guarding with an intensity disproportionate to its size is common in the Pomsky, who combines the Husky's food-driven competitiveness with the Pomeranian's bold, reactive threshold. Siberian Huskies are competitive scavengers, shaped by scarce food in harsh arctic conditions, while Pomeranians are notorious 'big dog in a small body' personalities with outsized territorial confidence. Genetic unpredictability in first and second-generation Pomskies adds another layer, so the severity of resource guarding can vary wildly even within the same litter."
+    },
+    {
+      "id": "7567d89b-d3d4-48da-b194-236ff329e279",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Pomskies inherit intense pack-bonding instincts from both the Siberian Husky and Pomeranian lineages — Huskies historically ran in tight-knit sled teams and were never bred to work alone, while Pomeranians were developed as devoted companion dogs who shadowed royalty around the clock. This double dose of human-dependency creates a dog that is genuinely wired to be near its people at nearly all times. The Husky side also contributes high emotional reactivity and vocal expressiveness, meaning when separation distress hits, it hits loud and intensely.",
+      "new": "Wanting to be near their people nearly all the time is simply how a Pomsky is wired, a double dose of human-dependency from intense pack-bonding instincts on both sides. Huskies ran in tight-knit sled teams and were never meant to work alone, and Pomeranians were devoted companions who shadowed royalty around the clock. The Husky side also contributes high emotional reactivity and vocal expressiveness, so when separation distress hits, it hits loud and intensely."
+    }
+  ]
+}

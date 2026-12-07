@@ -1,0 +1,113 @@
+{
+  "breed_slug": "dutch-shepherd",
+  "breed_name": "Dutch Shepherd",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:39.517Z",
+  "sections": [
+    {
+      "id": "4ff7460f-2e38-4862-91d3-cb72a5a5a4f7",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Dutch Shepherds were bred as all-purpose working farm dogs in the Netherlands, expected to herd livestock, guard property, and patrol territory — roles that required sharp environmental awareness and a strong instinct to challenge perceived threats. Their working dog lineage, closely tied to Belgian Malinois lines, means they carry intense prey drive and a hair-trigger arousal threshold that can quickly escalate neutral dog encounters into reactive or aggressive confrontations. Unlike softer herding breeds, Dutch Shepherds were selected for tenacity and confidence, traits that translate into a dog that does not naturally defer to other dogs and will push back rather than disengage.",
+      "new": "Neutral dog encounters can flip into reactive or aggressive standoffs with a Dutch Shepherd because of a hair-trigger arousal threshold and intense prey drive, both closely tied to Belgian Malinois lines. Sharp environmental awareness and a strong instinct to challenge perceived threats add fuel, so another dog's approach gets read as something to settle rather than ignore. Unlike softer herding breeds, this one was selected for tenacity and confidence, which makes for a dog that does not naturally defer to other dogs and will push back rather than disengage."
+    },
+    {
+      "id": "ab79cc6e-a4ae-45e4-9a5e-92ede0276087",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Dutch Shepherds were bred as all-purpose farm dogs in the Netherlands, tasked with alerting farmers to strangers, herding livestock, and guarding property — roles that required vocal communication and a hair-trigger alert response. Their high prey drive and intense environmental awareness mean they are constantly scanning their surroundings, and barking is a deeply ingrained tool in their behavioral repertoire. Unlike softer breeds, Dutch Shepherds were selectively bred to be bold and confident in their alerts, making excessive barking feel not just natural but purposeful to the dog.",
+      "new": "Constant scanning of the surroundings is what feeds a Dutch Shepherd's barking, and a high prey drive and intense environmental awareness keep that scanning going. A hair-trigger alert response puts the voice at the center of their behavior, so barking is a deeply ingrained tool in their repertoire. Unlike softer breeds, they were selectively bred for vocal alerts that are bold and confident, and that makes excessive barking feel not just natural but purposeful to the dog."
+    },
+    {
+      "id": "a7b3bf0a-cff0-4240-a3cf-10155e252ace",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Dutch Shepherds were developed as all-purpose farm dogs in the Netherlands, bred to herd, guard, and work independently for long hours — meaning they carry an exceptionally high drive to stay mentally and physically occupied at all times. When that drive has no legitimate outlet, the breed's innate problem-solving intelligence turns destructive, and chewing becomes a self-rewarding coping mechanism. Unlike lower-drive breeds, a Dutch Shepherd with unmet needs doesn't simply rest — it actively seeks stimulation, and household items become the most accessible target.",
+      "new": "An exceptionally high drive to stay mentally and physically occupied at all times sits behind most Dutch Shepherd chewing, since this is a dog built to work independently for long hours. When that drive has no legitimate outlet, innate problem-solving intelligence turns destructive, and chewing becomes a self-rewarding coping mechanism. Unlike lower-drive breeds, a Dutch Shepherd with unmet needs doesn't simply rest. It actively seeks stimulation, and household items become the most accessible target."
+    },
+    {
+      "id": "59103d23-d337-4fbd-ad0c-3735ff48538c",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Dutch Shepherds were bred as versatile farm working dogs expected to move freely across large properties, herding livestock, guarding, and patrolling — confinement is fundamentally at odds with their genetic programming. Their high-drive, high-vigilance temperament means being enclosed triggers a strong stress response, as their instincts demand constant environmental monitoring and freedom of movement. Unlike some working breeds that tolerate downtime, Dutch Shepherds maintain near-constant alertness, making the forced stillness of a crate feel like a threat rather than a sanctuary.",
+      "new": "Near-constant alertness makes the forced stillness of a crate feel like a threat to a Dutch Shepherd rather than a sanctuary. A high-drive, high-vigilance temperament means being enclosed triggers a strong stress response, because their instincts demand constant environmental monitoring and freedom of movement. A versatile farm dog's need to roam large properties, herding, guarding, and patrolling, puts confinement fundamentally at odds with their genetic programming, and unlike some working breeds, they don't tolerate downtime well."
+    },
+    {
+      "id": "397038a7-a779-48ab-ac98-8b48bab9c370",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Dutch Shepherds were bred as all-purpose farm dogs in the Netherlands, expected to work long hours herding, guarding, and hunting vermin — all activities that required independent problem-solving and physical outlet. Their extremely high prey drive means they will instinctively dig toward scents of burrowing animals, rodents, or even interesting smells carried underground by wind or water. Unlike companion breeds, Dutch Shepherds were selectively bred to act on impulse without waiting for handler direction, making digging a deeply ingrained self-rewarding behavior rather than a casual habit.",
+      "new": "Digging turns into a deeply ingrained, self-rewarding behavior rather than a casual habit for the Dutch Shepherd. An extremely high prey drive sends them instinctively toward the scents of burrowing animals, rodents, or even interesting smells carried underground by wind or water. Unlike companion breeds, they were selectively bred to act on impulse without waiting for handler direction, and that independent problem-solving and need for a physical outlet make the dirt hard to resist."
+    },
+    {
+      "id": "27569fc5-bc49-47bd-87f6-0fcd3c072479",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Dutch Shepherds were selectively bred for centuries as all-purpose farm dogs in the Netherlands, specifically tasked with keeping flocks of sheep off crop fields and moving livestock through narrow village streets — work that demanded persistent nipping at heels to redirect movement. Unlike Border Collies who use eye stalking, Dutch Shepherds are physical herders who rely on contact and pressure, making ankle nipping a deeply hardwired motor pattern rather than a learned behavior. Their exceptionally high prey drive and biddability mean this instinct fires rapidly and intensely in response to any fast-moving target, including children, joggers, and the feet of their own owners.",
+      "new": "Heels draw nips from a Dutch Shepherd because contact and pressure are how this breed herds. Unlike Border Collies who use eye stalking, Dutch Shepherds are physical herders, which makes ankle nipping a deeply hardwired motor pattern rather than a learned behavior. Their exceptionally high prey drive and biddability mean the instinct fires rapidly and intensely in response to any fast-moving target, including children, joggers, and the feet of their own owners, much like the persistent heel work that once moved livestock through narrow village streets."
+    },
+    {
+      "id": "6eedee3f-5fa3-443e-85fd-00b6c47a3230",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Dutch Shepherds were bred as versatile all-day working farm dogs in the Netherlands, expected to herd, guard, and police with sustained intensity and rapid environmental responsiveness — traits that translate directly into explosive reactivity and near-constant arousal in a pet home. Their prey drive, handler focus, and stimulus sensitivity are calibrated for a working environment that provides 6–8 hours of purposeful activity daily, and when that outlet is absent, the nervous system essentially misfires. Unlike calmer herding breeds, Dutch Shepherds carry a particularly high motor pattern threshold, meaning they shift from calm to full-drive with minimal provocation.",
+      "new": "Explosive reactivity and near-constant arousal are what a Dutch Shepherd's energy looks like in a pet home. Prey drive, handler focus, and stimulus sensitivity are calibrated for a working environment that provides 6–8 hours of purposeful activity daily, and when that outlet is absent, the nervous system essentially misfires. Unlike calmer herding breeds, Dutch Shepherds carry a particularly high motor pattern threshold, meaning they shift from calm to full-drive with minimal provocation, a legacy of sustained intensity and rapid responsiveness."
+    },
+    {
+      "id": "4363e942-42ec-4076-a365-2393ca63f893",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Dutch Shepherds were bred as all-purpose working farm dogs and later refined for police and military work, both roles requiring intense physical engagement and close collaboration with a human handler. Their exceptionally high drive to make contact with people — especially their primary person — is hardwired through centuries of selective breeding for handler focus and physical biddability. Unlike breeds bred for more independent work, Dutch Shepherds crave proximity and tactile reinforcement, which manifests as explosive full-body greetings when their arousal spikes.",
+      "new": "Explosive full-body greetings come from a Dutch Shepherd's exceptionally high drive to make contact with people, especially their primary person. That drive is hardwired through centuries of selective breeding for handler focus and physical biddability, from farm work to police and military roles that demanded intense physical engagement and close collaboration. Unlike breeds bred for more independent work, Dutch Shepherds crave proximity and tactile reinforcement, and the jumping shows up whenever their arousal spikes."
+    },
+    {
+      "id": "d660ce48-1322-4272-8ad7-053860ce730d",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Dutch Shepherds were bred as all-purpose herding and working dogs in the Netherlands, selected for explosive forward drive, stamina, and the ability to cover ground quickly and independently. Their high prey drive and environmental sensitivity mean every walk is a high-stakes sensory experience they are neurologically compelled to pursue. Unlike companion breeds, Dutch Shepherds have deep working genetics that reward forward momentum — the leash is fundamentally at odds with their hardwired instinct to move, chase, and investigate.",
+      "new": "Leash tension fights a Dutch Shepherd's explosive forward drive, and that is why pulling comes so easily. A high prey drive and environmental sensitivity make every outing a high-stakes sensory experience they are neurologically compelled to pursue. Unlike companion breeds, Dutch Shepherds have deep working genetics, with stamina and the ability to cover ground quickly and independently, that reward moving forward. The leash is fundamentally at odds with their hardwired instinct to move, chase, and investigate."
+    },
+    {
+      "id": "6151a709-03f3-4796-bd1d-6adf6b7c8704",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Dutch Shepherds were developed as all-purpose farm dogs and later refined for police, military, and protection work — roles that required them to use their mouths as tools. Their herding heritage hardwired gripping and controlling movement through contact, while their high prey drive means fast-moving hands, feet, and children trigger an almost reflexive bite response. Unlike softer breeds, Dutch Shepherds have strong bite pressure and commit fully when they mouth, making what looks like 'play' feel more intense than with other dogs.",
+      "new": "Strong bite pressure and full commitment make a Dutch Shepherd's mouthing feel more intense than what other dogs deliver, even when it's meant as 'play.' Their herding heritage hardwired gripping and controlling movement through contact, while a high prey drive means fast-moving hands, feet, and children trigger an almost reflexive bite response. Unlike softer breeds, they were refined for police, military, and protection work, where the mouth is a tool."
+    },
+    {
+      "id": "e2069468-8382-434a-aced-c59f96121314",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Dutch Shepherds were bred as all-purpose farm working dogs in the Netherlands, spending most of their time outdoors herding, guarding, and patrolling large properties — meaning elimination outdoors was simply the natural default with little formal reinforcement needed. Their high intelligence and intense work drive means they learn quickly when focused, but their constant environmental scanning and arousal levels can override physical cues, causing them to delay or forget elimination during mentally stimulating outings. Additionally, their strong bonding instinct means a Dutch Shepherd kept in an inconsistent routine or with multiple handlers early in life may struggle to generalize the potty rules established by any one person.",
+      "new": "Delayed or forgotten elimination is a common snag with Dutch Shepherds, whose constant environmental scanning and arousal levels can override physical cues during mentally stimulating outings. High intelligence and intense work drive mean they learn quickly when focused, and a farm dog's outdoor life made elimination outside the natural default with little formal reinforcement needed. Additionally, their strong bonding instinct means a Dutch Shepherd kept in an inconsistent routine or with multiple handlers early in life may struggle to generalize the potty rules established by any one person."
+    },
+    {
+      "id": "76877668-2faa-460f-a11d-7816c9ce57ea",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Dutch Shepherds were bred for centuries as all-purpose farm dogs in the Netherlands, tasked with herding, guarding, and patrolling — roles that demanded a hair-trigger awareness of environmental changes and the confidence to act on perceived threats. This deep-seated guardian instinct means they are neurologically primed to notice, assess, and respond to anything that enters their perceived territory or disrupts routine. Combined with an extremely high prey drive inherited from their herding and police work lineage, moving stimuli like joggers, cyclists, and other dogs can instantly bypass the thinking brain and trigger an explosive reactive response.",
+      "new": "Joggers, cyclists, and other dogs can instantly bypass the thinking brain of a Dutch Shepherd and trigger an explosive reactive response. An extremely high prey drive, along with police-work and herding lineage, drives that reaction. A deep-seated guardian instinct leaves them neurologically primed to notice, assess, and respond to anything that enters their perceived territory or disrupts routine, with a hair-trigger awareness of environmental changes and the confidence to act on perceived threats."
+    },
+    {
+      "id": "2c97fadf-fc31-402c-a295-f8c9c7dd4d15",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Dutch Shepherds were bred as all-purpose farm dogs in the Netherlands, expected to make independent decisions while herding, drafting, and guarding — which means self-directed problem-solving is literally hardwired into the breed. When a high-value distraction appears, their working-dog brain registers it as a legitimate 'task' worth pursuing, and the recall command gets filtered out as less relevant than the environmental cue. Combined with an exceptionally high prey drive and stamina built for all-day fieldwork, a Dutch Shepherd in full pursuit mode has the physical and mental horsepower to sustain selective deafness far longer than most breeds.",
+      "new": "Selective deafness comes naturally to a Dutch Shepherd, because self-directed problem-solving is literally hardwired into the breed, a legacy of making independent decisions while herding, drafting, and guarding. When a high-value distraction appears, their working-dog brain registers it as a legitimate 'task' worth pursuing, and the recall command gets filtered out as less relevant than the environmental cue. With an exceptionally high prey drive and stamina built for all-day fieldwork, a Dutch Shepherd in full pursuit mode has the physical and mental horsepower to keep ignoring you far longer than most breeds."
+    },
+    {
+      "id": "ec892cd6-254c-4ab2-bb38-2601646e922f",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Dutch Shepherds were bred as versatile farm dogs responsible for independently managing livestock, property, and resources — roles that rewarded self-sufficient decision-making and territorial ownership without needing human input. This deep-seated drive to control and protect what falls within their perceived 'domain' translates directly into resource guarding behavior around food, toys, and resting spaces. Combined with their exceptionally high prey drive and possessive instincts around captured or acquired objects, Dutch Shepherds can develop intense guarding responses that are rooted in confident self-governance rather than fear.",
+      "new": "Intense guarding of food, toys, and resting spaces grows from a deep-seated drive to control and protect whatever falls within a Dutch Shepherd's perceived 'domain.' Combined with an exceptionally high prey drive and possessive instincts around captured or acquired objects, it can become a strong guarding response rooted in confident self-governance rather than fear. Self-sufficient decision-making and territorial ownership, rewarded in the breed's farm work without needing human input, run underneath it all."
+    },
+    {
+      "id": "c3be50aa-735a-4e96-97ad-4a2c833cd511",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Dutch Shepherds were bred for centuries as all-purpose farm dogs working in constant partnership with a single handler, making them hardwired to orient their world around one person or tight social unit. Their herding and military/police working heritage selected heavily for handler-focus and cooperative teamwork, meaning isolation feels fundamentally counter to their genetic programming. Unlike more independent breeds, the Dutch Shepherd's drive to work alongside humans isn't a preference — it's a deeply embedded behavioral instinct that makes solitude genuinely distressing.",
+      "new": "For a Dutch Shepherd, solitude is genuinely distressing because the drive to work alongside humans isn't a preference. It's a deeply embedded behavioral instinct. Hardwired to orient their world around one person or tight social unit, they were selected heavily for handler focus and cooperative teamwork, from constant partnership on the farm to police and military work. Isolation feels fundamentally counter to that genetic programming, unlike with more independent breeds."
+    }
+  ]
+}

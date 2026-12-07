@@ -1,0 +1,113 @@
+{
+  "breed_slug": "chesapeake-bay-retriever",
+  "breed_name": "Chesapeake Bay Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:13.648Z",
+  "sections": [
+    {
+      "id": "5b0d97e2-2c66-4a74-bcc5-e1b1e903b202",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Chesapeake Bay Retrievers were bred as rugged, independent working dogs who often operated alone or in small units on harsh Chesapeake Bay duck hunting expeditions, developing a strong territorial and possessive nature unlike the more socially cooperative Labrador or Golden Retriever. Their history includes guarding the hunter's boat and decoys from strangers and other dogs, hardwiring a suspicious, resource-protective response toward unfamiliar canines. Unlike other retriever breeds selectively bred for amiability, Chessies were valued for their toughness and tenacity, traits that translate directly into same-sex aggression and inter-dog conflict.",
+      "new": "Suspicion and possessiveness toward unfamiliar canines are baked into the Chessie's temperament, and they show up as same-sex aggression and inter-dog conflict. Unlike the more socially cooperative Labrador or Golden Retriever, a Chessie tends to be territorial and protective of what it considers its own. Toughness and tenacity were prized in this breed over amiability, and those traits translate directly into standoffs with other dogs. Part of the wariness comes from the breed's old job of guarding the hunter's boat and decoys from strangers and other dogs, which hardwired a resource-protective response toward unfamiliar canines."
+    },
+    {
+      "id": "1bfa35fd-e1ed-43f2-886a-a94871b8ed81",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in harsh Chesapeake Bay conditions, alerting hunters to incoming waterfowl and guarding the boat and retrieved game — vocal communication was literally part of the job. Unlike more biddable retrievers, Chessies carry a strong protective, territorial instinct that translates directly into alarm and guard barking in domestic settings. Their high-drive, self-reliant nature means they are confident in making their own decisions about what warrants a vocal response, and they rarely second-guess themselves.",
+      "new": "Alarm and guard barking come naturally to a Chessie, because a strong protective, territorial instinct turns every unfamiliar sound or visitor into something worth announcing. Unlike more biddable retrievers, these dogs are confident in making their own decisions about what warrants a vocal response, and they rarely second-guess themselves. Their high-drive, self-reliant nature keeps the volume up. Vocal communication was literally part of the breed's original job of alerting hunters and guarding the boat and retrieved game, and that carries straight into the living room."
+    },
+    {
+      "id": "b5dd1087-30d6-45fc-9f83-b0e46f3a2655",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Chesapeake Bay Retrievers were bred to work relentlessly in freezing Mid-Atlantic waters, retrieving hundreds of ducks per day — a job that demanded an exceptionally powerful jaw, high stamina, and near-obsessive drive to hold and carry objects. When that oral fixation and physical energy have no legitimate outlet, the Chessie redirects both into destructive chewing with a force and determination that surpasses most other retriever breeds. Unlike their Labrador cousins, Chessies are also notably more independent and stubborn, meaning they are less likely to defer to owner correction and more likely to persist in self-rewarding behaviors like chewing.",
+      "new": "Few retrievers can wreck a household as thoroughly as a Chessie with energy to burn, because an exceptionally powerful jaw and a near-obsessive drive to hold and carry objects get redirected into destructive chewing when they have no legitimate outlet. The force and determination involved surpass most other retriever breeds. Add the Chessie's independent, stubborn streak, which is stronger than in its Labrador cousins, and you get a dog less likely to defer to owner correction and more likely to persist in self-rewarding behaviors like chewing. High stamina keeps the whole cycle going."
+    },
+    {
+      "id": "8c61ebaa-763f-46b0-86b3-bb65f71181c7",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in harsh conditions, retrieving waterfowl for hours without constant handler direction — a history that produced a dog with exceptional self-reliance and stubbornness that translates poorly to confinement. Unlike Labs or Goldens, Chessies have a notably strong-willed, assertive temperament and a lower tolerance for situations they perceive as pointless or frustrating. Their working heritage also means they carry high physical and mental energy that makes stillness in a small space feel genuinely intolerable rather than simply unfamiliar.",
+      "new": "Stillness in a small space can feel genuinely intolerable to a Chessie rather than simply unfamiliar, because high physical and mental energy has nowhere to go. Exceptional self-reliance and stubbornness translate poorly to confinement, and unlike Labs or Goldens, Chessies have a strong-willed, assertive temperament and a lower tolerance for situations they perceive as pointless or frustrating. A crate often lands squarely in that category. Their working heritage of retrieving for hours without constant handler direction shows up as a dog that resists being shut away."
+    },
+    {
+      "id": "465b7a52-39f3-4014-a3ef-dc6c2f376ff7",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Chesapeake Bay Retrievers were bred to work the icy, rugged shores of the Chesapeake Bay, retrieving waterfowl in punishing conditions — a job that required independent problem-solving and tenacious physical drive. That same stubborn self-sufficiency means Chessies will invent their own outlets when their working energy has nowhere to go, and digging is a natural consequence of pent-up drive in a dog built for relentless physical labor. Unlike softer retrievers, Chessies have a notably high frustration tolerance and will pursue self-rewarding behaviors like digging with unusual persistence and conviction.",
+      "new": "Pent-up working energy with nowhere to go is what sends a Chessie to the dirt, since digging is a natural consequence of drive in a dog built for relentless physical labor. Stubborn self-sufficiency means the dog will invent its own outlets rather than wait for you to provide one. Unlike softer retrievers, Chessies have a notably high frustration tolerance and pursue self-rewarding behaviors like digging with unusual persistence and conviction. That independent problem-solving and tenacious physical drive were essential on the icy shores where the breed worked."
+    },
+    {
+      "id": "e350ecf2-6f36-462d-98e5-bef1b2859cd1",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Chesapeake Bay Retrievers were bred exclusively as waterfowl retrievers, not herding dogs, so true herding instinct is not part of their genetic makeup. However, their intense prey drive, high energy, and 'willful' independent temperament can manifest as ankle nipping and chasing behavior — particularly in puppies and adolescents — as a misdirected outlet for pent-up drive with no waterfowl to chase. This breed is also notably mouthy due to their soft-mouth retriever genetics, making nipping a more likely behavioral expression than it would be in lower-drive breeds.",
+      "new": "Ankle nipping and chasing in a Chessie is a misdirected outlet rather than true herding, since the breed has no herding instinct in its genetic makeup. Intense prey drive, high energy, and a willful, independent temperament can all fuel it, particularly in puppies and adolescents, when there is no waterfowl to chase and drive has nowhere else to go. The breed is also notably mouthy because of its soft-mouth retriever genetics, which makes nipping a more likely behavioral expression than it would be in lower-drive breeds."
+    },
+    {
+      "id": "818eead1-6d1e-4c79-8e6c-91d6df408aa9",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Chesapeake Bay Retrievers were bred to work grueling all-day waterfowl hunts in frigid, rough conditions, giving them near-inexhaustible physical stamina and an intensely driven work ethic that demands an outlet. Unlike softer retrievers, Chessies were selectively bred for tenacity and independent decision-making in the field, which translates to a dog that pushes boundaries and resists deferring to human control when aroused. This combination of high physical drive and self-reliant temperament makes impulse control fundamentally harder to establish than in more biddable retriever breeds.",
+      "new": "Near-inexhaustible physical stamina and an intensely driven work ethic leave the Chessie with energy that demands an outlet, and impulse control is fundamentally harder to establish than in more biddable retriever breeds. Tenacity and independent decision-making were selected for in the field, which translates to a dog that pushes boundaries and resists deferring to human control when aroused. That combination of high physical drive and self-reliant temperament comes from grueling all-day waterfowl hunts in frigid, rough conditions."
+    },
+    {
+      "id": "2cdc4101-c97b-468a-9831-72cbd48498f7",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Chesapeake Bay Retrievers were bred to work intimately alongside duck hunters in harsh conditions, developing an intense physical bond and people-oriented drive that often manifests as exuberant full-body greetings. Unlike more biddable retrievers, Chessies carry a famously willful, assertive temperament — they don't simply defer to human preferences the way a Labrador might, meaning they require real respect and consistent authority before they'll abandon a behavior they find rewarding. Their powerful, muscular build, developed for hauling heavy waterfowl out of icy water, makes their jumps especially forceful and potentially dangerous, even when their intent is purely affectionate.",
+      "new": "Exuberant full-body greetings are a natural fit for the Chessie, whose intense physical bond with its people and people-oriented drive spill over at the door. Unlike more biddable retrievers, Chessies carry a famously willful, assertive temperament and don't simply defer to human preferences the way a Labrador might, so they need real respect and consistent authority before they'll abandon a behavior they find rewarding. A powerful, muscular build, developed for hauling heavy waterfowl out of icy water, makes each jump especially forceful and potentially dangerous, even when the intent is purely affectionate."
+    },
+    {
+      "id": "fd6405d5-4fce-4d52-9481-a0f6583e6d17",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in brutal conditions, hunting waterfowl across icy Chesapeake Bay waters for hours without human direction — this self-reliance means they are hardwired to set their own pace and follow their nose rather than defer to a handler's lead. Their exceptional scenting ability and high-drive hunting instincts mean every walk is an overwhelming sensory mission, pulling them forward with genuine urgency. Unlike more handler-focused retrievers, Chessies carry a famously stubborn, willful streak that makes them resistant to redirecting their momentum once they've locked onto a scent or destination.",
+      "new": "Every walk is an overwhelming sensory mission for a Chessie, whose exceptional scenting ability and high-drive hunting instincts pull it forward with genuine urgency. Self-reliance means the dog is hardwired to set its own pace and follow its nose rather than defer to a handler's lead, a trait that goes back to hours of hunting without human direction. Unlike more handler-focused retrievers, Chessies carry a famously stubborn, willful streak that makes them resistant to redirecting their momentum once they've locked onto a scent or destination."
+    },
+    {
+      "id": "42add05c-1cfc-4895-b143-e13bebbd0307",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Chesapeake Bay Retrievers were bred to retrieve waterfowl in brutal conditions, requiring an exceptionally strong, hard mouth and tenacious grip to carry large ducks through icy Chesapeake Bay waters. Unlike softer-mouthed retrievers, the Chessie's bite pressure and oral drive is a deeply embedded working trait, not a casual habit. Combined with their intensely independent and dominant temperament, mouthing and nipping can quickly escalate into pushy, controlling behavior if the dog senses any hesitation or inconsistency from their owner.",
+      "new": "Bite pressure and oral drive are deeply embedded working traits in the Chessie, not casual habits, and they set it apart from softer-mouthed retrievers. An exceptionally strong, hard mouth and tenacious grip suit a dog bred to carry large ducks through icy water. Combined with an intensely independent and dominant temperament, mouthing and nipping can quickly escalate into pushy, controlling behavior if the dog senses any hesitation or inconsistency from its owner."
+    },
+    {
+      "id": "b92a8196-c184-4bdc-8e3f-dd24aaf1c5ca",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in harsh, cold-water conditions, which developed a strong-willed, self-reliant temperament that makes them resistant to direction they haven't personally decided to follow. Unlike more eager-to-please retrievers, Chessies have a stubborn streak rooted in generations of working without constant handler guidance, meaning they may understand what you want but choose to test whether the rule truly applies to them. Their high pain tolerance and stoic nature also means they're less sensitive to mild corrections or praise, requiring owners to be unusually consistent and clear before the Chessie accepts a new behavioral norm.",
+      "new": "Resistance to direction the dog hasn't personally decided to follow is what complicates potty training in a Chessie, whose strong-willed, self-reliant temperament comes from generations of working in cold water without constant handler guidance. Unlike more eager-to-please retrievers, a Chessie may understand what you want but choose to test whether the rule truly applies. High pain tolerance and a stoic nature also mean the dog is less sensitive to mild corrections or praise, so owners must be unusually consistent and clear before the Chessie accepts a new behavioral norm."
+    },
+    {
+      "id": "fb6aa173-2bf1-48f8-aa5b-e0c5fa115a82",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in harsh, unpredictable conditions along the Chesapeake Bay, developing a hardwired wariness and territorial assertiveness that distinguishes them sharply from more sociable retriever breeds. Unlike Labradors or Goldens, Chessies were selectively bred to guard equipment, waterfowl, and their hunter's property between retrieves, building a deeply ingrained suspicion of strangers and strange dogs. This protective drive, combined with their exceptional tenacity and low threshold for arousal around movement and perceived intrusions, makes reactivity a natural expression of their working heritage rather than a behavioral flaw.",
+      "new": "A hardwired wariness and territorial assertiveness set the Chessie sharply apart from more sociable retriever breeds, and reactivity is a natural expression of that rather than a behavioral flaw. Suspicion of strangers and strange dogs runs deep, and it combines with exceptional tenacity and a low threshold for arousal around movement and perceived intrusions. Unlike Labradors or Goldens, Chessies were selectively bred to guard equipment, waterfowl, and their hunter's property between retrieves, which built that protective drive into the working heritage."
+    },
+    {
+      "id": "8283787d-0d79-4058-b30e-0a893b887c3e",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in brutal conditions on the Chesapeake Bay, making autonomous decisions without constant handler direction — a trait that directly conflicts with reliable recall. Unlike Labradors or Goldens bred for biddable teamwork, Chessies were selected for tenacity and self-reliance, meaning they are hardwired to follow their nose and their own judgment over a human's command. Their powerful prey and retrieve drive means that once locked onto a bird, scent trail, or interesting distraction, the owner's voice is simply background noise to a dog doing exactly what generations of breeding intended.",
+      "new": "A Chessie is hardwired to follow its nose and its own judgment over a human's command, which is why recall so often fails. Tenacity and self-reliance were selected for over biddable teamwork, unlike in Labradors or Goldens, and autonomous decision-making without constant handler direction directly conflicts with coming when called. Powerful prey and retrieve drive finish the job: locked onto a bird, scent trail, or interesting distraction, the owner's voice becomes simply background noise to a dog doing exactly what generations of breeding intended."
+    },
+    {
+      "id": "5ae9f643-3af3-4875-abb0-773c4306ba2b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Chesapeake Bay Retrievers were bred to work independently in harsh Chesapeake Bay conditions, retrieving ducks that hunters couldn't easily recover themselves — this self-reliant, possessive relationship with retrieved game is deeply embedded in their genetics. Unlike Labrador or Golden Retrievers who were bred to deliver birds cooperatively to hunters, Chessies historically 'owned' their retrieve and were valued for their tenacious grip and drive to hold onto waterfowl. This hardwired possessiveness transfers directly to food, toys, and valued resting spots, making resource guarding a natural expression of their working breed heritage rather than a learned behavior.",
+      "new": "Possessiveness over food, toys, and valued resting spots is a natural expression of the Chessie's working heritage rather than a learned behavior. It transfers directly from a hardwired, self-reliant, possessive relationship with retrieved game. Unlike Labrador or Golden Retrievers, who were bred to deliver birds cooperatively to hunters, Chessies historically 'owned' their retrieve and were valued for a tenacious grip and a drive to hold onto waterfowl. That sense of ownership is deeply embedded in their genetics."
+    },
+    {
+      "id": "f5a6449c-ce07-49ac-a900-fe2e12434533",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Chesapeake Bay Retrievers were bred to work alongside hunters in grueling conditions on the Chesapeake Bay, forming an intensely bonded working partnership with a single handler or small hunting party. This deep one-person loyalty, combined with their high working drive and need for purposeful activity, means they struggle profoundly when separated from their primary person with nothing to channel their energy toward. Unlike Labs or Goldens bred for broader sociability, Chessies bond selectively and intensely, making the absence of their chosen person feel particularly destabilizing.",
+      "new": "Being apart from their primary person hits a Chessie hard, because deep one-person loyalty combines with high working drive and a need for purposeful activity, leaving the dog with nothing to channel its energy toward. Unlike Labs or Goldens, bred for broader sociability, Chessies bond selectively and intensely, so the absence of their chosen person feels particularly destabilizing. That pattern traces to an intensely bonded working partnership with a single handler or small hunting party."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "boxer",
+  "breed_name": "Boxer",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:34.254Z",
+  "sections": [
+    {
+      "id": "7bb67ce3-66d0-4f42-91b7-1d341a127aae",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Boxers were developed from German Bullenbeisser hunting dogs crossed with Mastiff-type breeds, selectively bred for gripping, tenacity, and high arousal during confrontation — traits that translate directly into reactive or offensive behavior toward unfamiliar dogs. They are an intensely physical breed that communicates through body slamming, bouncing, and direct face-to-face contact, which most other dogs read as a challenge or threat. Additionally, Boxers are known for their high prey drive and play intensity, meaning their 'just playing' threshold can escalate into genuine conflict faster than owners anticipate.",
+      "new": "A Boxer's physical style of communicating, with body slamming, bouncing, and direct face-to-face contact, is what most other dogs read as a challenge or threat, and that is where trouble with unfamiliar dogs usually begins. Boxers are also known for high prey drive and play intensity, so a 'just playing' threshold can escalate into genuine conflict faster than owners anticipate. Their tenacity and high arousal during confrontation, which come from the gripping dogs behind the breed, translate directly into reactive or offensive behavior toward strangers of the canine kind."
+    },
+    {
+      "id": "51a81a7f-42e6-4a9b-a2e4-5e4445628245",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Boxers were bred as working dogs used for hunting, guarding, and messenger duties, giving them a strong protective instinct and a natural tendency to vocalize as an alert mechanism. Their high emotional sensitivity and deep bond with their family means they bark not just at threats but out of excitement, frustration, and separation anxiety — emotions Boxers feel intensely. Combined with their clownish, attention-seeking personality, barking quickly becomes a reinforced communication tool they rely on heavily.",
+      "new": "Boxers bark for far more reasons than a threat at the door. Their high emotional sensitivity and deep bond with the family mean they bark out of excitement, frustration, and separation anxiety, emotions they feel intensely. Add a strong protective instinct and a natural tendency to vocalize as an alert, plus a clownish, attention-seeking personality, and barking quickly becomes a reinforced communication tool they rely on heavily."
+    },
+    {
+      "id": "59e3a6a8-f1a9-4bf0-98f7-45742d9d1016",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Boxers were bred as working dogs — used for hunting, bull-baiting, and later as messenger and guard dogs — giving them an exceptionally powerful jaw and an innate need to use it. Their mouthy nature is deeply hardwired; Boxers were literally named in part for their tendency to use their front limbs and mouth in play and work. Combined with a high prey drive, boundless energy, and a breed-typical slow mental maturity that extends well into adulthood, Boxers have both the physical tools and the neurological drive to chew destructively when understimulated.",
+      "new": "An exceptionally powerful jaw and an innate need to use it make a bored Boxer a serious chewer. Their mouthy nature is deeply hardwired; Boxers were literally named in part for their tendency to use their front limbs and mouth in play and work. Combined with a high prey drive, boundless energy, and a breed-typical slow mental maturity that extends well into adulthood, Boxers have both the physical tools and the neurological drive to chew destructively when understimulated."
+    },
+    {
+      "id": "91294f2b-7f71-4fed-a43f-f1b39dccbbf8",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Boxers were developed as working dogs bred for close human companionship, guarding, and even wartime messenger and pack-carrying duties — roles that required constant proximity to their handlers. This deep-rooted human-bonding drive means confinement away from their people triggers genuine emotional distress rather than simple impatience. Additionally, Boxers are classified as a brachycephalic breed, meaning stress-induced panting in a confined space can escalate anxiety faster than in longer-muzzled dogs.",
+      "new": "Confinement away from their people triggers genuine emotional distress in a Boxer rather than simple impatience. That comes from a deep-rooted human-bonding drive, the kind that comes from generations of close companionship with handlers. On top of that, Boxers are a brachycephalic breed, so stress-induced panting in a confined space can escalate anxiety faster than in longer-muzzled dogs."
+    },
+    {
+      "id": "5c38cbcf-164d-47bf-a30e-159349eed074",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Boxers were developed as working dogs descended from hunting and bull-baiting lines, giving them a powerful prey drive and a restless, high-energy temperament that demands an outlet. When that energy has nowhere productive to go, digging becomes a self-rewarding behavior that satisfies their instinct to 'work.' Boxers are also notorious for boredom-driven mischief — they are highly intelligent dogs that become destructive when understimulated, and the physical sensation of digging provides both mental engagement and physical release.",
+      "new": "When a Boxer's restless, high-energy temperament has nowhere productive to go, digging becomes a self-rewarding behavior that satisfies the instinct to 'work.' A powerful prey drive adds to the urge. Boxers are also notorious for boredom-driven mischief; they are highly intelligent dogs that become destructive when understimulated, and the physical sensation of digging provides both mental engagement and physical release."
+    },
+    {
+      "id": "feee9461-8b18-4e32-a960-ec32ed94555a",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Boxers were developed as working dogs descending from German Bullenbeisser lines used to chase and grip large game, meaning they carry strong chase and mouthing instincts hardwired into their DNA. While not true herding dogs, Boxers possess high play-drive and an exuberant, boisterous energy that can manifest as chasing and nipping at moving feet and ankles — especially in puppies who haven't yet learned bite inhibition. Their natural tendency to use their mouths and paws expressively, combined with a clownish, excitable temperament, makes ankle movement irresistibly triggering during high-energy moments.",
+      "new": "Moving feet and ankles are irresistibly triggering to a Boxer during high-energy moments, though the cause is not true herding. Boxers have a high play drive and an exuberant, boisterous energy that can show up as chasing and nipping, especially in puppies who haven't yet learned bite inhibition. Their natural tendency to use their mouths and paws expressively, combined with a clownish, excitable temperament and strong chase and mouthing instincts, does the rest."
+    },
+    {
+      "id": "4e09b5dc-7711-4166-98c5-2d854d66e8ed",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Boxers were developed as working bull-baiting and later courier/guard dogs, bred specifically for explosive bursts of physical engagement and persistent drive — traits that translate directly into a dog that struggles to regulate arousal in domestic settings. They retain a juvenilized, 'forever puppy' temperament known as neoteny, meaning their brain is wired to stay in a high-play, high-stimulation state far longer than many other breeds. Combined with their naturally high prey drive and athleticism, impulse control doesn't come factory-installed in a Boxer — it has to be deliberately built.",
+      "new": "Impulse control doesn't come factory-installed in a Boxer; it has to be deliberately built. Boxers retain a juvenilized, 'forever puppy' temperament known as neoteny, meaning their brain is wired to stay in a high-play, high-stimulation state far longer than many other breeds. Add a naturally high prey drive and athleticism, plus a build for explosive bursts of physical engagement and persistent drive, and you get a dog that struggles to regulate arousal in domestic settings."
+    },
+    {
+      "id": "a7bfd8ae-26e0-4b66-8ced-4540c165f2ea",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Boxers were originally bred as working dogs for hunting, guarding, and close human collaboration, which hardwired them for intense physical contact and engagement with people. Their name itself reflects their breed trait of using their front paws expressively, and jumping is a natural extension of this pawing, greeting behavior. Boxers are also an exceptionally people-oriented breed with a puppy-like exuberance that persists well into adulthood, making them genuinely compelled to get face-to-face with the humans they adore.",
+      "new": "For a Boxer, jumping is a natural extension of the pawing, greeting behavior the breed is named for, since they use their front paws expressively. Boxers are also exceptionally people-oriented, with a puppy-like exuberance that persists well into adulthood, so they feel genuinely compelled to get face-to-face with the humans they adore. A drive for intense physical contact and engagement with people, hardwired over generations of close collaboration, pushes them upward."
+    },
+    {
+      "id": "c67fc1f2-a2f5-4864-a708-d9206d299628",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Boxers were developed in Germany as working dogs descended from hunting and bull-baiting lines, bred to chase, pursue, and engage with intensity — forward momentum is essentially hardwired into their muscle memory. Their powerful, muscular build combined with a naturally exuberant and explosive energy output means they physically can generate enormous leash pressure with little effort. Additionally, Boxers are famously 'in your face' dogs with a high arousal threshold, meaning external stimuli like other dogs, people, and smells can quickly send their excitement into overdrive, overriding any impulse control.",
+      "new": "A powerful, muscular build combined with a naturally exuberant and explosive energy output means a Boxer can physically generate enormous leash pressure with little effort. Forward momentum is essentially hardwired into their muscle memory, a legacy of chase-and-pursue dogs. Boxers are also famously 'in your face' dogs with a high arousal threshold, so other dogs, people, and smells can quickly send their excitement into overdrive, overriding any impulse control."
+    },
+    {
+      "id": "15635980-b595-47b2-b8bd-7901c2bee8ea",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Boxers were developed as bull-baiting and later working catch dogs, bred to grip and hold with their mouths — mouthing is literally written into their genetic blueprint. They are also classified as a brachycephalic breed whose very name references their distinctive habit of 'boxing' with their front paws in play, which is almost always accompanied by enthusiastic mouthing. Boxers retain a strong neotenic (puppy-like) temperament well into adulthood, meaning the playful mouthing that most breeds outgrow naturally can persist far longer in this breed.",
+      "new": "Mouthing is literally written into the Boxer's genetic blueprint, since the breed was built to grip and hold with its mouth. The breed's name references its distinctive habit of 'boxing' with the front paws in play, which is almost always accompanied by enthusiastic mouthing. Boxers also retain a strong neotenic (puppy-like) temperament well into adulthood, so the playful mouthing that most breeds outgrow naturally can persist far longer. Their brachycephalic structure adds to that distinctive, mouth-first style of play."
+    },
+    {
+      "id": "ba61a474-0809-405a-9e61-d7625a82fc72",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Boxers were bred as working dogs requiring bursts of intense physical activity, which means their bladder control is often secondary to their excitement and energy levels — a full bladder simply doesn't register when they're stimulated. Their famously slow mental maturation (Boxers are considered puppies well into their second year) means the neurological pathways that signal bladder urgency develop later than in many other breeds. Additionally, their deep desire to be near their people at all times means they resist signaling they need to go outside if it means separating from the family.",
+      "new": "A full bladder simply doesn't register when a Boxer is stimulated, because bladder control is often secondary to excitement and energy levels. Their famously slow mental maturation (Boxers are considered puppies well into their second year) means the neurological pathways that signal bladder urgency develop later than in many other breeds. Additionally, their deep desire to be near their people at all times means they resist signaling they need to go outside if it means separating from the family."
+    },
+    {
+      "id": "9704cfbf-44cf-44e3-b1c6-0f87e81ff59a",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Boxers were developed as working guard and hunting dogs, bred to be alert, physically assertive, and highly responsive to perceived threats or exciting stimuli — traits that translate directly into reactive outbursts on leash. Their bull-baiting and dogfighting ancestry gave them an intense drive to engage rather than disengage, making impulse control genuinely difficult for the breed. Boxers are also exceptionally expressive and emotionally sensitive dogs, meaning arousal levels spike fast and recovery back to a calm baseline takes longer than in many other breeds.",
+      "new": "On leash, a Boxer's arousal spikes fast and recovery back to a calm baseline takes longer than in many other breeds, because Boxers are exceptionally expressive and emotionally sensitive dogs. They are alert, physically assertive, and highly responsive to perceived threats or exciting stimuli, which translates directly into reactive outbursts. An intense drive to engage rather than disengage, inherited from bull-baiting and dogfighting ancestry, makes impulse control genuinely difficult for the breed."
+    },
+    {
+      "id": "04b28aed-ef94-43c6-95de-82cc96bf5f85",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Boxers were bred as working catch dogs used to hunt and hold large game, requiring independent decision-making and the drive to pursue quarry regardless of handler input — instincts that directly compete with reliable recall. They are also an intensely social, curious breed whose excitement about the environment, other dogs, and people creates a powerful competing motivator that overrides trained responses. Unlike herding breeds wired to check in with a human, Boxers were selected to act first and consult later.",
+      "new": "Excitement about the environment, other dogs, and people creates a powerful competing motivator that overrides a Boxer's trained responses, since this is an intensely social, curious breed. Boxers also carry a drive to pursue quarry regardless of handler input, along with a streak of independent decision-making, and those instincts directly compete with reliable recall. Unlike herding breeds wired to check in with a human, Boxers were selected to act first and consult later."
+    },
+    {
+      "id": "673795fe-38e4-4fe8-90e0-5f15c3c571d2",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Boxers were developed as working catch dogs and later used in butcher shops to control livestock, roles that required tenacity, physical confidence, and a strong grip on what they claimed. This history bred a dog with assertive ownership instincts and the physical boldness to back them up. Combined with their high food motivation and emotionally intense nature, Boxers can become deeply invested in controlling valued resources when boundaries are not clearly established early.",
+      "new": "Assertive ownership instincts, backed by real physical boldness, sit behind a Boxer's tendency to guard what it values. Tenacity, physical confidence, and a strong grip on whatever they claimed were part of the breed's makeup. Combined with high food motivation and an emotionally intense nature, Boxers can become deeply invested in controlling valued resources when boundaries are not clearly established early."
+    },
+    {
+      "id": "e5fd9cc8-f580-4daf-9c27-ca122bf04799",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Boxers were selectively bred as working companions and guard dogs that operated in constant partnership with humans, making solitude deeply unnatural to their genetic wiring. They bond with extreme intensity to their family unit — often described as 'velcro dogs' — because their historical role required them to be hyper-attuned to human presence and direction. This people-dependence, combined with their high emotional sensitivity and expressive temperament, means even brief departures can trigger a genuine panic response rather than mild restlessness.",
+      "new": "Even brief departures can trigger a genuine panic response in a Boxer rather than mild restlessness. Boxers bond with extreme intensity to their family unit, which is why they are often described as 'velcro dogs,' and solitude feels deeply unnatural to their genetic wiring. This people-dependence, combined with high emotional sensitivity and an expressive temperament, is amplified by a working past that kept them hyper-attuned to human presence and direction."
+    }
+  ]
+}

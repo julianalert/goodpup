@@ -1,0 +1,113 @@
+{
+  "breed_slug": "australian-cattle-dog",
+  "breed_name": "Australian Cattle Dog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:02.509Z",
+  "sections": [
+    {
+      "id": "abbb57d1-2055-4721-89e3-c38a89b27337",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Australian Cattle Dogs were selectively bred to control stubborn, unpredictable cattle through intense physical pressure, gripping, and hard-eyed staring — instincts that translate directly into confrontational behavior with other dogs. Their dingo heritage contributes a feral edge and strong resource-guarding mentality that most domesticated breeds lack. Unlike herding breeds bred to work cooperatively, ACDs were designed to dominate their charges, making social deference to other dogs feel fundamentally unnatural to them.",
+      "new": "Confrontation comes easily to an ACD around other dogs, because gripping, hard-eyed staring, and intense physical pressure are instincts built for controlling stubborn, unpredictable cattle, and they carry straight over into confrontational behavior. Dingo heritage adds a feral edge and a strong resource-guarding mentality that most domesticated breeds lack. Unlike herding breeds that work cooperatively, ACDs were designed to dominate their charges, so social deference to other dogs feels fundamentally unnatural to them."
+    },
+    {
+      "id": "97a2738d-96ac-43e8-863d-134d93a83930",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Australian Cattle Dogs were selectively bred to control livestock through a combination of eye, body pressure, and sharp, short barks to move stubborn cattle across vast Australian outback terrain. This working bark was a deliberate tool — not a nuisance — meaning centuries of breeding have hardwired vocalization as a primary problem-solving mechanism. When an ACD lacks sufficient work, mental stimulation, or perceives any movement or novelty as something requiring 'management,' that herding bark gets redirected at cars, strangers, other dogs, or even family members.",
+      "new": "Sharp, short barks aimed at cars, strangers, other dogs, or even family members are what you get when an ACD's herding bark is redirected, which happens when it lacks sufficient work or mental stimulation, or when any movement or novelty seems to need 'management.' That bark is a deliberate tool, used alongside eye and body pressure, not a nuisance, and centuries of breeding have hardwired vocalization as a primary problem-solving mechanism."
+    },
+    {
+      "id": "ca52ff0f-2693-4557-82de-b55a93913e64",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Australian Cattle Dogs were bred to work 12+ hour days mustering cattle across vast Australian outback stations, giving them a near-inexhaustible drive for physical and mental stimulation. When that hardwired work ethic has no outlet, the breed redirects its intensity into the environment — and chewing becomes a self-rewarding job they assign themselves. Unlike herding breeds that can partially self-soothe, ACDs have a particularly strong jaw and a persistent, problem-solving temperament that makes their destructive chewing especially thorough and damaging.",
+      "new": "Chewing becomes a self-rewarding job that an ACD assigns itself whenever its near-inexhaustible drive for physical and mental stimulation has no outlet. That hardwired work ethic doesn't switch off for lack of an assignment, so the breed redirects its intensity into the environment instead. Unlike herding breeds that can partially self-soothe, ACDs have a particularly strong jaw and a persistent, problem-solving temperament, which makes their destructive chewing especially thorough and damaging."
+    },
+    {
+      "id": "13552e38-27d5-4ba4-8cb6-e20873de262a",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Australian Cattle Dogs were bred over generations to work vast open cattle stations for 10-12 hours a day, making confinement feel fundamentally at odds with their hardwired need for constant movement and stimulation. Their strong independent problem-solving instincts — essential for mustering cattle without handler guidance — mean they actively work to escape confinement rather than simply accepting it. ACDs also form intense bonds with their primary person, making isolation in a crate trigger genuine distress rather than mild frustration.",
+      "new": "Escape attempts are the usual response when an ACD is crated, because these dogs actively work to get out rather than simply accept confinement. Their independent problem-solving instincts, essential for working without handler guidance, are part of it, and so is a hardwired need for constant movement and stimulation that puts confinement fundamentally at odds with their nature. ACDs also bond intensely with their primary person, so isolation in a crate triggers genuine distress rather than mild frustration."
+    },
+    {
+      "id": "03c53d26-409f-47db-8c82-9fcfb5f81ecb",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Australian Cattle Dogs were bred to work vast Australian outback terrain for 10-12 hours daily, and digging is a deeply embedded self-soothing and den-seeking behavior that activates when that physical and mental quota goes unmet. Their dingo ancestry contributes a strong instinct to dig cooling beds in hot weather and to cache food or toys as a survival behavior. Unlike many breeds where digging is purely boredom-driven, ACDs dig with a purposeful, problem-solving intensity that reflects their high prey drive and need to investigate and control their environment.",
+      "new": "Self-soothing and den-seeking, digging is a deeply embedded behavior that activates in an ACD whenever its daily physical and mental quota goes unmet. A dingo streak adds a strong instinct to dig cooling beds in hot weather and to cache food or toys as a survival behavior. Unlike many breeds where digging is purely boredom-driven, ACDs dig with a purposeful, problem-solving intensity that reflects their high prey drive and need to investigate and control their environment."
+    },
+    {
+      "id": "65a5003b-b25d-4a35-8826-3c4f1b74713c",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Australian Cattle Dogs were selectively bred over generations to muster cattle across vast Australian outback terrain by nipping at the heels of livestock — it is literally hardwired into their genetic blueprint as a working behavior, not a misbehavior. Unlike herding breeds that use eye and stalk techniques, ACDs were specifically developed as 'heelers,' meaning heel-nipping is their primary mechanism for controlling movement. This drive is so deeply instinctive that it activates involuntarily in response to fast-moving targets — including running children, joggers, cyclists, and unsuspecting ankles.",
+      "new": "Heel-nipping is the primary tool of a true heeler, and in an ACD it is literally hardwired into the genetic blueprint as a working behavior, not a misbehavior. Unlike herding breeds that use eye and stalk techniques, ACDs rely on contact at the heels to control movement. The drive is so deeply instinctive that it fires involuntarily in response to fast-moving targets, including running children, joggers, cyclists, and unsuspecting ankles."
+    },
+    {
+      "id": "5aa45006-5d8d-40b5-b3fb-a36bbef2e199",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Australian Cattle Dogs were selectively bred over generations to work cattle for 10-12 hours a day across rugged Australian terrain, requiring explosive bursts of energy, relentless drive, and split-second reactive decision-making. This herding instinct means their nervous system is wired for constant motion and environmental scanning — what looks like hyperactivity in a home setting is actually a working dog running at a fraction of its biological capacity. Unlike breeds with an 'off switch,' ACDs have a deeply ingrained 'on switch' that was never meant to be turned off.",
+      "new": "What looks like hyperactivity in a home setting is really a working dog running at a fraction of its biological capacity. The ACD's nervous system is wired for constant motion and environmental scanning, with explosive bursts of energy, relentless drive, and split-second reactive decision-making built in, all tied to that herding instinct. Unlike breeds with an 'off switch,' ACDs have a deeply ingrained 'on switch' that was never meant to be turned off."
+    },
+    {
+      "id": "fcf5b338-9e32-4bd5-80e2-0fd52db1ddd5",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Australian Cattle Dogs were selectively bred to control large livestock through intense physical contact, including nipping heels and using their body weight to redirect movement — jumping up is an extension of this same 'make contact to control' instinct applied to humans. Their working heritage also demands constant close proximity to their handler, and jumping is how they demand that engagement when they feel it's being withheld. Additionally, ACDs are exceptionally high-energy dogs with a strong herding drive, and jumping becomes an outlet for arousal when that drive has no appropriate target.",
+      "new": "Making contact to control is the instinct behind an ACD's jumping up: the breed uses intense physical contact, including nipping heels and body weight, to redirect movement, and jumping is that same impulse applied to humans. Wanting constant close proximity to their person is part of the picture too, and jumping is how they demand engagement when they feel it's being withheld. Additionally, ACDs are exceptionally high-energy dogs with a strong herding drive, and jumping becomes an outlet for arousal when that drive has no appropriate target."
+    },
+    {
+      "id": "6836d2c3-fca4-4fcd-a842-7c2f1b9d6cca",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Australian Cattle Dogs were bred to move livestock across vast Australian terrain by nipping at heels and persistently driving animals forward — forward momentum is literally hardwired into their working DNA. Their high pain tolerance, developed to withstand kicks from cattle, means leash pressure and collar corrections register as little more than background noise rather than a deterrent. Combined with an intense prey and herding drive that locks their focus onto anything moving ahead of them, ACDs treat a walk as a job to be executed at full speed.",
+      "new": "On leash, an ACD treats a walk as a job to be executed at full speed, with forward momentum literally hardwired into its working DNA and a persistent urge to drive ahead. Their high pain tolerance means leash pressure and collar corrections register as little more than background noise rather than a deterrent. Combined with an intense prey and herding drive that locks their focus onto anything moving ahead of them, pulling is simply how they carry out the job."
+    },
+    {
+      "id": "07fa5187-1ad6-4da2-8c4f-905466945c94",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Australian Cattle Dogs were selectively bred over generations to muster livestock by nipping at the heels of cattle — it is a deeply hardwired herding behavior, not simply puppy play. The ACD was specifically crossed with Dingo bloodlines to produce a dog with a harder, more persistent bite than other herding breeds, meaning their mouthing pressure tends to be significantly firmer than a Border Collie or Aussie. When there are no cattle to move, children, ankles, and hands become the default target for this deeply ingrained motor pattern.",
+      "new": "Mouthing pressure from an ACD tends to be significantly firmer than from a Border Collie or Aussie, because this is a deeply hardwired herding behavior, not simply puppy play. The ACD was specifically crossed with Dingo bloodlines to produce a dog with a harder, more persistent bite than other herding breeds. When there are no cattle to move, children, ankles, and hands become the default target for this deeply ingrained motor pattern of nipping at heels."
+    },
+    {
+      "id": "0de362e3-94cf-440a-a544-46bc040586ab",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Australian Cattle Dogs were bred for extreme endurance and independence on vast outback stations, making them accustomed to eliminating wherever and whenever the urge struck across open land — the concept of a designated bathroom zone is entirely foreign to their working heritage. Their high intelligence cuts both ways: they are quick to learn rules but equally quick to find loopholes, often distinguishing between 'when the owner is watching' and 'when they are not.' Additionally, their intense drive to stay active and engaged means they frequently hold elimination urges longer during stimulating activity, then urgently release the moment they return indoors and relax.",
+      "new": "Holding elimination urges during stimulating activity, then releasing them urgently the moment they come indoors and relax, is a classic ACD pattern, because their intense drive to stay active and engaged keeps them going longer than most dogs. Their high intelligence cuts both ways: they are quick to learn rules but equally quick to find loopholes, often distinguishing between 'when the owner is watching' and 'when they are not.' Add extreme endurance and independence, and the concept of a designated bathroom zone feels entirely foreign, as if eliminating wherever and whenever the urge strikes were perfectly normal."
+    },
+    {
+      "id": "b117fcef-3a96-466d-8bda-0e5970ac9acc",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Australian Cattle Dogs were selectively bred to control large, unpredictable livestock through intense stalking, eyeing, and heeling bites — behaviors that require hyper-vigilance toward moving targets and quick threat assessment. This hardwired surveillance instinct means their nervous system is constantly scanning the environment for things that move, approach, or behave erratically, making strangers, dogs, bikes, and joggers prime candidates for reactive responses. Unlike breeds bred for indifference to stimuli, ACDs were purpose-built to react decisively and with force, and that threshold is extremely low.",
+      "new": "Strangers, dogs, bikes, and joggers are prime triggers for an ACD, because its nervous system is constantly scanning the environment for things that move, approach, or behave erratically. That hardwired surveillance instinct comes with hyper-vigilance toward moving targets, quick threat assessment, and a readiness to stalk, eye, and heel-bite. Unlike breeds with indifference to stimuli, ACDs are purpose-built to react decisively and with force, and their threshold for doing so is extremely low."
+    },
+    {
+      "id": "5c3a07ea-39da-4ac2-b1d3-4e3091e04626",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Australian Cattle Dogs were selectively bred to work independently at vast distances from their handlers, making autonomous decision-making a deeply ingrained trait — not a flaw. Their herding ancestry means they are hardwired to assess situations and act on their own judgment, which directly competes with the recall command when something in the environment captures their working drive. When an ACD locks onto a moving target — a jogger, a bicycle, livestock, or even a blowing leaf — their prey-herding instinct essentially overrides the human-handler relationship entirely.",
+      "new": "Autonomous decision-making is a deeply ingrained trait in the ACD, not a flaw: these dogs are hardwired to assess situations and act on their own judgment, even far from their handler. That directly competes with the recall command when something in the environment captures their working drive. When an ACD locks onto a moving target, whether a jogger, a bicycle, livestock, or even a blowing leaf, its prey-herding instinct essentially overrides the human-handler relationship entirely."
+    },
+    {
+      "id": "eda10eea-5d88-48f5-ad88-39c53e076904",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Australian Cattle Dogs were bred to independently manage and control livestock, developing a strong instinct to claim and defend resources without human direction. Their heritage as working dogs who competed for food and space in harsh outback conditions hardwired a 'possession is ownership' mentality that transfers directly onto food, toys, and even resting spots. Unlike breeds bred for close human collaboration, ACDs were selected to make autonomous decisions under pressure, which means they resist yielding control — even to their owners.",
+      "new": "Claiming and defending food, toys, and even resting spots comes naturally to an ACD, which has a strong instinct to take charge of resources without human direction. That instinct feeds a 'possession is ownership' mentality that transfers directly onto food, toys, and favorite spots. Unlike breeds selected for close human collaboration, ACDs make autonomous decisions under pressure, which means they resist yielding control, even to their owners."
+    },
+    {
+      "id": "c2e672b7-2d1a-4da8-ad3b-20590872c26b",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Australian Cattle Dogs were selectively bred over generations to work in near-constant partnership with a single handler, spending entire days glued to one person's side while droving cattle across vast distances. This intense human-bonding drive — sometimes called 'velcro dog' behavior — means their nervous system is genuinely calibrated to expect continuous human presence as the baseline for safety. Unlike more independent breeds, ACDs experience true physiological stress when separated from their primary person because isolation is entirely foreign to everything their working heritage wired them for.",
+      "new": "'Velcro dog' behavior is the baseline for an ACD: an intense human-bonding drive means its nervous system is genuinely calibrated to expect continuous human presence as the foundation of safety, much like a dog glued to one person's side all day. Unlike more independent breeds, ACDs experience true physiological stress when separated from their primary person, because isolation is entirely foreign to everything they are wired for."
+    }
+  ]
+}

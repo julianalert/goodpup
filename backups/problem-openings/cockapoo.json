@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cockapoo",
+  "breed_name": "Cockapoo",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:24.041Z",
+  "sections": [
+    {
+      "id": "0e5fc443-79d9-4d33-9c92-1cc833bf7c02",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Cockapoos inherit a complex behavioral mix from two highly sensitive parent breeds — the Cocker Spaniel's soft, emotionally reactive temperament and the Poodle's sharp, alert intelligence can combine to create a dog that is easily overstimulated and quick to escalate when feeling uncertain around other dogs. Cocker Spaniels historically carry a predisposition toward what's known as 'rage syndrome' and resource-related reactivity, traits that can surface unpredictably in the crossbreed. Additionally, Cockapoos are bred primarily as companion dogs with no structured working outlet, which means arousal and frustration have nowhere productive to go, often spilling over into dog-directed aggression on leash or in social settings.",
+      "new": "A dog that is easily overstimulated and quick to escalate when feeling uncertain around other dogs is the pattern behind most Cockapoo aggression. The Cocker Spaniel's soft, emotionally reactive temperament and the Poodle's sharp, alert intelligence can combine into exactly that mix. Cocker Spaniels also carry a predisposition toward what's known as 'rage syndrome' and resource-related reactivity, traits that can surface unpredictably in the crossbreed. On top of that, Cockapoos are kept primarily as companion dogs with no structured working outlet, so arousal and frustration have nowhere productive to go, often spilling over into dog-directed aggression on leash or in social settings."
+    },
+    {
+      "id": "ae76de9c-c85a-40b2-99bb-315d20fc0ad9",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Cockapoos inherit vocal tendencies from both parent breeds — Cocker Spaniels were bred to flush and alert hunters with noise, while Poodles are highly reactive, intelligent dogs that vocalize when understimulated or anxious. This combination creates a dog that is both emotionally sensitive and hardwired to use barking as a primary communication tool. Their strong attachment to people, a hallmark of both parent breeds, also means they bark readily when left alone, when strangers approach, or when their environment feels unpredictable.",
+      "new": "Barking is a primary communication tool for a Cockapoo, which makes sense in a dog that is both emotionally sensitive and highly reactive. Both parent breeds contribute: Cocker Spaniels carry a noisy flushing-and-alerting streak, while Poodles are intelligent dogs that vocalize when understimulated or anxious. Their strong attachment to people, a hallmark of both parents, also means they bark readily when left alone, when strangers approach, or when their environment feels unpredictable."
+    },
+    {
+      "id": "999ee56e-9d69-40f1-8e98-85e926b088d2",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cockapoos inherit high energy and oral fixation from their Cocker Spaniel heritage, a breed historically bred to flush and retrieve game with their mouths — meaning mouthing and carrying objects is deeply hardwired into their DNA. Their Poodle ancestry adds exceptional intelligence and a low boredom threshold, so when mental stimulation is insufficient, they redirect that cognitive energy into destructive outlets. This combination creates a dog whose mouth is essentially their primary tool for exploring, coping, and self-entertaining.",
+      "new": "A Cockapoo's mouth is essentially its primary tool for exploring, coping, and self-entertaining. High energy and oral fixation come from the Cocker Spaniel side, a flushing and retrieving dog for whom mouthing and carrying objects is deeply hardwired into the DNA. Poodle ancestry adds exceptional intelligence and a low boredom threshold, so when mental stimulation is insufficient, that cognitive energy gets redirected into destructive outlets."
+    },
+    {
+      "id": "dc7ae085-c1b0-465a-be5e-ee471ebb4c99",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cockapoos inherit intense human-bonding tendencies from both the Cocker Spaniel and Poodle lines — both breeds were historically developed to work in close partnership with people, making isolation feel genuinely distressing rather than simply inconvenient. The Cocker Spaniel side contributes a well-documented sensitivity to separation and emotional stress, while the Poodle's high intelligence means the dog quickly learns that vocalizing or scratching produces a response from its owner. This combination creates a dog that is both emotionally wired for constant companionship and smart enough to work the system.",
+      "new": "Isolation feels genuinely distressing to a Cockapoo rather than simply inconvenient, and a crate puts that feeling front and center. Both the Cocker Spaniel and Poodle lines were built for close partnership with people, and the Cocker side adds a well-documented sensitivity to separation and emotional stress. The Poodle's high intelligence means the dog quickly learns that vocalizing or scratching produces a response from its owner. The result is a dog that is emotionally wired for constant companionship and smart enough to work the system."
+    },
+    {
+      "id": "c7c8e0bd-f7f2-45e6-923c-462f73762cd0",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cockapoos inherit digging tendencies from both parent breeds — Cocker Spaniels were bred to flush game from dense undergrowth and earth, while Poodles were originally water retrievers with high environmental curiosity and problem-solving intelligence. This combination produces a dog with an instinct to investigate and manipulate the ground, paired with the cognitive drive to make digging a self-rewarding puzzle. When under-stimulated, that inherited working energy has to go somewhere, and the garden often pays the price.",
+      "new": "The garden often pays the price when an under-stimulated Cockapoo has energy with nowhere to go. Digging comes from both parent breeds: the Cocker Spaniel's flushing background gives an instinct to investigate and manipulate the ground, and the Poodle's water-retrieving roots bring high environmental curiosity and problem-solving intelligence. Together they produce a dog for whom digging becomes a self-rewarding puzzle."
+    },
+    {
+      "id": "6b99048a-a83a-405b-af7e-7ab10270d180",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cockapoos are a cross between Cocker Spaniels and Poodles — neither of which carries strong herding instinct — making true herding behavior relatively uncommon in the breed. However, Cocker Spaniels were bred as flushing and retrieving dogs with high energy and mouth-oriented drives, which can manifest as nipping at moving targets like ankles and feet. When combined with the Poodle's alert, reactive intelligence and sensitivity to motion, some Cockapoos develop ankle nipping as an arousal-based outlet rather than a genuine herding compulsion.",
+      "new": "True herding behavior is relatively uncommon in Cockapoos, since neither the Cocker Spaniel nor the Poodle carries a strong herding instinct. Ankle nipping still shows up, though, because the Cocker Spaniel's high energy and mouth-oriented drives can fasten on moving targets like ankles and feet. Add the Poodle's alert, reactive intelligence and sensitivity to motion, and some Cockapoos develop ankle nipping as an arousal-based outlet rather than a genuine herding compulsion."
+    },
+    {
+      "id": "12d23ed7-8d08-4dbc-8df9-3850b505ee81",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cockapoos inherit high-octane working drives from both parent breeds — the Cocker Spaniel was bred to flush and retrieve game at speed all day, while the Poodle was developed as an athletic retriever with exceptional mental alertness. This combination produces a dog with a near-constant need for both physical output and mental stimulation, and without structured outlets, that energy spills into frantic, bouncy, uncontrolled behaviour. Unlike single-breed dogs, Cockapoos can express the worst impulsivity of both lines simultaneously, making their arousal threshold unpredictably low.",
+      "new": "Frantic, bouncy, uncontrolled behavior in a Cockapoo usually means a near-constant need for physical output and mental stimulation has gone unmet. Both parents supply high-octane drives: the Cocker Spaniel's capacity to work at speed all day and the Poodle's athletic build and exceptional mental alertness. Unlike single-breed dogs, Cockapoos can express the worst impulsivity of both lines simultaneously, making their arousal threshold unpredictably low."
+    },
+    {
+      "id": "462d5ddd-5ec0-4775-b307-1f209a2e62ee",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cockapoos inherit an intense people-orientation from both the Cocker Spaniel and Poodle lines — both breeds were selectively developed to work in close physical partnership with humans, making physical proximity and contact feel deeply rewarding to them. The Cocker Spaniel side contributes an emotionally expressive, affection-seeking temperament that drives the dog to initiate contact whenever a person appears, while the Poodle side adds high energy, intelligence, and a tendency to offer enthusiastic physical bids for attention. This combination produces a dog that is essentially hardwired to greet humans with full-body excitement, and one that learns extremely quickly that jumping almost always produces a reaction.",
+      "new": "Full-body excitement is the Cockapoo's natural way to greet humans, because physical proximity and contact feel deeply rewarding to both parent lines, which are strongly people-oriented. The Cocker Spaniel side contributes an emotionally expressive, affection-seeking temperament that drives the dog to initiate contact whenever a person appears. The Poodle side adds high energy, intelligence, and a tendency to make enthusiastic physical bids for attention. Because jumping almost always produces a reaction, the dog learns extremely quickly that it works."
+    },
+    {
+      "id": "71e9220a-2890-4689-8d8e-348a9e24f149",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cockapoos inherit a powerful forward-drive from their Cocker Spaniel parent, a breed historically bred to flush game by moving enthusiastically through cover — momentum and nose-to-ground exploration are hardwired into their working instinct. The Poodle side adds high intelligence and energy, meaning a Cockapoo is constantly scanning the environment for stimulation and is quick to learn that pulling simply gets them to interesting things faster. This combination of scent-driven curiosity and eager, quick-learning temperament makes leash manners a consistent challenge without deliberate early training.",
+      "new": "Pulling on leash comes naturally to a Cockapoo because of a powerful forward drive inherited from the Cocker Spaniel, for whom momentum and nose-to-ground exploration are hardwired. The Poodle side adds high intelligence and energy, so a Cockapoo is constantly scanning the environment for stimulation and is quick to learn that pulling simply gets them to interesting things faster. This mix of scent-driven curiosity and an eager, quick-learning temperament makes leash manners a consistent challenge without deliberate early training."
+    },
+    {
+      "id": "2dbd9965-2f44-43b0-bbc8-dd1205570cf3",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Cockapoos inherit a double dose of mouthy tendencies from both parent breeds — Cocker Spaniels were bred to retrieve game and use their mouths constantly, while Poodles are highly tactile, stimulus-seeking dogs that explore the world with their jaws. This combination produces a dog with an unusually strong oral fixation that is further amplified by their high intelligence and need for constant mental engagement. When under-stimulated, a Cockapoo's default coping behavior is almost always mouth-related, making nipping and mouthing a near-universal puppy phase in the breed.",
+      "new": "Nipping and mouthing are a near-universal puppy phase in Cockapoos, thanks to a double dose of mouthy tendencies. Cocker Spaniels use their mouths constantly, and Poodles are highly tactile, stimulus-seeking dogs that explore the world with their jaws. The result is an unusually strong oral fixation, amplified by high intelligence and a need for constant mental engagement. When under-stimulated, a Cockapoo's default coping behavior is almost always mouth-related."
+    },
+    {
+      "id": "a8325277-3723-4d54-893b-22d9cbfb567d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cockapoos inherit the Cocker Spaniel's eagerness to please but also their tendency toward emotional sensitivity, which means anxiety, excitement, or disruption to routine can trigger accidents even in seemingly trained dogs. The Poodle side contributes high intelligence, which cuts both ways — a Cockapoo is smart enough to learn the rules quickly but also clever enough to exploit inconsistencies in your schedule or signals. Additionally, their small-to-medium bladder capacity combined with a high-energy, easily stimulated temperament means physiological control and emotional control must both be developed simultaneously.",
+      "new": "Accidents can happen even in seemingly trained Cockapoos, because the Cocker Spaniel's eager-to-please nature comes paired with emotional sensitivity, so anxiety, excitement, or a disrupted routine can undo progress. The Poodle's high intelligence cuts both ways: a Cockapoo learns the rules quickly but is also clever enough to exploit inconsistencies in your schedule or signals. Their small-to-medium bladder capacity and high-energy, easily stimulated temperament mean physiological control and emotional control must both be developed simultaneously."
+    },
+    {
+      "id": "a85d47cc-e994-42e1-91d9-8b01b56d718a",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cockapoos inherit the Cocker Spaniel's highly sensitive nervous system and low startle threshold, originally bred to be alert to flushing game in dense cover — meaning sudden stimuli like dogs or movement trigger an exaggerated arousal response. The Poodle side contributes exceptional environmental awareness and a tendency to fixate on stimuli, which in a pet context can tip quickly into over-threshold reactive behavior. This combination produces a dog that notices everything, feels everything intensely, and lacks the emotional buffering that calmer, less sensitive breeds possess.",
+      "new": "A dog that notices everything, feels everything intensely, and lacks the emotional buffering of calmer, less sensitive breeds is what you get in a reactive Cockapoo. The Cocker Spaniel's highly sensitive nervous system and low startle threshold, a flushing dog's alertness, mean sudden stimuli like dogs or movement trigger an exaggerated arousal response. The Poodle side contributes exceptional environmental awareness and a tendency to fixate on stimuli, which in a pet context can tip quickly into over-threshold reactive behavior."
+    },
+    {
+      "id": "cf2f145b-a47a-493e-b707-16b6c47ff2e8",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cockapoos inherit the Cocker Spaniel's powerful scenting drive and flushing instinct, meaning the moment an interesting smell or movement triggers their nose, their brain essentially goes 'offline' to owner cues. The Poodle side contributes high intelligence and independent problem-solving, which sounds helpful but actually means a Cockapoo quickly calculates that the squirrel or scent trail is a far better reward than returning to you. This combination of sensory obsession and cognitive independence creates a dog that isn't being defiant — it's genuinely absorbed in a self-rewarding activity that outcompetes your recall.",
+      "new": "The moment an interesting smell or movement triggers a Cockapoo's nose, their brain essentially goes 'offline' to owner cues. That comes from the Cocker Spaniel's powerful scenting drive and flushing instinct. The Poodle side contributes high intelligence and independent problem-solving, which sounds helpful but means a Cockapoo quickly calculates that the squirrel or scent trail is a far better reward than returning to you. This combination of sensory obsession and cognitive independence creates a dog that isn't being defiant; it's genuinely absorbed in a self-rewarding activity that outcompetes your recall."
+    },
+    {
+      "id": "536e43ae-084a-4d11-b946-8525634e628f",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cockapoos inherit retriever instincts from their Cocker Spaniel lineage, which includes a strong 'hold and carry' drive originally bred for retrieving game — this can translate into possessive tendencies over objects and food. The Poodle side contributes high intelligence and sensitivity, meaning a Cockapoo quickly learns that growling or stiffening works to keep people away from valued resources. Additionally, early socialization gaps combined with their people-pleasing nature can create anxiety-driven guarding, where the dog guards not out of dominance but out of insecurity about losing something precious.",
+      "new": "Possessiveness over objects and food can grow out of the Cocker Spaniel's strong 'hold and carry' retriever drive. The Poodle side contributes high intelligence and sensitivity, so a Cockapoo quickly learns that growling or stiffening works to keep people away from valued resources. Early socialization gaps combined with their people-pleasing nature can also create anxiety-driven guarding, where the dog guards not out of dominance but out of insecurity about losing something precious."
+    },
+    {
+      "id": "f06705ad-eb12-4e56-9af2-a31d8a28f385",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cockapoos inherit intense human-bonding drives from both parent breeds — Cocker Spaniels were bred as close-working gun dogs that stayed within earshot of their handler all day, while Poodles were bred for constant collaborative work requiring tight owner attunement. This double-dose of human-dependency means Cockapoos are neurologically wired to treat proximity to their person as a core safety signal, not a preference. Unlike independent working breeds, a Cockapoo's entire genetic history tells them that being alone is both abnormal and dangerous.",
+      "new": "For a Cockapoo, proximity to their person is a core safety signal, not a preference. Both parent breeds feed this double dose of human-dependency: Cocker Spaniels worked close to the handler, within earshot all day, while Poodles did constant collaborative work requiring tight owner attunement. The result is a dog neurologically wired to see being alone as both abnormal and dangerous, unlike independent working breeds."
+    }
+  ]
+}

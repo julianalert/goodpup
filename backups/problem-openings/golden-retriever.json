@@ -1,0 +1,113 @@
+{
+  "breed_slug": "golden-retriever",
+  "breed_name": "Golden Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:34.436Z",
+  "sections": [
+    {
+      "id": "e066c963-f7d5-4859-a130-081b78959921",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Golden Retrievers were bred as cooperative hunting companions working closely alongside both humans and other dogs, making true inter-dog aggression atypical for the breed. However, their high social arousal and exuberant greeting style — a byproduct of their eager, biddable temperament — can easily tip into reactive or frustrated aggression when they cannot access other dogs or when greetings go poorly. Males in particular carry enough confident, forward energy that social miscommunications with same-sex dogs can escalate into genuine conflict, especially between 1–3 years of age as social maturity sets in.",
+      "new": "True inter-dog aggression is atypical in Goldens, but a high social arousal and an exuberant greeting style, both byproducts of an eager, biddable temperament, can easily tip into reactive or frustrated aggression when the dog cannot reach other dogs or when greetings go poorly. Males in particular carry enough confident, forward energy that social miscommunications with same-sex dogs can escalate into genuine conflict, especially between 1–3 years of age as social maturity sets in. The breed's history of working closely alongside both humans and other dogs is why real hostility is the exception."
+    },
+    {
+      "id": "d2222d28-dd17-4981-b185-02f6236f42de",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Golden Retrievers were bred as highly social hunting companions designed to work in close communication with their handlers, making vocalization a deeply ingrained part of their behavioral repertoire. Their strong desire to alert their human 'pack' to activity — whether a flushed bird or a passing jogger — stems directly from their retrieving and people-bonding instincts. Combined with their intense need for social connection, Goldens frequently bark as an emotional outlet when understimulated, isolated, or overly excited.",
+      "new": "A Golden's barking is usually an emotional outlet when the dog is understimulated, isolated, or overly excited, and it comes from an intense need for social connection. Their strong urge to alert their human 'pack' to activity, whether a flushed bird or a passing jogger, stems directly from retrieving and people-bonding instincts. Vocalization is a deeply ingrained part of the behavioral repertoire of a dog built to work in close communication with its handler."
+    },
+    {
+      "id": "5e29013b-2260-4ae2-8c7a-696e33920c1e",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Golden Retrievers were selectively bred for centuries to carry game birds in their mouths with a 'soft mouth,' meaning oral activity is deeply hardwired into their nervous system — they are essentially mouth-first dogs. Beyond the retriever instinct, Goldens are high-energy working dogs with a strong need for mental stimulation, and when that need goes unmet, the mouth becomes their primary outlet for stress relief and self-entertainment. Their famously cheerful, eager-to-please temperament can actually mask early boredom signals, meaning owners often don't notice a problem until significant damage has already occurred.",
+      "new": "Mouth-first is how a Golden goes through life, because oral activity is deeply hardwired into their nervous system, a legacy of carrying game birds with a 'soft mouth.' Beyond the retriever instinct, Goldens are high-energy working dogs with a strong need for mental stimulation, and when that need goes unmet, the mouth becomes their primary outlet for stress relief and self-entertainment. Their famously cheerful, eager-to-please temperament can actually mask early boredom signals, meaning owners often don't notice a problem until significant damage has already occurred."
+    },
+    {
+      "id": "11d91556-6235-4845-a5ac-f262c09f2f5f",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Golden Retrievers were bred as working gun dogs that operated in constant partnership with hunters, spending long days in close physical and social proximity to humans. This deeply ingrained need for companionship means confinement feels fundamentally unnatural and distressing to them, triggering vocalizing and protest behaviors. Their high emotional sensitivity and people-orientation amplifies separation anxiety responses, making the crate feel more like punishment than a den.",
+      "new": "Confinement feels fundamentally unnatural and distressing to a Golden, triggering vocalizing and protest behaviors, because the need for companionship is so deeply ingrained. These dogs spent long days in close physical and social proximity to hunters as working gun dogs. Their high emotional sensitivity and people-orientation amplifies separation anxiety responses, making the crate feel more like punishment than a den."
+    },
+    {
+      "id": "0cb885fd-1474-4a6c-899c-f129669dff3f",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Golden Retrievers were bred in the Scottish Highlands as working gun dogs, spending long days in the field with high physical and mental output — a lifestyle that left zero excess energy for destructive outlets. Modern Goldens retain that same high-energy, high-drive baseline but are often kept in suburban yards with a fraction of the stimulation their genetics demand, making digging a natural pressure valve. Additionally, their soft-mouthed retrieving instincts extend to an overall curiosity about the environment, and many Goldens dig to investigate scents, bury treasured objects like toys or bones, or create cool resting spots — all behaviors rooted in instinct rather than defiance.",
+      "new": "Suburban yards are where a lot of Golden digging begins: the dog keeps a high-energy, high-drive baseline but gets a fraction of the stimulation its genetics demand, making digging a natural pressure valve. That baseline comes from long field days of high physical and mental output that left zero excess energy for destructive outlets. Additionally, soft-mouthed retrieving instincts extend to an overall curiosity about the environment, and many Goldens dig to investigate scents, bury treasured objects like toys or bones, or create cool resting spots, all behaviors rooted in instinct rather than defiance."
+    },
+    {
+      "id": "e6ebd750-fd87-4f57-8502-fa93be36447e",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Golden Retrievers were bred as hunting companions — specifically to retrieve flushed game — not to herd livestock, so ankle nipping is not a deeply hardwired herding instinct as it is in Border Collies or Aussies. However, their high prey drive, mouthy retriever genetics, and intense desire to interact with and 'control' moving objects can express itself as nipping at fast-moving feet, especially during high-arousal moments. Puppies in particular redirect their strong oral fixation and chase instinct onto the nearest moving target, which is often ankles during play or when guests arrive.",
+      "new": "Nipping at fast-moving feet in a Golden is not a deeply hardwired herding instinct as it is in Border Collies or Aussies, since the breed was built to retrieve flushed game, not to herd livestock. Instead, high prey drive, mouthy retriever genetics, and an intense desire to interact with and 'control' moving objects can express itself as ankle nipping, especially during high-arousal moments. Puppies in particular redirect their strong oral fixation and chase instinct onto the nearest moving target, which is often ankles during play or when guests arrive."
+    },
+    {
+      "id": "d22676e6-e744-4ff5-a225-756f3061f27a",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Golden Retrievers were bred as high-stamina hunting companions expected to work all day retrieving game across fields and water, meaning sustained physical and mental output is literally in their DNA. Their enthusiastic, biddable temperament — so prized for their friendliness — comes bundled with an almost perpetual state of arousal and eagerness that can easily tip into chaos without proper outlets. Generations of selective breeding for both tireless energy and intense desire to please humans created a dog that is simultaneously highly stimulable and deeply socially dependent, a combination that amplifies hyperactive behavior in domestic settings.",
+      "new": "An almost perpetual state of arousal and eagerness comes bundled with the Golden's enthusiastic, biddable temperament, so prized for its friendliness, and it can easily tip into chaos without proper outlets. Sustained physical and mental output is literally in their DNA, since they were expected to work all day retrieving game across fields and water. Generations of selective breeding for both tireless energy and intense desire to please humans created a dog that is simultaneously highly stimulable and deeply socially dependent, a combination that amplifies hyperactive behavior in domestic settings."
+    },
+    {
+      "id": "0cb1defb-1261-410f-8f94-3d93fa2ae32b",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Golden Retrievers were bred as enthusiastic hunting companions who worked in close physical contact with humans, making proximity and touch deeply rewarding at a genetic level. Their hallmark trait — an exuberant, effusive friendliness toward every person they meet — creates an almost irresistible drive to greet people face-to-face. Unlike breeds selected for more reserved or independent temperaments, Goldens are hardwired to seek human attention and physical contact, and jumping is simply their most direct route to both.",
+      "new": "Jumping is simply a Golden's most direct route to human attention and physical contact, both of which they are hardwired to seek, unlike breeds with more reserved or independent temperaments. Their hallmark exuberant, effusive friendliness toward every person they meet creates an almost irresistible drive to greet people face-to-face. Proximity and touch are deeply rewarding at a genetic level for a dog that worked in close physical contact with humans."
+    },
+    {
+      "id": "ff80f716-fa17-4b71-b17c-720a8e2ba68b",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Golden Retrievers were bred to retrieve game across long distances in variable terrain. Their nervous system is tuned to pursue interesting stimuli — pulling toward smells, movement, and other animals is the breed's fundamental operating mode, not a training failure.",
+      "new": "Pulling toward smells, movement, and other animals is the Golden's fundamental operating mode, not a training failure. Their nervous system is tuned to pursue interesting stimuli, a trait that suited retrieving game across long distances in variable terrain."
+    },
+    {
+      "id": "62bc724e-7e26-4d12-bec5-91285a159be0",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Golden Retrievers were bred specifically to use their mouths — retrieving shot waterfowl requires a soft but persistent grip, and that oral drive is deeply hardwired into the breed. Puppies especially explore the world mouth-first, and their 'soft mouth' genetics mean they rarely intend harm, which causes owners to underestimate the behavior until it escalates. Combined with their high social energy and enthusiasm for physical contact, Goldens use mouthing as a primary communication and play language.",
+      "new": "Puppies especially explore the world mouth-first, and their 'soft mouth' genetics mean they rarely intend harm, which causes owners to underestimate the behavior until it escalates. Combined with high social energy and enthusiasm for physical contact, this makes mouthing a Golden's primary communication and play language. The oral drive is deeply hardwired, since retrieving shot waterfowl requires a soft but persistent grip."
+    },
+    {
+      "id": "396bc903-1e84-41d1-86c3-9da8a3e867d5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Golden Retrievers were bred as eager-to-please hunting companions who worked closely alongside humans for extended periods in the field, which means they are highly attuned to their owner's emotional state rather than environmental cues — making accidents more likely when owners fail to communicate expectations clearly. Their famously slow mental maturation (Goldens are often described as 'puppies until age three') means bladder control and impulse regulation develop more gradually than in other breeds. Additionally, their high sociability means they become so absorbed in human interaction that they simply forget to signal the need to go until it's too late.",
+      "new": "Slow mental maturation sits behind many Golden accidents; they are often described as 'puppies until age three,' so bladder control and impulse regulation develop more gradually than in other breeds. Their high sociability adds to it: they become so absorbed in human interaction that they simply forget to signal the need to go until it's too late. They are also highly attuned to their owner's emotional state rather than environmental cues, a trait of eager-to-please dogs that worked closely with humans, which makes accidents more likely when owners fail to communicate expectations clearly."
+    },
+    {
+      "id": "9ed97dd3-ca96-4197-a756-ed620eccf0df",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Golden Retrievers were bred as highly social, soft-mouthed gun dogs who worked in close partnership with humans and alongside other dogs in hunting parties — they are wired to seek connection, not conflict. When this breed doesn't receive adequate early socialization, their strong desire to greet and engage with everything can tip into frustration-based reactivity, particularly on leash where they cannot fulfill that social drive. Their sensitive, emotionally attuned temperament also means they readily absorb and mirror handler anxiety, making leash tension and owner nervousness a significant trigger for reactive outbursts.",
+      "new": "Frustration is the usual root of Golden reactivity: a strong desire to greet and engage with everything can tip into frustration-based reactivity, particularly on leash where they cannot fulfill that social drive, and the risk climbs when early socialization has been inadequate. Their sensitive, emotionally attuned temperament also means they readily absorb and mirror handler anxiety, making leash tension and owner nervousness a significant trigger for reactive outbursts. As highly social, soft-mouthed dogs wired to seek connection, not conflict, they react out of thwarted enthusiasm more than hostility."
+    },
+    {
+      "id": "22b1354c-f717-4979-93a1-2a99dba98c4f",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Golden Retrievers were bred as hunting companions designed to range ahead of their handler, use independent judgment in the field, and follow their nose rather than constant direction — all traits that directly conflict with a reliable recall. Their powerful social drive also means that the reward of greeting a stranger, another dog, or investigating an interesting scent often outweighs the reward of returning to their owner. Unlike herding breeds wired to check back with humans, Goldens were selectively bred to work at a distance and make independent decisions.",
+      "new": "Greeting a stranger, greeting another dog, or investigating an interesting scent often outweighs the reward of returning to a Golden's owner, because their social drive is so powerful. Traits that directly conflict with a reliable recall come with the breed: ranging ahead of the handler, using independent judgment, and following the nose rather than constant direction. Unlike herding breeds wired to check back with humans, Goldens were selectively bred to work at a distance and make independent decisions."
+    },
+    {
+      "id": "d4d36d4f-4965-419d-9df4-b7b108f22236",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Golden Retrievers were bred as working retrievers, meaning they were selected for a strong desire to carry and hold objects — a drive that is deeply hardwired into the breed. This same 'possession instinct' that made them exceptional at delivering game to hand can manifest as reluctance to surrender valued items, food, or resting spots. Unlike other guarding breeds, Golden Retrievers tend to guard softly at first (freezing, stiffening, whale eye), which owners often miss entirely until the behavior has been inadvertently reinforced for months.",
+      "new": "Reluctance to surrender valued items, food, or resting spots grows out of a Golden's strong desire to carry and hold objects, a drive deeply hardwired into the breed. This same 'possession instinct' made them exceptional at delivering game to hand. Unlike other guarding breeds, Golden Retrievers tend to guard softly at first (freezing, stiffening, whale eye), which owners often miss entirely until the behavior has been inadvertently reinforced for months."
+    },
+    {
+      "id": "2021f27c-8f91-43a9-876a-1b2eaef84357",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Golden Retrievers were bred to work alongside humans all day — physically close, constantly engaged. Left alone without preparation, the breed's strong attachment drive produces anxiety responses that range from whining to destructive behavior.",
+      "new": "A strong attachment drive means a Golden left alone without preparation can show anxiety responses that range from whining to destructive behavior. The breed was built to work alongside humans all day, physically close and constantly engaged."
+    }
+  ]
+}

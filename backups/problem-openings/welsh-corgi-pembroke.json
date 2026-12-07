@@ -1,0 +1,113 @@
+{
+  "breed_slug": "welsh-corgi-pembroke",
+  "breed_name": "Pembroke Welsh Corgi",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:20:12.699Z",
+  "sections": [
+    {
+      "id": "af9517b1-9513-4e7b-9e9b-374409c6d6c0",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Pembroke Welsh Corgis were bred as herding dogs tasked with controlling large livestock through eye contact, body pressure, and sharp nipping — assertive tactics that translate directly into confrontational behavior with other dogs. Their strong territorial instinct and bold, bossy temperament mean they often attempt to 'manage' or control other dogs the same way they would cattle, which other dogs read as aggression. Despite their small stature, Corgis have the confidence and tenacity of a much larger herding breed, making them unlikely to back down from a perceived challenge.",
+      "new": "Confrontation with other dogs often comes from a Corgi trying to boss them around, using the same eye contact, body pressure, and sharp nipping that herding dogs use to control large livestock. Add a strong territorial instinct and a bold, bossy temperament, and Corgis often attempt to 'manage' or control other dogs the way they would cattle, which other dogs read as aggression. Despite their small stature, Corgis have the confidence and tenacity of a much larger herding breed, making them unlikely to back down from a perceived challenge."
+    },
+    {
+      "id": "415b27ce-2fe4-4049-af1d-f6e3eae05e28",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Pembroke Welsh Corgis were bred for centuries as herding dogs on Welsh farms, where a loud, persistent bark was essential for moving cattle and alerting farmers to intruders or predators. Unlike many herding breeds that use body pressure to move livestock, Corgis rely heavily on their voice as a working tool, making barking a deeply hardwired instinct rather than a learned bad habit. This vocal drive is further amplified by their strong territorial nature and high alertness — traits that made them invaluable on a farmstead but create a dog that narrates everything from a passing squirrel to a delivery truck.",
+      "new": "Corgis bark because the voice is one of their main working tools, so the habit is a deeply hardwired instinct rather than a learned bad habit. Unlike many herding breeds that use body pressure to move livestock, they rely heavily on a loud, persistent bark. Strong territorial nature and high alertness amplify that vocal drive, and the result is a dog that narrates everything from a passing squirrel to a delivery truck, traits that once made them invaluable on a farmstead."
+    },
+    {
+      "id": "2e7cdee6-622e-46eb-a4da-51c06487e07c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Pembroke Welsh Corgis were bred for centuries as cattle herders, a job requiring near-constant physical and mental engagement from dawn to dusk. That hardwired work drive doesn't disappear in a suburban home — when a Corgi's brain and body aren't sufficiently taxed, destructive chewing becomes a self-appointed job. Their strong jaw muscles, developed to nip at cattle heels, make them surprisingly powerful and persistent chewers for their compact size.",
+      "new": "A Corgi whose brain and body aren't sufficiently taxed will often turn destructive chewing into a self-appointed job. That hardwired work drive, built for near-constant physical and mental engagement from dawn to dusk, doesn't disappear in a suburban home. Strong jaw muscles, developed for nipping at cattle heels, also make them surprisingly powerful and persistent chewers for their compact size."
+    },
+    {
+      "id": "727a5694-e3e6-4c4e-8045-8d2ff8bae579",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Pembroke Welsh Corgis were bred for centuries to work independently alongside farmers, making complex decisions without human direction — a trait that makes confinement feel psychologically unnatural to them. Their herding heritage also means they are highly alert and vocal dogs, wired to monitor their environment and sound the alarm, which makes the enforced stillness and isolation of a crate feel like a direct conflict with their core drives. Additionally, Corgis form intense bonds with their families and have a low threshold for separation distress, meaning even short crating periods can trigger significant anxiety.",
+      "new": "Confinement feels psychologically unnatural to a Corgi, a dog built to make complex decisions without human direction. Their herding heritage also makes them highly alert and vocal, wired to monitor their environment and sound the alarm, so the enforced stillness and isolation of a crate conflict directly with their core drives. Additionally, Corgis form intense bonds with their families and have a low threshold for separation distress, meaning even short crating periods can trigger significant anxiety."
+    },
+    {
+      "id": "c6d17b97-e4f1-4ed3-8c2f-95870ff68a4c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Pembroke Welsh Corgis were bred as herding dogs on Welsh farmland, where they also served as versatile farm dogs expected to hunt vermin, root out burrows, and work independently across varied terrain. This multi-purpose farm heritage hardwired a strong digging instinct that goes beyond simple boredom — it's tied to their instinct to investigate underground movement and flush out small prey. Additionally, Corgis are high-drive, intelligent dogs with significant physical and mental energy demands; when those needs go unmet, digging becomes a self-reinforcing outlet that satisfies multiple instinctual urges simultaneously.",
+      "new": "Digging in a Corgi goes beyond simple boredom, because it's tied to an instinct to investigate underground movement and flush out small prey. Their versatile farm-dog background, which included rooting out burrows and hunting vermin, hardwired that strong urge. Additionally, Corgis are high-drive, intelligent dogs with significant physical and mental energy demands; when those needs go unmet, digging becomes a self-reinforcing outlet that satisfies multiple instinctual urges simultaneously."
+    },
+    {
+      "id": "01804509-bdad-494a-b762-f0a7043322d6",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Pembroke Welsh Corgis were bred for centuries to move cattle by nipping at their heels, then darting away to avoid kicks — ankle nipping is literally their ancestral job description encoded into their DNA. Unlike breeds that herd through eye contact or body pressure, Corgis are 'heelers,' meaning close-contact nipping is their primary herding mechanism rather than an aberration of it. This drive is so deeply ingrained that it activates automatically in response to fast-moving feet, running children, or even joggers passing on a sidewalk.",
+      "new": "Ankle nipping is a Corgi's primary herding mechanism rather than an aberration of it, since they are 'heelers' who move stock by nipping at heels and then darting away to avoid kicks. Unlike breeds that herd through eye contact or body pressure, close contact is their method. The drive is so deeply ingrained that it activates automatically in response to fast-moving feet, running children, or even joggers passing on a sidewalk."
+    },
+    {
+      "id": "d7aff677-cdbc-4c6d-87da-e7a46cf9a0ef",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Pembroke Welsh Corgis were bred for centuries to herd cattle across Welsh farmlands, a job requiring explosive bursts of energy, quick reactive decision-making, and near-constant movement throughout the day. This hardwired herding drive means their nervous system is calibrated for high arousal and rapid response to environmental stimuli — not calm household living. Without an outlet that genuinely satisfies those working-dog instincts, that energy redirects into frantic indoor behavior and an inability to self-regulate.",
+      "new": "A Corgi's nervous system is calibrated for high arousal and rapid response to environmental stimuli, not calm household living. That comes from a hardwired herding drive that demands explosive bursts of energy, quick reactive decision-making, and near-constant movement. Without an outlet that genuinely satisfies those working-dog instincts, the energy redirects into frantic indoor behavior and an inability to self-regulate."
+    },
+    {
+      "id": "1e8a4270-8eb0-41fd-983f-f6d61ce2c5c4",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Pembroke Welsh Corgis were bred as heelers on Welsh farms, using bold, assertive body contact to drive cattle — pushing into livestock and demanding response was literally their job for centuries. This heritage means Corgis are hardwired to initiate physical interaction to get a reaction, and jumping up is a natural extension of that contact-seeking drive. Combined with their exceptionally high people-orientation and enthusiasm for social interaction, Corgis are almost compulsively motivated to close the distance between themselves and a human face.",
+      "new": "Corgis are almost compulsively motivated to close the distance between themselves and a human face, thanks to an exceptionally high people-orientation and enthusiasm for social interaction. Underneath that is a contact-seeking drive: as heelers, they push into livestock with bold, assertive body contact and demand a response, so they are hardwired to initiate physical interaction to get a reaction. Jumping up is a natural extension of that."
+    },
+    {
+      "id": "0b421a02-3523-4706-8691-a2ef9902aea7",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Pembroke Welsh Corgis were bred for centuries to herd cattle by nipping heels and moving independently across large Welsh farmland, which wired them to cover ground quickly and make their own directional decisions without waiting for human input. This strong herding drive means they are constantly scanning the environment and moving toward points of interest with purpose and momentum. Combined with their surprisingly athletic, low-slung build, Corgis can generate significant pulling force that many owners underestimate given the dog's compact size.",
+      "new": "Corgis can generate significant pulling force that many owners underestimate given the dog's compact size, thanks to a surprisingly athletic, low-slung build. Their strong herding drive means they are constantly scanning the environment and moving toward points of interest with purpose and momentum. It also wired them to cover ground quickly and make their own directional decisions without waiting for human input."
+    },
+    {
+      "id": "219e3221-4f60-4972-941f-8788692f82dd",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Pembroke Welsh Corgis were bred for centuries to herd cattle by nipping at their heels, making mouth contact a deeply ingrained, self-rewarding herding behavior rather than a simple puppy habit. This heel-nipping instinct is triggered by fast movement, including running children and flapping pant legs, because the Corgi's genetics interpret motion as livestock to be controlled. Unlike retrievers whose mouths were conditioned for soft contact, the Corgi's mouthing impulse is tied directly to arousal, excitement, and the drive to direct and manage movement.",
+      "new": "Mouth contact is a deeply ingrained, self-rewarding behavior for a Corgi rather than a simple puppy habit. Fast movement, including running children and flapping pant legs, triggers heel-nipping because the Corgi's genetics interpret motion as livestock to be controlled. Unlike retrievers whose mouths were conditioned for soft contact, the Corgi's mouthing impulse is tied directly to arousal, excitement, and the drive to direct and manage movement."
+    },
+    {
+      "id": "98855328-a41a-44af-905a-4ece1e44cee5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Pembroke Welsh Corgis were bred as herding dogs who spent long days working outdoors across open Welsh farmland, meaning they have little instinctive reason to seek a designated elimination spot away from their living area. Their bold, independent streak — a trait that made them effective at moving stubborn cattle — means they are prone to making their own decisions about when and where to go rather than deferring to owner guidance. Additionally, their low-slung, compact body makes them surprisingly easy to lose track of indoors, and they can slip away to eliminate in a quiet corner before their owner even registers the warning signs.",
+      "new": "Housetraining a Corgi runs into a bold, independent streak that makes them prone to deciding for themselves when and where to go rather than deferring to owner guidance, a trait that helped them move stubborn cattle. Long days working outdoors also left them with little instinctive reason to seek a designated elimination spot away from their living area. Additionally, their low-slung, compact body makes them surprisingly easy to lose track of indoors, and they can slip away to eliminate in a quiet corner before their owner even registers the warning signs."
+    },
+    {
+      "id": "dfdb93e7-d86c-4a9f-a8c8-7df1e7ed13f4",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Pembroke Welsh Corgis were bred as heelers, using nipping and intense movement-tracking to control cattle — this means they are hardwired to react sharply to fast, unpredictable motion and to broadcast big, loud warnings from a small body. Their herding heritage also makes them highly alert sentinels who scan the environment constantly, meaning neutral stimuli like passing dogs or cyclists register as 'things to control or challenge.' Because they punched well above their weight managing livestock, Corgis have an inherited confidence and intensity that can quickly tip into over-threshold reactivity on leash.",
+      "new": "Corgis are hardwired to react sharply to fast, unpredictable motion and to broadcast big, loud warnings from a small body, thanks to the nipping and intense movement-tracking of a heeler. They are also highly alert sentinels who scan the environment constantly, so neutral stimuli like passing dogs or cyclists register as 'things to control or challenge.' Because they punch well above their weight managing livestock, Corgis have an inherited confidence and intensity that can quickly tip into over-threshold reactivity on leash."
+    },
+    {
+      "id": "b9ab6b1b-4b7a-4ab6-af73-ca27aa709930",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Pembroke Welsh Corgis were bred for centuries to work independently alongside cattle, making autonomous decision-making deeply wired into their genetics — they were never meant to constantly check in with a human handler. When a Corgi detects an interesting scent, spots movement, or decides a situation warrants their herding instincts, their bred-in drive to act independently overrides the social compliance that makes recall reliable. Unlike herding breeds that worked in close partnership with a shepherd, the Corgi's job was to think and act on its own, which translates directly into selective hearing when called.",
+      "new": "Selective hearing is common in a Corgi, whose job was to think and act on its own rather than work in close partnership with a shepherd. When a Corgi detects an interesting scent, spots movement, or decides a situation warrants their herding instincts, their bred-in drive to act independently overrides the social compliance that makes recall reliable. Autonomous decision-making is deeply wired into their genetics, so they were never meant to constantly check in with a human handler."
+    },
+    {
+      "id": "319392e4-f8da-4b2e-aaee-57e1a6f5c2e2",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Pembroke Welsh Corgis were bred for centuries as independent farm dogs responsible for managing livestock, food stores, and their own survival with minimal human direction — a history that hardwired a strong sense of ownership over valued resources. Their herding heritage also instilled a controlling, possessive nature; corgis are genetically wired to dictate movement and maintain control of their immediate environment. This combination of independence, intelligence, and a deeply ingrained 'what's mine is mine' mentality makes resource guarding a natural default behavior rather than a learned one.",
+      "new": "A deeply ingrained 'what's mine is mine' mentality makes resource guarding a natural default for a Corgi rather than a learned behavior. Independence and intelligence feed it, and so does a strong sense of ownership over valued resources, hardwired in dogs that managed livestock, food stores, and their own survival with minimal human direction. A controlling, possessive nature from their herding heritage adds to it; corgis are genetically wired to dictate movement and maintain control of their immediate environment."
+    },
+    {
+      "id": "363a89b2-ede6-4ef5-aa67-67d522c0ea14",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Pembroke Welsh Corgis were bred for centuries to work in close, constant partnership with their farmers, moving livestock and staying within earshot of their human handlers all day long. This deeply ingrained need for human proximity means isolation feels genuinely unnatural to them at a neurological level, not just a behavioral preference. Their herding instinct also means they are wired to monitor and respond to the movements of their 'flock' — which in a home setting becomes their family — making your departure a trigger for genuine stress rather than mild boredom.",
+      "new": "Isolation feels genuinely unnatural to a Corgi at a neurological level, not just a behavioral preference, because of a deeply ingrained need for human proximity. Staying within earshot of their handlers all day was part of the job. Their herding instinct also means they are wired to monitor and respond to the movements of their 'flock,' which in a home setting becomes their family, making your departure a trigger for genuine stress rather than mild boredom."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "newfoundland",
+  "breed_name": "Newfoundland",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:27:35.674Z",
+  "sections": [
+    {
+      "id": "fd9d7021-f43c-4ef4-935c-e58caef48c8b",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Newfoundlands were bred as working water rescue dogs that operated in close cooperation with fishermen and other dogs on boats, making them naturally social and generally tolerant. However, their sheer size and physical confidence means that when aggression does emerge — often through poor socialization or a specific negative experience — it carries serious consequences that smaller breeds' aggression would not. Male Newfoundlands in particular can develop same-sex dog aggression as they reach social maturity, a trait common in large working breeds that were historically expected to assert dominance within a working team.",
+      "new": "Serious consequences follow whenever a Newfoundland does turn on another dog, because sheer size and physical confidence make their aggression far more dangerous than a smaller breed's. The breed is naturally social and generally tolerant, having long worked closely alongside other dogs, so trouble usually comes from poor socialization or one specific negative experience. Male Newfoundlands in particular can develop same-sex dog aggression as they reach social maturity, a trait common in large working breeds that were expected to assert dominance within a team."
+    },
+    {
+      "id": "d8a0fee5-c8ca-4334-ba20-a7ab70d986a4",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Newfoundlands were bred as working water rescue and draft dogs in Newfoundland, Canada, where alerting fishermen to danger and communicating with their human partners was a valued trait. They are deeply bonded, guardian-natured dogs who bark as a form of watchful communication rather than anxiety or reactivity — it is purposeful and deliberate. Their strong desire to monitor their family and property means boredom, under-stimulation, or perceived threats to their 'flock' are reliable triggers for sustained, deep-chested barking.",
+      "new": "Deep-chested, sustained barking in a Newfoundland is usually purposeful and deliberate, a form of watchful communication rather than a sign of anxiety or reactivity. These are deeply bonded, guardian-natured dogs, and their strong desire to monitor their family and property means that boredom, under-stimulation, or perceived threats to their 'flock' are reliable triggers for it. The bark is their way of keeping watch and keeping their people informed."
+    },
+    {
+      "id": "86f0a298-09a1-4dbc-a2d3-394e59e89fe3",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Newfoundlands were bred as working water dogs hauling nets, pulling carts, and performing water rescues — physical, mentally demanding tasks that required enormous stamina and jaw strength. Without sufficient outlets for that work drive, their powerful mouths seek engagement through destructive chewing. Additionally, Newfoundlands are deeply bonded, people-oriented dogs who experience significant stress when left alone, and anxiety-driven chewing is a common coping mechanism in the breed.",
+      "new": "Jaw strength and stamina with no job to do end up aimed at your belongings: without enough outlets for that demanding, physical and mental work drive, a Newfoundland's powerful mouth seeks engagement through destructive chewing. They are also deeply bonded, people-oriented dogs who feel significant stress when left alone, and anxiety-driven chewing is a common coping mechanism in the breed."
+    },
+    {
+      "id": "8e6c463d-2b19-4a0b-af1e-535a2d70cef6",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Newfoundlands were bred as working water dogs who operated in close partnership with fishermen, spending long days alongside their human companions on boats and docks — solitary confinement in a crate runs directly counter to every instinct in their DNA. Their deep emotional bonding drive means they experience genuine distress when separated from their family unit, not mere inconvenience. Additionally, their sheer size makes standard crating feel physically restrictive in a way smaller breeds don't experience, amplifying anxiety and reluctance.",
+      "new": "Reluctance to go into a crate comes from two directions at once. Their deep emotional bonding drive means they feel genuine distress when separated from their family unit, not mere inconvenience, and solitary confinement runs counter to a dog whose instincts favor staying close to their people. Their sheer size adds to it, since standard crating feels physically restrictive in a way smaller breeds don't experience, amplifying anxiety and reluctance."
+    },
+    {
+      "id": "4271db6d-e15c-4451-a583-13d90f60f658",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Newfoundlands were bred as working water dogs in Newfoundland's harsh climate, where cooling off in wet, muddy terrain was a natural part of their environment and lifestyle. Their thick double coat makes them highly heat-sensitive, and digging to reach cool, damp earth is a deeply instinctive self-regulation behavior in this breed. Unlike terriers who dig from prey drive, Newfoundlands dig primarily for thermoregulation and comfort, making heat management the root cause rather than a predatory instinct.",
+      "new": "Hot weather is the real driver behind most Newfoundland holes. Their thick double coat makes them highly heat-sensitive, and digging to reach cool, damp earth is a deeply instinctive self-regulation behavior, since cooling off in wet, muddy terrain comes naturally to this breed. Unlike terriers who dig from prey drive, Newfoundlands dig primarily for thermoregulation and comfort, so heat management is the root cause rather than a predatory instinct."
+    },
+    {
+      "id": "7d88fd71-1087-430b-b7b8-cf252cfbe398",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Newfoundlands were bred as working water rescue and draft dogs in Newfoundland, Canada, not as herding breeds, so true herding instinct is largely absent from their genetic makeup. However, Newfoundland puppies and adolescents can exhibit ankle nipping as a form of play-driven contact behavior, inherited from their role as boisterous working dogs accustomed to physical interaction with fishermen and equipment. Their sheer size amplifies the impact of this behavior dramatically — what feels like playful mouthing in a 15-pound puppy becomes a genuine hazard from a dog that can exceed 150 pounds.",
+      "new": "Playful, physical contact is what drives ankle nipping in Newfoundland puppies and adolescents, and it isn't herding, since true herding instinct is largely absent from their genetic makeup. The habit is inherited from boisterous working dogs accustomed to physical interaction with people and equipment. Their sheer size amplifies the impact dramatically: what feels like playful mouthing in a 15-pound puppy becomes a genuine hazard from a dog that can exceed 150 pounds."
+    },
+    {
+      "id": "67809669-6ff3-4478-8985-1caf2c43e2d0",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Newfoundlands were bred as working water rescue and draft dogs in Newfoundland, Canada, requiring explosive bursts of physical effort — hauling nets, pulling carts, and swimming through rough surf — which means they carry a strong underlying drive for exertion that, when unmet, manifests as restless, impulsive behavior. Despite their famously calm adult temperament, adolescent Newfoundlands have a significant energy reservoir that their gentle, 'gentle giant' reputation leads owners to chronically underestimate. Their history of working alongside fishermen in unpredictable environments also bred in a reactive, opportunistic quality — they were selected to act quickly when needed — which translates to impulsive lunging, jumping, and door-bolting in domestic settings.",
+      "new": "Restless, impulsive behavior shows up when a Newfoundland's strong underlying drive for exertion goes unmet, a drive built for explosive bursts of effort like hauling, pulling, and swimming through rough surf. Despite their famously calm adult temperament, adolescent Newfoundlands have a significant energy reservoir, and their 'gentle giant' reputation leads owners to chronically underestimate it. They also carry a reactive, opportunistic quality, a readiness to act quickly when needed in unpredictable situations, which translates to impulsive lunging, jumping, and door-bolting in domestic settings."
+    },
+    {
+      "id": "f4cd8a68-17fc-4c16-8176-8b5eeed324a8",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Newfoundlands were bred as working companions to fishermen, spending long hours in close physical contact with their human crew — this deep-rooted desire for full-body closeness with people is literally in their DNA. They are extraordinarily affectionate and emotionally demonstrative dogs who greet people the way they would greet a fellow Newfoundland, by pushing into them with their enormous bodies. Unlike herding or guarding breeds where jumping may stem from dominance or excitement, in Newfies it almost exclusively comes from pure, overwhelming love and a breed-specific need for physical connection.",
+      "new": "Overwhelming love, almost exclusively, is what sends a Newfoundland leaning and leaping at people. They are extraordinarily affectionate, emotionally demonstrative dogs with a deep-rooted, breed-specific need for full-body closeness with people that is literally in their DNA, and they greet visitors the way they would greet a fellow Newfoundland, by pushing into them with their enormous bodies. Unlike herding or guarding breeds, where jumping may stem from dominance or excitement, in Newfies it comes from that need for physical connection."
+    },
+    {
+      "id": "950e9ece-33e4-4a44-969d-491168f3bc55",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Newfoundlands were bred as working water rescue and draft dogs, built to haul heavy loads, tow fishing nets, and power through resistance — leaning into pressure is literally hardwired into their muscle memory. Their massive, low-slung build gives them extraordinary leverage, and they were selected specifically for sustained forward drive against resistance rather than sensitivity to it. Unlike herding or hunting breeds motivated by handler feedback, Newfies are self-directed workers who historically operated at the end of a line pulling away from humans, not alongside them.",
+      "new": "Leaning into pressure is hardwired into the muscle memory of a Newfoundland, and a massive, low-slung build gives them extraordinary leverage to act on it. The breed was selected for sustained forward drive against resistance, from heavy loads to fishing nets, rather than sensitivity to it. Unlike herding or hunting breeds motivated by handler feedback, Newfies are self-directed workers who historically operated at the end of a line, pulling away from humans rather than alongside them."
+    },
+    {
+      "id": "84a9cdd3-7c44-48f7-8c6b-2f0384697429",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Newfoundlands were bred as water rescue and draft dogs, relying heavily on their mouths to haul lines, carry objects, and assist drowning victims — soft mouth work is literally in their DNA. As puppies, this oral fixation manifests as persistent mouthing and gentle nipping during play and greetings. Despite their gentle giant reputation, their sheer size means even soft mouthing can bruise or knock over children and adults, making early intervention critical.",
+      "new": "Persistent mouthing and gentle nipping during play and greetings are how the oral fixation of Newfoundland puppies shows up, since soft mouth work, the kind of carrying and holding of objects, is literally in the breed's DNA. Despite their gentle giant reputation, their sheer size means even soft mouthing can bruise or knock over children and adults alike, making early intervention critical."
+    },
+    {
+      "id": "74cdfc9e-9679-4386-8ef1-0ebf744084f5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Newfoundlands were bred as working water dogs in cold, rugged Newfoundland terrain, spending long hours outdoors hauling nets and rescuing fishermen — an environment where eliminating anywhere outside was entirely natural and never discouraged. Their massive size means a larger bladder capacity as adults, which paradoxically causes owners to underestimate how often puppies still need to go, and their dense double coat makes them remarkably comfortable in rain and cold, so weather discomfort never motivates them to hurry up and finish their business like it does with smaller breeds. Additionally, Newfoundlands are known for their easygoing, slow-to-react temperament, which means subtle cues that they need to go outside can be easily missed by inexperienced owners until it's too late.",
+      "new": "Underestimating how often a puppy needs to go is the first trap, because a Newfoundland's massive size means a larger bladder capacity as an adult, which paradoxically leads owners to expect too much from a puppy. Their dense double coat makes them remarkably comfortable in rain and cold, so weather discomfort never motivates them to hurry up and finish their business the way it does with smaller breeds. Newfoundlands are also known for an easygoing, slow-to-react temperament, which means the subtle cues that they need to go outside can be easily missed by inexperienced owners until it's too late."
+    },
+    {
+      "id": "174696e9-9b29-43d0-8ae5-bdcbf33b5fe7",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Newfoundlands were bred as working water rescue dogs in close partnership with fishermen, developing a strong attentiveness to their human handler and a wariness toward unpredictable stimuli near their family or 'crew.' Their protective instincts, while not aggressive by nature, can manifest as reactive alarm behaviors when they perceive threats to their household, especially given their massive size amplifying the visual and auditory impact of their reactions. Additionally, their dense coat and physical bulk can make them slow to cool down emotionally once aroused, meaning threshold recovery takes longer than in many other breeds.",
+      "new": "Reactive alarm behavior is how a Newfoundland's protective instincts come out when they perceive a threat to their household or 'crew,' even though the breed isn't aggressive by nature. Their massive size amplifies the visual and auditory impact of those reactions. Underneath is a strong attentiveness to their handler and a wariness toward unpredictable stimuli near their family. Additionally, their dense coat and physical bulk can make them slow to cool down emotionally once aroused, meaning threshold recovery takes longer than in many other breeds."
+    },
+    {
+      "id": "1a30f8f5-c868-4f20-bb83-a2124178fbf3",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Newfoundlands were bred as working water rescue dogs, designed to make independent life-saving decisions without waiting for human direction — a trait that directly conflicts with reliable recall. Their working history rewarded self-initiated action over handler compliance, so disengaging from an interesting environment to return to a person simply doesn't align with their deeply ingrained instincts. Compounding this, Newfoundlands are a giant, low-energy breed that can become mentally absorbed in scent exploration or social interactions, and their sheer physical mass means owner attempts to physically redirect them are largely ineffective.",
+      "new": "A habit of making independent, self-directed decisions without waiting for human direction directly conflicts with reliable recall in a Newfoundland. Self-initiated action matters more to them than handler compliance, so disengaging from an interesting environment to return to a person simply doesn't align with their deeply ingrained instincts. Compounding this, Newfoundlands are a giant, low-energy breed that can become mentally absorbed in scent exploration or social interactions, and their sheer physical mass means owner attempts to physically redirect them are largely ineffective."
+    },
+    {
+      "id": "8d0beb87-8301-404f-86a5-bb59e4cd5373",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Newfoundlands were bred as working water rescue and draft dogs in Newfoundland, Canada, where they often worked independently and had to make autonomous decisions — a trait that can translate into a quiet but firm sense of ownership over valued resources. Their massive size and calm, stoic temperament mean resource guarding behaviors are often subtle and misread by owners as simple stubbornness rather than a warning. Additionally, their deeply loyal, family-bonded nature can fuel food or toy guarding specifically around strangers or unfamiliar dogs who they perceive as outsiders to their trusted circle.",
+      "new": "Quiet, easily missed warnings are how resource guarding looks in a Newfoundland. Their massive size and calm, stoic temperament mean the behaviors are often subtle and misread by owners as simple stubbornness rather than a warning. Underneath is a quiet but firm sense of ownership over valued resources, tied to the breed's independent, autonomous decision-making. Additionally, their deeply loyal, family-bonded nature can fuel food or toy guarding specifically around strangers or unfamiliar dogs who they perceive as outsiders to their trusted circle."
+    },
+    {
+      "id": "df9f5f5e-6fe2-485f-b91d-6357ff726234",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Newfoundlands were bred for centuries as working companions to fishermen, spending long days in close physical and emotional proximity to their human handlers — separation was simply never part of their working design. This deep co-dependence is hardwired into the breed; they are often described as 'velcro dogs' not as a quirk but as a direct expression of their genetic purpose. Combined with their exceptional emotional sensitivity and ability to read human mood, Newfoundlands form intense bonds that make solo time genuinely distressing rather than merely inconvenient.",
+      "new": "Constant shadowing of their people is what Newfoundlands are known for, and they are often described as 'velcro dogs' not as a quirk but as a direct expression of their genetic purpose. This deep co-dependence is hardwired into the breed, and separation was never part of how they were designed to live. Combined with their exceptional emotional sensitivity and ability to read human mood, it produces intense bonds that make solo time genuinely distressing rather than merely inconvenient."
+    }
+  ]
+}

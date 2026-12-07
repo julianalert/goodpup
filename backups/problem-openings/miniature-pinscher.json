@@ -1,0 +1,113 @@
+{
+  "breed_slug": "miniature-pinscher",
+  "breed_name": "Miniature Pinscher",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:18:03.330Z",
+  "sections": [
+    {
+      "id": "8ab2dddf-9080-4205-8dd1-26a45755cc7e",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Miniature Pinscher was bred in Germany as a fearless ratter and vermin hunter, developing an outsized confidence and territorial instinct that bears no relation to their small physical stature. Unlike breeds softened by centuries of companion work, the Min Pin retains a working dog's hard-wired drive to assert dominance and control their environment. This 'King of Toys' mentality means they frequently challenge dogs many times their own size, treating perceived threats or competitors with zero deference.",
+      "new": "A 'King of Toys' mentality sends the Min Pin straight at dogs many times its size, treating perceived threats or competitors with zero deference. Their outsized confidence and territorial instinct bear no relation to their small physical stature. Unlike breeds softened by centuries of companion work, the Min Pin keeps a working dog's hard-wired drive to assert dominance and control the environment, a trait that traces back to their days as fearless ratters and vermin hunters."
+    },
+    {
+      "id": "d3d986b2-4401-4353-a66c-dbce8c85381e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Miniature Pinschers were developed in Germany as ratting dogs and stable guardians, bred specifically to alert humans to intruders and vermin with a loud, persistent bark. Despite their small size, they carry the working vigilance of a much larger guard dog, making them hardwired to vocalize at anything that enters their perceived territory. Their high prey drive and sharp environmental awareness means their threshold for triggering an alarm response is extremely low compared to most companion breeds.",
+      "new": "Almost anything that enters a Min Pin's perceived territory is worth announcing, and the bark is loud and persistent. Their threshold for an alarm response is extremely low compared to most companion breeds, thanks to a high prey drive and sharp environmental awareness. Despite their small size, they carry the working vigilance of a much larger guard dog, hardwired to vocalize at intruders and vermin alike, which is exactly what they were bred to flag."
+    },
+    {
+      "id": "2b02a323-ec24-4b10-9fd7-06de14763cd0",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Miniature Pinschers were bred in Germany as fearless, high-energy ratters tasked with hunting and dispatching vermin — a job that required intense grip strength, persistence, and oral fixation on prey. Unlike many toy breeds, the Min Pin carries genuine working dog drives in a compact body, meaning their need to bite, shake, and destroy objects is deeply hardwired rather than a simple puppy habit. When their prey drive and sky-high energy go unmet, chewing becomes their primary self-directed outlet.",
+      "new": "Biting, shaking, and destroying objects is deeply hardwired in a Min Pin rather than a simple puppy habit. Unlike many toy breeds, they carry genuine working dog drives in a compact body, including the intense grip strength, persistence, and oral fixation of a dog meant to dispatch vermin. When their prey drive and sky-high energy go unmet, chewing becomes their primary self-directed outlet."
+    },
+    {
+      "id": "2bec6637-7551-4331-89db-3fdf76ae49ae",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Miniature Pinschers were bred in Germany as fearless, independent ratters who worked autonomously without handler direction — a history that makes confinement feel fundamentally at odds with their core programming. Their high-energy, high-arousal temperament means they experience crate restriction more intensely than most breeds, often escalating quickly into frantic escape attempts rather than settling. Unlike breeds developed to stay close to their handlers, Min Pins have a deeply ingrained drive for self-directed movement and exploration that confinement directly suppresses.",
+      "new": "Frantic escape attempts, rather than settling, are what a Min Pin often offers when shut in a crate. Their high-energy, high-arousal temperament means they experience restriction more intensely than most breeds. Confinement also directly suppresses a deeply ingrained drive for self-directed movement and exploration, and unlike breeds developed to stay close to their handlers, they worked autonomously without direction, so being boxed in feels fundamentally at odds with their core programming."
+    },
+    {
+      "id": "3ba2b4af-2b2a-40eb-b100-8ccf93c01776",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Miniature Pinschers were bred in Germany as fearless ratters and vermin hunters, giving them a powerful instinct to dig out prey from burrows and underground dens. Despite their small size, Min Pins carry the working drive of a much larger dog, and digging is a direct expression of their deeply wired hunting and scavenging behavior. Their exceptionally high energy levels and bold, independent temperament mean that any under-stimulated Min Pin will channel that drive directly into your yard.",
+      "new": "Yard excavation is what an under-stimulated Min Pin turns to, because digging is a direct expression of their deeply wired hunting and scavenging behavior. Their exceptionally high energy levels and bold, independent temperament channel that drive straight into your yard. Despite their small size, they carry the working drive of a much larger dog, including a powerful instinct to dig prey out of burrows and underground dens."
+    },
+    {
+      "id": "2b692758-bea4-4778-9c3b-da3eb6bc6658",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Despite their small stature, Miniature Pinschers were bred in Germany as fearless ratters and vermin hunters, giving them an intense prey drive and a compulsive instinct to chase and nip at fast-moving targets. Unlike true herding breeds, their nipping stems from predatory motor sequences rather than livestock control instincts — meaning they're not trying to direct movement, they're hunting it. The Min Pin's signature high-stepping 'hackney gait' and explosive burst speed make ankle nipping particularly swift, accurate, and difficult to interrupt once initiated.",
+      "new": "Swift, accurate ankle nipping that is hard to interrupt once it starts is typical of the Min Pin, and it comes from an intense prey drive rather than livestock control. Unlike true herding breeds, they're not trying to direct movement, they're hunting it, with a compulsive instinct to chase and nip at fast-moving targets. Their signature high-stepping 'hackney gait' and explosive burst speed make the nipping all the more difficult to stop."
+    },
+    {
+      "id": "b0a651ca-7888-4bef-b34f-feeb93b6ae04",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Miniature Pinschers were bred in Germany as ratting dogs, requiring explosive bursts of speed, lightning-fast reactions, and relentless drive to pursue and dispatch vermin — not to sit still and defer to humans. Despite their small size, Min Pins carry the same high-octane prey drive and fearless independence of much larger working dogs, meaning their nervous system is wired for constant stimulation and rapid action. This combination of alert temperament, high arousal threshold, and centuries of self-directed decision-making makes impulse control feel fundamentally unnatural to the breed.",
+      "new": "Impulse control feels fundamentally unnatural to a Min Pin, whose nervous system is wired for constant stimulation and rapid action. An alert temperament, a high arousal threshold, and a long habit of self-directed decision-making all push in the same direction. Despite their small size, they carry the high-octane prey drive and fearless independence of much larger working dogs, built for explosive speed and lightning-fast reactions, not for sitting still and deferring to humans."
+    },
+    {
+      "id": "4793a5aa-3f15-4c90-a8a9-43bf87c91e7f",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Miniature Pinschers were bred as fearless ratters and watchdogs in Germany, requiring bold, assertive personalities to do their job effectively — a temperament that translates directly into pushy, attention-demanding social behavior. Despite their small size, Min Pins carry the confidence of a much larger dog and have an intense need to be at the center of every interaction, making jumping their go-to greeting strategy. Their high prey drive also means their arousal levels spike quickly during greetings, turning what might be a minor jump in other breeds into a frenzied, persistent behavior.",
+      "new": "Jumping is the Min Pin's go-to greeting strategy, driven by an intense need to be at the center of every interaction. Despite their small size, they carry the confidence of a much larger dog, and a bold, assertive personality translates directly into pushy, attention-demanding social behavior. Their high prey drive also makes arousal spike quickly during greetings, turning what might be a minor jump in other breeds into a frenzied, persistent behavior."
+    },
+    {
+      "id": "f88c45b2-9d1b-4926-9eff-6cd983c81445",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Miniature Pinschers were bred in Germany as fearless, tenacious ratters — dogs built to pursue prey independently and at speed with zero hesitation. This working heritage hardwired them with an intense forward drive and a compulsion to investigate every scent and movement, making the leash feel like an obstacle rather than a guide. Despite their small size, Min Pins possess the same explosive, self-directed energy as much larger working breeds, and they have never been selectively bred to check in with a human handler while on the move.",
+      "new": "To a Min Pin, the leash feels like an obstacle rather than a guide, because an intense forward drive and a compulsion to investigate every scent and movement keep them surging ahead. Despite their small size, they possess the same explosive, self-directed energy as much larger working breeds. Their tenacious ratter heritage built dogs to pursue prey independently, and they have never been selectively bred to check in with a human handler while on the move."
+    },
+    {
+      "id": "b5a95ac9-6cf1-4c23-92c2-301488c14d34",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Miniature Pinschers were bred in Germany as tenacious ratters, meaning their entire working purpose involved using their mouths to grab, bite, and dispatch prey with lightning-fast precision. Unlike many companion breeds, the Min Pin retains a sharp, predatory bite reflex that fires quickly and without much warning. Combined with their naturally high energy, fearlessness, and 'big dog in a small body' confidence, mouthing and nipping become a primary form of communication, play, and environmental exploration.",
+      "new": "A sharp, predatory bite reflex that fires quickly and without much warning sits behind the Min Pin's nipping. Unlike many companion breeds, they retain it with lightning-fast precision. Combined with their naturally high energy, fearlessness, and 'big dog in a small body' confidence, mouthing and nipping become a primary form of communication, play, and environmental exploration, a natural leftover from tenacious ratters who used their mouths to grab and dispatch prey."
+    },
+    {
+      "id": "2cb4e56c-2ff2-4134-a59e-1039493302e6",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Miniature Pinschers were bred as tenacious ratters in German stables, developing a fierce independence and self-directed decision-making that makes them resistant to deferring to human-set schedules. Their small bladder capacity combined with an exceptionally high metabolism means they physically need to eliminate more frequently than most breeds, leaving a very narrow margin for error. The Min Pin's notorious stubborn streak — a trait that made them effective hunters — translates directly into a dog that will simply eliminate where it wants unless the owner establishes undeniable consistency.",
+      "new": "A very narrow margin for error comes with a Min Pin's small bladder capacity and exceptionally high metabolism, which mean they physically need to eliminate more frequently than most breeds. Add a fierce independence and self-directed decision-making that resist human-set schedules. The breed's notorious stubborn streak, which made them effective hunters, translates directly into a dog that will simply eliminate where it wants unless the owner establishes undeniable consistency."
+    },
+    {
+      "id": "3138cacf-2147-4ba9-8ec0-43ac1a62604a",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Miniature Pinschers were developed in Germany as tenacious ratters and vermin hunters, breeding in a dog that is hardwired to detect, alert on, and pursue anything that moves within their territory. Despite their small size, they carry the instincts of a much larger working dog — high prey drive, intense environmental vigilance, and a bold, fearless temperament that means they rarely back down from a perceived threat. Their nickname 'King of Toys' reflects their outsized confidence, and that same confidence means they default to offense rather than avoidance when encountering triggers like dogs, cyclists, or strangers.",
+      "new": "Defaulting to offense rather than avoidance is how a Min Pin meets triggers like dogs, cyclists, or strangers. Their 'King of Toys' nickname reflects an outsized confidence, and they rarely back down from a perceived threat. Despite their small size, they carry the instincts of a much larger working dog: high prey drive, intense environmental vigilance, and a bold, fearless temperament, all hardwired to detect, alert on, and pursue anything that moves within their territory, as tenacious ratters and vermin hunters were."
+    },
+    {
+      "id": "8112940b-1f15-4b0a-9bc7-ec43de67282a",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Miniature Pinschers were bred in Germany as fearless, independent ratters who needed to make split-second hunting decisions without human direction — a trait that directly undermines recall reliability. Their prey drive is explosive and their self-sufficiency means they genuinely do not feel the same social pull toward their owner that herding or retrieving breeds do. When a Min Pin locks onto a scent, a squirrel, or an interesting territory boundary, the owner's voice registers as background noise rather than a compelling reason to disengage.",
+      "new": "When a Min Pin locks onto a scent, a squirrel, or an interesting territory boundary, the owner's voice registers as background noise rather than a compelling reason to disengage. Their prey drive is explosive, and their self-sufficiency means they genuinely do not feel the same social pull toward their owner that herding or retrieving breeds do. Split-second hunting decisions made without human direction, the job of a fearless, independent ratter, directly undermine recall reliability."
+    },
+    {
+      "id": "ff6d0a64-4853-4131-a1bd-6aad4ae3713d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Miniature Pinschers were bred in Germany as vermin hunters and watchdogs, roles that required them to work independently, claim territory, and defend their kills without human direction. This self-reliant, possessive drive is deeply embedded in the breed — what looks like stubbornness or aggression around food and toys is actually a highly functional instinct doing exactly what centuries of selective breeding intended. Their bold, fearless temperament means they feel no hesitation challenging humans or other animals who approach their valued resources, regardless of size difference.",
+      "new": "No hesitation holds a Min Pin back from challenging humans or other animals who approach their valued resources, regardless of size difference, because of a bold, fearless temperament. What looks like stubbornness or aggression around food and toys is actually a highly functional instinct doing exactly what centuries of selective breeding intended. This self-reliant, possessive drive is deeply embedded in the breed, which worked independently as vermin hunters and watchdogs, claiming territory and defending kills without human direction."
+    },
+    {
+      "id": "a639d8f1-b4b1-4f3f-bb90-31904899aed2",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Miniature Pinschers were bred in Germany as ratters and personal companion dogs, developing an intensely bonded, alert temperament that makes them acutely aware of their owner's every movement and schedule. Despite their bold, independent reputation, Min Pins are deeply velcro dogs underneath the bravado — their high-energy prey drive and watchdog instincts mean an idle, solitary Min Pin is a stressed Min Pin. Their small size also means owners historically carry and coddle them far more than larger breeds, inadvertently reinforcing constant physical proximity as the baseline for safety.",
+      "new": "Underneath the bravado, Min Pins are deeply velcro dogs, acutely aware of their owner's every movement and schedule thanks to an intensely bonded, alert temperament. Despite their bold, independent reputation, their high-energy prey drive and watchdog instincts mean an idle, solitary Min Pin is a stressed Min Pin. Owners also historically carry and coddle small dogs far more than larger breeds, inadvertently reinforcing constant physical proximity as the baseline for safety."
+    }
+  ]
+}

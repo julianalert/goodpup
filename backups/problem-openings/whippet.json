@@ -1,0 +1,113 @@
+{
+  "breed_slug": "whippet",
+  "breed_name": "Whippet",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:31:38.591Z",
+  "sections": [
+    {
+      "id": "0028c525-878d-4ae9-ac20-5312c98d52ae",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Whippets were bred as coursing hounds to chase and catch prey at high speed, and their prey drive can blur the line between a fast-moving dog and a target — especially with small or erratic breeds. While Whippets are generally sociable with other dogs, their sighthound wiring means arousal can escalate very quickly once visual motion triggers their chase instinct, tipping excitement into reactive or predatory aggression. This is compounded by the fact that Whippets are physically capable of explosive, silent acceleration, meaning conflicts happen before an owner can intervene.",
+      "new": "Small or erratic dogs can look like prey rather than playmates to a Whippet, because prey drive blurs the line between a fast-moving dog and a target. Whippets are generally sociable with other dogs, but their sighthound wiring means arousal can escalate very quickly once visual motion triggers the chase instinct, tipping excitement into reactive or predatory aggression. Add their physical capacity for explosive, silent acceleration, and conflicts happen before an owner can intervene."
+    },
+    {
+      "id": "ddadbeab-3624-4c62-a599-4b4299aa695e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Whippets were bred as silent coursing hounds who hunted by sight rather than voice — excessive vocalization was never selected for and was actually counterproductive in the field. When Whippets do bark excessively, it is almost always rooted in anxiety, particularly separation-related distress, because this breed forms intensely close bonds with their owners and struggles profoundly when left alone. Their sensitive, high-strung temperament means environmental stressors, unfamiliar stimuli, or under-stimulation can trigger reactive barking that is out of character for the breed as a whole.",
+      "new": "Anxiety, especially separation-related distress, sits behind nearly all excessive barking in a Whippet, because this breed forms intensely close bonds with their owners and struggles profoundly when left alone. Barking is out of character for them: as silent coursing hounds that hunted by sight rather than voice, excessive vocalization was never selected for and was actually counterproductive in the field. Their sensitive, high-strung temperament means environmental stressors, unfamiliar stimuli, or under-stimulation can still trigger reactive barking that doesn't fit the breed as a whole."
+    },
+    {
+      "id": "fa8a60bc-b8a9-4643-8d78-7528af524c55",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Whippets were bred as coursing and racing dogs with explosive bursts of energy followed by long rest periods, meaning their exercise needs are often misunderstood — a short sprint isn't always enough mental stimulation. When unoccupied, their sensitive, high-prey-drive nervous systems channel restless energy into chewing as a self-soothing outlet. Unlike many other sighthounds, Whippets are intensely people-bonded and experience genuine anxiety when under-stimulated or left alone, making destructive chewing a stress response as much as a boredom behavior.",
+      "new": "Restless energy with no outlet turns into chewing in a Whippet, whose sensitive, high-prey-drive nervous system uses it as a self-soothing outlet when unoccupied. Their exercise needs are often misunderstood, since they run in explosive bursts followed by long rest periods, and a short sprint isn't always enough mental stimulation. Unlike many other sighthounds, Whippets are intensely people-bonded and experience genuine anxiety when under-stimulated or left alone, making destructive chewing a stress response as much as a boredom behavior."
+    },
+    {
+      "id": "cc3385fc-de08-476d-af60-47e1c8171403",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Whippets were bred as coursing and racing dogs that lived in close physical contact with their owners and often slept in beds, making them exceptionally bonded to human presence. Unlike working breeds that were kenneled independently, Whippets were historically kept as companion-athletes, meaning isolation feels deeply unnatural to them. Their thin skin, minimal body fat, and sighthound sensitivity to temperature and environment also make a hard crate feel physically uncomfortable compared to the soft, warm bedding they instinctively seek.",
+      "new": "A hard crate is physically uncomfortable for a Whippet, whose thin skin, minimal body fat, and sighthound sensitivity to temperature and environment draw them toward the soft, warm bedding they instinctively seek. The emotional side matters too: they are exceptionally bonded to human presence, and as companion-athletes that lived in close contact with their owners and often slept in beds, rather than being kenneled independently like many working breeds, isolation feels deeply unnatural to them."
+    },
+    {
+      "id": "6cf0278a-516e-4649-8dc1-918dd0830323",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Whippets descend from sighthounds bred to chase and catch small prey, and digging is often an extension of that predatory sequence — pursuing something underground or eliminating the scent of a buried creature. Additionally, Whippets are exceptionally temperature-sensitive dogs with minimal body fat and a thin single coat, so they frequently dig to create cool earth beds in summer or sheltered warm hollows in colder weather. Unlike terrier diggers, Whippets are typically opportunistic rather than obsessive, but their prey drive and comfort-seeking instincts make digging a situationally predictable behavior.",
+      "new": "Comfort-seeking is behind much of a Whippet's digging: with minimal body fat and a thin single coat, they are exceptionally temperature-sensitive and frequently dig cool earth beds in summer or sheltered warm hollows in colder weather. Prey drive adds a second motive, since digging can extend the predatory sequence of pursuing something underground or eliminating the scent of a buried creature. Unlike terrier diggers, Whippets are typically opportunistic rather than obsessive, but those two instincts make digging a situationally predictable behavior."
+    },
+    {
+      "id": "9938d8fb-a07a-440e-b400-1d17396552f4",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Whippets were bred as sight hounds to chase and course small, fast-moving prey — their entire nervous system is wired to react to movement with explosive speed. While they lack the true herding instinct of a Border Collie, the same prey-drive circuitry that makes them exceptional racing dogs can misfire and redirect onto moving feet, ankles, and pant legs. Puppies especially struggle to distinguish between a fleeing rabbit and a child running across the living room.",
+      "new": "Prey-drive circuitry can misfire onto moving feet, ankles, and pant legs in a Whippet, even though they lack the true herding instinct of a Border Collie. A nervous system wired to react to movement with explosive speed is the same one that makes them exceptional racing dogs, and it doesn't always tell a sprinting target from a person walking past. Puppies especially struggle to distinguish between a fleeing rabbit and a child running across the living room."
+    },
+    {
+      "id": "22bfcd2f-aec3-491e-a4f3-c09e670e8722",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Whippets were selectively bred for explosive burst speed and intense prey-drive focus, designed to go from zero to full sprint in an instant when a target appeared — that hair-trigger arousal system doesn't simply switch off in a home environment. Their sighthound nervous system is wired for rapid state changes, meaning they cycle between comatose relaxation and frantic overstimulation faster than most breeds, making impulse control feel almost contrary to their core biology. Unlike working breeds bred for sustained, controlled effort, Whippets were rewarded for reacting first and thinking never.",
+      "new": "Swinging between comatose relaxation and frantic overstimulation faster than most breeds is the Whippet's pattern, because a sighthound nervous system is wired for rapid state changes. That hair-trigger arousal, built to go from zero to full sprint in an instant, doesn't simply switch off in a home environment, and it makes impulse control feel almost contrary to their core biology. Unlike working breeds geared to sustained, controlled effort, Whippets react first and think never."
+    },
+    {
+      "id": "487f866e-6a1f-4109-b9c9-889ce118e1e6",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Whippets were bred as companion sighthounds that lived closely alongside humans, making them exceptionally people-oriented and physically affectionate by nature. Their lean, athletic build and explosive sprinting musculature means they can launch themselves upward with surprising speed and force despite their slender appearance. Unlike more independent hound breeds, Whippets actively crave close physical proximity to their people, and jumping is their most direct route to achieving face-to-face contact.",
+      "new": "Craving close physical proximity to their people, Whippets treat jumping as the most direct route to face-to-face contact. They are exceptionally people-oriented and physically affectionate by nature, unlike more independent hound breeds. And their lean, athletic build and explosive sprinting musculature means they can launch upward with surprising speed and force, however slender they look."
+    },
+    {
+      "id": "d06dc1eb-a7fe-439b-88ab-5ef264a7720b",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Whippets were purpose-bred as sight hounds for coursing small game, meaning their entire behavioral wiring is built around explosive acceleration toward moving targets at a distance. When a squirrel, cyclist, or even a blowing leaf triggers their prey drive on a walk, the instinct to sprint forward overrides any leash awareness entirely. Unlike scent hounds that pull steadily, Whippet pulling is often sudden and powerful in short bursts, directly mirroring the burst-chase pattern they were selectively bred to perform.",
+      "new": "Sudden, powerful bursts of pulling are typical of a Whippet on leash. A squirrel, cyclist, or even a blowing leaf can trigger their prey drive, and the instinct to sprint forward overrides any leash awareness entirely. Their whole behavioral wiring is built around explosive acceleration toward moving targets at a distance, so unlike scent hounds that pull steadily, the pulling mirrors the burst-chase pattern of a sighthound."
+    },
+    {
+      "id": "53546c68-8d66-464e-9d2b-693e934a9853",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Whippets are sighthounds bred for explosive burst chasing and catching small, fast-moving prey, which means movement triggers a hardwired grab-and-hold instinct that can redirect onto hands, feet, and clothing. As a coursing breed, they were selected for quick mouth work combined with high arousal states that ramp up fast and take time to wind back down. Whippet puppies in particular use their mouths to initiate and sustain play in ways that mirror the chase-and-catch sequence their ancestors performed in the field.",
+      "new": "Movement triggers a hardwired grab-and-hold instinct in Whippets, which can redirect onto hands, feet, and clothing. As sighthounds built for explosive burst chasing of small, fast-moving prey, they also combine quick mouth work with high arousal states that ramp up fast and take time to wind back down. Whippet puppies in particular use their mouths to initiate and sustain play in ways that mirror the chase-and-catch sequence."
+    },
+    {
+      "id": "7391d6e9-2faf-4402-85ac-ae654f7ea1d6",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Whippets were bred as lean, sensitive sighthounds who lived in close quarters with working-class families, making them highly attuned to human emotions and easily disrupted by stress — including the stress of being taken outside in cold or wet conditions. Their extremely thin skin, minimal body fat, and virtually no undercoat make outdoor elimination in uncomfortable weather genuinely physically unpleasant, causing them to rush back inside before finishing. As a breed that historically learned to be quiet and undemanding indoors, Whippets often give almost no signal before eliminating, leaving owners with no warning window to act.",
+      "new": "Whippets rarely signal before eliminating, because they are quiet and undemanding indoors, which leaves owners no warning window to act. Weather makes it worse: extremely thin skin, minimal body fat, and virtually no undercoat make outdoor elimination in cold or wet conditions genuinely physically unpleasant, so they rush back inside before finishing. Being highly attuned to human emotions, they are also easily disrupted by stress, including the stress of being taken outside in uncomfortable weather."
+    },
+    {
+      "id": "95e3f401-91ee-46f0-8f0b-28ebb6bfe872",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Whippets were bred as coursing sighthounds, hardwired to detect and pursue fast-moving targets with explosive speed and intensity — this prey-drive vigilance easily transfers into reactive arousal toward dogs, cyclists, joggers, and small animals. Their sensitive, thin-skinned temperament also means they process environmental stimuli more acutely than many breeds, making threshold management particularly important. Unlike terriers who bark and posture, Whippet reactivity often manifests as lunging and spinning, driven more by prey-triggered excitement than fear or aggression.",
+      "new": "Lunging and spinning, rather than the barking and posturing of terriers, is how Whippet reactivity usually shows, driven more by prey-triggered excitement than by fear or aggression. Their prey-drive vigilance, hardwired to detect and pursue fast-moving targets with explosive speed and intensity, transfers easily into reactive arousal toward dogs, cyclists, joggers, and small animals. A sensitive, thin-skinned temperament also means they process environmental stimuli more acutely than many breeds, making threshold management particularly important."
+    },
+    {
+      "id": "91e3b516-08b3-445c-8645-60f6acc99483",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Whippets were selectively bred for centuries to chase and catch prey at high speed, a task that required them to act independently and commit fully to the chase without waiting for human direction. Once a Whippet's sight hound prey drive engages — triggered by movement, a small animal, or even a blowing leaf — the brain essentially disconnects from everything else, including its owner's voice. Unlike scent hounds that work slowly enough to interrupt, a Whippet can reach 35 mph in seconds, meaning the window between 'distracted' and 'gone' is nearly nonexistent.",
+      "new": "A blowing leaf, a small animal, or any movement at all can switch a Whippet's brain off to its owner's voice: once sighthound prey drive engages, the brain essentially disconnects from everything else. That drive demands acting independently and committing fully to the chase without waiting for human direction. Unlike scent hounds that work slowly enough to interrupt, a Whippet can reach 35 mph in seconds, so the window between 'distracted' and 'gone' is nearly nonexistent."
+    },
+    {
+      "id": "38f1875d-9736-4698-bcaf-f29c7913cb35",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Whippets descend from working-class sighthounds in 19th century England, where they were bred by miners and mill workers who could afford little food — the dogs that fiercely secured whatever scraps or prey they caught were the ones that survived and reproduced. Unlike many breeds, Whippets also carry a strong prey-drive sequence that includes the 'possession' phase, meaning once something is caught or claimed, holding onto it is deeply hardwired. Their sensitivity and somewhat reserved nature can also amplify defensive responses around high-value items when they feel uncertain or cornered.",
+      "new": "Holding onto whatever has been caught or claimed is deeply hardwired in a Whippet, because their strong prey-drive sequence includes a 'possession' phase, which many breeds lack. Fiercely securing scarce scraps was also what kept their working-class ancestors alive and breeding. Their sensitivity and somewhat reserved nature can amplify defensive responses around high-value items when they feel uncertain or cornered."
+    },
+    {
+      "id": "c3d76c07-dfe5-4a76-a3dd-fc2e329d3e84",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Whippets were bred to work in close partnership with their owners on the coursing field, developing an exceptionally strong human-bond that is almost hardwired into the breed. Unlike independent hunting breeds, Whippets were selected specifically for attentiveness to their handler, making prolonged solitude feel genuinely unnatural to them. Their thin skin, low body fat, and sensitive nervous system also mean they experience stress physiologically more acutely than hardier, more stoic breeds.",
+      "new": "Stress hits a Whippet harder physiologically than it does hardier, more stoic breeds, thanks to thin skin, low body fat, and a sensitive nervous system. On top of that, the bond with their person is exceptionally strong, almost hardwired, and unlike independent hunting breeds they are closely attentive to their handler, so prolonged solitude feels genuinely unnatural to them."
+    }
+  ]
+}

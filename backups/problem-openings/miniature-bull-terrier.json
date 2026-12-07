@@ -1,0 +1,113 @@
+{
+  "breed_slug": "miniature-bull-terrier",
+  "breed_name": "Miniature Bull Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:44.344Z",
+  "sections": [
+    {
+      "id": "deb8fdbd-d472-49f2-b250-99e63fd2d722",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Miniature Bull Terriers were developed from Bull and Terrier crosses originally bred for dog fighting and rat baiting in 19th-century England, leaving them with a deeply embedded gameness and intolerance toward other dogs — particularly same-sex individuals. Unlike breeds where aggression is reactive and fear-based, Mini Bull Terriers often exhibit predatory, intensely focused dog-directed aggression driven by high prey drive and a tenacious terrier temperament that refuses to back down once triggered. Their compact, muscular build combined with this 'never-quit' heritage means even a small incident can escalate quickly and leave lasting negative associations.",
+      "new": "Intense, deeply embedded intolerance of other dogs, particularly same-sex ones, is what many Mini Bull Terriers show, and it rarely looks like a fearful, reactive display. Their aggression is often predatory and tightly focused, driven by high prey drive and a tenacious terrier temperament that refuses to back down once triggered. Their compact, muscular build and a gameness rooted in their fighting-dog ancestry mean even a small incident can escalate quickly and leave lasting negative associations."
+    },
+    {
+      "id": "2b8c0f5a-c743-4d40-8be6-6310a32144e1",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Miniature Bull Terriers were bred from fighting stock and then refined as tenacious companion dogs, giving them an extraordinarily strong will and a hair-trigger arousal threshold that translates easily into explosive, persistent barking. Their terrier heritage means they were selectively bred to be independently minded and vocal when on task, never bred to look to a human for permission before reacting. Unlike larger Bull Terriers, the Mini's high energy is packed into a smaller, more reactive body that can cycle from calm to frantic stimulation in seconds, making bark triggers almost impossible to predict without deep knowledge of the individual dog.",
+      "new": "Explosive, persistent barking comes from the Mini Bull Terrier's extraordinarily strong will and a hair-trigger arousal threshold. As terriers, they are independently minded and vocal when on task, and they never learned to look to a human for permission before reacting. Unlike larger Bull Terriers, the Mini packs its high energy into a smaller, more reactive body that can cycle from calm to frantic stimulation in seconds, so bark triggers are almost impossible to predict without deep knowledge of the individual dog."
+    },
+    {
+      "id": "ed4f7eae-7828-4dd3-b069-9292af93e372",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers originally developed for pit fighting and ratting, giving them an intense prey drive, powerful jaws, and a compulsive need for physical and mental engagement. When that energy has no outlet, it redirects almost instantly into oral fixation — and their muscular jaws can destroy objects that would survive most other small breeds. Unlike many terriers, Mini Bull Terriers also have a strong obsessive streak that can turn casual chewing into a deeply ingrained, self-reinforcing habit.",
+      "new": "Few small dogs can wreck belongings the way a Mini Bull Terrier can, because intense prey drive, powerful jaws, and a compulsive need for physical and mental engagement all meet in one mouth. When that energy has no outlet, it redirects almost instantly into oral fixation, and those muscular jaws can destroy objects that would survive most other small breeds. Unlike many terriers, Minis also have a strong obsessive streak that can turn casual chewing into a deeply ingrained, self-reinforcing habit."
+    },
+    {
+      "id": "fe3b2535-a81f-4bae-b706-b4c6e80bcfc8",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers, dogs developed for pit fighting and ratting that required extreme tenacity, independence, and a high pain threshold — traits that translate directly into stubborn resistance when confined. Their powerful prey drive and boundless energy make stillness and containment feel genuinely unnatural to the breed, not simply uncomfortable. Additionally, Mini Bull Terriers form intense bonds with their people and are prone to separation distress, meaning the crate becomes associated with isolation rather than security.",
+      "new": "Stubborn resistance to confinement is the usual picture with a Mini Bull Terrier, thanks to a tenacity, independence, and high pain threshold inherited from pit-fighting ancestors. Their powerful prey drive and boundless energy make stillness and containment feel genuinely unnatural, not simply uncomfortable. Additionally, Minis form intense bonds with their people and are prone to separation distress, meaning the crate becomes associated with isolation rather than security."
+    },
+    {
+      "id": "b719f65e-9828-4f96-ae5c-eeacf0d6c184",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Miniature Bull Terriers were developed from the same working terrier stock as their full-sized counterparts, bred specifically to bolt and pursue vermin underground — digging is literally hardwired into their occupational DNA. Their muscular, low-to-the-ground build and powerful forequarters make them physically exceptional diggers, and their notorious stubborn streak means once they've identified a target area, redirecting that focus is a significant challenge. Unlike breeds that dig opportunistically, Mini Bull Terriers dig with singular, obsessive purpose, often returning to the exact same spot repeatedly until something gives.",
+      "new": "Obsessive, single-minded excavation is how digging shows up in a Mini Bull Terrier, and it is literally hardwired into their occupational DNA as working terriers bred to bolt and pursue vermin underground. Their muscular, low-to-the-ground build and powerful forequarters make them physically exceptional diggers, and their notorious stubborn streak means once they've identified a target area, redirecting that focus is a significant challenge. Unlike breeds that dig opportunistically, Minis often return to the exact same spot repeatedly until something gives."
+    },
+    {
+      "id": "23ff4498-02b9-4aab-8110-17276cf6ab51",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers and various terrier crosses, retaining a powerful predatory chase drive and an intense fixation on movement that was originally used for ratting and bull-baiting. Unlike true herding breeds, their nipping is not a redirected herding instinct but rather a prey-sequence behavior — moving feet and ankles trigger the same hard-mouthed, tenacious grab-and-hold response their ancestors used on quarry. This breed also carries an unusually strong 'spin and lunge' play style rooted in their history of combat sports, making foot-chasing a highly arousing, self-reinforcing game that escalates quickly.",
+      "new": "Nipping at ankles in a Mini Bull Terrier is not redirected herding but a prey-sequence behavior. Moving feet trigger the same hard-mouthed, tenacious grab-and-hold response their ratting and bull-baiting ancestors used on quarry, backed by a powerful chase drive and an intense fixation on movement. The breed also has an unusually strong 'spin and lunge' play style inherited from combat sports, which makes foot-chasing a highly arousing, self-reinforcing game that escalates quickly."
+    },
+    {
+      "id": "b46c8669-6910-4400-b50e-62ae359b7e23",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers originally developed for rat-baiting and dog fighting, selecting intensely for explosive drive, tenacity, and a hair-trigger arousal response. Despite their small stature, they carry the same volcanic energy and obsessive temperament as their full-sized counterparts, packed into a body that owners frequently underestimate. Their history also selected for independent, stubborn decision-making in high-stimulation environments, meaning impulse control is essentially the opposite of what their genetics were designed to produce.",
+      "new": "Volcanic energy, an obsessive temperament, and a hair-trigger arousal response arrive in a body that owners frequently underestimate, and that describes the Mini Bull Terrier despite its small stature. It carries the same explosive drive and tenacity as its full-sized counterpart. Because the breed was also selected for independent, stubborn decision-making in high-stimulation environments, impulse control is essentially the opposite of what their genetics were designed to produce."
+    },
+    {
+      "id": "449710b0-8133-4218-afde-b0aefd1c05f8",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Miniature Bull Terriers were bred from fighting and ratting stock, giving them explosive physical energy and an intensely human-focused personality that borders on obsessive. Unlike many terriers that are more aloof, Mini Bull Terriers crave direct physical contact and attention with a fervor that most breeds don't match. Their compact, muscular build gives them surprising launch power, and their stubborn terrier independence means they don't naturally defer to human preferences about how greetings should occur.",
+      "new": "Explosive physical energy and an intensely human-focused personality that borders on obsessive send Mini Bull Terriers up at people. Unlike many aloof terriers, they crave direct physical contact and attention with a fervor most breeds don't match. Their compact, muscular build gives them surprising launch power, and their stubborn terrier independence means they don't naturally defer to human preferences about how greetings should occur."
+    },
+    {
+      "id": "066d8d90-988f-4162-84a5-835fc64697fb",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Miniature Bull Terriers were bred from bull-and-terrier crosses developed for tenacity, physical endurance, and forward-charging determination — traits that made them formidable in the pit and now translate directly into a dog that locks onto a destination and drives toward it with remarkable physical force relative to their compact size. Despite their small stature, they carry the same muscular, low-slung bulldozing body mechanics as their standard counterparts, giving them surprising leverage against a leash. Their terrier heritage also contributes an obsessive, single-minded focus that makes distraction-based redirection far less effective than it would be with many other small breeds.",
+      "new": "Locking onto a destination and driving toward it with remarkable physical force relative to compact size is what a Mini Bull Terrier does on leash, a result of tenacity, endurance, and forward-charging determination bred in the pit. They carry the same muscular, low-slung bulldozing body mechanics as their standard counterparts, giving them surprising leverage against a leash. A terrier's obsessive, single-minded focus also makes distraction-based redirection far less effective than it would be with many other small breeds."
+    },
+    {
+      "id": "d71508ed-9439-4de0-84db-e80934e121af",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers — dogs developed through bull-baiting and later ratting — giving them exceptionally strong jaw drives and a deeply ingrained habit of using their mouths to interact with the world. Their terrier heritage means they have a compulsive, tenacious quality to mouthing; once they start, they rarely self-correct without deliberate intervention. Combined with their clownish, attention-seeking personality, nipping becomes a default communication tool that they find both stimulating and rewarding.",
+      "new": "Mini Bull Terriers use their mouths to interact with the world, and their exceptionally strong jaw drive makes that habit deeply ingrained. The mouthing has a compulsive, tenacious quality, and once they start, they rarely self-correct without deliberate intervention. Combined with a clownish, attention-seeking personality, nipping becomes a default communication tool that they find both stimulating and rewarding, a trait that traces back to bull-baiting and ratting."
+    },
+    {
+      "id": "479033f1-da75-4470-bea5-b1b8bb8f7e1a",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Miniature Bull Terriers were bred from fighting and ratting stock, producing a dog with an extraordinarily stubborn, independent streak that makes compliance with human-imposed rules feel optional to them. Their low-to-the-ground build and dense muscle mass means they have a relatively small bladder for their body weight, requiring more frequent elimination than owners anticipate. Compounding this, the breed's intense prey-driven focus means outdoor bathroom trips frequently become distraction sessions, with the dog forgetting entirely why they were brought outside.",
+      "new": "Compliance with human-imposed rules feels optional to a Mini Bull Terrier, thanks to an extraordinarily stubborn, independent streak. Their low-to-the-ground build and dense muscle mass mean a relatively small bladder for their body weight, requiring more frequent elimination than owners anticipate. Compounding this, the breed's intense prey-driven focus turns bathroom trips into distraction sessions, with the dog forgetting entirely why they were brought outside."
+    },
+    {
+      "id": "5c8ddfb0-26ff-4069-83c7-90a39ad051b3",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Miniature Bull Terriers were developed from Bull Terriers bred for pit fighting, retaining a genetic predisposition toward same-sex dog aggression and high prey drive despite their smaller frame. Their tenacious, single-minded focus — a trait deliberately bred into Bull Terrier lines for the fighting pit — means that once they lock onto a trigger, redirecting their attention requires exceptional effort. Compounding this, Mini Bull Terriers are intensely people-focused dogs who can develop frustration-based reactivity when on leash, perceiving barriers as obstacles to greeting or confronting other animals.",
+      "new": "A genetic predisposition toward same-sex dog aggression and high prey drive persists in the Mini Bull Terrier despite its smaller frame. Their tenacious, single-minded focus, deliberately bred into Bull Terrier lines for the fighting pit, means that once they lock onto a trigger, redirecting their attention requires exceptional effort. Compounding this, Minis are intensely people-focused dogs who can develop frustration-based reactivity on leash, perceiving barriers as obstacles to greeting or confronting other animals."
+    },
+    {
+      "id": "74d8367c-d89f-4941-857f-53c9c9658856",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Miniature Bull Terriers were bred from Bull Terriers developed for pit fighting and ratting, producing a dog with explosive prey drive, intense environmental focus, and a deeply independent streak that prioritizes self-directed action over handler instruction. Their terrier heritage means they were specifically selected to work autonomously without human guidance — the exact opposite trait needed for reliable recall. Once a scent, movement, or stimulus captures their attention, the neurological 'lock-on' that made them effective working dogs effectively shuts out competing signals like their owner's voice.",
+      "new": "Explosive prey drive, intense environmental focus, and a deeply independent streak that prioritizes self-directed action over handler instruction make coming when called a long shot for a Mini Bull Terrier. Terriers were selected to work autonomously without human guidance, the exact opposite of what reliable recall needs. When a scent, movement, or stimulus captures their attention, the neurological 'lock-on' that made them effective working dogs effectively shuts out competing signals like their owner's voice."
+    },
+    {
+      "id": "ca99ae4c-ac13-4359-a61b-f76fcbf61e79",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Miniature Bull Terriers were bred from fighting dogs and ratting terriers, giving them an exceptionally tenacious, possessive nature and a low threshold for giving up anything they consider theirs. Their Bull Terrier heritage hardwired a 'grip and hold' mentality that extends far beyond physical biting — it applies equally to objects, food, spaces, and even people. Unlike many breeds that respond readily to social pressure from humans, Mini Bull Terriers were specifically selected to be undeterred by discomfort or confrontation, meaning normal appeasement signals from owners carry very little weight.",
+      "new": "An exceptionally tenacious, possessive nature gives Mini Bull Terriers a low threshold for giving up anything they consider theirs. A 'grip and hold' mentality extends far beyond physical biting and applies equally to objects, food, spaces, and even people. Unlike many breeds that respond readily to social pressure from humans, Minis were selected, as fighting dogs and ratting terriers, to be undeterred by discomfort or confrontation, so normal appeasement signals from owners carry very little weight."
+    },
+    {
+      "id": "816f4e48-c702-4cb6-bdd2-4e33695a7fa8",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Miniature Bull Terriers were selectively bred for intense human companionship and loyalty, originally developed as ratting dogs that worked alongside their owners in close quarters — a history that hardwired them for constant human proximity. Their famously stubborn, single-minded personality means they fixate on their bonded person with unusual intensity, making departure a genuinely distressing event rather than a mild inconvenience. Unlike working breeds that were bred for independent field work, Mini Bull Terriers have virtually no genetic wiring for solitary self-sufficiency.",
+      "new": "Departure is a genuinely distressing event rather than a mild inconvenience for a Mini Bull Terrier, because their famously stubborn, single-minded personality makes them fixate on a bonded person with unusual intensity. Selectively bred for intense human companionship and loyalty, and working alongside owners in close quarters as ratters, they were hardwired for constant human proximity. Unlike working breeds that were bred for independent field work, Minis have virtually no genetic wiring for solitary self-sufficiency."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "chow-chow",
+  "breed_name": "Chow Chow",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:07.853Z",
+  "sections": [
+    {
+      "id": "fe005822-6998-4fd1-8522-cac0acf7be36",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Chow Chows were developed in ancient China as versatile working dogs that guarded property, hunted, and operated with significant independence from human direction — traits that bred a dog with a territorial, dominant mindset rather than a socially cooperative one. Unlike pack-oriented breeds, Chow Chows have a low baseline tolerance for unfamiliar dogs and no innate drive to resolve canine social tension peacefully. Their heritage as a dog expected to make autonomous decisions about threats means they are hardwired to escalate rather than defer.",
+      "new": "A low baseline tolerance for unfamiliar dogs is the root of most Chow Chow dog aggression, and there is no innate drive to resolve canine social tension peacefully. This is a territorial, dominant mindset rather than a socially cooperative one, unlike pack-oriented breeds. A Chow's guarding background, which expected it to make autonomous decisions about threats, means these dogs are hardwired to escalate rather than defer."
+    },
+    {
+      "id": "26c583b6-1b2c-45e5-bf63-5252ad1e4d7f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Chow Chows were bred in ancient China as guard dogs and hunting companions, hardwired to alert their owners to any perceived territorial threat — a role that naturally rewards barking at strangers, unfamiliar animals, and unusual sounds. Unlike high-energy working breeds that bark from excitement, Chow Chows bark from a deeply ingrained sense of ownership and suspicion, making their vocalizations deliberate and conviction-driven. Their famously aloof and independent temperament also means they are slow to accept reassurance from owners, so the trigger that set them off continues to feel threatening long after other breeds would have settled.",
+      "new": "Deliberate, conviction-driven barking is the Chow Chow's way of announcing strangers, unfamiliar animals, and unusual sounds, because a guard dog's sense of ownership and suspicion naturally rewards the habit. Unlike high-energy working breeds that bark from excitement, Chows bark from that deeply ingrained territorial instinct. Their famously aloof and independent temperament also means they are slow to accept reassurance from owners, so the trigger that set them off continues to feel threatening long after other breeds would have settled."
+    },
+    {
+      "id": "b93cf559-1261-4cd1-81bb-6c3a47e73159",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Chow Chows were bred as versatile working dogs in ancient China — hunting, herding, and guarding — which means they carry a strong, independent drive to occupy themselves on their own terms. When under-stimulated or left alone, their self-sufficient nature turns inward and they self-direct energy through destructive outlets like chewing, with no instinct to seek owner approval or correction. Their famously low biddability means they don't naturally defer to rules about what is and isn't acceptable to chew, making early boundary-setting critical.",
+      "new": "A Chow left under-stimulated or alone turns its self-sufficient nature inward and directs its energy into destructive outlets like chewing, with no instinct to seek owner approval or correction. That strong, independent drive to occupy themselves on their own terms is a working-dog trait. Their famously low biddability also means they don't naturally defer to rules about what is and isn't acceptable to chew, making early boundary-setting critical."
+    },
+    {
+      "id": "65e35189-a935-463e-8b88-910d5480f22b",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Chow Chows were bred for centuries as independent guard dogs and hunting companions in ancient China, developing a deeply cat-like self-sufficiency that makes confinement feel fundamentally unnatural to them. Unlike pack-oriented breeds that find comfort in enclosed dens, Chows are instinctively territorial sentinels who need to survey and control their environment — being locked in a crate strips them of that sense of autonomy entirely. This breed also carries an exceptionally low tolerance for perceived indignity, and a crate can register psychologically as a punishment rather than a haven.",
+      "new": "Confinement feels fundamentally unnatural to a Chow Chow because of a deeply cat-like self-sufficiency. Unlike pack-oriented breeds that find comfort in enclosed dens, Chows are instinctively territorial sentinels who need to survey and control their environment, and being locked in a crate strips them of that sense of autonomy entirely. They also carry an exceptionally low tolerance for perceived indignity, so a crate can register psychologically as a punishment rather than a haven."
+    },
+    {
+      "id": "0572ee11-513f-4576-9136-c8d41044c6ee",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Chow Chows were originally bred in ancient China as versatile working dogs used for hunting, herding, and pulling sleds in harsh northern climates, where digging served as a survival skill for locating prey and creating insulated resting spots in extreme cold. Their strong independent streak and low biddability mean they act on ancestral instincts without waiting for owner input or permission. Unlike herding breeds that redirect easily, Chow Chows have a deeply self-directed temperament that makes instinct-driven behaviors like digging particularly persistent once established.",
+      "new": "Chow Chows act on ancestral digging instincts without waiting for owner input or permission, thanks to a strong independent streak and low biddability. Digging once served as a survival skill for locating prey and creating insulated resting spots in extreme cold. Unlike herding breeds that redirect easily, Chows have a deeply self-directed temperament that makes instinct-driven behaviors like digging particularly persistent once established."
+    },
+    {
+      "id": "eec69437-9715-4820-8bf0-01271074643e",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Chow Chows were bred in ancient China as versatile working dogs used for hunting, pulling sleds, and guarding — not herding livestock. Because herding instinct is genuinely absent from their genetic heritage, ankle nipping in Chow Chows stems not from herding drive but from territorial boundary-setting, predatory drift, and a dominant temperament that compels them to control movement within their perceived domain. Their notoriously cat-like independence and low tolerance for unpredictable motion — particularly fast-moving legs and feet — makes them prone to snapping at movement as an assertion of space rather than as a true herding behavior.",
+      "new": "Ankle nipping in a Chow Chow is not herding, since herding instinct is genuinely absent from their genetic heritage. It stems instead from territorial boundary-setting, predatory drift, and a dominant temperament that compels them to control movement within their perceived domain. Their notoriously cat-like independence and low tolerance for unpredictable motion, particularly fast-moving legs and feet, make them prone to snapping at movement as an assertion of space rather than as a true herding behavior."
+    },
+    {
+      "id": "774325c4-e3ac-49bb-9a3f-b2323e8e4053",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Chow Chows were bred as versatile working dogs in ancient China — hunting, herding, pulling sleds, and guarding — which built a dog with a self-directed, independent mind rather than one wired to constantly check in with a handler. Unlike hyperactivity driven by herding or sporting instincts, the Chow's impulse control issues stem from a deeply ingrained stubborn autonomy: they make decisions for themselves and act on them without waiting for human input. Adolescent Chows in particular can channel this self-reliance into reactive, explosive bursts of behavior that look like hyperactivity but are actually poorly filtered independent decision-making.",
+      "new": "What passes for hyperactivity in a Chow is really poorly filtered independent decision-making, not a motor that never shuts off. Unlike hyperactivity driven by herding or sporting instincts, the impulse control issues here stem from a deeply ingrained stubborn autonomy: Chows make decisions for themselves and act on them without waiting for human input. Adolescents in particular can channel this self-reliance into reactive, explosive bursts of behavior, and a self-directed mind is not wired to constantly check in with a handler."
+    },
+    {
+      "id": "a8e2eced-557e-46d2-8404-fe82d1fec89e",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Chow Chows were bred as all-purpose working dogs in ancient China, serving as hunters, herders, and guard dogs — roles that required independent decision-making rather than constant human approval-seeking. Unlike retrievers or herding breeds, Chow Chows do not have a deep-seated drive to please owners, which means jumping, when it occurs, stems from self-directed excitement or a demand for control rather than social enthusiasm. Their territorial and dominant nature means this behavior often surfaces as an assertion of status rather than the friendly, exuberant greeting seen in other breeds.",
+      "new": "When a Chow Chow jumps, it usually comes from self-directed excitement or a demand for control rather than social enthusiasm. Unlike retrievers or herding breeds, Chows do not have a deep-seated drive to please owners, a trait that goes back to roles requiring independent decision-making. Their territorial and dominant nature means the behavior often surfaces as an assertion of status rather than the friendly, exuberant greeting seen in other breeds."
+    },
+    {
+      "id": "a8123f75-1660-425b-a610-1227c28783ed",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Chow Chows were bred in ancient China as multi-purpose working dogs — hunting, herding, and guarding — requiring strong independent judgment and self-directed movement over vast terrain. This deeply ingrained autonomy means they naturally set their own pace and destination rather than deferring to a handler's direction. Unlike breeds bred for cooperative heeling, Chow Chows have no historical blueprint for walking in sync with a human, making leash compliance feel fundamentally unnatural to them.",
+      "new": "A Chow naturally sets its own pace and destination rather than deferring to a handler's direction, which is what leash pulling looks like in this breed. That deeply ingrained autonomy, along with strong independent judgment and self-directed movement over vast terrain, is a legacy of their working past. Unlike breeds bred for cooperative heeling, Chow Chows have no historical blueprint for walking in sync with a human, making leash compliance feel fundamentally unnatural to them."
+    },
+    {
+      "id": "9fd17963-68b8-41f7-bd5b-542f49c30c01",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Chow Chows were bred in ancient China as versatile working dogs — hunting, herding, and guarding — which means mouth-based behaviors like gripping and nipping are deeply embedded in their instinct set. Unlike retrievers who were selectively bred for soft mouths, Chow Chows carry an independent, self-directed nature that makes them slow to defer to human correction. Their primitive brain structure and low people-pleasing drive means they don't instinctively modify behavior to seek approval, so nipping rarely resolves itself through social pressure alone.",
+      "new": "Gripping and nipping are deeply embedded in a Chow Chow's instinct set, which is why mouth-based behavior shows up so readily. Unlike retrievers selectively bred for soft mouths, Chows carry an independent, self-directed nature that makes them slow to defer to human correction. Their primitive brain structure and low people-pleasing drive means they don't instinctively modify behavior to seek approval, so nipping rarely resolves itself through social pressure alone."
+    },
+    {
+      "id": "5a5fc633-0e20-4c14-a131-fdfb99d18ab3",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Chow Chows were bred as independent, multi-purpose working dogs in ancient China, selected for self-sufficiency and low human dependency — traits that make them naturally resistant to direction and praise-based motivation. Their cat-like personality means they often recognize the desired behavior but simply choose not to comply on the owner's timeline, making accidents appear deliberate rather than confused. Unlike retrievers or herding breeds that are wired to seek human approval, Chow Chows assign little social value to pleasing their handler, which is the primary currency of potty training.",
+      "new": "Accidents from a Chow Chow often look deliberate rather than confused, because their cat-like personality means they often recognize the desired behavior but simply choose not to comply on the owner's timeline. Self-sufficiency and low human dependency make them naturally resistant to direction and praise-based motivation. Unlike retrievers or herding breeds that are wired to seek human approval, Chows assign little social value to pleasing their handler, which is the primary currency of potty training."
+    },
+    {
+      "id": "871bc2c0-856d-41b7-ad05-7309a3c6e043",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Chow Chows were bred in ancient China as all-purpose working dogs including guarding, hunting, and herding — roles that demanded wariness of strangers and territorial vigilance. Unlike breeds selected for social flexibility, Chows were intentionally developed to be aloof and suspicious of anything outside their immediate family group. This deeply ingrained 'assess first, trust never' hardwiring means neutral stimuli like unfamiliar dogs or people are processed as potential threats far more readily than in most other breeds.",
+      "new": "Neutral stimuli like unfamiliar dogs or people get processed as potential threats far more readily in a Chow than in most other breeds, thanks to a deeply ingrained 'assess first, trust never' hardwiring. Unlike breeds selected for social flexibility, Chows were intentionally developed to be aloof and suspicious of anything outside their immediate family group. That wariness of strangers and territorial vigilance is what drives the reactive outbursts."
+    },
+    {
+      "id": "46435892-9647-44a6-abd4-07d6d34e0762",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Chow Chows were bred in ancient China as independent hunters, herders, and guard dogs who made autonomous decisions without human direction — a recall requires the exact opposite mindset. Unlike herding or sporting breeds wired to check back with a handler, Chows were selected for self-sufficiency and territorial thinking, meaning a human calling them back simply doesn't register as a compelling reason to change course. Their naturally low food and praise motivation compared to other breeds further strips away the core reinforcers that make recall training work.",
+      "new": "A human calling a Chow Chow back simply doesn't register as a compelling reason to change course, and a recall requires the exact opposite of the mindset these dogs have. Unlike herding or sporting breeds wired to check back with a handler, Chows were selected for self-sufficiency, territorial thinking, and autonomous decisions without human direction. Their naturally low food and praise motivation compared to other breeds further strips away the core reinforcers that make recall training work."
+    },
+    {
+      "id": "08b9dd9d-5362-404f-a62f-b7ba5086426d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Chow Chows were bred for centuries as independent Chinese working dogs tasked with guarding temples, homes, and food stores — making territorial ownership of resources deeply embedded in their genetic makeup. Unlike retrievers or herding dogs bred for human collaboration, Chows were selected to act autonomously and make their own judgments about threats, which means they rarely look to their owner for permission before deciding something is 'theirs.' This combination of ancient guarding instinct, low biddability, and a naturally suspicious temperament toward strangers creates a dog that treats possessions as non-negotiable.",
+      "new": "Territorial ownership of resources is deeply embedded in the Chow Chow's genetic makeup, since the breed guarded temples, homes, and food stores for centuries. Unlike retrievers or herding dogs bred for human collaboration, Chows were selected to act autonomously and make their own judgments about threats, which means they rarely look to their owner for permission before deciding something is 'theirs.' Guarding instinct, low biddability, and a naturally suspicious temperament toward strangers combine to create a dog that treats possessions as non-negotiable."
+    },
+    {
+      "id": "32a076ac-fa6d-4a0d-9bfd-fc5c738066c1",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Chow Chows were bred as versatile working dogs in ancient China — guarding, hunting, and herding — often bonding intensely with a single person or small family unit rather than being social with the world at large. This selective, almost cat-like loyalty means that when their chosen person disappears, the Chow experiences a disproportionately deep sense of disruption compared to more socially flexible breeds. Their naturally aloof independence is frequently mistaken for emotional self-sufficiency, causing owners to miss early anxiety signals until the behavior becomes entrenched.",
+      "new": "When a Chow's chosen person disappears, the dog experiences a disproportionately deep sense of disruption compared to more socially flexible breeds. That selective, almost cat-like loyalty means they often bond intensely with a single person or small family unit rather than being social with the world at large. Their naturally aloof independence is frequently mistaken for emotional self-sufficiency, causing owners to miss early anxiety signals until the behavior becomes entrenched."
+    }
+  ]
+}

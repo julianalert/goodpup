@@ -1,0 +1,113 @@
+{
+  "breed_slug": "boston-terrier",
+  "breed_name": "Boston Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:48.802Z",
+  "sections": [
+    {
+      "id": "8aafaa49-1fe2-4116-811c-aaee93e22135",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Boston Terriers were originally bred from crosses between English Bulldogs and White English Terriers — a lineage that includes pit-fighting stock — giving them a surprisingly tenacious, scrappy core beneath their gentlemanly exterior. Their terrier heritage instills a bold, reactive temperament that makes them quick to perceive other dogs as a challenge rather than a companion. Despite their small size, Boston Terriers carry a 'big dog' self-image and lack the social deference that many breeds use to de-escalate confrontations.",
+      "new": "Bold, scrappy tempers sit beneath the Boston's gentlemanly exterior, and other dogs are often the first to find out. A reactive temperament, part of their terrier heritage, makes them quick to see another dog as a challenge rather than a companion. Despite their small size, Boston Terriers carry a 'big dog' self-image and lack the social deference that many breeds use to de-escalate confrontations, so a tense meeting has little to cool it down."
+    },
+    {
+      "id": "745ecf41-e473-4966-94ed-e953028921d2",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Boston Terriers were bred in the late 1800s as companion and pit-fighting dogs, leaving them with a sharp, alert temperament that makes them highly reactive to environmental stimuli. Their role as watchful companions means they are genetically wired to announce perceived threats or changes in their environment with enthusiasm. Combined with their people-oriented nature, Boston Terriers also bark to communicate frustration, excitement, and demand attention from their owners in ways other companion breeds may not.",
+      "new": "A sharp, alert temperament makes the Boston highly reactive to environmental stimuli, and barking is the usual result. Watchful by nature, they are genetically wired to announce perceived threats or changes in their environment with enthusiasm. Combined with their people-oriented nature, Boston Terriers also bark to communicate frustration, excitement, and demand attention from their owners in ways other companion breeds may not."
+    },
+    {
+      "id": "7c17aa6d-174d-45aa-9e8d-76855624fe59",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Boston Terriers were bred as pit-fighting dogs in 19th century Boston, giving them strong jaw muscles and a tenacious grip that translates directly into destructive chewing when understimulated. As a brachycephalic breed, they cannot release excess energy through prolonged running, so oral fixation becomes a primary outlet for pent-up frustration and boredom. Their high intelligence and people-oriented nature means they are especially prone to anxiety-driven chewing when left alone or ignored for extended periods.",
+      "new": "Boredom and pent-up frustration turn into chewed belongings fast in a Boston Terrier. Strong jaw muscles and a tenacious grip translate directly into destructive chewing when they are understimulated. As a brachycephalic breed, they cannot release excess energy through prolonged running, so oral fixation becomes a primary outlet for pent-up frustration and boredom. Their high intelligence and people-oriented nature means they are especially prone to anxiety-driven chewing when left alone or ignored for extended periods."
+    },
+    {
+      "id": "a00899c1-1e90-45f8-8eb4-bc83e024c622",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Boston Terriers were bred as companion dogs with an intense focus on human presence, making isolation in a crate feel genuinely distressing rather than merely inconvenient. Their brachycephalic anatomy also means stress and anxiety can quickly escalate into audible, labored breathing and vocalizations that alarm owners into releasing them prematurely. Additionally, their stubborn, self-directed terrier lineage means they resist confinement they perceive as pointless, and they are clever enough to learn that protest behavior reliably produces results.",
+      "new": "Intense focus on human presence makes a crate feel genuinely distressing to a Boston rather than merely inconvenient. Their brachycephalic anatomy also means stress and anxiety can quickly escalate into audible, labored breathing and vocalizations that alarm owners into releasing them prematurely. Additionally, their stubborn, self-directed terrier streak means they resist confinement they perceive as pointless, and they are clever enough to learn that protest behavior reliably produces results."
+    },
+    {
+      "id": "0ac055ac-677f-49e0-ac6e-8de7439ece6e",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Boston Terriers were developed from crosses with Bull Terriers and ratting dogs, giving them a residual prey drive and terrier-like tenacity that can express itself through digging when they detect scents underground. Although they were refined into companion dogs, that terrier instinct to investigate and excavate hasn't been fully bred out. Boston Terriers are also highly boredom-sensitive — their intelligence and energy demand outlets, and an under-stimulated Boston will often redirect onto the nearest available surface, including your garden.",
+      "new": "A residual prey drive and terrier-like tenacity can express itself through digging when a Boston detects scents underground. That terrier instinct to investigate and excavate hasn't been fully bred out of these companion dogs. Boston Terriers are also highly boredom-sensitive — their intelligence and energy demand outlets, and an under-stimulated Boston will often redirect onto the nearest available surface, including your garden."
+    },
+    {
+      "id": "5bc60126-5907-4fa6-9758-a128a71ea8c3",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Boston Terriers were bred in the late 1800s as pit-fighting dogs crossed with terrier ratting stock, giving them a tenacious, prey-driven temperament that occasionally surfaces as nipping at fast-moving targets like feet and ankles. While they were never true herding dogs, the terrier instinct to chase and grip moving objects is hard-wired into the breed. This drive is amplified by their high energy and the fact that they are intensely people-focused, meaning they often redirect that frustrated prey energy toward the humans they're most attached to.",
+      "new": "Tenacious, prey-driven instincts occasionally surface in a Boston as nipping at fast-moving targets like feet and ankles. They were never true herding dogs, but the terrier instinct to chase and grip moving objects is hard-wired into the breed. This drive is amplified by their high energy and the fact that they are intensely people-focused, meaning they often redirect that frustrated prey energy toward the humans they're most attached to."
+    },
+    {
+      "id": "868dfaa0-9dbe-4e09-b233-ad2b51f58f6d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Boston Terriers were bred from crossing Bulldogs with the now-extinct White English Terrier, inheriting the terrier's sharp reactivity and quick-trigger arousal alongside a compact, muscular body built for sustained engagement. Despite their 'gentleman' reputation, they carry genuine terrier tenacity and a pit-fighting lineage that wires them for explosive bursts of energy and difficulty self-regulating once threshold is crossed. Their brachycephalic anatomy can actually amplify arousal states because restricted airways cause faster oxygen debt, creating a physiological feedback loop that keeps them spinning up rather than calming down.",
+      "new": "Sharp reactivity and quick-trigger arousal define the Boston's energy, packed into a compact, muscular body built for sustained engagement. Despite their 'gentleman' reputation, they carry genuine terrier tenacity that wires them for explosive bursts of energy and difficulty self-regulating once threshold is crossed. Their brachycephalic anatomy can actually amplify arousal states because restricted airways cause faster oxygen debt, creating a physiological feedback loop that keeps them spinning up rather than calming down."
+    },
+    {
+      "id": "39e04d4b-8a1e-4bb3-a3a9-2e71de33755e",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Boston Terriers were bred specifically as companion dogs in 19th-century Boston, selected entirely for human affiliation and close physical contact — jumping is a natural extension of their intense desire to be at face level with their people. Unlike working breeds that can be redirected toward a task, the Boston's entire genetic purpose is human interaction, making any form of greeting feel like a biological imperative. Their compact, muscular build also gives them surprising spring for their size, which means the behavior lands with more impact than owners expect from a small dog.",
+      "new": "Reaching face level is the whole point of a Boston Terrier's jumping, a natural extension of an intense desire for human affiliation and close physical contact with their people. Unlike working breeds that can be redirected toward a task, the Boston's entire genetic purpose is human interaction, making any form of greeting feel like a biological imperative. Their compact, muscular build also gives them surprising spring for their size, which means the behavior lands with more impact than owners expect from a small dog."
+    },
+    {
+      "id": "6d9b1dba-16a1-4e08-b334-ec2bc0b88d2c",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Boston Terriers were developed in the late 1800s as pit-fighting dogs before being refined into companion animals, leaving them with a surprisingly tenacious, forward-driving temperament masked by their gentlemanly appearance. Their compact, muscular bodies carry significant power relative to their size, and their eagerness to investigate the world is fueled by a bold, curious nature that has them perpetually charging toward the next interesting thing. Unlike scent hounds that pull to follow a trail, Bostons pull simply out of enthusiastic social and environmental curiosity — they want to get there first and get there fast.",
+      "new": "Charging toward the next interesting thing is how a Boston Terrier walks. Their compact, muscular bodies carry significant power relative to their size, and their eagerness to investigate the world is fueled by a bold, curious nature. Behind the gentlemanly appearance is a surprisingly tenacious, forward-driving temperament that keeps them perpetually leaning ahead. Unlike scent hounds that pull to follow a trail, Bostons pull simply out of enthusiastic social and environmental curiosity — they want to get there first and get there fast."
+    },
+    {
+      "id": "93cda257-a8bd-4666-8a37-dea612deb945",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Boston Terriers were originally bred from pit bull and bulldog crosses in 19th-century Boston for pit fighting and ratting, giving them a lineage with strong bite instincts and high oral fixation that still surfaces in play behavior today. Their terrier heritage means they use their mouths as primary tools for interaction and exploration, and their compact, muscular build gives them a surprisingly forceful nip despite their small size. Combined with their naturally exuberant, clownish personality and low impulse control when excited, mouthing becomes a default communication style rather than a learned bad habit.",
+      "new": "For a Boston Terrier, mouthing is less a learned bad habit than a default way of communicating. Strong bite instincts and high oral fixation, a legacy of their bull-and-terrier lineage, still surface in play today, and they use their mouths as primary tools for interaction and exploration. Their compact, muscular build gives them a surprisingly forceful nip despite their small size. Add a naturally exuberant, clownish personality and low impulse control when excited, and the mouth is always the first thing to go into action."
+    },
+    {
+      "id": "15a21891-1c15-4bd1-98d8-0225f108ff14",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Boston Terriers were bred as companion dogs with a strong attachment to their owners, which makes them highly sensitive to routine disruptions and inconsistent household rules — both of which directly undermine potty training. Their small bladder capacity relative to their enthusiastic, distracted nature means they often simply forget to signal before it's too late. Additionally, Boston Terriers have a stubborn, independent streak inherited from their bull-and-terrier ancestry that can make them resistant to following a schedule they don't personally find rewarding.",
+      "new": "Routine disruptions and inconsistent household rules directly undermine potty training in a Boston, a dog with a strong attachment to its owners and a high sensitivity to both. Their small bladder capacity relative to their enthusiastic, distracted nature means they often simply forget to signal before it's too late. Additionally, Boston Terriers have a stubborn, independent streak that can make them resistant to following a schedule they don't personally find rewarding."
+    },
+    {
+      "id": "85928ab9-be45-4c18-a593-548870a36957",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Boston Terriers were bred from pit fighting stock — crosses of English Bulldogs and now-extinct White English Terriers — giving them a tenacious, alert, and confrontational baseline temperament that was later softened but never fully extinguished through companion breeding. Their large, prominent eyes give them an unusually wide visual field, meaning they detect movement and approaching dogs or people at distances that smaller-eyed breeds simply miss, triggering arousal before owners even register a threat. Combined with a terrier's hair-trigger reactivity to stimulus and a brachycephalic airway that accelerates their physical stress response, Boston Terriers can tip from calm to explosive very quickly.",
+      "new": "Big, prominent eyes give a Boston an unusually wide visual field, meaning they detect movement and approaching dogs or people at distances that smaller-eyed breeds simply miss, triggering arousal before owners even register a threat. Underneath sits a tenacious, alert, and confrontational baseline temperament that was softened over time but never fully extinguished. Combined with a terrier's hair-trigger reactivity to stimulus and a brachycephalic airway that accelerates their physical stress response, Boston Terriers can tip from calm to explosive very quickly."
+    },
+    {
+      "id": "362f011a-6db6-4dd8-a22a-180d2e0a4a65",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Boston Terriers were bred as companion dogs with a stubborn, self-directed streak inherited from their Bull Terrier and English Terrier ancestry, making them highly selective about when they choose to comply. Unlike working breeds bred for handler focus, Bostons were never selectively bred to prioritize human direction over their own impulses, so recall is genuinely low on their priority list when something more interesting is happening. Their 'clownish' independent nature means they can be highly social and distractible in the environment, treating a recall cue as an optional suggestion rather than a non-negotiable command.",
+      "new": "Coming when called ranks low on a Boston Terrier's list of priorities whenever something more interesting is happening. A stubborn, self-directed streak makes them highly selective about when they choose to comply, and unlike working breeds, Bostons were never selectively bred to prioritize human direction over their own impulses. Their 'clownish' independent nature means they can be highly social and distractible in the environment, treating a recall cue as an optional suggestion rather than a non-negotiable command."
+    },
+    {
+      "id": "dfdf856b-fd03-425b-be14-87ac4d52907d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Boston Terriers were bred from a cross of English Bulldogs and the now-extinct White English Terrier, both of which contributed tenacious, possessive instincts around valued objects. Despite their reputation as genteel 'American Gentlemen,' they retain a terrier's sharp ownership mentality and a bulldog's stubbornness when challenged over something they value. Their compact size also means they feel more vulnerable to resource loss, which can intensify guarding responses even in otherwise friendly dogs.",
+      "new": "Tenacious, possessive instincts around valued objects show up in the Boston Terrier despite its genteel 'American Gentleman' reputation. They retain a terrier's sharp ownership mentality and a bulldog's stubbornness when challenged over something they value. Their compact size also means they feel more vulnerable to resource loss, which can intensify guarding responses even in otherwise friendly dogs."
+    },
+    {
+      "id": "82cfae22-17ab-43db-b6a3-898b5db69043",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Boston Terriers were selectively bred from the start to be human companions — their entire genetic purpose revolves around close human contact, making solitude fundamentally at odds with their core drives. Unlike working breeds that can self-occupy with a job, Bostons were never meant to function independently and lack the behavioral wiring to self-soothe when their person disappears. This breed also tends toward emotional sensitivity and reads human behavior intensely, meaning they pick up on pre-departure cues faster than almost any other breed.",
+      "new": "Close human contact sits at the center of a Boston's world, which puts solitude fundamentally at odds with their core drives. Unlike working breeds that can self-occupy with a job, Bostons were never meant to function independently and lack the behavioral wiring to self-soothe when their person disappears. This breed also tends toward emotional sensitivity and reads human behavior intensely, meaning they pick up on pre-departure cues faster than almost any other breed."
+    }
+  ]
+}

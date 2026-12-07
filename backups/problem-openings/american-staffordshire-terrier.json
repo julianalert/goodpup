@@ -1,0 +1,113 @@
+{
+  "breed_slug": "american-staffordshire-terrier",
+  "breed_name": "American Staffordshire Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:45.311Z",
+  "sections": [
+    {
+      "id": "618b6e10-e8b4-41e6-bf9b-c8aa6b3c84ef",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "American Staffordshire Terriers were selectively bred for dog-fighting pits over generations, which hardwired a strong same-species reactivity into their genetic makeup that persists today despite decades of companion breeding. Unlike predatory aggression toward prey animals, AmStaff dog aggression is specifically dog-directed — rooted in a drive to compete and challenge canine opponents rather than generalized hostility. This breed also possesses an exceptionally high pain tolerance and explosive burst-strength, meaning once a threshold is crossed, altercations escalate rapidly and are difficult to interrupt.",
+      "new": "AmStaff dog aggression is specifically dog-directed, rooted in a drive to compete and challenge other canines rather than in generalized hostility, and it differs from the predatory aggression some dogs show toward prey animals. A strong same-species reactivity is hardwired into their genetic makeup and persists today despite decades of companion breeding, because the pit-fighting selection behind it ran for generations. This breed also has an exceptionally high pain tolerance and explosive burst-strength, so once a threshold is crossed, altercations escalate rapidly and are difficult to interrupt."
+    },
+    {
+      "id": "9a0275f6-e846-4d61-906b-95c7f9f7eb76",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "American Staffordshire Terriers were historically bred for bull-baiting and later as farm dogs and guardians, giving them a strong territorial instinct and high environmental awareness that translates into alert barking at perceived threats. Their intense loyalty to their family means they are highly reactive to anything they interpret as a threat to their people or property, and their tenacity — a hallmark of the breed — means once they start barking, they are not inclined to stop on their own. Additionally, their high drive and need for mental and physical stimulation means frustration and boredom barking are common when their needs go unmet.",
+      "new": "Alert barking at perceived threats comes naturally to an AmStaff, thanks to a strong territorial instinct and high environmental awareness. Their intense loyalty makes them highly reactive to anything they interpret as a danger to their people or property, and their tenacity, a hallmark of the breed, means once they start barking they are not inclined to stop on their own. Frustration and boredom barking are also common, since their high drive and need for mental and physical stimulation go unmet in many homes. The guardian side of their farm-dog background feeds all of it."
+    },
+    {
+      "id": "a332b8ee-63fa-4882-a5f5-bee76644585c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "American Staffordshire Terriers were selectively bred for bull-baiting and later dog fighting, which required powerful jaws, extreme tenacity, and the drive to grip and hold with sustained intensity — chewing is a direct outlet for that same jaw-fixation instinct. They are also a high-energy, athletically built working breed with significant frustration tolerance built in, meaning when their physical and mental needs go unmet, they channel that pent-up energy into prolonged, powerful destruction that most other breeds simply couldn't sustain. Their strong desire for human engagement means time alone or under-stimulation can trigger anxiety-driven chewing as a self-soothing behavior.",
+      "new": "Powerful jaws and a drive to grip and hold with sustained intensity make chewing a direct outlet for the AmStaff's jaw-fixation instinct, a trait that came from bull-baiting and dog-fighting ancestors. They are also a high-energy, athletically built working breed with significant frustration tolerance built in, so when their physical and mental needs go unmet, they channel that pent-up energy into prolonged, powerful destruction that most other breeds simply couldn't sustain. Their strong desire for human engagement adds another layer: time alone or under-stimulation can trigger anxiety-driven chewing as a self-soothing behavior."
+    },
+    {
+      "id": "b0906a9c-1fb9-4846-8638-c5418c8c7356",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "American Staffordshire Terriers were selectively bred for tenacity, physical strength, and an exceptionally high pain and stress tolerance — traits that paradoxically make crate resistance intense and sustained rather than brief. Their bull-and-terrier heritage hardwired them to push through discomfort and never quit, meaning a frustrated AmStaff won't simply give up on escaping the crate the way a softer breed might. Combined with their deep human-bonding instinct, confinement away from their person triggers genuine emotional distress rather than mild inconvenience.",
+      "new": "Crate resistance in an AmStaff tends to be intense and sustained rather than brief, because tenacity, physical strength, and an exceptionally high pain and stress tolerance are paradoxically working against the owner. Their bull-and-terrier wiring pushes them to power through discomfort and never quit, so a frustrated AmStaff won't simply give up on escaping the crate the way a softer breed might. Add a deep human-bonding instinct, and confinement away from their person triggers genuine emotional distress rather than mild inconvenience."
+    },
+    {
+      "id": "7300e374-9cfa-459a-9e43-b7cc3f8782c0",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "American Staffordshire Terriers were historically bred for bull-baiting and later as working farm dogs, selecting for tenacity, physical power, and the drive to engage persistently with the earth and obstacles. Their terrier lineage specifically contributes a strong prey-driven instinct to dig after burrowing animals, a trait deeply embedded in their genetic makeup. Combined with their exceptional muscle strength and high energy output, AmStaffs can excavate remarkable amounts of soil in very short periods when this instinct is triggered.",
+      "new": "When an AmStaff's digging instinct is triggered, they can excavate remarkable amounts of soil in very short periods, thanks to exceptional muscle strength and high energy output. Behind the urge is a strong prey-driven instinct to dig after burrowing animals, a trait deeply embedded in their genetic makeup through their terrier lineage. The breed's tenacity, physical power, and drive to engage persistently with the earth and obstacles, selected for in their working past, add to it."
+    },
+    {
+      "id": "6d4f28ca-9f79-44c6-89f6-f8e6c4acc445",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "American Staffordshire Terriers were selectively bred for bull-baiting and later dog-fighting, not livestock herding, so true herding instinct is largely absent from their genetic makeup. However, their intense prey drive, high energy, and history of gripping and controlling movement can manifest as nipping at fast-moving ankles, feet, or children running — a prey-triggered behavior rather than a true herding instinct. Their powerful jaw strength and tenacious hold behavior make even playful ankle nipping more impactful than it would be in softer-mouthed breeds.",
+      "new": "Nipping at fast-moving ankles, feet, or running children in an AmStaff is a prey-triggered behavior rather than true herding, since herding instinct is largely absent from their genetic makeup. Intense prey drive, high energy, and an inherited tendency toward gripping and controlling movement all feed into it. Their powerful jaw strength and tenacious hold behavior also make even playful ankle nipping more impactful than it would be in softer-mouthed breeds."
+    },
+    {
+      "id": "dd2a365a-0e40-4e22-aa35-d4c1938ed459",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "American Staffordshire Terriers were selectively bred for pit sports and farm work, producing a dog with explosive physical drive, high pain tolerance, and an engine that runs near redline by default. Their terrier heritage compounds this with tenacious, obsessive energy that doesn't self-regulate the way calmer breeds might — once aroused, they struggle to bring themselves back down without intervention. Unlike working breeds bred to take direction mid-task, AmStaffs were historically rewarded for independent, sustained intensity, which makes impulse control feel fundamentally counter to their genetic wiring.",
+      "new": "An AmStaff's engine runs near redline by default, with explosive physical drive and high pain tolerance behind it. Terrier tenacity compounds this with obsessive energy that doesn't self-regulate the way calmer breeds might, so once aroused, they struggle to bring themselves back down without intervention. Impulse control feels fundamentally counter to their genetic wiring, because unlike working breeds bred to take direction mid-task, AmStaffs were historically rewarded for independent, sustained intensity."
+    },
+    {
+      "id": "845c8bf8-ad84-42b7-aa06-070e76f7569c",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "American Staffordshire Terriers were bred for close physical work with humans, which created a breed with an exceptionally powerful desire for physical contact and human engagement. Their muscular, compact builds combined with naturally exuberant people-oriented temperaments means their greetings carry serious force — an AmStaff jumping is not a minor inconvenience but a potential knockdown risk, especially for children and elderly individuals. Unlike more aloof breeds, AmStaffs are hardwired to seek body-to-body interaction, making jumping feel deeply rewarding and self-reinforcing to them.",
+      "new": "With an AmStaff, jumping is not a minor inconvenience but a potential knockdown risk, especially for children and elderly individuals, because their muscular, compact builds and naturally exuberant, people-oriented temperaments give their greetings serious force. Close physical work with humans left them with an exceptionally powerful desire for physical contact and engagement. Unlike more aloof breeds, AmStaffs are hardwired to seek body-to-body interaction, which makes jumping feel deeply rewarding and self-reinforcing to them."
+    },
+    {
+      "id": "5516765d-c08d-48ae-82f5-c22a89f2c17c",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "American Staffordshire Terriers were selectively bred for bull-baiting and later dog fighting, producing a dog with extraordinary physical drive, high pain tolerance, and a powerful forward momentum that is deeply hardwired. Their muscular, low-slung build gives them exceptional leverage against a leash, and their terrier tenacity means they lock onto a goal — a smell, a dog, a squirrel — and pursue it with single-minded intensity. Unlike some breeds that self-correct when restrained, AmStaffs often escalate pressure against the leash rather than yielding to it, because yielding to resistance was never a survival trait in their working history.",
+      "new": "Against a leash, an AmStaff has exceptional leverage from a muscular, low-slung build, and a powerful forward momentum that is deeply hardwired, along with extraordinary physical drive and high pain tolerance. Terrier tenacity means they lock onto a goal, whether a smell, a dog, or a squirrel, and pursue it with single-minded intensity. Unlike some breeds that self-correct when restrained, AmStaffs often escalate pressure against the leash rather than yielding to it, because yielding to resistance was never a survival trait in their bull-baiting and dog-fighting history."
+    },
+    {
+      "id": "990379c8-b4a9-4e0c-8e0a-eaaeb396673c",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "American Staffordshire Terriers were selectively bred for bull-baiting and later dog sport work, which hardwired a strong jaw-engagement drive and high tactile stimulation-seeking behavior. Their mouths are a primary tool for interacting with the world, and their exceptionally high bite strength combined with boisterous play style means mouthing that might feel minor from a Labrador can feel genuinely painful from an AmStaff. Additionally, their terrier heritage means arousal escalates quickly during play, making it harder for them to self-regulate oral pressure once excitement mounts.",
+      "new": "Mouthing that might feel minor from a Labrador can feel genuinely painful from an AmStaff, whose exceptionally high bite strength is paired with a boisterous play style. Their mouths are a primary tool for interacting with the world, driven by a strong jaw-engagement drive and high tactile stimulation-seeking that were hardwired by bull-baiting and dog sport work. Terrier heritage also means arousal escalates quickly during play, making it harder for them to self-regulate oral pressure once excitement mounts."
+    },
+    {
+      "id": "b1d90cdb-f4a1-45bc-bc59-0c9b5c0e38d1",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "American Staffordshire Terriers were bred for intense focus and physical endurance in the pit, which means they can become so absorbed in play, exploration, or stimulation that they completely override bodily signals and forget to signal their need to eliminate. Their high pain tolerance — a trait deliberately selected over generations — also means they experience less physical urgency or discomfort from a full bladder than most breeds, making self-awareness of elimination needs slower to develop. Additionally, their stubborn, independent streak means they may understand the rules but choose to test boundaries, particularly during adolescence.",
+      "new": "AmStaffs can become so absorbed in play, exploration, or stimulation that they completely override bodily signals and forget to signal their need to eliminate, a product of the intense focus and endurance demanded of them in the pit. Their high pain tolerance, deliberately selected over generations, also means they feel less physical urgency or discomfort from a full bladder than most breeds, so self-awareness of elimination needs is slower to develop. A stubborn, independent streak adds to it: they may understand the rules but choose to test boundaries, particularly during adolescence."
+    },
+    {
+      "id": "e9331161-8667-4ac4-bc9e-ced72f944479",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "American Staffordshire Terriers were selectively bred for generations to engage other dogs in the fighting pit, creating a breed with heightened arousal thresholds, intense focus, and a legacy of dog-directed reactivity that is deeply hardwired rather than purely learned. Their powerful prey drive, coupled with a muscular body built for sustained physical effort, means that once arousal escalates, the physiological response is faster and more intense than in most other breeds. Unlike fear-based reactivity seen commonly in softer breeds, AmStaff reactivity often stems from over-arousal and frustration — especially on leash — rather than genuine fear of the trigger.",
+      "new": "Over-arousal and frustration, especially on leash, usually sit behind AmStaff reactivity rather than genuine fear of the trigger, unlike the fear-based reactivity commonly seen in softer breeds. Heightened arousal thresholds, intense focus, and a legacy of dog-directed reactivity are deeply hardwired rather than purely learned, left by generations of selection for engaging other dogs in the fighting pit. A powerful prey drive and a muscular body built for sustained physical effort mean that once arousal escalates, the physiological response is faster and more intense than in most other breeds."
+    },
+    {
+      "id": "4f9ac74c-e98e-4249-bbf1-46bc8e5f9980",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "American Staffordshire Terriers were selectively bred for bull-baiting and later dogfighting, which required them to act independently, persist under pressure, and fixate intensely on a target — traits that directly compete with reliable recall. Their high prey drive combined with a tenacious, self-rewarding work ethic means that once they lock onto something stimulating, the internal reinforcement of the chase vastly outweighs anything an owner can offer from a distance. Unlike herding breeds bred to check back with a handler, AmStaffs were purpose-built to work autonomously once released.",
+      "new": "Once an AmStaff locks onto something stimulating, the internal reinforcement of the chase vastly outweighs anything an owner can offer from a distance, because a high prey drive pairs with a tenacious, self-rewarding work ethic. Acting independently, persisting under pressure, and fixating intensely on a target are traits that directly compete with reliable recall, and they were required of the breed in bull-baiting and dogfighting. Unlike herding breeds bred to check back with a handler, AmStaffs were purpose-built to work autonomously once released."
+    },
+    {
+      "id": "de169634-abfa-4f70-9ee8-bddffa3d7827",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "American Staffordshire Terriers were selectively bred for tenacity, intensity, and the physical and mental fortitude to not give up once committed to a task — traits that translate directly into a powerful sense of ownership over valued resources. Their history as working terriers and later pit-fighting dogs reinforced an independent, self-sufficient mindset where yielding possessions was never rewarded. Combined with their exceptional pain tolerance and low threshold for arousal around high-value items, resource guarding in AmStaffs tends to escalate faster and more intensely than in many other breeds.",
+      "new": "A powerful sense of ownership over valued resources comes straight from the AmStaff's tenacity, intensity, and the physical and mental fortitude to not give up once committed to a task. Their history as working terriers and later pit-fighting dogs reinforced an independent, self-sufficient mindset where yielding possessions was never rewarded. Add exceptional pain tolerance and a low threshold for arousal around high-value items, and resource guarding in AmStaffs tends to escalate faster and more intensely than in many other breeds."
+    },
+    {
+      "id": "f883af84-cf17-486e-80a9-e712c7237de0",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "American Staffordshire Terriers were bred for centuries of close human partnership — first as farm dogs and later as loyal family companions — creating a breed that is hardwired to be near people at nearly all times. Their intense people-orientation, which makes them exceptionally loving and loyal, becomes a liability when left alone, as solitude feels genuinely distressing rather than merely boring to them. Compounding this, AmStaffs have a high emotional sensitivity that means they pick up on owner departure cues quickly and begin anxious anticipation long before the door even closes.",
+      "new": "Solitude feels genuinely distressing rather than merely boring to an AmStaff, because their intense people-orientation, which makes them exceptionally loving and loyal, becomes a liability when they are left alone. Centuries of close human partnership, first on farms and later in family homes, left them hardwired to be near people at nearly all times. Compounding this, AmStaffs have a high emotional sensitivity that means they pick up on owner departure cues quickly and begin anxious anticipation long before the door even closes."
+    }
+  ]
+}

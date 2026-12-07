@@ -1,0 +1,113 @@
+{
+  "breed_slug": "irish-wolfhound",
+  "breed_name": "Irish Wolfhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:37.590Z",
+  "sections": [
+    {
+      "id": "e49ad0d4-dc37-41b1-b156-eeb910b5ffdb",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Irish Wolfhounds were selectively bred for centuries to course and kill wolves and large game independently, requiring them to make predatory decisions without handler direction. This deep-seated prey drive can activate toward unfamiliar dogs, particularly smaller breeds that trigger the coursing instinct. Additionally, as a sighthound, an Irish Wolfhound's aggression can escalate with startling speed and lethal consequence due to their size, strength, and bite force — even when the initial trigger appears minor.",
+      "new": "Smaller dogs can set off a predatory response in an Irish Wolfhound that looks like aggression but starts as the coursing instinct. This deep-seated prey drive can activate toward unfamiliar dogs, and as a sighthound, a Wolfhound's aggression can escalate with startling speed and lethal consequence because of their size, strength, and bite force, even when the initial trigger appears minor. That drive comes from centuries of making predatory decisions without handler direction."
+    },
+    {
+      "id": "5548a7a6-eada-41dd-ab7f-74f5ca12092e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Irish Wolfhounds were bred as coursing hounds that hunted silently by sight rather than scent, relying on speed and vision rather than vocalizing to alert hunters — making excessive barking genuinely atypical for the breed. When barking does occur, it is almost always rooted in separation anxiety or boredom, as these dogs were historically bred to work in close partnership with humans and suffer deeply when left isolated for long periods. Their sheer sensitivity and emotional attunement to their owners means distress, not territorial instinct, is usually the trigger.",
+      "new": "Excessive barking is genuinely atypical in an Irish Wolfhound, a silent sight hunter that relies on speed and vision rather than vocalizing to alert anyone. When barking does occur, it is almost always rooted in separation anxiety or boredom, as these dogs are wired to work in close partnership with humans and suffer deeply when left isolated for long periods. Their sheer sensitivity and emotional attunement to their owners means distress, not territorial instinct, is usually the trigger."
+    },
+    {
+      "id": "3bfff5ea-f7de-4d8f-a026-cb18b258604e",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Irish Wolfhounds were bred over centuries to course and bring down large game like wolves and elk, requiring tremendous jaw strength, physical stamina, and independent problem-solving in the field. That powerful bite and self-directed drive doesn't simply switch off indoors — without adequate physical and mental outlets, it redirects onto furniture, baseboards, and anything within reach of a very large mouth. Adolescent Wolfhounds in particular are still neurologically wiring the impulse control systems that hunting sighthounds notoriously develop later than other breeds.",
+      "new": "A very large mouth with real jaw strength is what makes Wolfhound chewing so costly, because that powerful bite and self-directed drive doesn't simply switch off indoors. Without adequate physical and mental outlets, it redirects onto furniture, baseboards, and anything within reach. Adolescent Wolfhounds in particular are still neurologically wiring the impulse control systems that sighthounds notoriously develop later than other breeds, and their stamina and independent problem-solving give them plenty of energy to apply."
+    },
+    {
+      "id": "d27c0ecc-3d36-4032-b87d-3989af8b1132",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Irish Wolfhounds were bred for centuries as coursing hounds that worked and lived in close human companionship, making isolation in a confined space deeply unnatural for them psychologically. Their sheer size means standard crates feel genuinely restrictive rather than den-like, and finding an appropriately sized enclosure is itself a challenge most owners underestimate. Additionally, their sensitive, emotionally attuned temperament means they register separation and confinement as distress far more acutely than more independent breeds.",
+      "new": "Their sheer size means standard crates feel genuinely restrictive to an Irish Wolfhound rather than den-like, and finding an appropriately sized enclosure is itself a challenge most owners underestimate. Beyond size, isolation in a confined space is deeply unnatural for a dog whose psychology is built around close human companionship. Additionally, their sensitive, emotionally attuned temperament means they register separation and confinement as distress far more acutely than more independent breeds."
+    },
+    {
+      "id": "80b7ca6e-634c-4298-9854-5152b765dbca",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Irish Wolfhounds were bred for centuries as coursing hounds pursuing wolves and elk across open Irish terrain, giving them a deep instinct to investigate and pursue quarry underground or under cover. Their sighthound heritage also means they are highly stimulus-driven, and boredom in a large, under-exercised dog of this size can manifest as landscape-altering excavation projects. Additionally, their sheer size means that when they do dig, the damage is dramatically more severe than it would be in smaller breeds.",
+      "new": "Landscape-altering excavation projects are how boredom tends to show up in a large, under-exercised dog of this size. Sighthounds are highly stimulus-driven, and a deep instinct to investigate and pursue quarry underground or under cover adds to the urge. Additionally, their sheer size means that when they do dig, the damage is dramatically more severe than it would be in smaller breeds."
+    },
+    {
+      "id": "874151e0-4559-4f70-90f2-e87a087572ca",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Irish Wolfhounds were bred for thousands of years as sighthound coursing dogs, hunting wolves and large game through speed and independent pursuit — not herding livestock. Because herding and ankle nipping are fundamentally foreign to their genetic makeup, when it does occur in Irish Wolfhounds it is almost always a puppy play behavior driven by sheer size and exuberance rather than a true instinctual drive. Their ancient Irish roots as wolfhunters mean they are far more likely to chase moving objects at speed than to systematically circle or nip, so any 'herding' behavior in this breed is typically rough play misdirected by a giant dog who hasn't yet grasped their own scale.",
+      "new": "Rough, oversized puppy play is behind nearly all the ankle nipping Irish Wolfhounds do, driven by sheer size and exuberance rather than a true instinctual drive. Herding and ankle nipping are fundamentally foreign to their genetic makeup, since this is a sighthound built for speed and independent pursuit, not livestock work. A Wolfhound is far more likely to chase moving objects at speed than to systematically circle or nip, so any 'herding' behavior in this breed is typically rough play misdirected by a giant dog who hasn't yet grasped their own scale."
+    },
+    {
+      "id": "919a61e7-99e1-4b93-b617-8d5c45e4e60b",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Irish Wolfhounds were bred as coursing hounds, built to explode into full-speed pursuit the moment prey was spotted — this hardwired burst-activation instinct means their arousal systems can spike rapidly and unpredictably even in domestic settings. Despite their famously gentle temperament, young Wolfhounds carry enormous locomotive energy in a body that grows to 100–180 lbs, and their brains develop far more slowly than their bodies, leaving them in an extended adolescent impulsivity window. The breed's history of working semi-independently in the field also means they were never selectively pressured for tight handler-deference, making voluntary self-regulation a skill that must be explicitly taught.",
+      "new": "Arousal can spike rapidly and unpredictably in an Irish Wolfhound even in a calm house, because the breed is built to explode into full-speed pursuit the moment something catches its eye. Despite their famously gentle temperament, young Wolfhounds carry enormous locomotive energy in a body that grows to 100–180 lbs, and their brains develop far more slowly than their bodies, leaving them in an extended adolescent impulsivity window. Because they worked semi-independently and were never selectively pressured for tight handler-deference, voluntary self-regulation is a skill that must be explicitly taught."
+    },
+    {
+      "id": "6da639b4-36c0-4c06-8822-cd291a9d647c",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Irish Wolfhounds were bred as coursing hounds that worked in close partnership with human handlers, developing an exceptionally strong social bond and a deep desire for face-to-face contact with people. Their ancient role as noble companions to Irish chieftains reinforced a breed disposition that actively seeks human acknowledgment and physical closeness at eye level. At 100–180 lbs and standing over 7 feet tall on their hind legs, what begins as an affectionate greeting impulse becomes a genuinely dangerous and hard-to-ignore behavior almost immediately.",
+      "new": "Greeting people at eye level comes from an exceptionally strong social bond and a deep desire for face-to-face contact with humans. A Wolfhound thrives on close partnership with its handlers, and that disposition actively seeks human acknowledgment and physical closeness at eye level. At 100–180 lbs and standing over 7 feet tall on their hind legs, what begins as an affectionate greeting impulse becomes a genuinely dangerous and hard-to-ignore behavior almost immediately."
+    },
+    {
+      "id": "dff1ceb6-fc44-4313-b852-24da65f1b3eb",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Irish Wolfhounds were bred for centuries to course large game — including wolves and elk — covering vast open terrain at speed with minimal handler direction. This deeply ingrained instinct to move forward independently and cover ground means they naturally walk at their own pace rather than deferring to their handler. Combined with their immense size and strength, even a relaxed, gentle pull from an Irish Wolfhound can drag most adults off their feet before the dog even realizes it's misbehaving.",
+      "new": "Even a relaxed, gentle pull from an Irish Wolfhound can drag most adults off their feet before the dog even realizes it's misbehaving, thanks to immense size and strength. Underneath it is a deeply ingrained sighthound instinct to move forward independently and cover ground at speed with minimal handler direction, which means they naturally walk at their own pace rather than deferring to their handler."
+    },
+    {
+      "id": "0059ce52-5d5f-4246-b278-52437859d7f1",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Irish Wolfhounds were bred for centuries to course and bring down large game — including wolves and elk — using their massive jaws and powerful bite. This deep prey-drive heritage means puppies explore and interact with the world through their mouths with surprising force, often without any aggressive intent. Their sheer size amplifies what might be minor mouthing in a smaller breed into a genuinely hazardous behavior, as even casual nipping from a 100+ lb puppy can injure adults and knock over children.",
+      "new": "Puppies explore and interact with the world through their mouths with surprising force, often without any aggressive intent. That deep prey drive, combined with massive jaws and a powerful bite, makes the habit hard to ignore. Their sheer size amplifies what might be minor mouthing in a smaller breed into a genuinely hazardous behavior, as even casual nipping from a 100+ lb puppy can injure adults and knock over children."
+    },
+    {
+      "id": "648c92d7-e2fc-4872-9737-055807676e9a",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Irish Wolfhounds were bred as coursing hounds living outdoors in Irish landscapes, meaning indoor house manners — including elimination habits — were simply never a priority in their working history. Their enormous body size means their bladders, while physically large, develop slowly relative to their rapid overall growth, leaving puppies physiologically unable to hold for reasonable durations well into adolescence. Additionally, their gentle, low-reactivity temperament means they rarely signal urgency with obvious cues, making it easy for owners to miss potty windows entirely.",
+      "new": "A Wolfhound puppy's bladder develops slowly relative to its rapid overall growth, so despite the enormous body, the puppy is physiologically unable to hold for reasonable durations well into adolescence. Their gentle, low-reactivity temperament adds a second problem, because they rarely signal urgency with obvious cues, making it easy for owners to miss potty windows entirely. Together, the slow bladder and the quiet signals leave very little margin for error."
+    },
+    {
+      "id": "abcfcd47-c4ed-4da2-b59e-a9ef4d98e737",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Irish Wolfhounds were bred for centuries to course and kill wolves and elk independently, requiring them to make fast, decisive judgments about large moving targets without handler input. This deep-rooted sighthound prey drive means sudden movement — especially from dogs, cyclists, or joggers — can trigger an intense, hard-wired chase response that owners misread as aggression-based reactivity. Their sheer size also means that social pressure from other dogs feels amplified, and a breed historically expected to tackle apex predators may not back down from perceived challenges the way smaller, more subordinate breeds would.",
+      "new": "Sudden movement, especially from dogs, cyclists, or joggers, can trigger an intense, hard-wired chase response in an Irish Wolfhound that owners misread as aggression-based reactivity. That is sighthound prey drive at work, along with a habit of making fast, decisive judgments about large moving targets without handler input. Their sheer size also means that social pressure from other dogs feels amplified, and a breed once expected to tackle wolves and elk may not back down from perceived challenges the way smaller, more subordinate breeds would."
+    },
+    {
+      "id": "f5f46ae0-9528-4570-ae87-a5bae1e6f6b0",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Irish Wolfhounds were bred for centuries to course and kill wolves and elk independently across vast Irish terrain, making autonomous decision-making deeply hardwired into their DNA. Unlike herding or retrieving breeds that look to humans for direction, sighthounds like the Wolfhound are built to identify, pursue, and complete a hunt without waiting for handler input — once prey drive engages, the owner simply ceases to exist. Their enormous size and ground-covering stride (over 20 mph) means the moment recall fails, recovery becomes a genuine safety emergency within seconds.",
+      "new": "Autonomous decision-making is deeply hardwired in the Irish Wolfhound, which is why recall is so hard. Unlike herding or retrieving breeds that look to humans for direction, sighthounds like the Wolfhound are built to identify, pursue, and complete a hunt without waiting for handler input — once prey drive engages, the owner simply ceases to exist. Their enormous size and ground-covering stride (over 20 mph) means that when recall fails, recovery becomes a genuine safety emergency within seconds."
+    },
+    {
+      "id": "81179d77-abcb-4da7-baad-d00c997b4dc0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Irish Wolfhounds were bred as solitary hunters who took down large prey independently, meaning they developed a strong instinct to claim and hold kills without sharing — a direct ancestral link to resource guarding behavior. Although they are famously gentle and loyal companions, their sighthound heritage means high-value items like food, bones, or toys can trigger deeply ingrained possession instincts. Their sheer size amplifies the danger of even mild guarding displays, making what might be a low-intensity behavior in a smaller dog a serious safety concern.",
+      "new": "High-value items like food, bones, or toys can trigger deeply ingrained possession instincts in an Irish Wolfhound, even though the breed is famously gentle and loyal. Their sighthound heritage as solitary hunters brought a strong instinct to claim and hold a kill without sharing, a direct link to resource guarding behavior. Their sheer size amplifies the danger of even mild guarding displays, making what might be a low-intensity behavior in a smaller dog a serious safety concern."
+    },
+    {
+      "id": "1942cb18-8e66-4db2-8bc8-22b2e9b1d9e5",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Irish Wolfhounds were bred for centuries to work and live in close partnership with their human families, functioning as both coursing hounds and cherished household companions — a dual role that hardwired profound human attachment into the breed. Unlike solitary working breeds, Wolfhounds historically spent their downtime physically present with their owners in the great hall, not in kennels, making sustained alone time deeply unnatural for them. Their sheer sensitivity and emotional attunement to their owners, combined with a relatively low independent-thinking drive compared to other sighthounds, means they struggle to self-regulate when their person disappears.",
+      "new": "Wolfhounds struggle to self-regulate when their person disappears, and the roots are emotional. Their sheer sensitivity and emotional attunement to their owners, combined with a relatively low independent-thinking drive compared to other sighthounds, make them unusually vulnerable. Profound human attachment is built into the breed, and unlike solitary working breeds, they are happiest physically present with their owners rather than in kennels, which makes sustained alone time deeply unnatural for them."
+    }
+  ]
+}

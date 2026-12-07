@@ -1,0 +1,113 @@
+{
+  "breed_slug": "chihuahua",
+  "breed_name": "Chihuahua",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:07.015Z",
+  "sections": [
+    {
+      "id": "728d0c63-e9ed-464b-b8b0-31b0496b7199",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Chihuahuas were bred as companion dogs with a fierce loyalty to a single person or small family unit, which naturally predisposes them to viewing other dogs as competition or threats. Despite their tiny size, they carry the confident, bold temperament of a much larger dog — a trait selectively reinforced over centuries — meaning they rarely back down from confrontation based on instinct alone. Their small stature also means they have spent generations being over-protected by owners, which stunts normal inter-dog social development and amplifies reactive tendencies.",
+      "new": "Other dogs often register as competition or threats to a Chihuahua, because its loyalty is fierce and tied to a single person or small family unit. Despite their tiny size, they carry the confident, bold temperament of a much larger dog, so they rarely back down from confrontation based on instinct alone. Their small stature also means they have spent generations being over-protected by owners, which stunts normal inter-dog social development and amplifies reactive tendencies."
+    },
+    {
+      "id": "690279ef-9a3a-40e6-8ab9-4f6cfc428d1b",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Chihuahuas were historically bred as companion dogs in Mesoamerica and are believed to have held ceremonial roles requiring alert, watchful temperaments — traits that translate directly into reactive, hair-trigger barking at perceived threats. Their small size also means the world is proportionally more threatening to them, activating a hypervigilant threat-detection system that is deeply wired into the breed. Combined with an intense loyalty to one person, Chihuahuas are neurologically primed to bark at anything that enters their perceived territory or approaches their chosen human.",
+      "new": "Hair-trigger barking at perceived threats is the Chihuahua's default response, and it comes from an alert, watchful temperament that translates directly into reactive noise. Their small size also means the world is proportionally more threatening to them, activating a hypervigilant threat-detection system that is deeply wired into the breed. Combined with an intense loyalty to one person, Chihuahuas are neurologically primed to bark at anything that enters their perceived territory or approaches their chosen human."
+    },
+    {
+      "id": "55c99526-9d98-47ee-bebd-852c631ddaa7",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Chihuahuas were historically bred as companion dogs in ancient Mesoamerica and later as ratters, giving them a surprisingly high prey drive and an intense need for mental stimulation packed into a tiny body. Their small size leads owners to underestimate their energy and cognitive needs, resulting in a bored, under-stimulated dog who turns to chewing as self-entertainment. Additionally, Chihuahuas are notorious for forming extreme attachment bonds with one person, making separation-triggered anxiety-chewing particularly common in this breed.",
+      "new": "A bored, under-stimulated Chihuahua turns to chewing as self-entertainment, and owners often miss the cause because they underestimate the energy and cognitive needs packed into such a tiny body. Add a surprisingly high prey drive, the legacy of a ratter's background, and the need for mental stimulation only grows. Chihuahuas are also notorious for forming extreme attachment bonds with one person, making separation-triggered anxiety-chewing particularly common in this breed."
+    },
+    {
+      "id": "7f3339b5-9e2f-4c48-adc7-2a514590d178",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Chihuahuas were bred as close companion dogs in Mesoamerica, often kept in physical contact with their owners for warmth and bonding, which hardwired them for near-constant human proximity. Their naturally high anxiety baseline and strong attachment drives make confinement feel genuinely threatening rather than merely inconvenient. Combined with a surprisingly bold and vocal temperament for their size, Chihuahuas will protest crate confinement loudly and persistently in ways many larger breeds simply won't.",
+      "new": "Confinement feels genuinely threatening to a Chihuahua rather than merely inconvenient, thanks to a naturally high anxiety baseline and strong attachment drives. These dogs are hardwired for near-constant human proximity, often kept in physical contact with their owners for warmth and bonding. Combined with a surprisingly bold and vocal temperament for their size, Chihuahuas will protest crate confinement loudly and persistently in ways many larger breeds simply won't."
+    },
+    {
+      "id": "aecbe25d-ca14-436b-a849-a84f3ccb9fe1",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Chihuahuas descend from the Techichi, a small companion dog kept by the Toltec civilization in Mexico, and despite their tiny size they retain strong terrier-like instincts for burrowing and denning behavior. Their natural drive to create warm, enclosed spaces is deeply wired — in the wild, small dogs would dig to regulate body temperature and find shelter, and Chihuahuas are notoriously cold-sensitive, meaning digging into soft earth, blankets, or furniture is a genuine thermoregulatory strategy. Combined with a bold, curious temperament and a tendency toward anxiety when under-stimulated, digging becomes a primary outlet for both comfort-seeking and pent-up energy.",
+      "new": "Digging into soft earth, blankets, or furniture is a genuine thermoregulatory strategy for the cold-sensitive Chihuahua, which has a natural drive to create warm, enclosed spaces. Despite their tiny size, they carry strong terrier-like instincts for burrowing and denning, and small dogs in the wild would dig to regulate body temperature and find shelter. Combined with a bold, curious temperament and a tendency toward anxiety when under-stimulated, digging becomes a primary outlet for both comfort-seeking and pent-up energy."
+    },
+    {
+      "id": "3e031a52-7e06-4686-b2b2-facc9bc2e597",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Chihuahuas are descendants of the Techichi, a companion dog kept by the Toltec civilization, but many modern lines also carry influence from small terrier-type working dogs, giving them a surprisingly strong prey drive and movement sensitivity packed into a tiny frame. When something moves quickly at ground level — feet, ankles, pant legs — a Chihuahua's hardwired chase-and-nip instinct fires just as intensely as it would in a much larger working breed. Their size means owners frequently underestimate how purposeful and driven this behavior actually is, treating it as cute rather than as a genuine impulse-control challenge.",
+      "new": "Feet, ankles, and pant legs moving quickly at ground level set off a hardwired chase-and-nip instinct in a Chihuahua, one that fires just as intensely as in a much larger working breed. Many modern lines carry influence from small terrier-type working dogs, giving them a surprisingly strong prey drive and movement sensitivity packed into a tiny frame. Their size means owners frequently underestimate how purposeful and driven this behavior actually is, treating it as cute rather than as a genuine impulse-control challenge."
+    },
+    {
+      "id": "7d7ded6b-6c2c-4e75-ad74-dc7bbb796951",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Chihuahuas were historically bred as alert, vigilant companions in Mesoamerican cultures, where high reactivity and quick responses to environmental stimuli were valued traits. Despite their small size, they carry a remarkably high energy-to-body-mass ratio and a nervous system wired for constant arousal, meaning their baseline activation level is genuinely elevated compared to many larger breeds. This biological hair-trigger, combined with a strong history of close human bonding, makes impulse regulation genuinely difficult — overstimulation happens fast and de-escalation happens slowly.",
+      "new": "A Chihuahua's baseline activation level is genuinely elevated compared to many larger breeds, because despite their small size they carry a remarkably high energy-to-body-mass ratio and a nervous system wired for constant arousal. High reactivity and quick responses to environmental stimuli were valued in the breed's alert, vigilant past. This biological hair-trigger, combined with a strong history of close human bonding, makes impulse regulation genuinely difficult: overstimulation happens fast and de-escalation happens slowly."
+    },
+    {
+      "id": "0918fa19-384e-4051-8c52-389714c88ee4",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Chihuahuas were bred as close companion dogs in ancient Mesoamerica, selected specifically for intense human bonding and proximity-seeking behavior — jumping is a direct expression of this deeply wired attachment drive. Their small stature means jumping is their primary physical strategy for reaching human faces and hands, a greeting behavior that mimics how puppies solicit attention from adult dogs. Unlike working breeds that can redirect drive elsewhere, Chihuahuas are purpose-built for human connection, making attention-seeking behaviors like jumping exceptionally persistent and self-reinforcing.",
+      "new": "Jumping is a direct expression of the Chihuahua's deeply wired attachment drive, which pushes them toward intense human bonding and proximity-seeking. Their small stature means jumping is their primary physical strategy for reaching human faces and hands, a greeting behavior that mimics how puppies solicit attention from adult dogs. Unlike working breeds that can redirect drive elsewhere, Chihuahuas are purpose-built for human connection, making attention-seeking behaviors like jumping exceptionally persistent and self-reinforcing."
+    },
+    {
+      "id": "a0b087dc-8443-4754-9c0d-2fe493ffdadd",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Chihuahuas are descendants of the Techichi, a companion dog bred by the Toltec civilization, but their personality is heavily influenced by their terrier-like tenacity and bold, high-alert temperament. Despite their tiny size, they carry an intense curiosity and fearlessness that drives them to lunge toward stimuli — other dogs, smells, sounds — with surprising force relative to their body weight. Because owners rarely feel significant physical strain from a 6-pound dog pulling, the behavior goes uncorrected far longer than it would in a larger breed, allowing it to become deeply ingrained.",
+      "new": "Lunging toward other dogs, smells, and sounds comes naturally to a Chihuahua, with surprising force relative to body weight, because of an intense curiosity and fearlessness that outweighs their tiny size. Their terrier-like tenacity and bold, high-alert temperament feed the urge to surge forward. Because owners rarely feel significant physical strain from a 6-pound dog pulling, the behavior goes uncorrected far longer than it would in a larger breed, allowing it to become deeply ingrained."
+    },
+    {
+      "id": "6bd4deb2-e7e6-4c02-9d28-31552865583f",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Chihuahuas were historically bred as companion dogs in Mesoamerica and likely used for small pest control, giving them a naturally alert, reactive temperament with a strong prey-driven mouth. Despite their tiny size, they carry a bold, outsized confidence — often called 'big dog in a small body' — which means they don't instinctively defer to humans the way more biddable breeds do. Their low bite inhibition threshold, combined with hypersensitivity to handling and touch, makes nipping a frequent first-response communication tool.",
+      "new": "Nipping is a frequent first-response communication tool for a Chihuahua, driven by a low bite inhibition threshold combined with hypersensitivity to handling and touch. Despite their tiny size, they carry a bold, outsized confidence, often called 'big dog in a small body,' which means they don't instinctively defer to humans the way more biddable breeds do. A naturally alert, reactive temperament and a strong prey-driven mouth, a legacy of small pest control, add to the tendency."
+    },
+    {
+      "id": "3655cf59-5c9a-4392-a83c-6a5ff277dba4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Chihuahuas were bred as companion dogs in ancient Mexico, spending most of their existence living in close quarters with humans — often indoors or in sheltered environments — which means they never developed a strong instinct to seek a specific outdoor elimination spot. Their tiny bladders physically cannot hold urine as long as larger breeds, with puppies needing to eliminate every 30–45 minutes, making accidents nearly inevitable without extreme vigilance. Combined with their notoriously independent and stubborn temperament, Chihuahuas are quick to decide that going inside is simply more convenient, and they see little reason to change that opinion.",
+      "new": "Accidents are nearly inevitable with a Chihuahua without extreme vigilance, because their tiny bladders physically cannot hold urine as long as larger breeds, with puppies needing to eliminate every 30–45 minutes. Having spent most of their existence living in close quarters with humans, often indoors or in sheltered environments, they never developed a strong instinct to seek a specific outdoor elimination spot. Combined with their notoriously independent and stubborn temperament, Chihuahuas are quick to decide that going inside is simply more convenient, and they see little reason to change that opinion."
+    },
+    {
+      "id": "3a8390a9-55a3-4957-b88b-57f0ca7c471c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Chihuahuas were bred as alert companions and likely descend from dogs used in ceremonial and watchdog roles in ancient Mesoamerica, hardwiring them to be hypervigilant and quick to sound an alarm. Their tiny size means the world is genuinely more threatening to them on a physiological level — most triggers are larger than they are, activating a hair-trigger stress response. Combined with a terrier-like tenacity and a bold, outsized personality, Chihuahuas have little biological incentive to back down from a perceived threat.",
+      "new": "The world is genuinely more threatening to a Chihuahua on a physiological level, since most triggers are larger than they are, and that activates a hair-trigger stress response. A hypervigilance wired in by watchdog-style roles leaves them quick to sound an alarm. Combined with a terrier-like tenacity and a bold, outsized personality, Chihuahuas have little biological incentive to back down from a perceived threat."
+    },
+    {
+      "id": "6a008566-36f8-49bd-830f-a54b794c9745",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Chihuahuas were historically bred as companion dogs with strong bonds to a single person, making them highly selective about whose commands they choose to follow — especially at a distance. Their terrier-like independence and alert, self-sufficient temperament means they assess whether a recall is worth their time rather than responding reflexively. Combined with a strong prey drive and hyper-awareness of environmental stimuli, a Chihuahua that has spotted something interesting considers your call largely irrelevant.",
+      "new": "A Chihuahua that has spotted something interesting considers your call largely irrelevant. Strong bonds to a single person make them highly selective about whose commands they choose to follow, especially at a distance. Their terrier-like independence and alert, self-sufficient temperament mean they assess whether a recall is worth their time rather than responding reflexively, and a strong prey drive and hyper-awareness of environmental stimuli tip the decision further."
+    },
+    {
+      "id": "a92944e5-56be-40c0-9407-3faf0124881a",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Chihuahuas descend from ancient companion dogs bred to survive in resource-scarce environments in Mesoamerica, instilling a hardwired drive to protect what little they had. Their naturally high vigilance and alert temperament — traits selected for as watchdog companions — amplify possessive tendencies around food, toys, and sleeping spots. Because of their small size, Chihuahuas have historically been coddled and allowed to 'get away' with guarding behaviors that would never be tolerated in larger breeds, allowing the instinct to become deeply reinforced.",
+      "new": "Possessive tendencies around food, toys, and sleeping spots are amplified in the Chihuahua by a naturally high vigilance and alert temperament, traits selected for in watchdog companions. A hardwired drive to protect what little they had, a legacy of resource-scarce environments, sits underneath. Because of their small size, Chihuahuas have historically been coddled and allowed to 'get away' with guarding behaviors that would never be tolerated in larger breeds, allowing the instinct to become deeply reinforced."
+    },
+    {
+      "id": "9440816f-d148-4bf0-9498-d7f0743a2b90",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Chihuahuas were bred in ancient Mexico as close human companions, likely kept tucked inside clothing for warmth, making intense one-person bonding deeply hardwired into their genetics. Their small size means they have historically depended entirely on a single human for survival and security, creating an almost symbiotic attachment drive that far exceeds most other breeds. Unlike working breeds that were selectively bred for independent problem-solving, the Chihuahua's entire genetic purpose was proximity to one person.",
+      "new": "An almost symbiotic attachment drive, far exceeding that of most other breeds, makes being left alone especially hard on a Chihuahua. Their small size means they have historically depended entirely on a single human for survival and security. Intense one-person bonding is deeply hardwired into their genetics, and unlike working breeds selectively bred for independent problem-solving, the Chihuahua's entire genetic purpose was proximity to one person."
+    }
+  ]
+}

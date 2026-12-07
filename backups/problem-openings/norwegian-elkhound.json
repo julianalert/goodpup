@@ -1,0 +1,113 @@
+{
+  "breed_slug": "norwegian-elkhound",
+  "breed_name": "Norwegian Elkhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:54.892Z",
+  "sections": [
+    {
+      "id": "04529178-165f-4708-99f6-cecf024bbe68",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Norwegian Elkhounds were selectively bred for centuries as solo hunting dogs tasked with independently tracking and baying moose across vast Scandinavian terrain, which cultivated a strong territorial and competitive instinct toward other animals. Their ancient Spitz lineage hardwires them with a pack-hierarchy mentality and a low threshold for tolerating perceived challenges from unfamiliar dogs. Unlike scent hounds bred to work in cooperative packs, the Elkhound's job was essentially solitary, meaning they never developed the social tolerance that breeds like Beagles or Foxhounds naturally possess.",
+      "new": "Low tolerance for unfamiliar dogs is the heart of the Elkhound's trouble with other dogs: a strong territorial and competitive streak toward other animals, paired with a pack-hierarchy mentality hardwired into their ancient Spitz lineage and a low threshold for perceived challenges from strangers. Unlike scent hounds that work in cooperative packs, the Elkhound's job was essentially solitary, so they never developed the social tolerance that breeds like Beagles or Foxhounds naturally possess."
+    },
+    {
+      "id": "0346abe4-9dbd-405f-93b4-5fa2075fc3b5",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Norwegian Elkhounds were selectively bred for over 6,000 years to locate moose and hold them at bay by barking continuously until hunters arrived — barking was literally the job, and dogs that barked less were not bred. This means vocalization is not a bad habit in Elkhounds; it is a deeply hardwired genetic drive tied to arousal, prey detection, and communication. Unlike breeds where barking is incidental, the Elkhound's bark is purposeful, persistent, and self-reinforcing because the breed was designed to sustain it for hours in dense Norwegian forests.",
+      "new": "Nonstop vocalizing comes with the Elkhound package, because the bark is a deeply hardwired genetic drive tied to arousal, prey detection, and communication rather than a bad habit. Holding moose at bay meant barking continuously until hunters arrived, and dogs that barked less were not bred, so the voice is purposeful, persistent, and self-reinforcing. Unlike breeds where barking is incidental, this one is built to be sustained for hours, the way it would be in dense Norwegian forests."
+    },
+    {
+      "id": "fd78f5ea-f75e-4263-a132-345031fef165",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Norwegian Elkhounds were bred for centuries to hunt large game independently across harsh Scandinavian terrain, requiring enormous physical stamina and a self-reliant problem-solving mind. When that high-energy, high-drive dog is confined indoors without adequate physical and mental outlets, chewing becomes a primary displacement behavior for pent-up energy. Their strong jaws — developed for tracking and holding moose — make them particularly effective and destructive chewers once the behavior takes hold.",
+      "new": "Pent-up energy is what sends an Elkhound to the nearest object with its teeth. This is a high-energy, high-drive dog with enormous physical stamina and a self-reliant, problem-solving mind, and when it's confined indoors without adequate physical and mental outlets, chewing turns into a primary displacement behavior. Jaws built for tracking and holding moose make these dogs particularly effective and destructive chewers once the habit takes hold."
+    },
+    {
+      "id": "11bcebbb-fd03-4053-98de-0a1e09daf207",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Norwegian Elkhounds were bred for centuries to work independently alongside hunters across vast Scandinavian terrain, tracking moose and holding them at bay through sheer self-reliance and stamina. This deep-rooted independence means confinement feels fundamentally unnatural to a dog whose entire genetic purpose was freedom of movement and autonomous decision-making. Additionally, Elkhounds are a spitz breed with a strong pack bond and tendency toward separation anxiety, making isolation inside a crate particularly distressing rather than neutral.",
+      "new": "Freedom of movement and autonomous decision-making are what an Elkhound values most, so a crate feels fundamentally unnatural to this dog, which is self-reliant and full of stamina by genetic design. On top of that, Elkhounds are a spitz breed with a strong pack bond and a tendency toward separation anxiety, so being isolated inside a crate is particularly distressing rather than neutral."
+    },
+    {
+      "id": "961b743f-9b9a-44b4-b035-f2004ea8bbdb",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Norwegian Elkhounds were developed over thousands of years as Scandinavian hunting dogs tasked with tracking moose, bear, and other large game across rugged terrain — a job that required independent problem-solving and persistent physical engagement with the environment. Digging is deeply embedded in their ancestral toolkit, used both for denning in harsh Nordic winters and for unearthing small prey. Unlike breeds that look to their owner for direction, Elkhounds are hardwired to self-direct their energy, which means they will create their own physical outlets — including extensive excavation — without sufficient stimulation.",
+      "new": "Excavating is part of the Elkhound's ancestral toolkit, used both for denning in harsh Nordic winters and for unearthing small prey. These dogs also need independent problem-solving and persistent physical engagement with their surroundings. Unlike breeds that look to their owner for direction, Elkhounds are hardwired to self-direct their energy, so without sufficient stimulation they will create their own physical outlets, including extensive excavation."
+    },
+    {
+      "id": "fa88b213-f274-4262-83d5-1670987ea0cc",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Norwegian Elkhounds were bred for millennia as independent hunters tracking moose and elk across Scandinavian terrain, relying on bold self-direction rather than handler instruction. While not traditional herding dogs, their prey drive, high energy, and instinct to control and contain large animals can manifest as nipping and circling behaviors — especially when aroused by movement. This is compounded by the Elkhound's famously stubborn, self-sufficient temperament, which means they are less naturally deferential to owner corrections than purpose-bred herding breeds.",
+      "new": "Circling and nipping in an Elkhound come from prey drive rather than true herding. High energy and an instinct to control and contain large animals can show up as nipping and circling, especially when movement gets the dog aroused. Add the breed's famously stubborn, self-sufficient temperament, bred on bold self-direction rather than handler instruction, and these dogs are less naturally deferential to owner corrections than purpose-bred herding breeds."
+    },
+    {
+      "id": "cb4f1c8b-5ff0-47ca-a421-0e99e11dfa39",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Norwegian Elkhounds were bred for centuries to track moose across vast Scandinavian terrain for hours on end, requiring enormous stamina, high arousal thresholds, and the drive to keep moving regardless of fatigue. This working heritage means their baseline energy level and need for stimulation far exceeds what most household environments can satisfy, leading to frantic, unfocused behavior when under-stimulated. Unlike retrievers bred to work closely with a handler, Elkhounds were designed to range independently and make their own decisions, which makes impulse control — deferring to the owner rather than acting on instinct — fundamentally at odds with their genetic wiring.",
+      "new": "Frantic, unfocused behavior shows up when an Elkhound's baseline energy and need for stimulation exceed what most households can satisfy. Stamina, high arousal thresholds, and a drive to keep moving regardless of fatigue are standard equipment in this breed. Impulse control, which means deferring to the owner rather than acting on instinct, is fundamentally at odds with their genetic wiring, since unlike retrievers that work closely with a handler, Elkhounds were designed to range independently and make their own decisions."
+    },
+    {
+      "id": "8e557166-7f0a-488a-ace7-780a3734fc0d",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Norwegian Elkhounds were bred for centuries as bold, assertive hunting companions who worked in close partnership with their human handlers, making physical contact and enthusiastic greetings deeply ingrained in their social behavior. Their history as pack hunters with high independence and confidence means they greet on their own terms, not the owner's, and eye-to-eye contact was a natural form of bonding with hunters in the field. Combined with their spitz heritage of exuberant, vocal expressiveness, jumping becomes their default 'hello' — a culturally embedded behavior rather than a simple excitability problem.",
+      "new": "Hellos in an Elkhound come at face level, because physical contact and enthusiastic greetings are deeply ingrained in their social behavior, and eye-to-eye contact is a natural form of bonding. Their confidence and independence mean they greet on their own terms, not the owner's. Combined with the spitz heritage of exuberant, vocal expressiveness, jumping becomes their default 'hello,' a culturally embedded behavior rather than a simple excitability problem."
+    },
+    {
+      "id": "3c3db871-3ece-4a42-8042-cf1a376509ad",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Norwegian Elkhounds were bred for centuries to track moose across vast Scandinavian terrain, working far ahead of hunters and following scent trails independently for hours. This deep-rooted instinct to forge forward and cover ground means pulling on leash is not misbehavior — it is the dog fulfilling its genetic purpose. Combined with their exceptional nose and powerful, compact build, they are physically and mentally wired to move fast, far, and with minimal human direction.",
+      "new": "Hauling toward the next smell is the Elkhound's natural way of moving down a sidewalk, and it isn't misbehavior but the dog fulfilling its genetic purpose. An instinct to forge forward and cover ground, plus an exceptional nose and a powerful, compact build, leaves these dogs physically and mentally wired to move fast, far, and with minimal human direction, the way scent trails were once followed for hours far ahead of the hunters."
+    },
+    {
+      "id": "bbf92ed1-f3c1-4c46-99e2-9045322010f8",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Norwegian Elkhounds were bred for centuries to hold large game like moose and bear at bay, using their mouth and body to control prey until hunters arrived — mouthing and nipping is literally hardwired into their hunting DNA. They are an independent, high-energy Spitz breed with a strong predatory threshold, meaning arousal escalates quickly during play and physical interaction. Unlike retrievers bred for soft mouth control, Elkhounds have no historical selection pressure against using their mouths assertively.",
+      "new": "Using the mouth to control things is hardwired into the Elkhound's hunting DNA, since holding large game like moose and bear at bay meant managing prey with mouth and body until hunters arrived. This independent, high-energy Spitz breed has a strong predatory threshold, so arousal escalates quickly during play and physical interaction. Unlike retrievers bred for soft mouth control, Elkhounds have no historical selection pressure against using their mouths assertively."
+    },
+    {
+      "id": "5c554520-bc6c-44a7-a29f-0ae53c727237",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Norwegian Elkhounds were bred for centuries as independent hunting dogs working vast Scandinavian terrain far from human supervision, which means they developed a strong sense of self-determination and do not naturally defer to human-set boundaries. Their history as cold-weather working dogs also means they are comfortable eliminating outdoors in any weather but have little instinctive understanding of why the interior of a home should be treated differently than open terrain. Combined with a notoriously stubborn, strong-willed temperament typical of Spitz breeds, they often resist schedule-based routines unless there is a compelling reason — from their perspective — to comply.",
+      "new": "Self-determination gets in the way of housetraining an Elkhound, since these dogs don't naturally defer to human-set boundaries. As cold-weather working dogs they're comfortable eliminating outdoors in any weather, yet they have little instinctive grasp of why a home's interior should be treated differently than open terrain. Combined with a notoriously stubborn, strong-willed temperament typical of Spitz breeds, they often resist schedule-based routines unless there is a compelling reason, from their perspective, to comply."
+    },
+    {
+      "id": "f47927e4-b25f-4f2f-b91e-7feeb3339492",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Norwegian Elkhounds were bred for centuries to independently track and bay large, dangerous prey like moose and bear — a job that required them to make autonomous decisions and sound loud, persistent alarms without human direction. This deeply ingrained alerting instinct means they are hardwired to notice, assess, and vocally react to anything in their environment that registers as significant. Their Spitz heritage also means they have a strong sense of territory and a naturally heightened arousal threshold that, once crossed, is very difficult to bring back down.",
+      "new": "Sounding loud, persistent alarms at anything significant is built into the Elkhound, which makes autonomous decisions without human direction. That deeply ingrained alerting instinct means they are hardwired to notice, assess, and vocally react to anything in their environment that registers as important. Their Spitz heritage adds a strong sense of territory and a naturally heightened arousal threshold that, once crossed, is very difficult to bring back down."
+    },
+    {
+      "id": "2c098346-497f-4fd8-853b-8b26a65c7dea",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Norwegian Elkhounds were bred for centuries to independently track and hold moose at distance from hunters, often working far out of sight and making autonomous decisions without handler direction — reliability on recall was literally never part of the job description. Their scenting drive is extraordinarily powerful, and once a compelling odor trail activates, the hunting brain essentially overrides social bonding cues. Unlike retrievers bred to orbit and return to handlers, Elkhounds were purpose-built to move away and persist independently.",
+      "new": "Reliable recall was literally never part of this breed's job description. An Elkhound's scenting drive is extraordinarily powerful, and once a compelling odor trail activates, the hunting brain essentially overrides social bonding cues. These dogs are used to working far out of sight and making autonomous decisions without handler direction. Unlike retrievers bred to orbit and return to handlers, Elkhounds were purpose-built to move away and persist independently."
+    },
+    {
+      "id": "73751c93-666f-4f27-bc72-569ecd457780",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Norwegian Elkhounds were bred for centuries as independent hunting dogs that worked far ahead of their handlers in harsh Scandinavian terrain, making autonomous decisions about resources — including prey, food, and resting spots — without human input. This deep-rooted self-sufficiency means they have a strong instinct to claim and hold valuable items as their own, a trait that historically ensured survival during long hunts far from camp. Their spitz heritage further amplifies this tendency, as primitive-type breeds generally retained stronger possession drives than dogs selectively bred for handler deference.",
+      "new": "Claiming and holding valuable items is an Elkhound instinct rooted in self-sufficiency, a trait that ensured survival on long hunts far from camp, where decisions about prey, food, and resting spots were made without human input. Their spitz heritage amplifies the tendency, as primitive-type breeds generally retained stronger possession drives than dogs selectively bred for handler deference."
+    },
+    {
+      "id": "7d2d8406-cc1a-458a-a8e9-4f297d738d97",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Norwegian Elkhounds were bred for centuries to work in close partnership with a single hunter, tracking moose and bear across Scandinavian terrain as a bonded team — isolation runs deeply counter to their genetic wiring. This breed is extraordinarily people-focused and forms intense attachments to their primary family unit, making solitude feel genuinely threatening rather than merely inconvenient. Unlike more independent Nordic spitz breeds, the Elkhound's hunting role required constant vocal communication with their handler, which is why anxiety so often manifests as relentless howling and barking when left alone.",
+      "new": "Relentless howling and barking when left alone is how Elkhound anxiety so often shows up. This breed is extraordinarily people-focused and forms intense attachments to its primary family unit, so solitude feels genuinely threatening rather than merely inconvenient. Their old role as a bonded partner to a single hunter runs counter to isolation, and unlike more independent Nordic spitz breeds, it demanded constant vocal communication with the handler."
+    }
+  ]
+}

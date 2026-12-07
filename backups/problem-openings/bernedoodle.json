@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bernedoodle",
+  "breed_name": "Bernedoodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:23:51.673Z",
+  "sections": [
+    {
+      "id": "5ad54636-3487-41fa-a2eb-65b234f5943f",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bernedoodles inherit conflicting social tendencies from their parent breeds — the Bernese Mountain Dog's loyal but sometimes aloof and territorial nature combined with the Poodle's sensitivity and reactive temperament can create a dog that struggles to read or tolerate unfamiliar dogs. The Bernese side contributes a livestock guardian instinct that historically involved protecting space from strange animals, while the Poodle's high emotional sensitivity means negative early experiences with other dogs become deeply imprinted and difficult to override. First-generation Bernedoodles especially show unpredictable trait expression, meaning some individuals land heavily on the reactive end of this genetic spectrum.",
+      "new": "A Bernedoodle often struggles to read or tolerate unfamiliar dogs, because the Bernese Mountain Dog's loyal but sometimes aloof and territorial nature meets the Poodle's sensitivity and reactive temperament. The Bernese side contributes a guardian instinct to protect space from strange animals, while the Poodle's high emotional sensitivity means negative early experiences with other dogs become deeply imprinted and difficult to override. First-generation Bernedoodles especially show unpredictable trait expression, meaning some individuals land heavily on the reactive end of this genetic spectrum."
+    },
+    {
+      "id": "657518a4-fc84-4e7e-853d-f4b62d5371ca",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bernedoodles inherit alert-barking tendencies from the Bernese Mountain Dog side, a breed historically used to guard Swiss farms and alert handlers to strangers and predators. The Poodle contribution adds high intelligence and sensitivity, meaning Bernedoodles are acutely aware of environmental changes and will vocalize when their busy minds aren't sufficiently stimulated. This combination creates a dog that barks both reactively at triggers and out of boredom or frustration when their mental and physical needs go unmet.",
+      "new": "Alert barking comes straight from the Bernese Mountain Dog side, a breed once used to guard Swiss farms and warn handlers of strangers and predators. The Poodle contribution adds high intelligence and sensitivity, meaning Bernedoodles are acutely aware of environmental changes and will vocalize when their busy minds aren't sufficiently stimulated. The result is a dog that barks both reactively at triggers and out of boredom or frustration when mental and physical needs go unmet."
+    },
+    {
+      "id": "4a8d5c34-0b1c-495d-bd39-95e984eaed17",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bernedoodles inherit strong working drives from both parent breeds — the Bernese Mountain Dog was bred for drafting and farm labor while the Poodle was bred for active retrieving work, meaning both lines were selected for dogs that use their mouths purposefully and engage physically with objects. When these drives aren't channeled, chewing becomes the outlet. The Poodle side in particular contributes high intelligence and low boredom tolerance, so a mentally understimulated Bernedoodle will problem-solve its way through your furniture.",
+      "new": "Chewing becomes the outlet whenever a Bernedoodle's strong working drives go unchanneled, because both parent lines favor dogs that use their mouths purposefully and engage physically with objects. The Bernese side brings a strong drive for physical work, and the Poodle side an active retrieving drive. The Poodle side in particular contributes high intelligence and low boredom tolerance, so a mentally understimulated Bernedoodle will problem-solve its way through your furniture."
+    },
+    {
+      "id": "e2a25530-9b13-43a4-874a-6303a7e67691",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bernedoodles inherit strong human-bonding tendencies from both the Bernese Mountain Dog and Poodle lineages — the Bernese was bred as a farm companion working in constant proximity to people, while Poodles were bred as retrieving partners requiring close handler communication. This dual heritage creates a dog that is deeply velcro-like and genuinely distressed when isolated, making confinement feel unnatural to their core wiring. Add in the Poodle's high emotional intelligence and problem-solving ability, and you get a dog that is acutely aware of separation and vocal about protesting it.",
+      "new": "Being confined feels unnatural to a Bernedoodle, a deeply velcro-like dog that is genuinely distressed when isolated. Both the Bernese Mountain Dog and the Poodle lineages carry strong human-bonding tendencies, with constant closeness and close communication with people at the heart of each, so confinement cuts against their core wiring. Add in the Poodle's high emotional intelligence and problem-solving ability, and you get a dog that is acutely aware of separation and vocal about protesting it."
+    },
+    {
+      "id": "f0679aed-d3c3-4b99-8a27-79e2e5416f0e",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bernedoodles inherit digging tendencies from both parent breeds — Poodles were originally bred as water retrievers who naturally paw and scratch at terrain, while Bernese Mountain Dogs worked outdoor alpine environments where pawing at snow and earth was part of daily life. The result is a dog with moderate-to-high environmental curiosity and strong physical energy that often gets redirected into the ground. When Bernedoodles don't receive adequate mental stimulation — which their Poodle genetics demand heavily — digging becomes a self-rewarding outlet for that unsatisfied cognitive drive.",
+      "new": "Digging comes naturally to a Bernedoodle from both sides of the family: Poodles instinctively paw and scratch at terrain, and Bernese Mountain Dogs are at home pawing at snow and earth outdoors. The result is a dog with moderate-to-high environmental curiosity and strong physical energy that often gets redirected into the ground. When Bernedoodles don't receive adequate mental stimulation, which their Poodle genetics demand heavily, digging becomes a self-rewarding outlet for that unsatisfied cognitive drive."
+    },
+    {
+      "id": "621b8cf6-a9c7-4b0a-ae91-decfe9e62abc",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bernedoodles inherit herding instincts from the Bernese Mountain Dog side, which historically worked as Swiss farm dogs driving and managing livestock through pressure and nipping at heels. While Poodles contribute intelligence and high trainability, they also bring intense energy and a strong desire to control movement in their environment, which can amplify the herding impulse rather than dilute it. The result is a dog that may fixate on moving feet, running children, or joggers as a direct expression of deeply embedded working dog genetics.",
+      "new": "Fixating on moving feet, running children, or joggers is how the Bernese Mountain Dog's herding instinct shows up in a Bernedoodle, a heritage of driving and managing livestock through pressure and nipping at heels. Poodles contribute intelligence and high trainability, but they also bring intense energy and a strong desire to control movement in their environment, which can amplify the herding impulse rather than dilute it. It is a direct expression of deeply embedded working dog genetics."
+    },
+    {
+      "id": "144efd81-5f8d-44ce-a9a7-6c3c0650b3c3",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bernedoodles inherit a potent combination of drives from two working breeds — the Bernese Mountain Dog's historical need to cover ground and haul loads, and the Standard Poodle's intense retrieve and problem-solving energy. This hybrid frequently expresses the Poodle's high arousal ceiling without the Bernese's natural calm 'off switch,' resulting in a dog whose motor runs fast and whose brain demands constant engagement. The genetic lottery of F1 and F2 crossings also means impulse control traits are highly inconsistent dog-to-dog, making some Bernedoodles significantly more reactive and impulsive than either parent breed typically presents.",
+      "new": "A fast motor and a brain that demands constant engagement define the hyperactive Bernedoodle, which frequently shows the Poodle's high arousal ceiling without the Bernese's natural calm 'off switch.' Both parents add drive: the Bernese a need to cover ground and haul loads, the Standard Poodle intense retrieve and problem-solving energy. The genetic lottery of F1 and F2 crossings also means impulse control is highly inconsistent dog to dog, making some Bernedoodles significantly more reactive and impulsive than either parent breed typically presents."
+    },
+    {
+      "id": "154b24ab-c367-4d85-929f-b1ce11919378",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bernedoodles inherit the Poodle's intense social enthusiasm and people-oriented energy alongside the Bernese Mountain Dog's deeply affectionate, greeting-focused temperament — a combination that practically programs them to launch toward humans as a primary bonding behavior. Bernese Mountain Dogs historically worked in close partnership with Alpine farmers, developing an almost compulsive need to make physical contact with their people as a form of connection. The Poodle side amplifies this with high emotional sensitivity and an eager-to-please drive that often manifests as exuberant, full-body greetings, especially in puppyhood.",
+      "new": "Launching toward humans is a primary bonding behavior for a Bernedoodle, thanks to the Poodle's intense social enthusiasm and people-oriented energy alongside the Bernese Mountain Dog's deeply affectionate, greeting-focused temperament. The Bernese side adds an almost compulsive need to make physical contact with their people as a form of connection. The Poodle side amplifies this with high emotional sensitivity and an eager-to-please drive that often shows up as exuberant, full-body greetings, especially in puppyhood."
+    },
+    {
+      "id": "2ff35300-85c3-4a63-8d83-0bc2e290308c",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bernedoodles inherit the Bernese Mountain Dog's working draft heritage — a breed literally bred to pull carts and move forward with purpose against resistance — which makes forward momentum on leash feel instinctively rewarding rather than wrong. The Poodle side adds high intelligence and environmental curiosity, meaning every walk is a sensory investigation that the dog is highly motivated to pursue at their own pace. These two drives combine to create a dog that is both physically inclined to lean into pressure and mentally compelled to chase stimulation, a particularly persistent pairing.",
+      "new": "Leaning into the leash feels instinctively rewarding to a Bernedoodle, because the Bernese Mountain Dog's draft heritage, a breed literally bred to pull carts and move forward with purpose against resistance, makes forward motion feel right rather than wrong. The Poodle side adds high intelligence and environmental curiosity, meaning every walk is a sensory investigation that the dog is highly motivated to pursue at their own pace. These two drives combine to create a dog that is both physically inclined to lean into pressure and mentally compelled to chase stimulation, a particularly persistent pairing."
+    },
+    {
+      "id": "90894b3f-be9c-4ef0-bd08-7751c8b95393",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bernedoodles inherit strong mouthy tendencies from both parent breeds — Poodles were bred as retrieving dogs with a natural inclination to carry and mouth objects, while Bernese Mountain Dogs were drover and draft dogs that used physical contact and pressure as part of their working style. This combination produces a highly tactile, engagement-driven dog that defaults to using its mouth as a primary tool for interaction and play. Add in the Doodle's typically high intelligence and need for stimulation, and mouthing quickly becomes a self-rewarding habit when mental and physical needs aren't met.",
+      "new": "Mouths do much of the talking for a Bernedoodle, a highly tactile, engagement-driven dog that defaults to its mouth as a primary tool for interaction and play, a tendency inherited from both parent breeds. Poodles have a natural inclination to carry and mouth objects, while Bernese Mountain Dogs use physical contact and pressure as part of their working style. Add in the Doodle's typically high intelligence and need for stimulation, and mouthing quickly becomes a self-rewarding habit when mental and physical needs aren't met."
+    },
+    {
+      "id": "bace2459-927a-489e-b702-9db343008435",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bernedoodles inherit the Bernese Mountain Dog's history as an outdoor working farm dog, meaning their ancestors had no concept of indoor elimination boundaries — the whole mountain was their bathroom. The Poodle side adds intense sensitivity and emotional reactivity, which means stress, schedule disruptions, or even minor environmental changes can trigger regression and inconsistent signaling. The hybrid combination also produces wide variation in temperament and neurological maturity between litters, making potty training timelines genuinely unpredictable even within the same bloodline.",
+      "new": "Regression and inconsistent signaling are common in a Bernedoodle, because the Poodle side adds intense sensitivity and emotional reactivity, so stress, schedule disruptions, or even minor environmental changes can derail progress. The Bernese Mountain Dog side adds an outdoor farm dog's lack of any concept of indoor elimination boundaries, as if the whole mountain were the bathroom. The hybrid combination also produces wide variation in temperament and neurological maturity between litters, making potty training timelines genuinely unpredictable even within the same bloodline."
+    },
+    {
+      "id": "b7de49fd-e2c3-4f89-ab6f-8a3957880f9a",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bernedoodles inherit the Bernese Mountain Dog's strong attentiveness to their environment and protective guardian instincts, combined with the Poodle's high sensitivity and rapid emotional arousal — a pairing that produces a dog who notices everything and feels it intensely. Bernese Mountain Dogs were bred to watch over farms and alert to strangers, so vigilance toward unfamiliar people, dogs, and stimuli is deeply wired. When this watchfulness meets the Poodle's tendency toward anxiety and over-stimulation, the result is a dog that can tip quickly from alert to reactive, especially if early socialization windows were missed.",
+      "new": "Noticing everything and feeling it intensely is what sets a Bernedoodle up for reactivity: the Bernese Mountain Dog's strong attentiveness to the environment and protective guardian instincts combine with the Poodle's high sensitivity and rapid emotional arousal. Vigilance toward unfamiliar people, dogs, and stimuli is deeply wired from the Bernese side, an alertness to strangers that rarely switches off. When this watchfulness meets the Poodle's tendency toward anxiety and over-stimulation, the result is a dog that can tip quickly from alert to reactive, especially if early socialization windows were missed."
+    },
+    {
+      "id": "c4e9f2ed-cc6e-434c-81c9-06142f4d1e2c",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bernedoodles inherit the Poodle's high environmental curiosity and scent-driven engagement alongside the Bernese Mountain Dog's historically independent working style — a breed built to make decisions away from the handler in alpine terrain. This combination produces a dog that is highly intelligent and easily stimulated by the environment, meaning a compelling smell, dog, or rustling bush can override even a well-practiced recall. The Poodle lineage also contributes a selective listening quality; these dogs are smart enough to weigh whether coming back is worth their while.",
+      "new": "A compelling smell, dog, or rustling bush can override even a well-practiced recall in a Bernedoodle, a highly intelligent dog that is easily stimulated by the environment. The Poodle brings high environmental curiosity and scent-driven engagement, while the Bernese Mountain Dog brings an independent working style, comfortable making decisions away from the handler. The Poodle lineage also contributes a selective listening quality; these dogs are smart enough to weigh whether coming back is worth their while."
+    },
+    {
+      "id": "f6a20a66-c1f0-4fc3-aef5-fcb81fb52849",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bernedoodles inherit conflicting drives from their parent breeds — the Bernese Mountain Dog historically guarded livestock, property, and food stores in the Swiss Alps, creating a deeply embedded instinct to protect valued resources. The Poodle contributes high intelligence and sensitivity, meaning a Bernedoodle that begins guarding quickly learns to read owner body language and escalate behaviors strategically. This combination produces a dog that is emotionally attuned enough to recognize triggers early and stubborn enough to hold its ground once the behavior is established.",
+      "new": "Protecting valued resources is a deeply embedded instinct in the Bernedoodle, passed down from the Bernese Mountain Dog side, which watches over property and food stores. The Poodle contributes high intelligence and sensitivity, meaning a Bernedoodle that begins guarding quickly learns to read owner body language and escalate behaviors strategically. These conflicting drives produce a dog that is emotionally attuned enough to recognize triggers early and stubborn enough to hold its ground once the behavior is established."
+    },
+    {
+      "id": "3da3e372-6d93-4c8f-ae9a-134906c738c4",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bernedoodles inherit an intense human-attachment drive from both parent breeds — Bernese Mountain Dogs were bred as constant farm companions working alongside people all day, while Poodles were developed as close-working hunting dogs requiring tight handler communication. This double dose of human-dependency wiring means Bernedoodles rarely develop a comfortable relationship with solitude. Unlike breeds with independent working histories, Bernedoodles have almost no genetic framework for self-soothing when separated from their people.",
+      "new": "Comfort with solitude rarely develops in a Bernedoodle, since an intense human-attachment drive comes from both the Bernese Mountain Dog and the Poodle, each wired for working alongside people with tight handler communication. This double dose of human-dependency wiring leaves Bernedoodles with almost no genetic framework for self-soothing when separated from their people, unlike breeds with independent working histories."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "french-bulldog",
+  "breed_name": "French Bulldog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:27.836Z",
+  "sections": [
+    {
+      "id": "429eabd7-4f9e-4289-aa4c-01922664448a",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "French Bulldogs descend from bulldogs selectively bred for bull-baiting and later ratting, leaving them with a latent same-sex aggression and low tolerance for direct eye contact or stiff body language from other dogs. Despite their clownish reputation, Frenchies are surprisingly tenacious and will not back down from a confrontation once threshold is crossed — a trait that served working dogs well but creates serious problems in modern social settings. Their compact, muscular build and brachycephalic anatomy also distort their natural calming signals, meaning other dogs frequently misread them as threatening even when they are not being aggressive.",
+      "new": "Latent same-sex aggression and a low tolerance for direct eye contact or stiff body language from other dogs are what make some Frenchies bristle around their own kind. Despite their clownish reputation, they are surprisingly tenacious and will not back down from a confrontation once threshold is crossed, a trait that served working dogs well but creates serious problems in modern social settings. Their compact, muscular build and brachycephalic anatomy also distort their natural calming signals, meaning other dogs frequently misread them as threatening even when they are not being aggressive."
+    },
+    {
+      "id": "49d3b8d9-f868-4e2f-a3da-989ff8095f9e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "French Bulldogs were selectively bred as companion dogs, a role that hardwired them to be acutely attuned to human presence and social activity — making isolation, boredom, or perceived threats feel genuinely alarming to them. Unlike working breeds that bark with a clear functional purpose, Frenchies bark primarily as an emotional outlet, driven by their intense need for social connection and their low threshold for frustration. Their flat-faced anatomy also means they tend to vocalize in shorter, more urgent bursts rather than sustained howling, making the barking feel more startling and demanding to owners.",
+      "new": "Frenchies bark mostly as an emotional outlet rather than for any functional purpose the way working breeds do, driven by an intense need for social connection and a low threshold for frustration. They are acutely attuned to human presence and social activity, so isolation, boredom, or perceived threats feel genuinely alarming to them. Their flat-faced anatomy also means they tend to vocalize in shorter, more urgent bursts rather than sustained howling, making the barking feel more startling and demanding to owners."
+    },
+    {
+      "id": "2ce9b0c5-b1b6-43f1-bbd3-f9b38f095d06",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "French Bulldogs were bred as companion dogs with an exceptionally high need for human contact and stimulation, making them highly susceptible to boredom and separation anxiety — two of the most common triggers for destructive chewing. Their brachycephalic build limits vigorous exercise, meaning physical energy and oral fixation go unvented through normal outlets. Additionally, Frenchies retain strong puppy-like behaviors well into adulthood, including the oral exploration and comfort-seeking that drives persistent chewing.",
+      "new": "Boredom and separation anxiety, two of the most common triggers for destructive chewing, hit French Bulldogs hard because they have an exceptionally high need for human contact and stimulation. Their brachycephalic build limits vigorous exercise, meaning physical energy and oral fixation go unvented through normal outlets. Additionally, Frenchies retain strong puppy-like behaviors well into adulthood, including the oral exploration and comfort-seeking that drives persistent chewing."
+    },
+    {
+      "id": "4da3553b-f068-420e-8a4d-adc721150fe0",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "French Bulldogs were selectively bred for centuries as close human companions, designed to be physically attached to their owners at nearly all times — this is not a flaw but their core genetic purpose. Unlike working breeds that can self-occupy, Frenchies experience genuine physiological stress responses when separated from their person, making confinement feel threatening rather than neutral. Compounding this, their brachycephalic anatomy means stress-induced panting and whining escalate quickly into physical distress, which further reinforces their panic around the crate.",
+      "new": "Stress responses kick in when a Frenchie is separated from their person, which makes a crate feel threatening rather than neutral. Being physically attached to their owners at nearly all times is not a flaw but a core part of the breed, and unlike working breeds that can self-occupy, they genuinely struggle without it. Compounding this, their brachycephalic anatomy means stress-induced panting and whining escalate quickly into physical distress, which further reinforces their panic around the crate."
+    },
+    {
+      "id": "b3e8df56-19fb-4370-a6e3-14e467d10c8c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "French Bulldogs descend from English Bulldogs crossed with Parisian ratters, and that terrier influence contributed a mild but real earth-dog instinct that surfaces as digging. Unlike high-energy working breeds, Frenchies typically dig as a displacement behavior when boredom, heat regulation, or anxiety builds — not from powerful prey drive. Their compact, low-slung bodies and short but surprisingly strong forelimbs make them physically well-suited to pawing at surfaces, turning casual scratching into dedicated excavation.",
+      "new": "A mild but real earth-dog instinct surfaces as digging in Frenchies, a bit of terrier influence from their Parisian ratter ancestry. Unlike high-energy working breeds, they typically dig as a displacement behavior when boredom, heat regulation, or anxiety builds, not from powerful prey drive. Their compact, low-slung bodies and short but surprisingly strong forelimbs make them physically well-suited to pawing at surfaces, turning casual scratching into dedicated excavation."
+    },
+    {
+      "id": "7e7e64d7-c979-450b-9264-860020b2e69b",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "French Bulldogs descend from English Bulldogs, which were bred for bull-baiting — a sport requiring persistent, tenacious engagement with moving targets. While Frenchies lost the working drive of their ancestors, they retained a latent prey-motion response that can trigger nipping at fast-moving feet and ankles. Unlike true herding breeds, this behavior in Frenchies is almost always rooted in arousal, play drive, and attention-seeking rather than any instinct to control movement.",
+      "new": "A latent prey-motion response is what sets a Frenchie nipping at fast-moving feet and ankles, a holdover from bull-baiting ancestors that demanded persistent, tenacious engagement with moving targets. The working drive itself is gone, and unlike true herding breeds, this behavior is almost always rooted in arousal, play drive, and attention-seeking rather than any instinct to control movement."
+    },
+    {
+      "id": "86bad10f-f484-4698-80aa-e1fec3a4e1f8",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "French Bulldogs were bred as companion dogs, selected specifically for human engagement and responsiveness, which means they are hardwired to seek constant interaction and stimulation from their people. Unlike working breeds with a clear 'job' that channels their energy, Frenchies have no instinctual outlet, leaving that alert, reactive temperament with nowhere constructive to go. Their brachycephalic anatomy also disrupts sleep quality, meaning many French Bulldogs are chronically under-rested, which dramatically amplifies impulsive, erratic behavior.",
+      "new": "Chronic under-rest plays a big part in a Frenchie's impulsive, erratic behavior: their brachycephalic anatomy disrupts sleep quality, and many are chronically under-rested, which dramatically amplifies it. On top of that, they are hardwired to seek constant interaction and stimulation from their people, and unlike working breeds with a clear 'job' they have no instinctual outlet, leaving that alert, reactive temperament with nowhere constructive to go."
+    },
+    {
+      "id": "56caddf2-4774-4871-bd7d-e3890f6170bb",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "French Bulldogs were bred specifically as companion dogs for Parisian lace workers and wealthy socialites, making human proximity and physical affection their core genetic drive. Unlike working breeds that have an independent task-focused outlet, Frenchies have no job other than bonding with people, so jumping becomes their primary greeting ritual. Their low-to-the-ground stature also makes jumping feel harmless to owners, which encourages the behavior to become deeply ingrained before it's ever addressed.",
+      "new": "Human proximity and physical affection are the core drive in a Frenchie, so a leap at hello becomes the primary greeting ritual. Unlike working breeds with an independent, task-focused outlet, they have nothing to do but bond with people. Their low-to-the-ground stature also makes jumping feel harmless to owners, which encourages the behavior to become deeply ingrained before it's ever addressed."
+    },
+    {
+      "id": "e206d37c-0b55-4b54-9c0a-70abf8a20bd0",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "French Bulldogs descend from English Bulldogs bred for bull-baiting, giving them a surprisingly tenacious, forward-driven temperament packed into a compact body. Despite their reputation as laid-back companions, Frenchies have a stubborn, self-directed streak that makes them prone to following their nose and curiosity rather than deferring to their handler. Their low center of gravity and muscular, stocky build means they can generate significant pulling force relative to their size, and many owners simply underestimate the physical leverage a 25-pound dog can exert.",
+      "new": "Owners simply underestimate the physical leverage a 25-pound Frenchie can exert on a leash, since a low center of gravity and a muscular, stocky build let them generate significant pulling force relative to their size. Despite their reputation as laid-back companions, they also have a stubborn, self-directed streak that makes them prone to following their nose and curiosity rather than deferring to their handler, and a surprisingly tenacious, forward-driven temperament is packed into that compact body."
+    },
+    {
+      "id": "05092c9f-580d-4f3b-9148-e538949e252a",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "French Bulldogs were bred down from English Bulldogs used in bull-baiting, retaining a strong jaw drive and tactile, mouth-oriented play style despite their companion-dog rebranding. Their bulldog heritage means they naturally explore and interact with the world through their mouths, and their low-to-the-ground, stocky build makes hand-level nipping during play especially frequent. Frenchies are also highly social and attention-driven, meaning mouthing quickly becomes a rewarding tool for engagement when other communication attempts are ignored.",
+      "new": "Hand-level nipping during play is especially frequent in a Frenchie, whose low-to-the-ground, stocky build puts hands within easy reach and whose strong jaw drive and tactile, mouth-oriented play style mean they naturally explore and interact with the world through their mouths. Frenchies are also highly social and attention-driven, meaning mouthing quickly becomes a rewarding tool for engagement when other communication attempts are ignored."
+    },
+    {
+      "id": "44006a81-3f8e-4fd9-b9d2-25afecf754c2",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "French Bulldogs were bred as companion dogs with a stubborn, people-pleasing-on-their-own-terms temperament inherited from their bull-baiting ancestors, making them selectively responsive to training cues they don't find immediately rewarding. Their compact, brachycephalic build also means they have a smaller bladder capacity relative to their body mass and less physical urgency signaling before accidents occur. Additionally, Frenchies were historically kept as lap dogs in urban apartments, which inadvertently normalized indoor elimination patterns across generations.",
+      "new": "A compact, brachycephalic build means Frenchies have a smaller bladder capacity relative to their body mass and less physical urgency signaling before accidents occur. Their stubborn, people-pleasing-on-their-own-terms temperament also makes them selectively responsive to training cues they don't find immediately rewarding. Additionally, Frenchies were historically kept as lap dogs in urban apartments, which inadvertently normalized indoor elimination patterns across generations."
+    },
+    {
+      "id": "0dcdcc06-5f72-47dd-9d4a-35ad5de33c43",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "French Bulldogs were developed as companion dogs with strong social bonds to their owners, which means they are highly attuned to their handler's emotional state and can quickly mirror anxiety or frustration. Despite their small size, they were also selectively bred from bull-baiting lineage, giving them a tenacious, stubborn quality that means once they lock onto a trigger, redirecting their focus is genuinely difficult. Their flat-faced anatomy also affects their ability to self-regulate arousal — they reach threshold faster and take longer to calm down because physical exertion and stress compound their already-compromised breathing.",
+      "new": "Redirecting a Frenchie's focus once it locks onto a trigger is genuinely difficult, thanks to a tenacious, stubborn quality that belies their small size. They are also highly attuned to their handler's emotional state, given their strong social bonds with their owners, and can quickly mirror anxiety or frustration. Their flat-faced anatomy affects their ability to self-regulate arousal too: they reach threshold faster and take longer to calm down because physical exertion and stress compound their already-compromised breathing."
+    },
+    {
+      "id": "fb21cdb1-f279-418e-8153-d922272402b3",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "French Bulldogs were bred as companion dogs with a stubborn, independent streak inherited from their Bulldog ancestry, meaning they were never selectively bred for responsiveness to human commands the way working or herding breeds were. Unlike breeds with strong handler-focus drives, Frenchies operate on a 'what's in it for me' logic that makes recall contingent entirely on whether they find returning to you more rewarding than whatever currently has their attention. Their low prey drive doesn't eliminate the problem — instead, environmental distractions like smells, other dogs, or novel objects consistently outcompete a weak recall cue in a breed with no genetic pressure to comply.",
+      "new": "Returning to you only happens when it beats whatever currently has a Frenchie's attention, because they run on a 'what's in it for me' logic. They have a stubborn, independent streak and, unlike breeds with strong handler-focus drives, very little responsiveness to human commands built in. Their low prey drive doesn't eliminate the problem; instead, environmental distractions like smells, other dogs, or novel objects consistently outcompete a weak recall cue in a breed with no genetic pressure to comply."
+    },
+    {
+      "id": "232062a5-0c39-449e-bdc9-18928bb96804",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "French Bulldogs were bred as companion dogs with strong bonds to individual owners, which created a possessive, velcro-like temperament that easily extends to food, toys, and resting spots. Their bulldog ancestry includes traits selected for tenacity and stubbornness — qualities that once helped bull-baiting dogs hold on and not back down, and which now manifest as an unwillingness to yield valued resources. Additionally, their flat-faced anatomy means eating is already a labored, effortful experience, making food-related guarding feel especially high-stakes to the dog.",
+      "new": "Eating is already a labored, effortful experience for a flat-faced dog, so food-related guarding feels especially high-stakes to a Frenchie. Their strong bonds to individual owners add a possessive, velcro-like temperament that easily extends to food, toys, and resting spots. Tenacity and stubbornness, both strong in the breed, then show up as an unwillingness to yield valued resources."
+    },
+    {
+      "id": "1a0a09a9-14e3-43cc-9bbe-bdb3c4364fd6",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "French Bulldogs were selectively bred from the beginning to be human companions — first as lap dogs for Parisian lace workers, then as fashionable companions for the bourgeoisie. Unlike working breeds that have an independent job to do, Frenchies have no historical function outside of being attached to a person, which means their entire genetic wiring is oriented toward human proximity. This extreme people-dependence, combined with their brachycephalic anatomy that limits self-soothing behaviors like panting and physical exertion, makes them exceptionally vulnerable to distress the moment their person disappears.",
+      "new": "Distress hits a Frenchie the moment their person disappears, and the reasons stack up. Their wiring is oriented entirely toward human proximity, and unlike working breeds with an independent job to do, they have nothing else to occupy them. That extreme people-dependence, combined with brachycephalic anatomy that limits self-soothing behaviors like panting and physical exertion, makes them exceptionally vulnerable."
+    }
+  ]
+}

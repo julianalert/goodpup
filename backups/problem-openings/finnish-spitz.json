@@ -1,0 +1,113 @@
+{
+  "breed_slug": "finnish-spitz",
+  "breed_name": "Finnish Spitz",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:23.099Z",
+  "sections": [
+    {
+      "id": "295f32c3-2fdb-456c-a2c1-f00f4298e3d9",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Finnish Spitz was bred for centuries as an independent hunting dog in Finland, using a distinctive yodeling bark to locate and hold game — a role that required intense territorial confidence and self-reliance rather than cooperative pack behavior. Unlike sled or herding breeds that developed alongside other dogs, Finnish Spitz worked largely as solo hunters, meaning deference to unfamiliar dogs was never selectively favored. Their strong prey drive and bold, alert temperament also means they tend to meet unknown dogs with suspicion first, challenge second.",
+      "new": "Suspicion toward unfamiliar dogs comes first in the Finnish Spitz, with a challenge following close behind. A strong prey drive and a bold, alert temperament set that tone. Deference to strange dogs was never selectively favored either, because these dogs worked largely as solo hunters rather than alongside other dogs the way sled or herding breeds did. Intense territorial confidence and self-reliance, not cooperative pack behavior, are what that job demanded, and it shows in how they meet new dogs today."
+    },
+    {
+      "id": "c0253d76-d9d9-4940-80cc-809e08674a91",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Finnish Spitz was selectively bred for centuries as a bark pointer — a dog specifically developed to locate game birds and bark continuously to hold them in place while alerting the hunter. In Finland, barking ability is still judged competitively, and dogs are literally scored on their bark rate and persistence. This means excessive barking isn't a behavioral flaw in this breed; it is the deliberate genetic output of hundreds of years of selective pressure.",
+      "new": "Barking in this breed is not a behavioral flaw; it is the deliberate genetic output of hundreds of years of selective pressure. Finnish Spitz are bark pointers, developed to locate game birds and bark continuously to hold them in place while alerting the hunter. In Finland, barking ability is still judged competitively, and dogs are literally scored on their bark rate and persistence."
+    },
+    {
+      "id": "189a6366-bbcd-4ad5-b0f6-9447a470ed5d",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "The Finnish Spitz was bred for centuries as an active hunting dog in Finland, expected to work independently in dense forests for hours while tracking birds — a lifestyle that demanded enormous mental and physical output. When confined to a modern home without sufficient outlets, this deeply ingrained drive to be busy and self-directed redirects into destructive chewing as a self-soothing and stimulation-seeking behavior. Their independent, primitive nature also means they are less naturally inclined to defer to owner rules about household items, making them more likely to make their own decisions about what is an acceptable chew target.",
+      "new": "Chewing gets used as a self-soothing, stimulation-seeking outlet by a Finnish Spitz whose deeply ingrained drive to be busy and self-directed has nowhere to go in a modern home. That drive calls for enormous mental and physical output, and when the dog is confined without sufficient outlets, it redirects into destructive chewing. Their independent, primitive nature adds to the problem: they are less naturally inclined to defer to owner rules about household items, so they make their own decisions about what counts as an acceptable chew target."
+    },
+    {
+      "id": "47d7b40d-7006-4964-ad38-749b862fb33f",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "The Finnish Spitz was bred for centuries as a free-ranging hunting dog in the Finnish forests, expected to work independently and cover vast terrain — confinement is fundamentally at odds with every instinct this breed has been selected for. As a vocal breed famously nicknamed the 'Barking Bird Dog,' they were literally bred to bark continuously to signal prey, meaning distress vocalizations in a crate can escalate into sustained, intense barking that neighbors and owners find unbearable. Their strong pack bonding and primitive spitz independence create a paradox: they desperately want closeness with their people but resist any form of forced restraint they didn't choose.",
+      "new": "Sustained, intense barking is what a Finnish Spitz often delivers from inside a crate, and neighbors and owners tend to find it unbearable. Known as the 'Barking Bird Dog,' this is a vocal breed built to bark continuously to signal prey, so distress vocalizations can escalate quickly. Beyond the noise, being shut in runs against every instinct of a dog that expects to work independently and cover vast terrain. Strong pack bonding and primitive spitz independence create a paradox: they desperately want closeness with their people but resist any form of forced restraint they didn't choose."
+    },
+    {
+      "id": "809f44ae-9581-4669-90ec-118acfa513d3",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "The Finnish Spitz was developed over thousands of years in Finland as a hunting dog that would independently track and locate small game and birds through dense forest, relying heavily on self-directed problem-solving and physical stamina. This deep-rooted independence and exploratory drive means they naturally investigate their environment using all available tools — including their paws. Additionally, their Nordic heritage as a spitz-type breed includes ancestral behaviors tied to denning, temperature regulation, and caching prey, all of which express themselves through digging.",
+      "new": "Investigating the world with their paws is how a Finnish Spitz ends up digging. Deep-rooted independence and an exploratory drive mean they naturally investigate their environment using all available tools, and they lean heavily on self-directed problem-solving and physical stamina. Additionally, their Nordic heritage as a spitz-type breed includes ancestral behaviors tied to denning, temperature regulation, and caching prey, all of which express themselves through digging."
+    },
+    {
+      "id": "c8d08f35-516f-4943-8c66-70f125ad6f89",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Finnish Spitz was developed as a primitive hunting dog in Finland, bred to independently track and bark-point birds in dense forests — not to herd livestock. However, their high prey drive, alertness to movement, and instinct to chase and contain moving targets can redirect onto fast-moving feet and ankles, particularly in children or joggers. This breed's strong independent streak and self-rewarding nature mean any movement-triggered nipping can quickly become a deeply ingrained habit without early intervention.",
+      "new": "Fast-moving feet and ankles, particularly on children or joggers, draw out a Finnish Spitz's chase instinct. It isn't herding in the livestock sense; high prey drive, alertness to movement, and an urge to chase and contain moving targets simply redirect onto whatever is running past. The breed's strong independent streak and self-rewarding nature mean any movement-triggered nipping can quickly become a deeply ingrained habit without early intervention."
+    },
+    {
+      "id": "993025a7-4a44-49a8-985c-35259b3d98a6",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "The Finnish Spitz was bred for hours of active, independent hunting in dense Finnish forests — a job that required sustained alertness, rapid decision-making, and constant movement without human direction. This heritage wired them with an exceptionally high arousal threshold and a deeply ingrained drive to self-initiate action, making stillness and deferred behavior genuinely unnatural states for the breed. Unlike gun dogs bred to work in close collaboration with hunters, Finnish Spitz were selected to range freely and act on their own impulses, which directly conflicts with the impulse control modern pet life demands.",
+      "new": "Stillness and deferred behavior are genuinely unnatural states for a Finnish Spitz, whose arousal threshold is exceptionally high and whose drive to self-initiate action is deeply ingrained. Sustained alertness, rapid decision-making, and constant movement without human direction are built into the breed. Unlike gun dogs that work in close collaboration with hunters, Finnish Spitz range freely and act on their own impulses, which directly conflicts with the impulse control modern pet life demands."
+    },
+    {
+      "id": "77ff6ce8-98ce-4db8-b240-da830afb7658",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "The Finnish Spitz was bred for centuries as a close-working hunting companion in Finland, valued precisely for their enthusiastic, vocal communication with their human hunting partners — a bond that created a dog hardwired to demand and celebrate human attention. Their history as a 'tipping bird dog' required them to stay in constant animated contact with hunters, which translates directly into exuberant, body-forward greetings in domestic life. Combined with their naturally high energy and fox-like agility, jumping up is less a behavioral problem and more an expression of their deeply bred social intensity.",
+      "new": "Body-forward, exuberant greetings are close to standard for a Finnish Spitz, a dog hardwired to demand and celebrate human attention. Their enthusiastic, vocal communication with their people and their need to stay in constant animated contact translate directly into jumping up in domestic life. Add naturally high energy and fox-like agility, and jumping up is less a behavioral problem and more an expression of deeply bred social intensity."
+    },
+    {
+      "id": "ede5f7d9-f598-4a61-a021-8bb8c3e2620a",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "The Finnish Spitz was developed in Finland as an independent hunting dog that ranged freely through forests to locate birds, relying on self-directed movement rather than following a handler's lead. Their strong prey drive and acute sensory awareness means every walk is flooded with stimuli — scents, sounds, and movement — that their instincts compel them to investigate immediately. Unlike herding or working breeds bred to stay close to humans, the Finnish Spitz was specifically selected to work at a distance from their owners, making leash compliance feel deeply unnatural to them.",
+      "new": "Walks become a flood of scents, sounds, and movement for a Finnish Spitz, and a strong prey drive and acute sensory awareness compel them to investigate all of it immediately. Self-directed movement comes naturally to them; following a handler's lead does not. Unlike herding or working breeds that stay close to humans, the Finnish Spitz is built to work at a distance from their owners, so leash compliance feels deeply unnatural to them."
+    },
+    {
+      "id": "fa063967-87af-4531-bb34-6992e5f78fbd",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "The Finnish Spitz was bred for centuries as a highly active bird dog that used vocalizations and intense prey drive to locate and hold game — this bred-in arousal and oral fixation translates directly into mouthing and nipping behaviors, especially during excitement. As a primitive Spitz-type breed, they retain strong instincts to use their mouths to interact with the world, including during play with humans. Their independent, self-rewarding nature means mouthing quickly becomes a habitual self-reinforcing behavior if not addressed early.",
+      "new": "Bred-in arousal and oral fixation translate directly into mouthing and nipping in a Finnish Spitz, especially during excitement, with intense prey drive fueling both. As a primitive spitz-type breed, they retain strong instincts to use their mouths to interact with the world, including during play with humans. Their independent, self-rewarding nature means mouthing quickly becomes a habitual, self-reinforcing behavior if not addressed early."
+    },
+    {
+      "id": "0d371057-4788-4150-aed4-78d60c61805e",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "The Finnish Spitz was bred for centuries as an independent hunting dog in the Finnish wilderness, where self-directed decision-making and working far from human supervision were essential survival traits. This deeply ingrained independence means they don't naturally defer to human-set schedules or rules the way more biddable breeds do. Their primitive spitz ancestry also gives them a strong territorial marking instinct, which can complicate housetraining as they feel compelled to scent-mark their environment.",
+      "new": "Human-set schedules and rules carry little weight with a Finnish Spitz, whose deeply ingrained independence means they don't naturally defer to them the way more biddable breeds do, and that undercuts housetraining. Their primitive spitz ancestry also gives them a strong territorial marking instinct, which complicates matters further as they feel compelled to scent-mark their environment."
+    },
+    {
+      "id": "392c5b3c-78ee-4d61-9b7d-e87e7e8220d6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "The Finnish Spitz was bred for centuries as a independent hunting dog in Finland, specifically tasked with tracking and barking at game — particularly birds — to alert hunters. This means alerting vocally to environmental stimuli is not a flaw but a deeply hardwired survival behavior, making threshold management extremely challenging. Their heightened sensory awareness and primitive spitz brain wiring means they scan their environment constantly for threats and targets, and other dogs, fast-moving people, or sudden stimuli register as things that require an urgent vocal and physical response.",
+      "new": "Vocal alerting to environmental stimuli is a deeply hardwired survival behavior in the Finnish Spitz, not a flaw, and that is what makes threshold management so extremely challenging. Heightened sensory awareness and primitive spitz brain wiring keep them scanning their environment constantly for threats and targets. Other dogs, fast-moving people, or sudden stimuli register as things that require an urgent vocal and physical response, and the dog reacts accordingly."
+    },
+    {
+      "id": "c95856ec-128f-4b05-b086-2a65d9404213",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Finnish Spitz were bred for centuries to work independently in dense Finnish forests, ranging far ahead of hunters and making autonomous decisions without handler direction — reliable recall directly conflicts with their genetic programming. Their original job involved actively seeking and alerting on game birds, meaning self-directed movement away from humans is literally what selection pressure rewarded for hundreds of generations. Unlike retrievers or herding breeds with strong handler-focus built in, the Finnish Spitz's reinforcement history is rooted in doing their own thing and being praised for the results afterward.",
+      "new": "Coming when called competes with a deeper urge in a Finnish Spitz: self-directed movement away from people. Reliable recall directly conflicts with their genetic programming, because ranging far from humans and making autonomous decisions without handler direction is what selection pressure rewarded for hundreds of generations. Unlike retrievers or herding breeds with strong handler focus built in, the Finnish Spitz's reinforcement history is rooted in doing their own thing and being praised for the results afterward."
+    },
+    {
+      "id": "725cd996-9427-42aa-b7fb-03117f203554",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Finnish Spitz were developed as self-reliant hunting dogs in Finland's harsh wilderness, where competition for food and survival resources was real and individual initiative was rewarded over deference. This deeply embedded independence means they do not naturally yield possessions to others — including their owners — the way more biddable breeds might. Their strong prey drive and history of working autonomously in the forest without handler direction amplifies their sense of ownership over anything they've claimed, caught, or carried.",
+      "new": "Giving things up doesn't come naturally to a Finnish Spitz, whose deeply embedded independence means they do not yield possessions to others, including their owners, the way more biddable breeds might. A strong prey drive and a habit of working autonomously without handler direction amplify their sense of ownership over anything they've claimed, caught, or carried. Individual initiative, not deference, shapes how they treat food and other resources."
+    },
+    {
+      "id": "261bdf05-8fbc-462f-b5c0-ff49e7b7def6",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "The Finnish Spitz was bred for centuries to work in tight partnership with a single hunter, vocalizing and maintaining constant visual contact with their handler in dense Nordic forests. This extreme human-bonding drive means they are physiologically wired to treat isolation as a threat signal, not a neutral state. Unlike many independent Nordic breeds, the Finnish Spitz specifically evolved to need and seek human presence as a core part of their working identity.",
+      "new": "A threat signal, not a neutral state, is what being alone sends to a Finnish Spitz, whose extreme human-bonding drive leaves them physiologically wired that way. They are built to keep constant visual contact with their person and to vocalize with them. Unlike many independent Nordic breeds, the Finnish Spitz specifically needs and seeks human presence as a core part of its working identity."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "lowchen",
+  "breed_name": "Löwchen",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:41.532Z",
+  "sections": [
+    {
+      "id": "87fddcea-7132-4f0a-9008-446ccf335b59",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Löwchen was bred as a companion dog for European nobility, a role that made them highly people-focused but gave them little selective pressure to be socially tolerant of other dogs. Their lion-trim clip and 'Little Lion Dog' identity reflects a surprisingly bold, feisty temperament packaged in a small body — they do not behave like a fragile lap dog and will challenge dogs far larger than themselves. This outsized confidence, combined with a tendency toward resource guarding of their favored human, can escalate quickly into dog-directed aggression when they feel their bond or space is threatened.",
+      "new": "A bold, feisty temperament in a small body is what drives most Löwchen trouble with other dogs. They do not behave like fragile lap dogs and will challenge dogs far larger than themselves, a confidence that reflects their 'Little Lion Dog' identity and the lion trim that goes with it. Add a tendency to guard their favored human, and that outsized nerve can escalate quickly into dog-directed aggression when they feel their bond or space is threatened. Their companion-dog background also put little pressure on them to be socially tolerant of other dogs, even as it made them highly people-focused."
+    },
+    {
+      "id": "5cc29d4f-a069-4352-a794-9bbf54c60eda",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Löwchen was bred for centuries as a companion and lap dog for European nobility, a role that required them to be highly attuned to their owners' emotions and alert to any changes in the household environment. This deep social bonding means they are predisposed to vocalizing when separated from their people, when strangers approach, or when their routine is disrupted. Their small size belies a surprisingly bold, lion-like temperament — a trait deliberately cultivated in the breed — which makes them confident and persistent barkers rather than timid, reactive ones.",
+      "new": "Löwchens bark when they are separated from their people, when strangers approach, or when their routine is disrupted. This comes from deep social bonding: these dogs are highly attuned to their owners' emotions and alert to any change in the household. Their small size belies a surprisingly bold, lion-like temperament, a trait deliberately cultivated in the breed, so they tend to be confident and persistent barkers rather than timid, reactive ones. Centuries as a companion and lap dog shaped that watchful, vocal side."
+    },
+    {
+      "id": "a5914780-802b-4248-9005-8b7c70fbdc14",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Löwchens were bred as companion dogs for European nobility, meaning their entire behavioral framework is built around constant human presence and social engagement — isolation or inattention quickly triggers anxiety-driven chewing. Despite their small size, they carry surprising energy and a playful, lion-like boldness that demands mental stimulation; without it, they redirect that drive onto furniture and household items. Their centuries-long role as lap companions means boredom is genuinely distressing for them, not just inconvenient.",
+      "new": "Anxiety is the usual engine behind Löwchen chewing, because isolation or inattention quickly sets it off in a dog whose whole behavioral framework is built around constant human presence and social engagement. Despite their small size, they carry surprising energy and a playful, lion-like boldness that demands mental stimulation; without it, they redirect that drive onto furniture and household items. Boredom is genuinely distressing for them, not just inconvenient, which fits a lap companion's long-standing role."
+    },
+    {
+      "id": "613a57e4-31cc-465e-92fa-b0c5c9f80dfb",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Löwchens were bred for centuries as devoted lap companions to European nobility, sleeping in their owners' beds and rarely left alone — confinement is essentially foreign to their genetic programming. This deep human-bonding drive means they perceive the crate as social isolation rather than a den, triggering genuine distress rather than simple disobedience. Their small size also led many historical owners to carry them constantly, which compounded their expectation of near-permanent human contact.",
+      "new": "To a Löwchen, a crate reads as social isolation rather than a den, and the result is genuine distress, not simple disobedience. Their deep human-bonding drive makes confinement essentially foreign to their genetic programming, since these dogs spent centuries sleeping in their owners' beds and rarely being left alone. Their small size compounds it: many owners carried them constantly, which built an expectation of near-permanent human contact."
+    },
+    {
+      "id": "80c8562e-f73a-4e80-8828-136fa0ebafe4",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Löwchens were bred as companion dogs in European noble households, but their small terrier-like build and curious, independent nature means they retain a moderate instinct to explore and manipulate their environment with their paws. Historically they also spent time in warm bedchambers and laps, and digging to create a cool or comfortable resting spot is a deeply embedded comfort-seeking behavior in this breed. Unlike purpose-bred working terriers, Löwchen digging is typically boredom- or comfort-driven rather than prey-driven, making it more manageable but still persistent without intervention.",
+      "new": "Löwchen digging is typically boredom- or comfort-driven rather than prey-driven, which makes it more manageable but still persistent without intervention. Their small, terrier-like build and curious, independent nature leave them with a moderate instinct to explore and manipulate their environment with their paws. Digging to create a cool or comfortable resting spot is also a deeply embedded comfort-seeking behavior, a holdover from warm bedchambers and laps. Unlike purpose-bred working terriers, they aren't digging after quarry."
+    },
+    {
+      "id": "e22074b9-a533-45a4-9731-0ea90784f90d",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Löwchen, historically a companion dog of European nobility, was never selectively bred for herding or livestock work, making true herding instinct genuinely uncommon in the breed. However, their lively, spirited temperament and history as a playful lap dog means that ankle nipping in Löwchens is almost always rooted in overstimulated play behavior and attention-seeking rather than any herding drive. Their bold, tenacious 'little lion' personality means they can develop persistent nipping habits when early boundaries are not clearly established.",
+      "new": "Overstimulated play and attention-seeking, rather than any herding drive, are almost always behind a Löwchen's nips at ankles. True herding instinct is genuinely uncommon in the breed, which was never selected for livestock work. What they do have is a lively, spirited temperament and a playful lap-dog streak. Their bold, tenacious 'little lion' personality means persistent nipping habits can develop when early boundaries are not clearly established."
+    },
+    {
+      "id": "676369e2-b87a-4e1e-ad59-db1b00fc51b3",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "The Löwchen was bred as a companion and lap dog for European nobility, a role that required constant social engagement, alertness, and responsiveness to human cues — traits that can easily tip into overstimulation and frantic energy when structure is absent. Despite their small size, Löwchens carry a surprisingly spirited and lively temperament, with enough working-dog heritage to produce genuine mental drive that demands an outlet. Without sufficient engagement, their social sensitivity and quick-firing responsiveness manifest as hyperactivity and difficulty settling, particularly in stimulating environments.",
+      "new": "Frantic energy and trouble settling show up in Löwchens when structure is absent, particularly in stimulating environments. Their social sensitivity and quick-firing responsiveness, traits that came with a role requiring constant engagement, alertness, and attention to human cues, can easily tip into overstimulation. Despite their small size, they carry a surprisingly spirited and lively temperament, with enough working-dog heritage to produce genuine mental drive that demands an outlet. Without sufficient engagement, that drive comes out as hyperactivity."
+    },
+    {
+      "id": "610c8c4f-719c-4918-93ae-0655faaa1774",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "The Löwchen was bred for centuries as a companion and lap dog for European nobility, selected specifically for their affectionate, people-focused temperament and desire for close physical contact. This deep-seated drive to be near human faces and bodies makes jumping an almost instinctive greeting behavior, as they are essentially wired to seek proximity and attention from the people they adore. Their small size often causes owners to underestimate the behavior, allowing it to become a firmly established habit before it is ever addressed.",
+      "new": "Greeting people by leaping up feels almost instinctive to a Löwchen, because they are wired to seek proximity and attention from the people they adore. That deep-seated drive to be near human faces and bodies, selected for over centuries as a companion and lap dog, makes closeness the whole point of a hello. Their small size works against them too: owners often underestimate the behavior, so it becomes a firmly established habit before anyone addresses it."
+    },
+    {
+      "id": "403b53ac-2c35-4368-ba6e-dae1b76c36e1",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "The Löwchen was bred as a companion dog for European nobility, spending centuries living intimately alongside humans indoors — but this closeness bred a confident, curious, and socially bold temperament that translates into an eagerness to investigate every new sight and smell at their own pace. Despite their small size, Löwchens carry a surprisingly assertive, lion-like character (as their name suggests) and do not naturally defer to leash pressure the way more biddable working breeds might. Their deep-seated desire to explore and engage with their environment means they readily forge ahead without considering the human on the other end of the leash.",
+      "new": "Eagerness to investigate every new sight and smell at their own pace is what sends a Löwchen forging ahead on the leash, with little thought for the human on the other end. They have a confident, curious, and socially bold temperament, and despite their small size they carry a surprisingly assertive, lion-like character, as their name suggests. They do not naturally defer to leash pressure the way more biddable working breeds might. Centuries living intimately alongside people indoors produced that closeness, but it also bred boldness."
+    },
+    {
+      "id": "1e3102f9-7406-4b21-ade8-10bc38dfe400",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "The Löwchen was historically bred as a companion lapdog for European nobility, which means the breed developed an exceptionally strong need for physical interaction and engagement with humans — mouthing is a natural extension of that tactile closeness-seeking behavior. Despite their small size, Löwchens carry a lively, assertive personality and were also used informally as bed warmers, meaning they learned early that persistent physical contact with people was rewarded. When understimulated or overly excited during play, this breed channels that same social energy into nipping as a form of communication and attention-seeking.",
+      "new": "Löwchens mouth because they have an exceptionally strong need for physical interaction and engagement with humans, and mouthing is a natural extension of that tactile closeness-seeking. Despite their small size, they carry a lively, assertive personality, and they learn early that persistent physical contact with people is rewarded, a lesson reinforced by their informal use as bed warmers. When understimulated or overly excited during play, they channel that same social energy into nipping as a form of communication and attention-seeking."
+    },
+    {
+      "id": "df0c54bb-0dfc-46bb-9d90-ee3b9b761d9c",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Löwchens were bred for centuries as companion dogs to European nobility, spending virtually all their time indoors on laps and in lavish bedrooms, which means they never developed a strong instinct to seek out an outdoor elimination spot. Their small bladder capacity combined with a history of indoor living creates a breed that genuinely does not distinguish between 'inside' and 'outside' the way working or sporting breeds might. Additionally, their people-pleasing nature can make them anxious when separated from owners for outdoor training sessions, causing them to hold elimination until they return indoors where they feel safe.",
+      "new": "A Löwchen genuinely does not distinguish between 'inside' and 'outside' the way working or sporting breeds might, and their small bladder capacity makes accidents more likely. Centuries spent indoors on laps and in lavish bedrooms meant they never developed a strong instinct to seek out an outdoor elimination spot. Their people-pleasing nature adds another layer: separated from owners for outdoor sessions, they can become anxious and hold it until they return indoors where they feel safe."
+    },
+    {
+      "id": "e5215468-03fc-4fa3-81db-c00fd3403167",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Löwchens were bred as companion dogs to European nobility, spending centuries in close physical proximity to a single household rather than working independently or in large social groups — this history wired them to be acutely attuned to their immediate environment and highly sensitive to anything unfamiliar or threatening. Their small size combined with a surprisingly bold, lion-hearted temperament means they are not prone to fear-based shutdown but instead tend to bark, lunge, and posture assertively when overstimulated. This combination of companion-dog emotional sensitivity and outsized confidence creates a dog that perceives environmental stimuli as personally relevant and worthy of vocal, reactive responses.",
+      "new": "Barking, lunging, and assertive posturing are how a Löwchen tends to respond when overstimulated, since their small size comes with a surprisingly bold, lion-hearted temperament and they are not prone to fear-based shutdown. Underneath is a companion dog's emotional sensitivity: centuries in close proximity to a single household, rather than working independently or in large social groups, left them acutely attuned to their immediate environment and sensitive to anything unfamiliar or threatening. Combined with that outsized confidence, it creates a dog who perceives stimuli as personally relevant and worthy of a vocal, reactive response."
+    },
+    {
+      "id": "f9436394-59d4-44f4-9ecf-24089b1cf7de",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Löwchens were bred for centuries as companion dogs to European nobility, selected specifically to be attuned to their owner's presence — but this close-bonding history paradoxically creates a dog who follows their own social agenda once distracted by other people, dogs, or interesting scents. Unlike working breeds bred to defer to human direction at a distance, the Löwchen's entire genetic purpose was proximity-based companionship rather than field obedience, meaning their recall instinct weakens significantly the moment they perceive the human as 'not immediately relevant.' Their lively, curious temperament also means environmental novelty can easily outcompete the handler's cue.",
+      "new": "Once distracted by other people, dogs, or interesting scents, a Löwchen follows its own social agenda, and its recall weakens significantly the moment it perceives the human as 'not immediately relevant.' The irony is that a close-bonding companion history, selected for attunement to the owner's presence, creates this. Unlike working breeds bred to defer to human direction at a distance, the Löwchen's purpose was proximity-based companionship rather than field obedience. Their lively, curious temperament also means environmental novelty can easily outcompete the handler's cue."
+    },
+    {
+      "id": "8d79f62b-500d-4f91-85a6-79d2fcaa69b6",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "The Löwchen, historically a prized lapdog of European nobility, was bred to be a close companion and 'owned' by a single person or household — a background that fosters intense attachment to personal space, objects, and people. Despite their small size, Löwchens carry a surprisingly bold, lion-hearted temperament (as their name suggests) and will assert themselves with confidence when they feel valued resources are threatened. This combination of deep attachment behavior and assertive character makes resource guarding more likely than in many other companion breeds of similar size.",
+      "new": "Deep attachment paired with an assertive character makes resource guarding more likely in a Löwchen than in many other companion breeds of similar size. Despite their small size, they carry a surprisingly bold, lion-hearted temperament, as their name suggests, and will assert themselves with confidence when they feel valued resources are threatened. A lapdog background of being a close companion 'owned' by a single person or household fosters intense attachment to personal space, objects, and people."
+    },
+    {
+      "id": "0868879d-69d1-4a1a-8a46-3448c35a35d9",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "The Löwchen was bred for centuries as an intimate companion to European nobility, literally sleeping in their owners' beds to provide warmth and constant companionship — their entire genetic purpose is proximity to a human. Unlike working breeds that can self-occupy, the Löwchen's drives are almost exclusively social and relational, meaning solitude runs directly counter to everything their instincts tell them is safe. This deep-seated co-dependence means they do not simply tolerate being alone; they experience it as a fundamental disruption to their biological normal.",
+      "new": "Löwchens do not simply tolerate being alone; they experience it as a fundamental disruption to their biological normal. Their drives are almost exclusively social and relational, unlike working breeds that can self-occupy, so solitude runs directly counter to everything their instincts tell them is safe. This deep-seated co-dependence traces to centuries as intimate companions, literally sleeping in their owners' beds to provide warmth and constant companionship, where their entire genetic purpose was proximity to a human."
+    }
+  ]
+}

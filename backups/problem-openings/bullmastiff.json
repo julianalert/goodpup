@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bullmastiff",
+  "breed_name": "Bullmastiff",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:53.870Z",
+  "sections": [
+    {
+      "id": "cf82c698-c138-4d86-9f9f-cab7380bd6ae",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bullmastiffs were selectively bred in 19th-century England as estate guardians, tasked with silently tracking and physically subduing poachers — a job that required confidence, territorial dominance, and zero tolerance for intruders. This deeply embedded guardian instinct translates directly into suspicion and intolerance of unfamiliar dogs entering their perceived territory. Unlike herding or hunting breeds, Bullmastiffs were never bred to work cooperatively alongside other animals, making interdog social flexibility genuinely foreign to their genetic blueprint.",
+      "new": "Suspicion and intolerance of strange dogs wandering into what a Bullmastiff considers its territory is the heart of this problem. That guardian instinct, with its confidence, territorial dominance, and zero tolerance for intruders, translates directly into challenging any unfamiliar dog that comes too close. Because they were selectively bred as estate guardians that silently tracked and physically subdued poachers, never to work cooperatively alongside other animals, social flexibility with other dogs is genuinely foreign to their genetic blueprint, unlike herding or hunting breeds."
+    },
+    {
+      "id": "12a0e651-b1ff-4b39-9233-c310a11a8f80",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bullmastiffs were bred in 19th-century England as silent night guardians, specifically selected to track and pin poachers without barking — noise would alert the intruder. This means excessive barking is actually atypical for the breed, but when it does occur, it is almost always territory- or threat-driven, rooted in their deep guardian instincts. When a Bullmastiff decides something is genuinely worth alerting to, their bark is purposeful, booming, and difficult to redirect because it connects directly to their core protective function.",
+      "new": "Excessive barking is actually atypical in a Bullmastiff, and that is the surprising part. When it does occur, it is almost always driven by territory or a perceived threat, rooted in deep guardian instincts. Noise would have warned off an intruder, so the breed was selected to track and pin poachers silently. When a Bullmastiff decides something is genuinely worth alerting to, the bark is purposeful, booming, and difficult to redirect because it connects directly to their core protective function."
+    },
+    {
+      "id": "3d89665d-79ef-4914-9252-647ea113f664",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bullmastiffs were bred as estate guardians in 19th-century England, required to track, knock down, and hold poachers for extended periods — work that demanded powerful jaws, physical persistence, and independent problem-solving. When that physical drive has no outlet, the jaw and body find their own outlets, and furniture becomes the target. Their mastiff heritage also means they are naturally 'mouthing' dogs who self-soothe through oral activity, especially during periods of confinement or boredom.",
+      "new": "Powerful jaws and a body with nowhere to put its drive are behind most Bullmastiff chewing, and furniture ends up as the target. This is a dog with physical persistence and independent problem-solving built in, the kind that was needed to track, knock down, and hold poachers for extended periods. When that drive has no outlet, the jaw and body find their own. Their mastiff heritage also makes them naturally 'mouthing' dogs who self-soothe through oral activity, especially during confinement or boredom."
+    },
+    {
+      "id": "bddd5381-9c23-49c5-856d-8dca8a269d9e",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bullmastiffs were bred as 'Gamekeeper's Night Dogs' — working in close, constant partnership with a human handler, which hardwired them for proximity and companionship rather than solitary confinement. Their Mastiff heritage gives them a strong sense of territory and personal space, meaning a crate can feel like an unwanted imposition rather than a den. Combined with their sheer physical size and surprisingly sensitive temperament, confinement anxiety in Bullmastiffs can escalate quickly into destructive, vocal, or stress-related behavior.",
+      "new": "Confinement anxiety can escalate quickly in a Bullmastiff into destructive, vocal, or stress-related behavior, because a crate often feels like an unwanted imposition rather than a den. Their Mastiff heritage gives them a strong sense of territory and personal space, and their sheer physical size and surprisingly sensitive temperament add to the problem. They also work in close, constant partnership with a human handler as 'Gamekeeper's Night Dogs,' which hardwired them for proximity and companionship rather than solitary confinement."
+    },
+    {
+      "id": "4d4c8a42-bf09-40cf-bb6c-cf90af705681",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bullmastiffs were bred in 19th-century England as gamekeepers' dogs, tasked with patrolling large estates and tracking poachers — a role that required sustained independent activity and territorial behavior over wide ground. While they lack the intense terrier-style digging drive, their guardian instincts push them to investigate and secure perimeter boundaries, which can manifest as digging along fence lines or property edges. When under-stimulated or left alone in a yard, this territorial patrolling energy redirects into ground-level investigation and escape-attempt digging.",
+      "new": "Digging along fence lines and property edges is how a Bullmastiff's guardian instincts tend to show up underground. They lack the intense terrier-style digging drive, but they feel pushed to investigate and secure perimeter boundaries. Left alone in a yard or under-stimulated, that territorial patrolling energy redirects into ground-level investigation and escape-attempt digging. A role that demanded sustained independent activity and territorial behavior over wide ground explains why the energy is there at all."
+    },
+    {
+      "id": "4451176f-d5b5-4292-b2d1-c823e307fde8",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bullmastiffs were purpose-bred as 'Gamekeeper's Night Dogs' to silently track and physically pin poachers — not herd livestock — so true herding instinct is essentially absent from their genetic makeup. When ankle nipping does occur in Bullmastiffs, it stems almost exclusively from boisterous puppy play, excitement arousal, or resource-guarding behaviors rather than any herding drive. Their size and strength mean even playful mouthing at leg level carries real physical consequence, making early correction critical despite the behavior being uncommon for the breed.",
+      "new": "Genuine herding instinct is essentially absent in a Bullmastiff, so ankle nipping here comes from somewhere else. When it does occur, it stems almost exclusively from boisterous puppy play, excitement arousal, or resource-guarding behaviors rather than any herding drive. Their size and strength mean even playful mouthing at leg level carries real physical consequence, which makes early correction critical despite the behavior being uncommon for the breed. Pinning poachers, not herding livestock, was the work that shaped them."
+    },
+    {
+      "id": "3c9dce31-2313-4c79-927a-3db10cfafa8b",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bullmastiffs were bred in 19th-century England as 'Gamekeeper's Night Dogs,' required to pursue and pin poachers with explosive bursts of speed and power — that sudden, reactive surge is hardwired into their genetics. Despite their calm adult reputation, juveniles carry a significant working-dog drive that emerges as dramatic threshold-crossing, lunging, and poor impulse control when aroused. Their sheer size means these impulsive moments — jumping, charging, door-bolting — become physically dangerous long before the dog's brain has matured enough to self-regulate.",
+      "new": "Dramatic threshold-crossing, lunging, and poor impulse control when aroused are what a young Bullmastiff's hyperactivity looks like, despite the breed's calm adult reputation. Juveniles carry a significant working-dog drive, and a sudden, reactive surge of speed and power for pursuing and pinning is hardwired into their genetics. Their sheer size means impulsive moments such as jumping, charging, and door-bolting become physically dangerous long before the dog's brain has matured enough to self-regulate."
+    },
+    {
+      "id": "a7107b91-c6db-436f-aeff-16c7827aa354",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bullmastiffs were bred as 'gamekeeper's night dogs' to silently track and physically pin poachers to the ground — a job that required them to launch their full body weight at a human target on command. This deeply ingrained instinct to use their mass as a greeting or play tool translates directly into jumping behavior, especially when excited. Combined with their strong desire for close human contact and affection, a Bullmastiff that jumps isn't being rude — it's expressing centuries of bred-in physical engagement with people.",
+      "new": "A Bullmastiff that jumps isn't being rude; it is using its full body weight the way it was built to. That deeply ingrained instinct to use mass as a greeting or play tool translates directly into jumping, especially when excited. Add a strong desire for close human contact and affection, and the result is centuries of bred-in physical engagement with people, rooted in a job of launching at a human target and pinning them to the ground."
+    },
+    {
+      "id": "1c7d75f3-2cb3-4409-97e2-90cf293c1684",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bullmastiffs were bred in 19th century England to track, chase down, and physically pin poachers — a job that required them to cover ground quickly and with tremendous forward drive. That deeply instilled locomotive power and directional momentum means the breed defaults to moving toward a target with their full 100-130 lb frame committed, regardless of what's attached to their collar. Unlike herding or sporting breeds that were bred to work in sync with a handler, Bullmastiffs were bred to work independently and decisively once released.",
+      "new": "Tremendous forward drive and directional momentum mean a Bullmastiff defaults to moving toward a target with its full 100-130 lb frame committed, regardless of what's attached to its collar. That locomotive power is deeply instilled, from a job of covering ground quickly to chase down and pin poachers. Unlike herding or sporting breeds that work in sync with a handler, Bullmastiffs were bred to work independently and decisively once released, so staying in step with a person doesn't come naturally."
+    },
+    {
+      "id": "95aceaf6-6888-4bad-9555-7f8291bec3f7",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bullmastiffs were developed in 19th-century England by crossing Bulldogs with Mastiffs to create a gamekeeper's dog that would silently track and physically pin poachers — not bite and release, but hold. This 'catch and restrain' heritage means mouthing pressure from a Bullmastiff is instinctively deliberate and firm, not playful nibbling. Add to that their Bulldog ancestry, which contributes a tenacious jaw engagement drive, and you have a breed that mouths with far more intensity and grip pressure than most owners anticipate.",
+      "new": "Far more intensity and grip pressure than most owners anticipate is what a Bullmastiff brings to mouthing. The pressure is instinctively deliberate and firm rather than playful nibbling, a 'catch and restrain' trait from a gamekeeper's dog meant to hold, not bite and release. Add the Bulldog ancestry from crossing Bulldogs with Mastiffs, which contributes a tenacious jaw engagement drive, and you have a mouth that means business."
+    },
+    {
+      "id": "b519b990-0d92-4c02-8a49-0717255bfaf3",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bullmastiffs were bred as silent, independent nighttime guardians who worked vast estates with minimal human direction — a heritage that makes them naturally inclined to make their own decisions about when and where to eliminate. Their sheer physical size means accidents are high-volume and high-consequence, and their bladders, while large, take considerably longer to develop full neurological control than smaller breeds. Additionally, their trademark stubbornness — a trait deliberately selected to help them hold down poachers without instruction — means they will not comply with potty routines simply because an owner desires it.",
+      "new": "Size works against a Bullmastiff owner here, since accidents are high-volume and high-consequence, and those large bladders take considerably longer to develop full neurological control than smaller breeds. On top of that, a naturally independent streak makes them inclined to decide for themselves when and where to eliminate. Their trademark stubbornness, a trait deliberately selected so they could hold down poachers without instruction, means they will not comply with potty routines simply because an owner desires it."
+    },
+    {
+      "id": "309e9c6f-9a85-406c-96ca-651759d1c280",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bullmastiffs were purpose-bred in 19th century England as estate guardians tasked with silently tracking and pinning poachers — a job that required intense territorial awareness and decisive responses to intruders. This deep-rooted suspicion of strangers and unfamiliar animals is not a flaw but a core breed function that translates directly into threshold reactivity in modern environments. Their mastiff lineage also contributes a strong sense of spatial ownership, meaning they perceive approaching dogs or strangers as genuine territorial threats rather than neutral stimuli.",
+      "new": "Threshold reactivity in modern environments is the everyday form of a Bullmastiff's deep-rooted suspicion of strangers and unfamiliar animals. That suspicion is not a flaw but a core breed function, built around intense territorial awareness and decisive responses to intruders. Their mastiff lineage also contributes a strong sense of spatial ownership, so they perceive approaching dogs or strangers as genuine territorial threats rather than neutral stimuli."
+    },
+    {
+      "id": "4ee2121f-e6e6-42ba-b8f9-752fba36e987",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bullmastiffs were bred in 19th-century England to silently track and pin poachers on large estates — a job that required independent decision-making and ignoring handler commands in favor of their own judgment. This deep-seated autonomy means a Bullmastiff on an interesting scent or fixated on something in the environment is hardwired to complete its self-assigned task, not respond to a human voice. Unlike herding or sporting breeds bred for constant handler feedback, Bullmastiffs were specifically selected to work independently and at distance from people.",
+      "new": "Ignoring a human voice comes naturally to a Bullmastiff on an interesting scent or fixated on something in the environment, since it is hardwired to complete its self-assigned task. This deep-seated autonomy comes from a job that required independent decision-making and favoring its own judgment over handler commands. Unlike herding or sporting breeds bred for constant handler feedback, Bullmastiffs were specifically selected to work independently and at distance from people."
+    },
+    {
+      "id": "64cd1c8c-f5fc-44b2-bf74-9f347033c55b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bullmastiffs were purpose-bred as 'gamekeeper's night dogs' to silently track, pin, and hold poachers on English estates — a role that required independent decision-making and a strong territorial claim over their designated land and resources. This legacy hardwired a deep sense of ownership over their space and possessions that goes well beyond typical canine resource guarding. Combined with their Mastiff-derived instinct to guard valuables and their Bulldog tenacity, a Bullmastiff that has claimed a resource will hold that claim with remarkable conviction and physical confidence.",
+      "new": "A Bullmastiff that has claimed a resource will hold that claim with remarkable conviction and physical confidence. The sense of ownership over space and possessions goes well beyond typical canine resource guarding, and it traces to a strong territorial claim over designated land and resources, plus independent decision-making. Combined with a Mastiff-derived instinct to guard valuables and Bulldog tenacity, that claim is not easily surrendered."
+    },
+    {
+      "id": "63b6b80e-4674-4337-b3d2-2bbdf4fdbd1c",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bullmastiffs were bred specifically to work as a silent, loyal partner alongside a single gamekeeper, creating a breed that is hardwired to be in constant proximity to their bonded person. Unlike independent working breeds, the Bullmastiff's entire historical purpose centered on being an extension of one human guardian, making solitude feel fundamentally unnatural to them. This deep-bonding drive, combined with their sensitive and emotionally perceptive temperament, means isolation registers as a genuine threat rather than mere inconvenience.",
+      "new": "Solitude feels fundamentally unnatural to a Bullmastiff, a breed hardwired to stay in constant proximity to its bonded person. Unlike independent working breeds, its entire purpose centered on being a silent, loyal extension of one human guardian. That deep-bonding drive, combined with a sensitive and emotionally perceptive temperament, means isolation registers as a genuine threat rather than mere inconvenience."
+    }
+  ]
+}

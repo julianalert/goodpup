@@ -1,0 +1,113 @@
+{
+  "breed_slug": "irish-water-spaniel",
+  "breed_name": "Irish Water Spaniel",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:09.534Z",
+  "sections": [
+    {
+      "id": "12baf198-4ccf-43f2-b152-ab7b438573d0",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Irish Water Spaniels were developed as independent, rugged hunting dogs that worked alone or in small teams in harsh Irish wetlands, which fostered a self-reliant and assertive temperament unlike more pack-oriented sporting breeds. Their strong retrieving drive combined with a naturally bold, clownish personality can tip into same-sex dominance conflicts and territorial posturing, especially with unfamiliar dogs entering their space. The breed also carries a notably suspicious, almost terrier-like wariness toward strangers — dogs included — which amplifies reactive thresholds when socialization windows are missed.",
+      "new": "Same-sex dominance conflicts and territorial posturing show up when a strong retrieving drive and a naturally bold, clownish personality meet an unfamiliar dog entering the space. Underneath sits a self-reliant, assertive temperament, unlike the more pack-oriented sporting breeds, which came from working alone or in small teams in harsh wetlands. The breed also carries a notably suspicious, almost terrier-like wariness toward strangers, dogs included, and that wariness amplifies reactive thresholds when socialization windows are missed."
+    },
+    {
+      "id": "c653b030-a78b-46ea-86aa-256fd8862267",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Irish Water Spaniels were bred as versatile hunting retrievers working closely alongside hunters in dense marshland, requiring them to be alert and vocal when game was flushed or located. Their working spaniel heritage means they have a strong instinct to communicate with their handler, and when that communication drive has no outlet, it redirects into excessive barking at environmental triggers. They are also an independent, sensitive breed that can become vocally frustrated when under-stimulated mentally or physically.",
+      "new": "Environmental triggers set off excessive barking in an Irish Water Spaniel whose strong instinct to communicate with its handler has no outlet. As a working spaniel, the breed is alert and vocal by nature, so that communication drive simply redirects into barking. They are also independent, sensitive dogs, and they can become vocally frustrated when they are under-stimulated mentally or physically."
+    },
+    {
+      "id": "18aee97c-a9c8-4765-94c4-c25c7ca2f55d",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Irish Water Spaniels were bred as tireless retrieving and flushing dogs in cold, rough Irish bogs, giving them exceptionally high energy reserves and a deep oral fixation rooted in carry-and-retrieve work. When this breed's considerable physical and mental demands go unmet, that retrieving drive redirects into compulsive chewing as a self-soothing outlet. Their strong independent streak — developed to make decisions in the field without handler input — also means they are less deterred by mild corrections and more likely to persist in destructive behaviors.",
+      "new": "Exceptionally high energy reserves and a deep oral fixation rooted in carry-and-retrieve work make compulsive chewing an easy habit for this breed. When their considerable physical and mental demands go unmet, that retrieving drive redirects into chewing as a self-soothing outlet. Their independent streak, a product of making decisions in the field without handler input, also means they are less deterred by mild corrections and more likely to persist in destructive behaviors."
+    },
+    {
+      "id": "814ab5c7-d398-4ab5-817e-bf9b5242fb60",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Irish Water Spaniels were bred as versatile hunting retrievers who worked in close partnership with hunters throughout long, physically demanding days — solitude and confinement are fundamentally at odds with that working heritage. Their exceptionally high intelligence means they quickly associate the crate with social isolation rather than safety, and they will problem-solve escape or protest loudly as a result. Additionally, this breed is known for its clownish, attention-seeking personality, which amplifies anxiety and frustration when access to human companionship is removed.",
+      "new": "Protest and escape attempts are common when an Irish Water Spaniel is shut in a crate, because solitude and confinement are fundamentally at odds with a dog built to work beside people through long, demanding days. Their exceptionally high intelligence means they quickly associate the crate with social isolation rather than safety, and they will problem-solve their way out or protest loudly. Their clownish, attention-seeking personality adds to this, amplifying anxiety and frustration when access to human companionship is removed."
+    },
+    {
+      "id": "8bbd1c48-0601-4923-94d6-f4a4151a6fd4",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Irish Water Spaniels were bred for centuries to work marshy, boggy terrain in Ireland, using their powerful legs and webbed feet to navigate soft, yielding ground — digging and pawing through wet earth is deeply embedded in their working instincts. As a retriever-spaniel hybrid type, they carry strong prey and foraging drives that express themselves through excavation when hunting or scenting opportunities arise. Their high intelligence means boredom hits them hard, and digging becomes a self-rewarding outlet when their considerable mental and physical needs go unmet.",
+      "new": "Digging and pawing through wet earth is deeply embedded in the Irish Water Spaniel's instincts, and powerful legs and webbed feet make it easy to act on them in soft, yielding ground. As a retriever-spaniel hybrid type, they also carry strong prey and foraging drives that express themselves through excavation whenever hunting or scenting opportunities arise. Their high intelligence means boredom hits them hard, and digging becomes a self-rewarding outlet when their considerable mental and physical needs go unmet."
+    },
+    {
+      "id": "d67dcdb1-b290-4e0e-87ff-d3aa849ea79e",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Irish Water Spaniels were developed as versatile hunting retrievers working in dense marshland and water, requiring high drive, independent thinking, and responsiveness to fast-moving game — not herding livestock. However, their flushing and retrieving instincts involve persistent chasing of moving targets, and when redirected toward household movement like running feet or children, this manifests as ankle nipping. Their clownish, boisterous energy and strong prey-drive arousal threshold mean that fast movement alone can trigger the behavior without any true herding intent.",
+      "new": "Ankle nipping in this breed is not herding, and no true herding intent is behind it. Their flushing and retrieving instincts involve persistent chasing of moving targets, and when that chase is redirected toward household movement like running feet or children, it shows up as nipping. Their clownish, boisterous energy and a strong prey-drive arousal threshold mean fast movement alone can trigger the behavior, since a dog bred for fast-moving game in dense cover and water is wired to react to it."
+    },
+    {
+      "id": "7e967135-6b5c-4aef-81a7-2698e69646af",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Irish Water Spaniels were developed as tireless waterfowl retrievers capable of working long days in harsh, cold water conditions — a job that demanded explosive energy, bold initiative, and near-constant physical output. This deeply ingrained working drive means their threshold for arousal is extremely low, and without an appropriate outlet, that energy floods into the domestic environment as frantic, impulsive behavior. Unlike many sporting breeds, they also carry a clownish, independent streak historically selected to help them problem-solve in the field, which makes deference to humans during high-arousal moments a genuinely unnatural act for them.",
+      "new": "A very low arousal threshold is the root of the frantic, impulsive behavior many Irish Water Spaniel owners see. Their working drive is deeply ingrained, built for explosive energy, bold initiative, and near-constant physical output, so without an appropriate outlet that energy floods into the home. Unlike many sporting breeds, they also have a clownish, independent streak selected to help them problem-solve in the field, which makes deferring to humans during high-arousal moments a genuinely unnatural act for them."
+    },
+    {
+      "id": "8a14c256-4b9f-4a65-acb8-7ecc8cc30fe1",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Irish Water Spaniels were bred as exuberant, people-focused retrievers who worked in close physical partnership with hunters, making enthusiastic physical contact feel completely natural to them. Their deeply wired desire to greet and engage with their handler translates directly into launching upward — they are simply trying to close the distance to your face the way they would with a hunting companion after a successful retrieve. Combined with their above-average energy and a clownish, boisterous temperament unique to the breed, they rarely recognize restraint as part of the social contract until it is deliberately taught.",
+      "new": "Launching upward at people comes naturally to an Irish Water Spaniel, an exuberant, people-focused dog for whom enthusiastic physical contact feels completely natural. Their deeply wired desire to greet and engage with their person translates directly into jumping, and they are simply trying to close the distance to your face the way they would with a hunting companion after a successful retrieve. Combined with above-average energy and a clownish, boisterous temperament unique to the breed, it means they rarely recognize restraint as part of the social contract until it is deliberately taught."
+    },
+    {
+      "id": "b4e12698-1f94-4dec-94a2-e08676f8a3e9",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Irish Water Spaniels were bred as tireless, wide-ranging hunting retrievers working marshes and open water, which required them to cover ground independently and enthusiastically ahead of hunters. This deeply ingrained forward-drive instinct translates directly into leash pulling — moving fast and far is simply what their genetics reward. Combined with their exceptional nose and high environmental curiosity, every walk presents a cascade of scent trails and stimuli that this breed feels biologically compelled to investigate at their own pace.",
+      "new": "Moving fast and far is what this breed's genetics reward, so leash pulling comes as a direct result of a deeply ingrained forward-drive instinct. These are dogs that covered ground independently and enthusiastically ahead of hunters in marshes and open water. Add an exceptional nose and high environmental curiosity, and every walk presents a cascade of scent trails and stimuli that the dog feels biologically compelled to investigate at its own pace."
+    },
+    {
+      "id": "056b1535-057d-4fcb-b05e-a0f17127be3e",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Irish Water Spaniels were bred as enthusiastic retrievers with a strong soft-mouth tradition, meaning their mouths were their primary working tools for carrying game through cold Irish waterways. This retrieving heritage means they naturally explore, interact with, and communicate through mouthing — it is deeply hardwired instinct, not aggression. Combined with their famously clownish, boisterous temperament and high energy, they frequently use their mouths during play and excitement in ways that can escalate quickly.",
+      "new": "Mouthing is deeply hardwired in the Irish Water Spaniel and is not aggression. Their strong soft-mouth tradition made the mouth a primary working tool for carrying game through cold waterways, so they naturally explore, interact, and communicate with it. Combined with a famously clownish, boisterous temperament and high energy, they frequently use their mouths during play and excitement in ways that can escalate quickly."
+    },
+    {
+      "id": "7f7e4677-338e-4da6-ae15-99bbb3067f45",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Irish Water Spaniels were bred for hours of independent work in wetlands and bogs, which cultivated a self-directed temperament that can make them resistant to human-imposed schedules and routines. Their history as water retrievers also means they have a deeply ingrained comfort with wet and damp environments, making them far less bothered by the sensation of being wet — including from their own accidents — which removes a natural deterrent to indoor elimination. Additionally, their high intelligence means they can distinguish between when they are and aren't being watched, leading to strategic indoor accidents if training lacks consistency.",
+      "new": "Accidents come easily to an Irish Water Spaniel for several reasons at once. A self-directed temperament, cultivated by hours of independent work in wetlands, can make them resistant to human-imposed schedules and routines. As water retrievers, they are also comfortable in wet and damp conditions and far less bothered by being wet, even from their own accidents, which removes a natural deterrent to indoor elimination. Their high intelligence lets them distinguish between when they are and aren't being watched, leading to strategic indoor accidents if training lacks consistency."
+    },
+    {
+      "id": "5c739aa9-e9c2-448d-8e2c-a91bb19ceb3b",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Irish Water Spaniels were bred as versatile hunting retrievers working in harsh, unpredictable wetland environments, which selected for a dog that is highly alert and quick to assess novel stimuli as potential threats. Their strong retrieving drive combined with a naturally clownish but sensitive temperament means they can easily tip from curiosity into arousal-based reactivity when they feel they cannot control an interaction. Additionally, the breed carries a well-documented wariness of strangers that is considered a breed standard trait, making over-threshold responses to unfamiliar dogs or people more likely than in more socially indiscriminate sporting breeds.",
+      "new": "Arousal-based reactivity appears when a naturally clownish but sensitive Irish Water Spaniel, driven by a strong retrieving instinct, tips from curiosity into overreaction because it feels unable to control an interaction. The breed is also highly alert and quick to assess novel stimuli as potential threats, a trait shaped by harsh, unpredictable wetland work. On top of that comes a well-documented wariness of strangers, considered a breed standard trait, which makes over-threshold responses to unfamiliar dogs or people more likely than in more socially indiscriminate sporting breeds."
+    },
+    {
+      "id": "edbeb3e5-8dd8-49dd-8103-8fdde991dba6",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Irish Water Spaniels were bred to work independently as flushing and retrieving dogs across vast Irish bogs and open water, making autonomous decision-making deeply hardwired into their genetics. Unlike close-working breeds that constantly check back with handlers, these dogs were selected to range far and self-direct — recall interrupts exactly the kind of independent hunting behavior they were built to express. Their strong nose and high prey drive mean that once a compelling scent trail activates, the instinct to follow it overrides the social bond that makes recall work in most other breeds.",
+      "new": "Once a compelling scent trail activates, an Irish Water Spaniel's instinct to follow it overrides the social bond that makes recall work in most other breeds. A strong nose and high prey drive set that up, and autonomous decision-making is deeply hardwired in them from flushing and retrieving across vast bogs and open water. Unlike close-working breeds that constantly check back with handlers, these dogs were selected to range far and self-direct, so a recall cue interrupts exactly the independent hunting behavior they were built to express."
+    },
+    {
+      "id": "3a65a674-fc7f-42c5-9b5e-60997bc06461",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Irish Water Spaniels were bred as independent retrieving dogs who worked alone in dense marshland, expected to locate, claim, and hold game without handler micromanagement — possession instincts are deeply wired into their working identity. Their history as a dual-purpose gun dog and waterfowl retriever placed high value on 'holding' retrieved items firmly, which can translate directly into guarding behavior around valued objects and food. Combined with their famously stubborn, self-directed temperament, they are more likely than many sporting breeds to decide unilaterally that a resource is theirs to keep.",
+      "new": "Deciding unilaterally that a resource is theirs to keep is more likely in this breed than in many sporting breeds, thanks to a famously stubborn, self-directed temperament. Possession instincts run deep, since the dogs were expected to locate, claim, and hold game without handler micromanagement. Their dual-purpose gun dog and waterfowl retriever background placed high value on holding retrieved items firmly, which can translate directly into guarding behavior around valued objects and food."
+    },
+    {
+      "id": "8b7fc978-5f34-4cc6-906a-82f70a137de0",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Irish Water Spaniels were bred as close-working hunting companions, designed to operate in constant partnership with a single handler in the field — making solitude fundamentally at odds with their working DNA. Their history as a retrieve-and-flush dog in dense cover required unwavering attentiveness to one person, which translates into intense human-bonding behavior in a domestic setting. Unlike some sporting breeds that can work semi-independently, the IWS was built to stay glued to their person, and that instinct doesn't switch off when the workday ends.",
+      "new": "Solitude is fundamentally at odds with the Irish Water Spaniel's wiring, which shows up as intense human-bonding behavior at home. Their retrieve-and-flush work in dense cover required unwavering attentiveness to one person, and they were designed to operate in constant partnership with a single handler. Unlike some sporting breeds that can work semi-independently, the IWS was built to stay glued to their person, and that instinct doesn't switch off when the workday ends."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "boerboel",
+  "breed_name": "Boerboel",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:32:52.163Z",
+  "sections": [
+    {
+      "id": "98149031-3179-4aec-a48c-b73c89e1e52a",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Boerboel was developed over centuries in South Africa as a farm guardian bred specifically to protect homesteads from large predators and human threats, selecting hard for territorial dominance and the confidence to confront without hesitation. Unlike many guardian breeds that default to alarm barking, Boerboels were bred to engage threats directly, and same-sex dogs on neighboring properties were historically viewed as territorial competitors. This deeply embedded inter-dog dominance drive is not situational reactivity — it is a core instinct that intensifies with maturity and is compounded by the breed's extraordinary physical power and low bite inhibition toward other dogs.",
+      "new": "Direct confrontation, not alarm barking, is how a Boerboel deals with a dog it sees as a rival. Unlike many guardian breeds that default to barking, Boerboels engage threats directly, and same-sex dogs on neighboring properties were historically viewed as territorial competitors. This deeply embedded inter-dog dominance drive is not situational reactivity. It is a core instinct, shaped by hard selection for territorial dominance and the confidence to confront without hesitation, and it intensifies with maturity. It is compounded by the breed's extraordinary physical power and low bite inhibition toward other dogs."
+    },
+    {
+      "id": "0107a47a-3711-455e-916e-101beddd5a1c",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Boerboels were bred on South African farms as estate guardians, tasked with alerting to threats and defending large properties against predators and intruders — barking was a functional, rewarded behavior for centuries. Their deep territorial instinct means they perceive their 'farm' as whatever property they currently inhabit, making them highly reactive to anything crossing that perceived boundary. Unlike scenthounds bred to bark continuously, Boerboel barking is purposeful and alarm-driven, but their confidence and low deference to human correction means they will persist in alerting until they decide the threat is resolved.",
+      "new": "Persistent alarm barking at anything crossing the property line is how this problem shows up in a Boerboel. Their deep territorial instinct means they perceive their 'farm' as whatever property they currently inhabit, making them highly reactive to anything crossing that perceived boundary. Barking is a functional, rewarded behavior for a guardian. Unlike scenthounds that bark continuously, Boerboel barking is purposeful and alarm-driven, but their confidence and low deference to human correction means they will persist in alerting until they decide the threat is resolved."
+    },
+    {
+      "id": "0d75b980-722f-400d-abb9-8a27503a6f38",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Boerboels were bred in South Africa as farm guardians and working dogs expected to patrol large properties and engage physically with threats including large predators, which means they carry an enormous capacity for physical output and jaw strength that demands an outlet. When that outlet isn't provided, destructive chewing becomes a self-reinforcing coping mechanism for boredom and under-stimulation. Their powerful guarding instinct also means anxiety around territory changes, new people, or being confined can trigger intense chewing episodes that a softer breed might express as mild whining.",
+      "new": "Boredom and under-stimulation send a Boerboel straight to the furniture, because the breed carries an enormous capacity for physical output and jaw strength that demands an outlet, much like a working dog's stamina for patrolling and physical engagement. When that outlet isn't provided, destructive chewing becomes a self-reinforcing coping mechanism. Their powerful guarding instinct also means anxiety around territory changes, new people, or being confined can trigger intense chewing episodes that a softer breed might express as mild whining."
+    },
+    {
+      "id": "22553971-4396-460d-9c68-499483fce7c1",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Boerboels were developed in South Africa as farm guardians expected to roam vast properties, patrol boundaries, and make independent decisions — confinement runs directly counter to every instinct in their breeding. Their deep territorial drive means being locked away from their perceived domain triggers genuine psychological stress, not mere inconvenience. Additionally, their sheer physical size and power means crate resistance isn't just a behavioral problem — it can result in destroyed equipment and self-injury.",
+      "new": "Genuine psychological stress, not mere inconvenience, is what a Boerboel feels when locked away from its perceived domain, because of a deep territorial drive. Confinement also clashes with the instincts of a guardian bred to roam vast properties, patrol boundaries, and make independent decisions. On top of that, their sheer physical size and power means crate resistance isn't just a behavioral problem. It can result in destroyed equipment and self-injury."
+    },
+    {
+      "id": "e445207e-5709-43b1-a4c6-beacea67fb61",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Boerboels were developed over centuries on South African farms as multi-purpose working dogs tasked with guarding livestock and hunting vermin like rats and small predators — both of which require digging behavior. Their powerful, muscular builds give them extraordinary excavation capability, and their strong territorial instincts drive them to patrol and 'secure' perimeter boundaries, often by digging along fence lines. Unlike purely biddable breeds, Boerboels retain significant independent decision-making drives, meaning they act on these instincts without waiting for owner permission.",
+      "new": "Fence-line digging is where Boerboels most often show this habit, because their strong territorial instincts drive them to patrol and 'secure' perimeter boundaries. Their powerful, muscular builds give them extraordinary excavation capability, so the digging comes as naturally to them as patrolling does. Unlike purely biddable breeds, Boerboels retain significant independent decision-making drives, meaning they act on these instincts without waiting for owner permission, and the dog sees no reason to ask first."
+    },
+    {
+      "id": "1dbd1a73-ddca-4ee6-8a9b-2e730c93bfe6",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Boerboels were bred in South Africa as farm guardians and working dogs tasked with protecting homesteads and livestock from predators — not herding them. Unlike true herding breeds, their instinct is to guard and control territory rather than move stock, meaning ankle nipping in Boerboels stems from assertive control behavior, play mouthing, or guarding impulses rather than deeply ingrained herding drive. Puppies especially may exhibit this as an extension of their bold, dominant temperament and physical confidence, which is a hallmark of the breed.",
+      "new": "Assertive control, play mouthing, and guarding impulses are what lie behind a Boerboel's nips at ankles, not a deeply ingrained herding drive. Though it can look like herding, the motive is different. Unlike true herding breeds, their instinct is to guard and control territory rather than move stock. Puppies especially may exhibit this as an extension of their bold, dominant temperament and physical confidence, which is a hallmark of the breed."
+    },
+    {
+      "id": "ff8e4ec2-15ed-46d5-8d99-9f2f100da23a",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Boerboels were developed in South Africa as farm guardian dogs expected to patrol large properties, confront predators, and make independent decisions under pressure — a working profile that bred in high arousal capacity and reactive instincts. Despite their massive, seemingly calm exterior, adolescent and young adult Boerboels carry significant working drive that demands an outlet, and without structured work their energy expression becomes chaotic and impulsive. Their guarding heritage also means arousal escalates quickly in response to environmental triggers, making threshold management and impulse control especially critical with this breed.",
+      "new": "Chaotic, impulsive energy is what a young Boerboel shows when it has no structured work, despite a massive, seemingly calm exterior. Adolescent and young adult Boerboels carry significant working drive that demands an outlet. The breed has high arousal capacity and reactive instincts built in, so its guarding instincts mean arousal escalates quickly in response to environmental triggers. That makes threshold management and impulse control especially critical with this breed."
+    },
+    {
+      "id": "b3828ace-6f8b-4855-8c7d-1d4a11d469af",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Boerboels were bred in South Africa as farm guardian and working dogs with an exceptionally strong bond to their family, which makes physical contact-seeking a deeply ingrained behavior. Their protective instincts drive them to greet and assess newcomers assertively, and jumping is an extension of that dominant, confident nature. At 150–200 lbs, what began as an endearing puppy behavior becomes genuinely dangerous when a fully grown Boerboel launches itself at a person.",
+      "new": "Physical contact-seeking is deeply ingrained in the Boerboel, which forms an exceptionally strong bond with its family. Protective instincts also drive them to greet and assess newcomers assertively, and jumping is an extension of that dominant, confident nature. At 150–200 lbs, what began as an endearing puppy behavior becomes genuinely dangerous when a fully grown Boerboel launches itself at a person."
+    },
+    {
+      "id": "07aea569-28d7-4bae-95e8-cdb3f6498d78",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Boerboels were developed in South Africa as large-game guardians and farm protectors, selectively bred for immense physical strength and a dominant, self-directed temperament that allowed them to make independent decisions without handler guidance. Their territorial instincts mean every walk is mentally framed as a patrol mission, driving them to cover ground on their own terms rather than yielding to leash pressure. At 150–200 lbs with a bull-like musculature, even mild forward momentum becomes overwhelming for most handlers before the dog has any awareness it's doing something wrong.",
+      "new": "Patrol missions, not strolls, are how a Boerboel frames a walk, and territorial instincts drive it to cover ground on its own terms rather than yield to leash pressure. A dominant, self-directed temperament and immense physical strength add to the problem, since this dog makes independent decisions without handler guidance. At 150–200 lbs with bull-like musculature, even mild forward momentum becomes overwhelming for most handlers before the dog has any awareness it's doing something wrong."
+    },
+    {
+      "id": "faf80ce2-25a3-47f0-990e-2afa79a8eeb5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Boerboels were developed in South Africa as farm guardians and working dogs that used physical presence and mouth-based control to manage livestock and deter threats, meaning jaw engagement is deeply wired into their working identity. As puppies, this translates into persistent mouthing that carries significantly more pressure than most breeds due to their exceptionally powerful bite genetics — even 'gentle' nipping can cause real injury by 12 weeks. Their strong bonding drive also means they use mouthing as a primary communication and attention-seeking tool with their family unit.",
+      "new": "Persistent puppy mouthing that carries significantly more pressure than most breeds is what owners see in a Boerboel, due to exceptionally powerful bite genetics. Even 'gentle' nipping can cause real injury by 12 weeks. Jaw engagement is deeply wired into the breed's working identity, since physical presence and mouth-based control are part of how these dogs operate. Their strong bonding drive also means they use mouthing as a primary communication and attention-seeking tool with their family unit."
+    },
+    {
+      "id": "4be692bf-30f3-4dfc-a4e1-b6faf8fc3b36",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Boerboels were bred on South African farms as guardian dogs with wide-ranging territorial responsibilities, meaning they naturally developed strong instincts to mark and scent boundaries across large outdoor spaces rather than confining elimination to a single spot. Their deep territorial drive means they often view the entire home and yard as zones to be claimed, making indoor boundary distinctions less intuitive. Additionally, their sheer size and bladder capacity as a giant breed means accidents are large and impactful, and their independent, dominant temperament means they don't automatically defer to owner-set rules without clear, consistent structure.",
+      "new": "Marking and scenting boundaries comes naturally to Boerboels, whose instincts push them to claim wide outdoor spaces rather than confine elimination to a single spot. Their deep territorial drive means they often view the entire home and yard as zones to be claimed, making indoor boundary distinctions less intuitive. Additionally, their sheer size and bladder capacity as a giant breed means accidents are large and impactful, and their independent, dominant temperament means they don't automatically defer to owner-set rules without clear, consistent structure."
+    },
+    {
+      "id": "fd89803f-04ee-461d-97b0-9f928069c7a4",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Boerboels were developed in South Africa as farm guardians tasked with protecting homesteads against predators and human threats, breeding in an intense territorial awareness and a hair-trigger threat-assessment system. Unlike livestock guardian dogs that monitor passively, Boerboels were selectively bred to confront and challenge perceived threats, meaning neutral stimuli like joggers, cyclists, or unfamiliar dogs are frequently categorized as threats rather than non-events. Their strong dominant temperament and sheer physical confidence mean reactive responses are rarely fearful in origin — they are assertive, forward-moving, and intended to drive the threat away, making them significantly harder to interrupt and redirect than fear-based reactivity in other breeds.",
+      "new": "Joggers, cyclists, and unfamiliar dogs get filed as threats rather than non-events by a Boerboel, thanks to an intense territorial awareness and a hair-trigger threat-assessment system. Unlike livestock guardian dogs that monitor passively, Boerboels confront and challenge perceived threats. Their strong dominant temperament and sheer physical confidence mean reactive responses are rarely fearful in origin. They are assertive, forward-moving, and intended to drive the threat away, making them significantly harder to interrupt and redirect than fear-based reactivity in other breeds."
+    },
+    {
+      "id": "40e84f62-ca43-4b55-8740-5a699e69d046",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Boerboels were developed on South African farms to independently guard property and make autonomous decisions about threats without human direction — a dog literally bred to act first and check in later. This deep-rooted independence means they do not have the handler-focused, 'check in' instinct that herding or sporting breeds possess. When a Boerboel identifies something worth investigating — an intruder, an unfamiliar animal, or a territorial boundary — their guarding drive completely overrides any recall cue, because in their genetic programming, completing that security task is the higher priority.",
+      "new": "An intruder, an unfamiliar animal, or a territorial boundary is enough to make a Boerboel ignore its recall cue, because its guarding drive completely overrides it. In its genetic programming, completing that security task is the higher priority. This deep-rooted independence means they do not have the handler-focused, 'check in' instinct that herding or sporting breeds possess. They are built to make autonomous decisions about threats without human direction, acting first and checking in later."
+    },
+    {
+      "id": "081b29c9-1ea8-4983-bcee-e1566b35b8ee",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Boerboels were developed by South African settlers as estate guardians and farm protection dogs, selectively bred to independently defend property, livestock, and food resources against real threats without handler direction. This deep-seated ownership instinct extends naturally from guarding territory to guarding high-value items like food, bones, and toys. Their substantial size, confident dominance threshold, and low deference to perceived challengers means resource guarding in Boerboels escalates faster and with more intensity than in most other breeds.",
+      "new": "Escalation comes faster and with more intensity in a Boerboel than in most other breeds, because substantial size, a confident dominance threshold, and low deference to perceived challengers all work together. A deep-seated ownership instinct extends naturally from guarding territory to guarding high-value items like food, bones, and toys. It is the same instinct that lets the breed defend property, livestock, and food independently, without handler direction."
+    },
+    {
+      "id": "7fcc0e4b-bba8-4ae4-8e00-ec77ad057716",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Boerboels were bred for centuries on South African farms to serve as constant companions and guardians to their family unit, working in close proximity to people around the clock. This deep-seated bonding instinct means they are hardwired to treat their human family as the core of their operating environment — removal from that unit triggers a genuine stress response, not mere boredom. Unlike independent working breeds, the Boerboel's guarding function was always people-centric, making isolation feel fundamentally counter to their genetic purpose.",
+      "new": "Removal from the family unit triggers a genuine stress response, not mere boredom, in a Boerboel. A deep-seated bonding instinct means they are hardwired to treat their human family as the core of their operating environment, and they thrive working in close proximity to people around the clock. Unlike independent working breeds, the Boerboel's guarding function was always people-centric, making isolation feel fundamentally counter to their genetic purpose."
+    }
+  ]
+}

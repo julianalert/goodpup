@@ -1,0 +1,113 @@
+{
+  "breed_slug": "flat-coated-retriever",
+  "breed_name": "Flat-Coated Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:00.858Z",
+  "sections": [
+    {
+      "id": "e4e40112-191c-441e-bdd2-e7fe762bd717",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Flat-Coated Retrievers were bred as highly social, cooperative hunting dogs working alongside both humans and other dogs in the field, making true inter-dog aggression genuinely uncommon in the breed. However, their exuberant, high-energy play style — characterized by persistent body-slamming, face-pawing, and relentless enthusiasm — is frequently misread by other dogs as rude or threatening, provoking reactive responses that can escalate into conflict. Some Flat-Coats, particularly intact males, may also develop selective dog-dog tension around resource guarding or overstimulation, as their 'forever puppy' temperament means impulse control around arousal can remain underdeveloped well into adulthood.",
+      "new": "Body-slamming, face-pawing, and relentless enthusiasm make up the Flat-Coat's play style, and other dogs frequently misread it as rude or threatening, so they snap back and a scuffle can follow. True inter-dog aggression is genuinely uncommon in the breed, which is highly social and cooperative with both people and other dogs. Some Flat-Coats, particularly intact males, may still develop selective dog-dog tension around resource guarding or overstimulation, because the 'forever puppy' temperament means impulse control around arousal can stay underdeveloped well into adulthood."
+    },
+    {
+      "id": "1608a5a4-2e42-480b-9ad9-3cba469b2d07",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Flat-Coated Retrievers were bred as enthusiastic, communicative hunting companions who worked in close partnership with hunters, making vocalization a natural part of their behavioral repertoire. Their famously exuberant, 'eternal puppy' temperament means they bark to express excitement, frustration, and social engagement far more readily than more reserved retriever breeds. Combined with their high social drive and low threshold for boredom, they vocalize persistently when under-stimulated, left alone, or when they detect activity in their environment.",
+      "new": "Excitement, frustration, and plain social enthusiasm all come out as barking in a Flat-Coat, far more readily than in more reserved retriever breeds. Vocalizing is a natural part of the breed's repertoire, and the famously exuberant, 'eternal puppy' temperament keeps it going. Add a high social drive and a low threshold for boredom, and the barking turns persistent when the dog is under-stimulated, left alone, or aware of activity in its environment."
+    },
+    {
+      "id": "9dc247ab-2d29-435e-a22c-6757e0e02209",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Flat-Coated Retrievers were purpose-bred as enthusiastic dual-purpose gun dogs, retrieving game both on land and in water, which means carrying and mouthing objects is deeply hardwired into their genetic makeup. Unlike many breeds that mature out of puppy energy, Flat-Coats are famously described as 'the Peter Pan of dog breeds' — they retain juvenile, exuberant behavior well into their 3-5 year range, extending the destructive chewing window far beyond what most owners expect. Their exceptionally high working drive combined with a genuine need for sustained mental and physical stimulation means any unmet energy rapidly converts into oral fixation on whatever is within reach.",
+      "new": "Whatever is within reach becomes fair game when a Flat-Coat has unspent energy, because that energy rapidly converts into oral fixation. Carrying and mouthing objects is deeply hardwired in a dual-purpose retrieving dog, and the dog's exceptionally high working drive comes with a genuine need for sustained mental and physical stimulation. Flat-Coats are also famously called 'the Peter Pan of dog breeds,' keeping their juvenile, exuberant behavior well into the 3-5 year range, so the destructive chewing window stretches far beyond what most owners expect."
+    },
+    {
+      "id": "2d45f38d-6bcc-41a8-bcd9-1c98b3850bb8",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Flat-Coated Retrievers were bred as energetic, people-oriented hunting companions who worked closely alongside their handlers all day, making prolonged solitude feel deeply unnatural to them. Their famously 'eternal puppy' temperament means they retain a juvenile attachment to human company well into adulthood, amplifying distress when confined. Unlike many retrievers that mellow with age, Flat-Coats maintain high social drive and exuberance throughout their lives, which makes crate acceptance genuinely harder to establish and sustain.",
+      "new": "Distress in the crate comes easily to a Flat-Coat, whose attachment to human company stays juvenile well into adulthood. Prolonged solitude feels deeply unnatural to an energetic, people-oriented dog that worked beside its handler all day, and confinement amplifies that distress. Unlike many retrievers that mellow with age, Flat-Coats keep their high social drive and exuberance throughout life, which makes crate acceptance genuinely harder to establish and sustain."
+    },
+    {
+      "id": "bdca4fae-42e7-47f0-ae74-db8fbe5b9491",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Flat-Coated Retrievers were developed as versatile hunting dogs working both land and water, giving them strong foraging and investigative instincts that translate directly into digging behavior. Their notorious 'Peter Pan' personality means they retain puppy-like exuberance and impulsivity well into adulthood, making them far more prone to boredom-driven digging than other retriever breeds. Combine this with a high-energy retrieving drive that demands near-constant physical and mental outlet, and an under-stimulated Flat-Coat will readily redirect that drive into excavating your garden.",
+      "new": "An under-stimulated Flat-Coat will readily redirect its energy into excavating your garden. The notorious 'Peter Pan' personality keeps puppy-like exuberance and impulsivity alive well into adulthood, making boredom-driven digging far more likely than in other retriever breeds. A high-energy retrieving drive that demands near-constant physical and mental outlet adds to it, and strong foraging and investigative instincts from a land-and-water hunting dog translate directly into digging."
+    },
+    {
+      "id": "014d4d4e-598e-44ce-a3d3-d8dbaeee3ca6",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Flat-Coated Retrievers were purpose-bred as gun dogs focused on flushing and retrieving game, not herding livestock, so true herding and ankle nipping is relatively uncommon in the breed. However, their exuberant, persistent, and high-energy temperament — combined with a strong oral fixation rooted in retrieving instincts — can manifest as mouthy nipping at moving feet and ankles, particularly in under-stimulated or young dogs. This behavior is more closely tied to their enthusiastic prey-motion response to fast movement than any genuine herding drive.",
+      "new": "Mouthy nipping at moving feet and ankles does happen in Flat-Coats, particularly in young or under-stimulated dogs, but it isn't true herding. Their exuberant, persistent, high-energy temperament combines with a strong oral fixation rooted in retrieving instincts, and the behavior is tied more closely to an enthusiastic prey-motion response to fast movement than to any genuine herding drive. As gun dogs focused on flushing and retrieving rather than working livestock, true herding and ankle nipping is relatively uncommon in the breed."
+    },
+    {
+      "id": "5a42952a-9e44-43cb-aa04-6a1887af5557",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Flat-Coated Retrievers were bred as dual-purpose hunting companions — working both land and water retrieves over long, demanding days — which hardwired them for sustained high-arousal activity and a persistent, enthusiastic drive to engage with the world. Unlike many retrievers that mellow with age, Flat-Coats are notorious for retaining a puppy-like exuberance well into their 4th or 5th year, earning them the nickname 'Peter Pan of dog breeds.' Their breeding selected heavily for optimism, boldness, and an eager-to-work mindset that translates directly into impulsive, over-the-top behavior in domestic settings.",
+      "new": "Impulsive, over-the-top behavior at home is the everyday face of the Flat-Coat's optimism, boldness, and eager-to-work mindset, which breeding selected for heavily. Unlike many retrievers that mellow with age, Flat-Coats are notorious for keeping a puppy-like exuberance well into their 4th or 5th year, earning the nickname 'Peter Pan of dog breeds.' Long, demanding days of land and water retrieves hardwired them for sustained high-arousal activity and a persistent, enthusiastic drive to engage with the world."
+    },
+    {
+      "id": "9fbbe7f3-d2cd-4749-9cff-1c33359bf360",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Flat-Coated Retrievers were bred as enthusiastic, people-oriented hunting companions who worked in close physical partnership with their handlers, making human contact deeply rewarding at a neurological level. Unlike many retrievers who mellow significantly with age, Flat-Coats are famously described as 'Peter Pan dogs' — they retain puppy-like exuberance and greeting intensity well into adulthood, sometimes for their entire lives. Their exceptionally high social drive means every human arrival is treated as a thrilling event that demands immediate physical connection.",
+      "new": "Every human arrival is a thrilling event to a Flat-Coat, one that demands immediate physical connection, thanks to an exceptionally high social drive. Unlike many retrievers who mellow significantly with age, Flat-Coats are famously described as 'Peter Pan dogs,' holding on to puppy-like exuberance and greeting intensity well into adulthood, sometimes for their entire lives. Their close physical partnership with handlers in the field also made human contact deeply rewarding at a neurological level."
+    },
+    {
+      "id": "0ad76c98-976a-4c56-b469-530ef389caa2",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Flat-Coated Retrievers were bred as high-energy, wide-ranging hunting dogs expected to cover large amounts of ground independently while flushing and retrieving game — a history that hardwired them to move fast and far. Their perpetually adolescent temperament, famously described as 'Peter Pan' syndrome, means they retain puppy-level enthusiasm and impulsivity well into adulthood, making leash restraint feel unnatural and frustrating. Combined with an optimistic, forward-driven personality and strong environmental curiosity, every walk becomes an irresistible invitation to charge toward the next scent, person, or movement.",
+      "new": "Every walk feels like an invitation to charge toward the next scent, person, or movement for a Flat-Coat, thanks to an optimistic, forward-driven personality and strong environmental curiosity. The perpetually adolescent temperament, famously called 'Peter Pan' syndrome, keeps puppy-level enthusiasm and impulsivity alive well into adulthood, so leash restraint feels unnatural and frustrating. A history of covering large amounts of ground independently while flushing and retrieving game hardwired these dogs to move fast and far."
+    },
+    {
+      "id": "fd0f8c08-3aee-4bab-bde0-d9f53b4f0cee",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Flat-Coated Retrievers were bred specifically to use their mouths with precision — retrieving game softly and willingly — meaning oral engagement with the world is deeply hardwired into their DNA. Unlike many breeds that mature out of puppy mouthing, Flat-Coats are famously described as 'Peter Pan' dogs, retaining juvenile, exuberant behaviors well into adulthood, sometimes for life. This combination of a mouth-focused working drive and prolonged adolescent behavior makes nipping and mouthing an especially persistent issue in this breed.",
+      "new": "Nipping and mouthing hang on unusually long in Flat-Coats, which are famously described as 'Peter Pan' dogs and keep juvenile, exuberant behaviors well into adulthood, sometimes for life. Add a mouth-focused working drive, since oral engagement with the world is deeply hardwired in a breed that retrieves game softly and willingly with precision, and the issue becomes especially persistent. Unlike many breeds that mature out of puppy mouthing, these dogs simply don't leave it behind on schedule."
+    },
+    {
+      "id": "01d1d169-f09e-4706-8edd-e35ec5d52be6",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Flat-Coated Retrievers were bred as enthusiastic, people-pleasing gun dogs with exceptionally high energy and a perpetual 'puppy brain' that persists well into adulthood — often until age 3 or 4. This prolonged juvenile mindset means impulse control, including bladder and bowel awareness, develops more slowly than in many other breeds. Their intense drive to engage with people and the environment around them means they become easily distracted mid-outing, often failing to fully eliminate outside before rushing back indoors to continue playing.",
+      "new": "Distraction undermines many outings with a Flat-Coat, which often fails to fully eliminate outside before rushing back indoors to keep playing. An intense drive to engage with people and the environment makes the dog easily sidetracked mid-trip. A perpetual 'puppy brain' that persists until age 3 or 4 in this exceptionally high-energy, people-pleasing dog also means impulse control, including bladder and bowel awareness, develops more slowly than in many other breeds."
+    },
+    {
+      "id": "8a60b196-93e0-4084-8943-d095d7ec87a5",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Flat-Coated Retrievers were bred to work in close partnership with hunters, requiring intense environmental awareness and a high degree of alertness to movement and sound — traits that can tip into over-arousal when not channeled. Their notoriously slow mental maturity means they often reach social situations carrying a puppy's impulsivity in an adult dog's body, making threshold management exceptionally difficult. Unlike many retriever breeds, Flatties retain a particularly exuberant, high-drive temperament well into old age, meaning arousal-based reactivity rarely fully diminishes without consistent structure.",
+      "new": "A puppy's impulsivity in an adult dog's body is what many Flat-Coats bring to social situations, because of notoriously slow mental maturity, and that makes threshold management exceptionally difficult. Intense environmental awareness and alertness to movement and sound, needed for close partnership with hunters, can tip into over-arousal when not channeled. Unlike many retriever breeds, Flatties keep a particularly exuberant, high-drive temperament well into old age, so arousal-based reactivity rarely fully diminishes without consistent structure."
+    },
+    {
+      "id": "bee4d959-816b-4ddf-a45e-b3e8d459bc99",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Flat-Coated Retrievers were developed as versatile gun dogs expected to work independently across both land and water, making autonomous decision-making deeply embedded in their genetics. Unlike some retriever lines bred for close handler focus, Flat-Coats retain a characteristically exuberant, self-rewarding exploratory drive that causes them to prioritize environmental excitement over owner cues. Their perpetually adolescent temperament — famously described as 'the Peter Pan of dog breeds' — means this impulsive, joy-seeking behavior persists well into adulthood rather than naturally settling with age.",
+      "new": "Environmental excitement tends to outrank owner cues for a Flat-Coat, whose characteristically exuberant, self-rewarding exploratory drive pulls attention elsewhere. Unlike some retriever lines bred for close handler focus, this one has autonomous decision-making deeply embedded in its genetics from independent work across land and water. The perpetually adolescent temperament, famously 'the Peter Pan of dog breeds,' means this impulsive, joy-seeking behavior persists well into adulthood rather than naturally settling with age."
+    },
+    {
+      "id": "4e5c73c1-da21-4858-b3dd-0fe452c4439e",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Flat-Coated Retrievers were selectively bred to pick up and hold game with a soft mouth, giving them a deeply ingrained drive to possess and carry objects — a behavior that can translate into guarding when that prized item feels threatened. Despite their famously jovial, people-oriented temperament, their retriever instinct creates a strong 'this is mine to hold' mentality around food, toys, and found objects. Unlike more serious guarding breeds, FCR resource guarding is typically low-level and rooted in possessive excitement rather than true aggression, but it can escalate if mishandled.",
+      "new": "Guarding in a Flat-Coat is typically low-level and rooted in possessive excitement rather than true aggression, though it can escalate if mishandled. Despite a famously jovial, people-oriented temperament, the retriever instinct creates a strong 'this is mine to hold' mentality around food, toys, and found objects. A soft-mouthed retriever's deeply ingrained drive to possess and carry objects can translate into guarding when a prized item feels threatened, unlike with more serious guarding breeds."
+    },
+    {
+      "id": "8d8f75f3-6cfc-4868-8529-cb2b5f5dcb79",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Flat-Coated Retrievers were bred to work in constant close partnership with a single handler, flushing and retrieving game in direct communication with their person throughout an entire hunting day. This intense human-bonding drive means they are hardwired to treat proximity to their owner as both a working state and an emotional baseline. Unlike some retrieving breeds that developed more independence, Flat-Coats retained an exceptionally people-dependent temperament often described as 'Peter Pan' dogs — perpetually enthusiastic and socially dependent well into adulthood.",
+      "new": "Treating an owner's proximity as both a working state and an emotional baseline is the Flat-Coat's hardwired response, driven by an intense human-bonding drive. Flat-Coats retained an exceptionally people-dependent temperament, unlike some retrieving breeds that developed more independence, and they are often described as 'Peter Pan' dogs, perpetually enthusiastic and socially dependent well into adulthood. That dependence traces to constant close partnership with a single handler, in direct communication with their person throughout an entire hunting day."
+    }
+  ]
+}

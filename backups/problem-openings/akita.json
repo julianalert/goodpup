@@ -1,0 +1,113 @@
+{
+  "breed_slug": "akita",
+  "breed_name": "Akita",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:30.321Z",
+  "sections": [
+    {
+      "id": "367302a5-987d-4009-bfcd-8ab1bbc5d44d",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Akitas were developed in feudal Japan as solitary hunting dogs and later as fighting dogs, selectively bred for centuries to be dominant and intolerant of other dogs — particularly same-sex individuals. Unlike pack-oriented breeds, Akitas were historically kenneled alone and never required to coexist with other dogs, making inter-dog tolerance essentially absent from their genetic blueprint. This is not a behavioral anomaly in the Akita; same-sex dog aggression and general dog intolerance are breed-standard traits explicitly acknowledged by the Akita Club of America.",
+      "new": "Same-sex dog aggression and general dog intolerance are breed-standard traits in the Akita, explicitly acknowledged by the Akita Club of America, so this is not a behavioral anomaly. Akitas are dominant and intolerant of other dogs, particularly same-sex individuals, and inter-dog tolerance is essentially absent from their genetic blueprint. Unlike pack-oriented breeds, they were kenneled alone for centuries and never required to coexist with other dogs, a dominance selected for over generations as solitary hunters and later fighting dogs."
+    },
+    {
+      "id": "73cf5c7d-53de-477a-aa94-7ba9257728cd",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Akitas were bred in feudal Japan as silent hunters and estate guardians, selected specifically for quiet, watchful work — excessive barking was considered a fault in the breed for centuries. When an Akita does bark persistently, it is almost always triggered by a genuine territorial threat, severe boredom, or deep social isolation, not random reactivity. Their bark carries significant weight as a deliberate communication signal, which means identifying the specific trigger is essential rather than treating it as noise suppression.",
+      "new": "When an Akita barks persistently, it is almost always because of a genuine territorial threat, severe boredom, or deep social isolation, not random reactivity. Their bark carries significant weight as a deliberate communication signal, which means identifying the specific trigger is essential rather than treating it as noise suppression. Quiet, watchful work was what this breed was selected for, and excessive barking was considered a fault in the breed for centuries."
+    },
+    {
+      "id": "a21d8451-0af5-4b3b-b092-26377d16b270",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Akitas were bred in feudal Japan as independent hunting dogs capable of taking down large game like bears and boar, which means they possess enormous jaw strength and a self-directed work ethic that demands an outlet. When their environment fails to engage their powerful prey drive and independent problem-solving instincts, that energy redirects into the nearest available objects. Unlike biddable breeds that look to owners for direction, Akitas will self-assign tasks — and destroying your furniture qualifies.",
+      "new": "Enormous jaw strength and a self-directed work ethic that demands an outlet are what turn an under-challenged Akita into a destroyer. When the environment fails to engage their powerful prey drive and independent problem-solving instincts, that energy redirects into the nearest available objects. Unlike biddable breeds that look to owners for direction, Akitas will self-assign tasks, and destroying your furniture qualifies. That independence is a hunter's trait, suited to taking down large game like bears and boar."
+    },
+    {
+      "id": "08848ac8-d275-4f1f-a0c3-d7593c57cece",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Akitas were bred in Japan as independent guardians and hunters who made autonomous decisions over vast mountain terrain — confinement is deeply at odds with this self-reliant, dominant temperament. Unlike herding or sporting breeds conditioned to follow human direction, Akitas possess a strong-willed, dignified nature that causes them to resist any situation perceived as forced or undignified. Their innate territorial instincts also mean being locked away from their 'domain' triggers genuine psychological distress, not just mild inconvenience.",
+      "new": "Confinement is deeply at odds with the Akita's self-reliant, dominant temperament, which is the reason crates so often meet resistance. Unlike herding or sporting breeds conditioned to follow human direction, Akitas have a strong-willed, dignified nature that causes them to resist any situation perceived as forced or undignified. Their innate territorial instincts also mean being locked away from their 'domain' triggers genuine psychological distress, not just mild inconvenience, in a dog built to make its own decisions over wide terrain."
+    },
+    {
+      "id": "439ccb3b-6051-45b0-a115-04dbb7bbd32a",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Akitas were developed in the mountainous Odate region of Japan as versatile hunting dogs that pursued large game including bears, boar, and deer — work that required independent problem-solving and self-directed physical effort. Their heritage as spitz-type dogs also means they retain strong denning instincts, digging to create cool or sheltered resting spots much as their ancestors did in harsh mountain terrain. Combined with their naturally high prey drive and tendency to fixate on scents from burrowing animals, Akitas will excavate with surprising determination and purpose.",
+      "new": "Akitas will excavate with surprising determination and purpose, and several instincts feed it at once. As spitz-type dogs they retain strong denning instincts, digging to create cool or sheltered resting spots much as their ancestors did in harsh mountain terrain. Add a naturally high prey drive and a tendency to fixate on scents from burrowing animals, plus the independent problem-solving and self-directed physical effort of a versatile big-game hunter, and a yard becomes a worksite."
+    },
+    {
+      "id": "f9f1ceb3-c6c1-4504-b663-3403d1f76711",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Akitas were bred in Japan as big-game hunting dogs and later as guard and fighting dogs — not herding dogs — so ankle nipping is not rooted in herding instinct but rather in predatory chase drive and bold, assertive temperament. When movement triggers their prey drive, Akitas may nip at heels as a predatory stalking behavior rather than a classic herding response. Puppies and adolescents in particular may redirect this drive onto moving feet and ankles when under-stimulated or overstimulated.",
+      "new": "Ankle nipping in an Akita is not rooted in herding instinct but in predatory chase drive and a bold, assertive temperament. When movement triggers their prey drive, they may nip at heels as a predatory stalking behavior rather than a classic herding response, since this is a big-game hunting and guarding breed, not a herding one. Puppies and adolescents in particular may redirect this drive onto moving feet and ankles when under-stimulated or overstimulated."
+    },
+    {
+      "id": "f7565c7e-2f82-4a81-8661-1204af3f3839",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Akitas were developed in Japan as large game hunters and estate guardians, breeds with explosive bursts of energy punctuated by long periods of calm watchfulness — not a breed built for sustained, steady activity. Young Akitas in particular can exhibit impulsive, reactive behavior rooted in their deeply instilled predatory alertness and territorial drives, which were essential for confronting bears and protecting property. Unlike herding breeds whose energy is more rhythmic and trainable, an Akita's impulse control failures tend to be sudden and intense, triggered by prey, dogs, or perceived territorial threats.",
+      "new": "Explosive bursts of energy punctuated by long periods of calm watchfulness are the Akita's natural pattern, not steady, sustained activity. Young Akitas in particular can show impulsive, reactive behavior rooted in deeply instilled predatory alertness and territorial drives. Unlike herding breeds whose energy is more rhythmic and trainable, an Akita's impulse control failures tend to be sudden and intense, triggered by prey, dogs, or perceived territorial threats. Those drives were essential for confronting bears and protecting property."
+    },
+    {
+      "id": "04c11d55-5a5f-4543-ac7e-147ec68343c4",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Akitas were bred in feudal Japan as loyal guardian dogs bonded intensely to a single person or family, which means they express affection and dominance in physically assertive ways — jumping is often a manifestation of that intense personal connection rather than simple excitement. Their large, powerful build (males commonly exceeding 100 lbs) combined with an independent, self-directed temperament means they don't naturally defer to human preferences the way more biddable breeds do. Unlike labs or goldens who jump from generalized social enthusiasm, Akita jumping tends to be selective and purposeful, making it harder to extinguish through standard social reward withdrawal.",
+      "new": "Jumping in an Akita is often a manifestation of intense personal connection rather than simple excitement, because Akitas express affection and dominance in physically assertive ways. Their large, powerful build (males commonly exceeding 100 lbs) combined with an independent, self-directed temperament means they don't naturally defer to human preferences the way more biddable breeds do. Unlike labs or goldens who jump from generalized social enthusiasm, Akita jumping tends to be selective and purposeful, making it harder to extinguish through standard social reward withdrawal. It fits a guardian dog bonded intensely to a single person or family."
+    },
+    {
+      "id": "f46c0e7c-3718-448c-b0c3-94af1e698be5",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Akitas were bred in feudal Japan as large game hunters, tracking bear and boar across rugged mountain terrain with minimal handler direction — independence and forward momentum are literally hardwired into their working DNA. Their powerful, thick-necked build means they can generate enormous pulling force without physical discomfort, making leash pressure a largely ineffective deterrent. Combined with a dominant, self-directed temperament that does not prioritize pleasing a handler the way herding or retriever breeds do, Akitas see little instinctive reason to moderate their pace for a human on the other end of a leash.",
+      "new": "Akitas see little instinctive reason to moderate their pace for a human on the other end of a leash. Their powerful, thick-necked build means they can generate enormous pulling force without physical discomfort, making leash pressure a largely ineffective deterrent. Independence and forward momentum are literally hardwired into a dog that tracked big game with minimal handler direction, and a dominant, self-directed temperament that does not prioritize pleasing a handler the way herding or retriever breeds do completes the picture."
+    },
+    {
+      "id": "c81ad05d-5d7e-4488-8913-3d71c0359344",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Akitas were developed in Japan as large game hunters, bred to grip and hold prey including wild boar and bear — meaning mouth pressure and bite inhibition were never selectively reduced the way they were in companion breeds. Their ancient spitz lineage also means they were bred to work independently with minimal handler correction, making them less naturally responsive to human feedback when mouthing crosses a line. Unlike retrievers who were deliberately bred with soft mouths, Akitas apply significant pressure instinctively and don't self-regulate the way softer breeds do.",
+      "new": "Mouth pressure and bite inhibition were never selectively reduced in the Akita the way they were in companion breeds, so mouthing can carry real force. Unlike retrievers who were deliberately bred with soft mouths, Akitas apply significant pressure instinctively and don't self-regulate the way softer breeds do. Their ancient spitz lineage adds to it: a dog that worked independently with minimal handler correction is less naturally responsive to human feedback when mouthing crosses a line, and grip-and-hold work on boar and bear never rewarded gentleness."
+    },
+    {
+      "id": "c1e55a8b-5580-46b0-adb6-ca4182a65906",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Akitas were bred in Japan as independent hunting and guard dogs that operated far from their handlers, making them naturally resistant to human-directed cues and schedules. Their strong territorial instincts mean they understand the concept of marking and designated spaces intellectually, but their stubbornness and low handler-focus means they will only comply on their own terms. Unlike eager-to-please breeds, an Akita doesn't inherently value human approval as a reward, removing one of the most powerful motivators used in potty training.",
+      "new": "An Akita doesn't inherently value human approval as a reward, which removes one of the most powerful motivators used in potty training. Unlike eager-to-please breeds, they are naturally resistant to human-directed cues and schedules, an independence suited to a dog that operated far from its handlers. Their strong territorial instincts mean they understand the concept of marking and designated spaces intellectually, but their stubbornness and low handler-focus means they will only comply on their own terms."
+    },
+    {
+      "id": "590d89dc-8d68-4253-af9a-392d6d2af8eb",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Akitas were developed in feudal Japan as solitary big-game hunters and estate guardians, selectively bred for centuries to be deeply suspicious of strangers and highly territorial — traits that translate directly into reactive behavior toward unfamiliar dogs, people, and animals. Unlike pack-oriented breeds, Akitas were intentionally bred to work and think independently without human direction, meaning they assess and respond to perceived threats on their own terms rather than deferring to their handler. Same-sex dog aggression in particular is hardwired and nearly universal in the breed, a remnant of their history being kept as single-dog hunting and guard animals.",
+      "new": "Deep suspicion of strangers and strong territoriality translate directly into reactive behavior in Akitas toward unfamiliar dogs, people, and animals. Unlike pack-oriented breeds, they think independently without human direction, so they assess and respond to perceived threats on their own terms rather than deferring to their handler. Same-sex dog aggression in particular is hardwired and nearly universal in the breed, a remnant of centuries as solitary big-game hunters and estate guardians kept as single-dog animals."
+    },
+    {
+      "id": "d131d3af-d460-41af-8706-d77589798f57",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Akitas were bred for centuries in Japan as independent hunters and guardians, expected to make autonomous decisions without human direction — a trait that runs directly counter to the attentiveness required for reliable recall. Their prey drive, territorial instincts, and deeply ingrained independence mean they are hardwired to prioritize environmental stimuli over owner cues. Unlike herding or sporting breeds selectively bred to work in close communication with handlers, Akitas were purpose-built to operate alone.",
+      "new": "Reliable recall demands attentiveness to the handler, and the Akita's makeup runs directly counter to that. Their prey drive, territorial instincts, and deeply ingrained independence mean they are hardwired to prioritize environmental stimuli over owner cues. Unlike herding or sporting breeds selectively bred to work in close communication with handlers, Akitas were purpose-built to operate alone, making autonomous decisions without human direction for centuries."
+    },
+    {
+      "id": "d09d3301-0aea-4d08-8621-96963d2914ff",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Akitas were developed in Japan as solitary big-game hunters and personal guard dogs for Japanese nobility, where independent resource management was a survival trait — a dog that surrendered its kill or possessions was a less effective hunter. Their ancient spitz heritage reinforces a self-sufficient, ownership-oriented mindset that modern domestication has done little to soften. Unlike pack-oriented breeds that defer to social hierarchy, Akitas operate with a fundamentally territorial and possessive worldview toward food, toys, resting spaces, and even people.",
+      "new": "Toward food, toys, resting spaces, and even people, Akitas operate with a fundamentally territorial and possessive worldview, unlike pack-oriented breeds that defer to social hierarchy. Their ancient spitz heritage reinforces a self-sufficient, ownership-oriented mindset that modern domestication has done little to soften. Independent resource management was once a survival trait for a solitary hunter, since a dog that surrendered its kill or possessions was a less effective one."
+    },
+    {
+      "id": "d66e447d-a3cb-410c-a031-28d75726be57",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Akitas were bred in feudal Japan as loyal, single-family guardian dogs with an intense bond to one primary person — a trait immortalized by Hachiko's famous devotion. This extreme one-person loyalty means Akitas don't generalize comfort across social relationships the way pack-oriented breeds do, making the absence of their chosen person feel genuinely destabilizing. Unlike herding or sporting breeds that can redirect energy into activity, the Akita's stoic, watchful temperament means their anxiety often manifests silently or explosively rather than through obvious distress signals owners can easily read.",
+      "new": "The absence of their chosen person feels genuinely destabilizing to an Akita, because this extreme one-person loyalty means they don't generalize comfort across social relationships the way pack-oriented breeds do. It is a trait immortalized by Hachiko's famous devotion. Unlike herding or sporting breeds that can redirect energy into activity, the Akita's stoic, watchful temperament means their anxiety often shows up silently or explosively rather than through obvious distress signals owners can easily read."
+    }
+  ]
+}

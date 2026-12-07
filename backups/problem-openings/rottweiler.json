@@ -1,0 +1,113 @@
+{
+  "breed_slug": "rottweiler",
+  "breed_name": "Rottweiler",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:29:31.682Z",
+  "sections": [
+    {
+      "id": "acb8e1c1-e903-4730-bad0-efb3bac9f947",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Rottweilers were bred as drover dogs and personal protection animals, roles that required territorial confidence and the willingness to confront threats without hesitation. Their selective history favored dogs that assessed unfamiliar animals as potential threats to livestock or family, making same-sex aggression and territorial dog-dog reactivity deeply ingrained traits. Combined with their significant size, bite strength, and low threshold for escalation once aroused, even moderate dog-dog tension can quickly become dangerous.",
+      "new": "Same-sex aggression and territorial reactivity toward other dogs run deep in the Rottweiler, which tends to size up any unfamiliar animal as a potential threat to its family or its space. Territorial confidence and a readiness to confront threats without hesitation are part of its guarding makeup. Combined with significant size, bite strength, and a low threshold for escalation once aroused, even moderate dog-dog tension can quickly become dangerous."
+    },
+    {
+      "id": "a15fddbe-4021-4843-88f7-38c56e362b6f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Rottweilers were bred as droving and guarding dogs, giving them a deeply ingrained instinct to alert and protect their territory and family. Unlike breeds bred specifically for alarm barking, Rotties bark with purpose and conviction — when they do bark, it carries serious intent tied to their guardian drive. This means barking is often territorial or suspicion-based rather than random, making it feel justified to the dog and therefore harder to interrupt once it starts.",
+      "new": "When a Rottweiler barks, it usually means it, and the bark carries serious intent tied to a strong guardian drive. Unlike breeds built for alarm barking, Rotties don't bark at random. Their barking is often territorial or suspicion-based, which makes it feel justified to the dog and therefore harder to interrupt once it starts. Behind it sits a deeply ingrained instinct to alert and protect their territory and family."
+    },
+    {
+      "id": "899155f3-ef9a-41e2-85b9-a8ec1ca560bb",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Rottweilers were bred as drover dogs and draft workers, requiring sustained physical exertion and mental engagement for hours each day — a need that doesn't disappear in a suburban home. When that deep working drive goes unmet, the breed's powerful jaw and persistent nature redirects into destructive outlets, with chewing being the most accessible one. Unlike purely companion breeds, Rottweilers have a low boredom tolerance paired with an exceptionally strong bite force, meaning the damage they cause is severe and fast.",
+      "new": "Low boredom tolerance paired with exceptional bite force is what makes Rottweiler chewing so destructive. When the breed's deep working drive goes unmet, its powerful jaw and persistent nature redirect into destructive outlets, with chewing the most accessible one. Rottweilers need sustained physical exertion and mental engagement for hours each day, and that need doesn't disappear in a suburban home. Unlike purely companion breeds, they do damage that is severe and fast."
+    },
+    {
+      "id": "4703d17b-2c70-45f7-bc35-96272e8c9aed",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Rottweilers were bred as drover dogs and estate guardians, roles that required constant physical presence alongside humans and livestock — prolonged isolation in a confined space is fundamentally at odds with their working heritage. Their strong bonding instinct, known as 'velcro dog' tendencies, means they experience crate confinement as separation from their pack rather than a neutral resting place. Additionally, their high intelligence and assertive temperament mean they will vocalize, test barriers, and resist confinement far more persistently than more passive breeds.",
+      "new": "'Velcro dog' bonding is why a Rottweiler experiences a crate as separation from its pack rather than a neutral resting place. Prolonged isolation in a confined space also runs against their strong instinct to stay in constant physical presence alongside their people. Additionally, their high intelligence and assertive temperament mean they will vocalize, test barriers, and resist confinement far more persistently than more passive breeds."
+    },
+    {
+      "id": "47af67bc-eb42-469e-9a9a-5d9a80622aad",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Rottweilers were bred as versatile working dogs — droving cattle across rough terrain and pulling butcher carts — which required powerful, persistent physical effort and independent problem-solving. This working heritage means Rottweilers have a strong outlet-seeking drive when their substantial energy goes unspent, and digging becomes a self-rewarding physical task that satisfies their need to do something purposeful. Additionally, Rottweilers are highly territorial dogs, and digging along fence lines or yard perimeters often stems from their instinct to investigate, mark, and patrol their domain.",
+      "new": "Unspent energy is what sends a Rottweiler to the dirt, where digging becomes a self-rewarding physical task that satisfies its need to do something purposeful. That outlet-seeking drive is carried over from work that demanded powerful, persistent effort and independent problem-solving. Additionally, Rottweilers are highly territorial dogs, and digging along fence lines or yard perimeters often stems from their instinct to investigate, mark, and patrol their domain."
+    },
+    {
+      "id": "a7169caf-abfc-4865-a6db-806523e9a43b",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Rottweilers descend from Roman drover dogs used to herd livestock across the Alps and later drove cattle to market in Rottweil, Germany — herding and controlling movement is literally embedded in their DNA. Unlike dedicated herding breeds, the Rottweiler's herding instinct is paired with significant physical power and a strong desire to control the movement of their 'herd,' which in a domestic setting translates to family members, joggers, or children running through the yard. The ankle nipping is a pressure tactic inherited from cattle-driving work, where a dog needed to move a 1,500-pound animal — a habit that becomes alarming quickly when the 'livestock' is a toddler or a houseguest.",
+      "new": "Controlling movement is built into the Rottweiler's DNA, so it nips to steer a 'herd' that, in a home, means family members, joggers, or children running through the yard. Unlike dedicated herding breeds, the Rottweiler pairs that instinct with significant physical power and a strong desire to control. The ankle nipping itself is a pressure tactic inherited from cattle-driving work, where a dog needed to move a 1,500-pound animal, a habit that becomes alarming quickly when the 'livestock' is a toddler or a houseguest."
+    },
+    {
+      "id": "84c0cb18-983c-45bd-8449-91f8dd4363ce",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Rottweilers were bred as drover dogs, pulling carts and herding cattle over long distances — work that demanded sustained physical output, sharp reactivity to movement, and high arousal tolerance. This working lineage means Rottweilers carry significant physical and mental energy that, without a proper outlet, manifests as hyperactivity and impulsive behavior. Their size and strength amplify the consequences of poor impulse control far beyond what the same behavior would look like in a smaller breed.",
+      "new": "Significant physical and mental energy with no proper outlet shows up in a Rottweiler as hyperactivity and impulsive behavior. The breed brings sustained physical output, sharp reactivity to movement, and high arousal tolerance to everyday life, so it rarely has a quiet gear. Its size and strength then amplify the consequences of poor impulse control far beyond what the same behavior would look like in a smaller breed."
+    },
+    {
+      "id": "681ab291-aed8-4ac9-b1a1-40af38c733a7",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Rottweilers were bred as droving and guarding dogs with a strong instinct to bond deeply with their family, and this intense human-directed affection frequently manifests as exuberant physical contact — including jumping. Their working heritage also means they carry significant drive and physical confidence, making them prone to using their substantial body weight to demand attention or assert proximity. Unlike breeds with more independent temperaments, a Rottweiler's deep loyalty means greeting rituals feel biologically important to them, and jumping becomes their default expression of that bond.",
+      "new": "Exuberant physical contact is how a Rottweiler's intense, human-directed affection often comes out, and jumping is part of it. The breed bonds deeply with its family, and unlike breeds with more independent temperaments, that loyalty makes greeting rituals feel biologically important, so jumping becomes the default expression of the bond. Significant drive and physical confidence also make them prone to using their substantial body weight to demand attention or assert proximity."
+    },
+    {
+      "id": "c94be721-ad9d-412a-95d3-fe267aec48b5",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Rottweilers were bred as drover dogs, covering vast distances alongside cattle and pulling heavy carts — forward momentum is literally hardwired into their working DNA. Their substantial muscle mass and low center of gravity give them extraordinary leverage against a leash, making even moderate pulling feel overwhelming to most handlers. Combined with a confident, self-directed temperament developed to make independent decisions while working livestock, Rottweilers simply do not defer to leash pressure the way more handler-focused breeds do.",
+      "new": "Extraordinary leverage against the leash is what a Rottweiler's substantial muscle mass and low center of gravity provide, making even moderate pulling feel overwhelming to most handlers. Forward momentum is also hardwired into their working DNA. Add a confident, self-directed temperament that makes independent decisions, and Rottweilers simply do not defer to leash pressure the way more handler-focused breeds do."
+    },
+    {
+      "id": "2924b352-fc93-4959-b695-7dabd61e605b",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Rottweilers were bred as droving and cart-pulling dogs, with a secondary history as personal protection and police dogs — all roles that required strong jaw engagement, physical confidence, and tactile communication. This heritage means Rottweilers have a naturally high bite threshold and use their mouths as a primary tool for interaction and play in ways many other breeds do not. Combined with their significant jaw strength and large size, what begins as normal puppy mouthing carries far greater consequence and urgency than the same behavior in a smaller or softer breed.",
+      "new": "Rottweilers use their mouths as a primary tool for interaction and play in ways many other breeds do not, which is why puppy mouthing deserves attention early. Strong jaw engagement, physical confidence, and tactile communication come standard, along with a naturally high bite threshold. Combined with significant jaw strength and large size, what begins as normal puppy mouthing carries far greater consequence and urgency than the same behavior in a smaller or softer breed."
+    },
+    {
+      "id": "4fe7f4f8-cfdc-4b7e-8ebc-f82507e86ceb",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Rottweilers were bred as drover and guard dogs, spending long hours outdoors on cattle trails — this outdoor lifestyle never required them to develop an instinctive preference for eliminating away from a living space the way a kennel-raised breed might. Their strong, independent temperament means they don't inherently defer to owner expectations, so they require clear, consistent communication before house rules register as worth following. Additionally, Rottweilers are a large, deep-chested breed that matures slowly, meaning full bladder control and reliable signaling behavior can lag significantly behind smaller or more eager-to-please breeds.",
+      "new": "Slow maturity in a large, deep-chested body means full bladder control and reliable signaling can lag significantly behind smaller or more eager-to-please breeds. Their strong, independent temperament doesn't inherently defer to owner expectations either, so they need clear, consistent communication before house rules register as worth following. The breed also lacks an instinctive preference for eliminating away from a living space, the way a kennel-raised breed might, since its outdoor working life never required one."
+    },
+    {
+      "id": "21a84b97-ddf8-443b-9c19-811ea42c4966",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Rottweilers were bred for centuries as droving and guarding dogs, selecting heavily for territorial awareness, suspicion of strangers, and the confidence to act on perceived threats without human direction. This hardwired vigilance means a Rottweiler does not naturally defer to its owner when processing a potential threat — it assesses and responds independently, which is the root of reactive outbursts on leash. Combined with their sheer physical power and deeply bonded nature to their family, any stimulus they interpret as a challenge or intrusion can trigger an explosive threshold response that is significantly harder to interrupt than in companion-bred breeds.",
+      "new": "Independent threat assessment is the root of a Rottweiler's reactive outbursts on leash: this hardwired vigilance means it does not naturally defer to its owner when processing a potential threat, but assesses and responds on its own. Territorial awareness, suspicion of strangers, and the confidence to act on perceived threats without human direction run deep in the breed. Combined with sheer physical power and a deep bond to the family, any stimulus read as a challenge or intrusion can trigger an explosive threshold response that is significantly harder to interrupt than in companion-bred breeds."
+    },
+    {
+      "id": "6ef15d87-9bc1-4e50-9ba6-64bfbb0926a7",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Rottweilers were bred as independent droving and guarding dogs that needed to make autonomous decisions while moving livestock over long distances — a heritage that hardwired them to think for themselves rather than defer to a handler on command. This self-reliance means when a Rottweiler detects a compelling distraction — a threat, a stranger, or an interesting scent — their instinct to investigate or control the situation overrides their training response. Additionally, their guarding drive creates a strong territorial pull that competes directly with the impulse to return to their owner.",
+      "new": "Compelling distractions, whether a threat, a stranger, or an interesting scent, trigger the Rottweiler's instinct to investigate or control the situation, and that instinct overrides its training response. This self-reliance means the dog thinks for itself rather than deferring to a handler on command, and it is comfortable making autonomous decisions at a distance. Additionally, its guarding drive creates a strong territorial pull that competes directly with the impulse to return to its owner."
+    },
+    {
+      "id": "147d3ee3-c884-457c-9d00-3b0f8f89246a",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Rottweilers were bred for centuries as drover dogs responsible for guarding livestock and the family's financial assets — most notably, herding cattle to market and protecting the money purse tied around their necks. This deep-seated guardian instinct translates directly into a hardwired tendency to claim and defend valued resources such as food, toys, and resting spaces. Additionally, their strong self-confidence and low deference to perceived challengers means they are far less likely to yield a resource through social pressure alone compared to more handler-dependent breeds.",
+      "new": "Claiming and defending valued resources such as food, toys, and resting spaces comes naturally to a Rottweiler, a hardwired tendency that grows straight out of its deep-seated guardian instinct. That instinct treats anything valuable as something to protect. Additionally, strong self-confidence and low deference to perceived challengers mean they are far less likely to yield a resource through social pressure alone compared to more handler-dependent breeds."
+    },
+    {
+      "id": "8f8d4472-b53a-4d67-9ad2-8a23ea3e1d22",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Rottweilers were bred for centuries as drover dogs and close working companions to humans, meaning their genetics literally wired them to stay within sight of their person at all times. Unlike independent breeds, Rottweilers form an intense, singular bond with their family unit and experience their owner's absence as a genuine threat to their social structure. Their guardian instincts compound the problem — a Rottweiler left alone not only misses their person but also loses their defined 'job,' leaving a powerful working dog with no outlet and no purpose.",
+      "new": "Staying within sight of their person is what the Rottweiler's wiring is built around, so an owner's absence lands as a genuine threat to its social structure. Unlike independent breeds, Rottweilers form an intense, singular bond with their family unit. Their guardian instincts compound the problem: a Rottweiler left alone not only misses their person but also loses their defined 'job,' leaving a powerful working dog with no outlet and no purpose."
+    }
+  ]
+}

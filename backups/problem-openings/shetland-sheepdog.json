@@ -1,0 +1,113 @@
+{
+  "breed_slug": "shetland-sheepdog",
+  "breed_name": "Shetland Sheepdog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:31:35.887Z",
+  "sections": [
+    {
+      "id": "ad33d1a2-3a71-4a22-80d0-0216922bf357",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Shelties were bred on the Shetland Islands to guard small farms and crofts, developing a strong territorial instinct and suspicion of outsiders — including unfamiliar dogs. Their herding heritage also hardwires them to control movement and space, which can translate into reactive lunging, barking, and posturing when another dog invades what they perceive as their territory or flock. Unlike breeds selected for dog-to-dog sociability, Shelties were bred to work in isolation with a single handler, making indifferent or hostile responses to strange dogs deeply ingrained.",
+      "new": "Lunging, barking, and stiff posturing show up when an unfamiliar dog comes too close to a Sheltie's yard, walking route, or people. A strong territorial streak and a built-in suspicion of outsiders, dogs included, sit behind it. Herding drive adds a need to control movement and space, so another dog who invades what the Sheltie sees as its territory or flock gets a reactive response. Unlike breeds selected for dog-to-dog sociability, Shelties worked alone with a single handler, which makes indifferent or hostile reactions to strange dogs deeply ingrained."
+    },
+    {
+      "id": "7278003b-e371-406d-9e27-e8e212da2524",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Shelties were bred on the Shetland Islands specifically to use their voice to warn crofters of approaching strangers and keep small livestock away from crops — barking was a core working function, not an accident. This means vocalization is deeply hardwired into the breed's instinct, triggered easily by movement, unfamiliar sounds, strangers, or anything that deviates from routine. Their exceptionally sensitive nervous systems amplify perceived threats that other breeds would simply ignore.",
+      "new": "Barking in a Sheltie is triggered easily by movement, unfamiliar sounds, strangers, or anything that deviates from routine, because vocalization is deeply hardwired into the breed's instinct. Using their voice to warn of strangers and keep small livestock away from crops was a core working function, not an accident. Their exceptionally sensitive nervous systems also amplify perceived threats that other breeds would simply ignore."
+    },
+    {
+      "id": "14ac6e49-2352-4a21-932e-0a8e700dfa46",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Shetland Sheepdogs were bred to work long days herding livestock on the Scottish islands, requiring near-constant mental and physical engagement. When their high-octane herding brain is left idle, chewing becomes an outlet for pent-up energy and the neurological need to 'do something.' Shelties are also highly sensitive dogs that internalize stress and anxiety quickly, and destructive chewing is a common stress-coping mechanism for this breed in particular.",
+      "new": "A Sheltie without enough to do will often find a job in the nearest chewable object, because a high-octane herding brain left idle turns chewing into an outlet for pent-up energy and the neurological need to 'do something.' Shelties are also highly sensitive dogs that internalize stress and anxiety quickly, and destructive chewing is a common stress-coping mechanism for this breed in particular."
+    },
+    {
+      "id": "85cc6577-6f0d-4373-97e8-964b5f9f42fe",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Shetland Sheepdogs were bred for centuries to work in constant proximity to their shepherd, making prolonged isolation fundamentally at odds with their genetic wiring. Their herding heritage demands vigilant awareness of the entire flock and environment, so confinement in a small enclosed space triggers acute anxiety — they cannot perform the watchdog and social bonding roles their instincts demand. Shelties are also famously sensitive dogs with a low stress threshold, meaning the psychological impact of crating hits them harder and more quickly than many other breeds.",
+      "new": "Crates trigger acute anxiety in many Shelties because confinement in a small enclosed space keeps them from the vigilant awareness of the entire flock and environment that their herding heritage demands; they cannot perform the watchdog and social bonding roles their instincts require. Prolonged isolation is also fundamentally at odds with their genetic wiring, since Shelties are built to stay close to their person. Shelties are famously sensitive dogs with a low stress threshold, so the psychological impact of crating hits them harder and more quickly than many other breeds."
+    },
+    {
+      "id": "585c05a9-655e-4dc5-98e8-f9637b1a90d7",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Shetland Sheepdogs were developed on the rugged Shetland Islands, where they worked long hours herding sheep and ponies across harsh terrain — a lifestyle that demanded constant physical and mental output. When that hardwired need for work and stimulation goes unmet in a domestic setting, Shelties redirect their energy into self-appointed tasks like digging. Additionally, their history on a remote island where survival required resourcefulness means they have a strong independent streak that can drive persistent, repetitive behaviors.",
+      "new": "Self-appointed tasks like digging are where a Sheltie's energy goes when its hardwired need for work and stimulation goes unmet in a domestic setting. These are dogs with a constant need for physical and mental output, so an idle day gets redirected into a job of their own choosing. Additionally, Shelties have a resourceful, strong independent streak that can drive persistent, repetitive behaviors like digging."
+    },
+    {
+      "id": "ef71647d-a2a6-47a5-a321-152e96c374b5",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Shetland Sheepdogs were selectively bred for centuries on the Shetland Islands to control sheep and ponies by darting at their heels and flanks — ankle nipping is literally the core mechanism of their working purpose. This herding instinct is deeply hardwired into the breed's neural pathways, meaning moving targets like children, joggers, or feet trigger an almost reflexive chase-and-nip response that requires no training to emerge. Unlike guardian or retriever breeds, Shelties were specifically rewarded across generations for the precise behavior owners now want to eliminate.",
+      "new": "Moving targets like children, joggers, and feet set off an almost reflexive chase-and-nip response in a Sheltie, one that requires no training to emerge. Herding instinct is deeply hardwired into the breed's neural pathways, and darting at the heels and flanks of sheep and ponies is literally the core mechanism of how Shelties control stock. Unlike guardian or retriever breeds, they were specifically rewarded across generations for the precise behavior owners now want to eliminate."
+    },
+    {
+      "id": "8a8e629e-9230-49ff-b9be-a390a680e70f",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Shetland Sheepdogs were bred to work long days on the Scottish islands, making real-time decisions while managing flocks with minimal handler direction — a job that demanded near-constant mental and physical output. Their herding heritage hardwired them for sustained arousal states, rapid reaction to movement, and persistent drive that doesn't naturally self-regulate when the 'flock' disappears from daily life. Without an appropriate outlet for this deeply ingrained working energy, Shelties redirect that intensity into spinning, zoomies, barking frenzies, and impulsive reactive behaviors that owners often mistake for pure anxiety.",
+      "new": "Spinning, zoomies, barking frenzies, and impulsive reactive behaviors are how a Sheltie's intensity comes out when it has no appropriate outlet, and owners often mistake them for pure anxiety. Their herding heritage hardwired them for sustained arousal states, rapid reaction to movement, and persistent drive that doesn't naturally self-regulate when the 'flock' disappears from daily life. Underneath it all is a deeply ingrained working energy that expects near-constant mental and physical output and quick real-time decisions with minimal handler direction."
+    },
+    {
+      "id": "f38a53ec-7568-482f-9feb-49311bc74c38",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Shelties were bred to work in close partnership with shepherds, making human connection and attention-seeking deeply hardwired into the breed. Their herding heritage also means they use body movement and physical contact as a natural communication tool, and jumping up is a direct extension of that impulse to engage and make contact. Additionally, Shelties are highly emotionally attuned dogs who become intensely excited by greetings, and that arousal spills over into explosive, springy jumps given their naturally athletic and energetic build.",
+      "new": "Greetings are where a Sheltie's jumping explodes: these highly emotionally attuned dogs become intensely excited, and that arousal spills over into explosive, springy jumps given their naturally athletic and energetic build. Human connection and attention-seeking are deeply hardwired in the breed, which makes a person's arrival the main event. Their herding heritage also means they use body movement and physical contact as a natural communication tool, and jumping up is a direct extension of that impulse to engage and make contact."
+    },
+    {
+      "id": "16d57332-982a-4019-8352-bae83a1f3e47",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Shetland Sheepdogs were bred to cover ground quickly and efficiently while herding livestock across the rugged Scottish islands, giving them a strong forward-drive and a natural urgency to move with purpose. Their herding instinct means they are constantly scanning the environment and feeling compelled to investigate or respond to movement, scents, and stimuli — all of which pull them ahead on leash. Unlike some working breeds bred to pace alongside humans, Shelties were selectively bred to work semi-independently at a trot, making loose-leash walking feel counterintuitive to their genetics.",
+      "new": "A Sheltie's strong forward drive gives it a natural urgency to cover ground quickly and efficiently and move with purpose. Their herding instinct keeps them constantly scanning the environment and feeling genuinely compelled to investigate or respond to movement, scents, and stimuli, all of which pull them out in front on leash. Unlike some working breeds that pace alongside humans, Shelties are built to work semi-independently at a trot, which makes loose-leash walking feel counterintuitive to their genetics."
+    },
+    {
+      "id": "9667353c-d549-4f75-87b7-26f3623a5666",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Shetland Sheepdogs were bred for centuries to herd livestock using quick, darting movements and precise body contact — including nipping at the heels of sheep and ponies to direct their movement. This herding instinct is deeply hardwired, meaning Shelties naturally redirect that same heel-nipping, body-contact behavior onto children, joggers, and moving feet in the home. Their high sensitivity to motion and strong chase drive means any fast movement triggers the urge to nip and 'control' whatever is moving.",
+      "new": "Heel-nipping and body contact get redirected onto children, joggers, and moving feet in the home, because herding instinct is deeply hardwired in Shelties. Quick, darting movements and precise body contact are how a herding dog moves other animals, heel nipping included. Their high sensitivity to motion and strong chase drive mean any fast movement triggers the urge to nip and 'control' whatever is moving."
+    },
+    {
+      "id": "1dfaee3b-caa4-4a26-8b99-dc7b6bb3c683",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Shelties were bred as sensitive, highly attuned herding dogs on the Shetland Islands, which means they are acutely aware of their environment and can become easily distracted or stressed during the potty training process. Their strong herding instinct and people-pleasing nature can actually work against them — a Sheltie may return indoors quickly to stay close to their owner rather than finishing their business outside. Additionally, their smaller bladder size relative to larger breeds means they physically need more frequent opportunities, and their sensitivity to cold, rain, and unfamiliar outdoor environments can cause deliberate avoidance of going outside.",
+      "new": "Heading back indoors too soon is one way potty training stalls in a Sheltie: a people-pleasing nature and strong herding instinct can actually work against them, so a Sheltie may return inside quickly to stay close to its owner rather than finishing its business outside. These are also sensitive, highly attuned dogs, acutely aware of their environment, so they can become easily distracted or stressed during the potty training process. Additionally, their smaller bladder size relative to larger breeds means they physically need more frequent opportunities, and their sensitivity to cold, rain, and unfamiliar outdoor environments can cause deliberate avoidance of going outside."
+    },
+    {
+      "id": "87a8c02c-34a5-4813-af10-efcddc64f4ad",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Shetland Sheepdogs were bred to work the rugged Shetland Islands as highly alert herding dogs that needed to notice and respond to any movement or disturbance around the flock — a hair-trigger surveillance system was a survival and working asset. This exaggerated environmental awareness, combined with a strong instinct to control movement and a naturally reserved temperament toward strangers, makes reactive barking and lunging an almost inevitable expression of their genetic wiring in modern environments. The Sheltie's sensitive nervous system means stimuli that other breeds filter out — distant bicycles, children running, unfamiliar dogs — register as genuinely alarming threats requiring an immediate, vocal response.",
+      "new": "Distant bicycles, children running, and unfamiliar dogs register as genuinely alarming threats to a Sheltie, stimuli that other breeds filter out, each demanding an immediate, vocal response. That reaction grows out of a sensitive nervous system and a highly alert nature that notices and responds to any movement or disturbance, an exaggerated environmental awareness paired with a strong instinct to control movement and a naturally reserved temperament toward strangers. Put together, they make reactive barking and lunging an almost inevitable expression of the breed's genetic wiring in modern environments."
+    },
+    {
+      "id": "5135bbf3-9270-489d-9ab7-9303c57f446a",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Shetland Sheepdogs were bred to make independent herding decisions on the rugged Shetland Islands, meaning they were selected for the ability to think and act without waiting for human direction. When a Sheltie detects movement, sound, or an interesting scent, their herding instinct can override the recall cue entirely — the stimulus in the environment simply outranks your voice in that moment. Compounding this, Shelties are highly sensitive to tone and context, so a recall history that includes even occasional negative outcomes causes them to hesitate or avoid returning.",
+      "new": "Hesitating or avoiding the return is what a Sheltie does when its recall history includes even occasional negative outcomes, because Shelties are highly sensitive to tone and context. A Sheltie that detects movement, sound, or an interesting scent can have its herding instinct override the recall cue entirely, because the stimulus in the environment simply outranks your voice in that moment. Underneath it all is a capacity for independent decision-making, the ability to think and act without waiting for human direction."
+    },
+    {
+      "id": "c8307f29-6846-452e-9455-14b95399205e",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Shelties were bred as working farm dogs on the Shetland Islands where resources — food, territory, and livestock — were genuinely scarce and worth protecting. Their strong instinct to claim and control space (rooted in herding and farm-guardian roles) translates directly into possessive behavior over food, toys, and resting spots. Additionally, Shelties are highly sensitive dogs with a tendency toward anxiety, which amplifies the perceived threat of resource loss.",
+      "new": "Anxiety turns up the volume on guarding in a Sheltie, since these highly sensitive dogs have a tendency toward anxiety that amplifies the perceived threat of resource loss. Underneath that sits a strong instinct to claim and control space, rooted in its herding and farm-guardian traits, and it translates directly into possessive behavior over food, toys, and resting spots."
+    },
+    {
+      "id": "39d22ade-6bc0-46a6-be73-77bef1022816",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Shetland Sheepdogs were bred for centuries to work in constant proximity to shepherds on remote Scottish islands, making human companionship literally hardwired into their working purpose. Unlike independent breeds, Shelties were selected specifically for attentiveness and emotional attunement to their handlers — a trait that makes them exceptional companions but also means they register even brief absences as deeply distressing. Their herding instinct also drives them to keep their 'flock' together, and when family members leave, the Sheltie experiences genuine psychological conflict.",
+      "new": "Human companionship is literally hardwired into a Sheltie, which is why even brief absences register as deeply distressing to them. Unlike independent breeds, Shelties carry a strong, constant attentiveness and emotional attunement to their handlers, a trait that makes them exceptional companions but also leaves them struggling when those handlers are out of sight. Their herding instinct also drives them to keep their 'flock' together, and when family members leave, the Sheltie experiences genuine psychological conflict."
+    }
+  ]
+}

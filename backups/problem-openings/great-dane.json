@@ -1,0 +1,113 @@
+{
+  "breed_slug": "great-dane",
+  "breed_name": "Great Dane",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:52.007Z",
+  "sections": [
+    {
+      "id": "dc4e4ba2-ece8-4b5c-a5ef-4371192a6ff1",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Great Danes were developed as boar-hunting dogs and later as estate guardian dogs in Germany, giving them a heritage that includes both predatory drive and territorial instincts toward perceived intruders. Despite their gentle reputation, intact or under-socialized males in particular carry strong same-sex dog aggression rooted in that guardian lineage. Their sheer size means that even moderate dog-reactive behavior — a hard stare, forward posture, or single lunge — is immediately dangerous in a way that the same behavior in a 15-pound dog simply is not.",
+      "new": "Intact or under-socialized male Danes in particular can show strong same-sex dog aggression, despite the breed's gentle reputation. Territorial instincts toward perceived intruders and a predatory streak sit underneath it, and both trace to the guardian lineage. Size is what makes it serious: even moderate dog-reactive behavior, like a hard stare, forward posture, or single lunge, is immediately dangerous in a way that the same behavior in a 15-pound dog simply is not."
+    },
+    {
+      "id": "aba261ff-ca26-4c73-a3db-02f8bf4928db",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Great Danes were bred as estate guardians and boar hunters, giving them a deep, alert bark meant to intimidate and warn — not a nuisance tendency, but a purposeful communication tool wired into their instincts. Their sensitivity to environmental changes is high for their size; they are acutely aware of territory boundaries and strangers, making alert barking their default response to perceived threats. Because their bark is exceptionally loud and resonant due to their chest cavity size, even infrequent barking becomes an immediate household and neighborhood problem.",
+      "new": "A deep, resonant bark that arrives at the first sign of a stranger is the Dane's default alert. It is a purposeful communication tool meant to intimidate and warn, not a nuisance tendency, and it is wired into their guardian instincts. Danes are also sensitive to environmental changes for their size and acutely aware of territory boundaries, so perceived threats set it off quickly. Because the bark is exceptionally loud, thanks to their large chest cavity, even infrequent barking becomes an immediate household and neighborhood problem."
+    },
+    {
+      "id": "91d6e8d4-702c-4b47-8e21-acaf9047f9ac",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Great Danes were developed as boar-hunting dogs requiring explosive power and jaw strength capable of seizing and holding 200-pound wild pigs — that bite force doesn't disappear when they're lying on your couch. As a working breed that historically needed sustained physical and mental engagement during hunts, Great Danes carry a high threshold for boredom that, when unmet, redirects into destructive oral behavior at a scale most owners are completely unprepared for. Their size means what looks like casual chewing to them is catastrophic property damage — a Great Dane can destroy a couch in the time it takes you to run an errand.",
+      "new": "Bite force that doesn't disappear when a Dane is lying on your couch is where the trouble starts, since their boar-hunting jaws were built to seize and hold 200-pound wild pigs. Add a high threshold for boredom, a legacy of needing sustained physical and mental engagement, and unmet needs redirect into destructive oral behavior at a scale most owners are completely unprepared for. Size does the rest: what looks like casual chewing to a Dane is catastrophic property damage, and a couch can be destroyed in the time it takes you to run an errand."
+    },
+    {
+      "id": "71dd474d-b51b-4b36-a011-51a5f3f9ee2d",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Great Danes were bred as estate guardians and noble companions, spending centuries living and sleeping alongside their humans in large households — not confined in small spaces. Their deeply social nature means isolation, even briefly, triggers genuine distress rather than simple protest. Additionally, their sheer physical size makes standard crating feel claustrophobic, and the discomfort of an inadequately sized crate amplifies anxiety from the very first exposure.",
+      "new": "Isolation, even brief, triggers genuine distress in a Dane rather than simple protest, because the breed is deeply social and has spent centuries living and sleeping alongside humans in large households, not confined in small spaces. Size makes it worse. Standard crating feels claustrophobic for such a big dog, and the discomfort of an inadequately sized crate amplifies anxiety from the very first exposure."
+    },
+    {
+      "id": "f95f2d2f-f0f1-418a-a408-ac4c8485f297",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Great Danes were developed as boar-hunting dogs in Germany, requiring bursts of intense physical and mental energy — when that energy goes unmet, displacement behaviors like digging emerge. Their sheer size means even moderate digging impulses create dramatic, crater-sized results that can destroy a yard quickly. Additionally, Great Danes are sensitive dogs prone to boredom and separation anxiety, both of which are well-documented triggers for repetitive ground-disturbing behaviors.",
+      "new": "Even a moderate digging impulse produces dramatic, crater-sized results in a Dane, and a yard can be destroyed quickly. The urge itself comes from several places. Bursts of intense physical and mental energy that go unmet turn into displacement behaviors like digging, a legacy of the boar-hunting job. Danes are also sensitive dogs prone to boredom and separation anxiety, both well-documented triggers for repetitive ground-disturbing behaviors."
+    },
+    {
+      "id": "595946ed-90fd-4f9f-9b71-bcee7553d50d",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Great Danes were bred primarily as boar-hunting dogs and estate guardians, not herding breeds, so true herding instinct is largely absent from their genetic makeup. However, during puppyhood, some Great Danes exhibit chase-and-nip behaviors rooted in prey drive and play behavior rather than any herding lineage. Because of their massive size, even clumsy puppy mouthing and exuberant play-chasing can mimic herding behavior and cause real injury to ankles and heels.",
+      "new": "True herding instinct is largely absent in Great Danes, so chase-and-nip behavior in puppyhood comes from somewhere else. In some Danes it is rooted in prey drive and play rather than any herding lineage. The real concern is size. Clumsy puppy mouthing and exuberant play-chasing can mimic herding behavior and cause real injury to ankles and heels, simply because of how massive these dogs are."
+    },
+    {
+      "id": "4a2b88e7-cf98-4af5-b51c-5a498de0deb0",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Great Danes were bred as boar-hunting dogs requiring explosive bursts of energy and bold, fearless assertiveness — drives that translate directly into impulsive, high-momentum behavior in a domestic setting. Despite their reputation as 'gentle giants,' their working heritage means adolescent Danes carry significant prey-drive energy in a body that can knock over an adult human without effort. Their late neurological maturity, with full mental development not occurring until age 3-4, creates an extended window where impulsive behavior is biologically reinforced.",
+      "new": "Adolescent Danes carry significant prey-drive energy in a body that can knock over an adult human without effort, which sits oddly with their reputation as 'gentle giants.' Explosive bursts of energy and bold, fearless assertiveness, traits from their working heritage, translate directly into impulsive, high-momentum behavior in a domestic setting. Late neurological maturity makes it last: full mental development doesn't occur until age 3-4, creating an extended window where impulsive behavior is biologically reinforced."
+    },
+    {
+      "id": "06402daa-7da4-4015-a6d2-f3e71048726a",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Great Danes were bred as boarhounds and later estate guardian dogs, selected for confident, bold social engagement with humans they trusted — a trait that manifests as an enthusiastic, full-body greeting style. Despite their imposing size, Great Danes are intensely people-oriented and emotionally attached to their families, meaning their impulse to make direct face-to-face contact is genuinely strong, not merely opportunistic. Because puppies are reinforced endlessly for jumping when small and adorable, the behavior is deeply conditioned by the time they reach their 100+ lb adult frame.",
+      "new": "An enthusiastic, full-body greeting is the Dane's natural style, and the urge for direct face-to-face contact is genuinely strong, not merely opportunistic. Despite their imposing size, Danes are intensely people-oriented and emotionally attached to their families, and they were selected for confident, bold social engagement with humans they trust. Puppies are reinforced endlessly for jumping when small and adorable, so the behavior is deeply conditioned by the time they reach their 100+ lb adult frame."
+    },
+    {
+      "id": "6609dca6-34f2-410f-ae60-4bfdf339cc71",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Great Danes were bred as boar hunters and estate guard dogs, requiring the drive and physical power to pursue and hold large, dangerous prey — that forward momentum is deeply wired into their physiology and instinct. At 120–180+ pounds, even mild leash tension from a Great Dane can knock an adult off their feet, meaning what is a minor nuisance in a small dog becomes a genuine safety hazard at this scale. Adolescent Danes in particular experience a surge of confident, exploratory energy that combines with their sheer mass to make leash manners collapse almost overnight.",
+      "new": "At 120-180+ pounds, even mild leash tension from a Dane can knock an adult off their feet, so what is a minor nuisance in a small dog becomes a genuine safety hazard at this scale. The forward momentum is deeply wired into their physiology and instinct, since the breed's boar-hunting drive and physical power were meant for pursuing and holding large, dangerous prey. Adolescent Danes in particular experience a surge of confident, exploratory energy that combines with their sheer mass to make leash manners collapse almost overnight."
+    },
+    {
+      "id": "edcbb6a1-f4ad-43ab-8b53-a2e1e4717482",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Great Danes were bred as boar hunters and estate guardians, requiring a confident, physically assertive nature that translates into enthusiastic mouth use during play and greeting. As a giant breed, their puppies go through an extended juvenile period where mouthing behaviors persist longer than in smaller dogs, and their sheer size means even gentle mouthing can cause significant bruising or injury. Additionally, Danes are highly tactile and people-oriented dogs who naturally use their mouths to interact with the humans they bond closely with.",
+      "new": "Giant-breed puppies go through an extended juvenile period, so mouthing persists longer in Danes than in smaller dogs, and their sheer size means even gentle mouthing can cause significant bruising or injury. Danes are also highly tactile and people-oriented, and they naturally use their mouths to interact with the humans they bond closely with. Underneath it is a confident, physically assertive nature that translates into enthusiastic mouth use during play and greeting."
+    },
+    {
+      "id": "ebb26851-3a20-4e12-865b-b10b87239fe5",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Great Danes were bred as large estate hunting and guardian dogs, spending significant time both indoors and outdoors with less rigid elimination routines than working breeds kept in kennels. Their massive size means their bladder and bowel capacity is enormous, but their slow physical and neurological maturation — they are not considered fully developed until age 2-3 — means sphincter muscle control develops much later than in smaller breeds. Additionally, their calm, unhurried temperament means they are less reactive to owner cues and less motivated by urgency, making them slower to connect outdoor trips with the expected behavior.",
+      "new": "Sphincter control arrives late in a Dane, because slow physical and neurological maturation means they are not considered fully developed until age 2-3, and that is much later than in smaller breeds. Their bladder and bowel capacity is enormous, which doesn't help. Their calm, unhurried temperament also makes them less reactive to owner cues and less motivated by urgency, so they are slower to connect outdoor trips with the expected behavior. Even the breed's history of spending time both indoors and outdoors, with less rigid elimination routines than kenneled working dogs, plays a part."
+    },
+    {
+      "id": "14bbd79c-2779-409c-ac36-c70a77ce1e74",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Great Danes were originally bred in Germany as boar-hunting dogs, requiring both courage and explosive prey drive to pursue dangerous quarry — instincts that can easily redirect toward dogs, joggers, or fast-moving stimuli. Despite their modern role as gentle companions, many lines retain a watchdog alertness that makes them hyper-aware of environmental changes, causing threshold issues in novel or busy settings. Their sheer size also means they were rarely properly socialized as puppies because owners underestimated the urgency, leaving critical developmental windows largely uncaptured.",
+      "new": "Many Danes are hyper-aware of environmental changes, a watchdog alertness retained in many lines, and that causes threshold issues in novel or busy settings. Boar-hunting courage and explosive prey drive can also redirect toward dogs, joggers, or fast-moving stimuli. Early socialization often falls short, too: owners underestimated the urgency because of the dog's size, leaving critical developmental windows largely uncaptured, despite the breed's modern role as a gentle companion."
+    },
+    {
+      "id": "86c75d14-7a58-4948-bb61-cc22119e1de9",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Great Danes were bred as boar-hunting dogs, requiring them to pursue large, dangerous prey with independent determination once released — a trait that directly conflicts with reliably returning on command. Despite their calm household demeanor, when environmental stimuli trigger their prey or exploration drive, their sheer size and momentum make disengagement from a distraction genuinely difficult neurologically, not just behaviorally. Additionally, Great Danes mature exceptionally slowly, meaning adolescent selective hearing can persist well into their second and even third year.",
+      "new": "Once a Dane's prey or exploration drive is triggered by something in the environment, its size and momentum make disengaging from the distraction genuinely difficult neurologically, not just behaviorally, despite a calm household demeanor. Independent determination in pursuing large, dangerous prey once released, a boar-hunting trait, directly conflicts with reliably returning on command. Slow maturity adds to it: adolescent selective hearing can persist well into the second and even third year."
+    },
+    {
+      "id": "5c45f1df-f2c3-4742-a870-f9e38c5a2592",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Great Danes were developed as boar-hunting and estate guardian dogs, requiring the confidence and assertiveness to hold ground against large prey and protect property — instincts that translate directly into resource-holding behavior. Despite their gentle reputation, Danes carry a deep self-assured temperament that makes them willing to defend high-value items with remarkable conviction. Their sheer physical size amplifies the danger of even low-intensity guarding signals, since posturing and hard stares from a 150-pound dog carry consequences that the same behavior from a small breed would not.",
+      "new": "A deep, self-assured temperament makes Danes willing to defend high-value items with remarkable conviction, despite their gentle reputation. The confidence and assertiveness to hold ground and protect property, from their guardian and boar-hunting background, translates directly into resource-holding behavior. Size amplifies the danger of even low-intensity guarding signals, since posturing and hard stares from a 150-pound dog carry consequences that the same behavior from a small breed would not."
+    },
+    {
+      "id": "c24b373d-f19c-47d6-be5e-b72b96436791",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Great Danes were developed as estate guardians and noble companions, bred to work and live in close proximity to humans rather than independently in the field. This deep historical bond with people means the breed has an unusually strong need for human presence, making solitude feel genuinely distressing rather than merely inconvenient. Compounding this, their sheer size means their anxious behaviors — pacing, destructive chewing, vocalization — create outsized damage and noise that escalates the problem's urgency.",
+      "new": "An unusually strong need for human presence makes solitude feel genuinely distressing to a Dane rather than merely inconvenient. This traces to a bond with people so deep that the breed was meant to work and live in close proximity to humans, not independently in the field. Size compounds it. Anxious behaviors like pacing, destructive chewing, and vocalization create outsized damage and noise that escalate the problem's urgency."
+    }
+  ]
+}

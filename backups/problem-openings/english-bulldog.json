@@ -1,0 +1,113 @@
+{
+  "breed_slug": "english-bulldog",
+  "breed_name": "English Bulldog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:19.442Z",
+  "sections": [
+    {
+      "id": "6e9c264a-ca71-4f1e-a4f5-59a36e168860",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "English Bulldogs were originally bred for bull-baiting, a blood sport requiring them to latch onto large, aggressive animals and refuse to release — a trait that carried with it a tenacious, confrontational threshold toward perceived threats. Although centuries of selective breeding have softened the modern Bulldog's temperament considerably, the underlying stubbornness and low conflict-avoidance instinct remain hardwired, meaning they rarely back down from a perceived challenge from another dog. Their stocky, low-to-the-ground build also causes many other dogs to read their stiff, forward-leaning posture as a dominant or threatening signal, which can trigger reactive escalation even when the Bulldog's intent is neutral.",
+      "new": "Many other dogs misread a Bulldog's stiff, forward-leaning posture as dominant or threatening, and that can trigger reactive escalation even when the Bulldog's intent is neutral. The stocky, low-to-the-ground build adds to the effect. Underneath, stubbornness and a low conflict-avoidance instinct remain hardwired, so Bulldogs rarely back down from a perceived challenge from another dog. Centuries of selective breeding have softened the modern temperament considerably, but the tenacious, confrontational threshold toward perceived threats that bull-baiting demanded, when they had to latch onto large, aggressive animals and refuse to release, still lingers."
+    },
+    {
+      "id": "94220aad-9920-4a14-b452-aaa933d2ac85",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "English Bulldogs were originally bred for bull-baiting, a role that rewarded tenacious, persistent behavior — and that stubbornness carries directly into how they communicate. When they want something, they are hard-wired to keep pushing until they get it, which translates into repetitive, demanding barking. Unlike herding or working breeds, Bulldogs bark less out of alertness and more out of frustration, boredom, or entitlement, making the triggers different and the motivation surprisingly strong for such a low-energy dog.",
+      "new": "Bulldog barking is usually demanding rather than alert: repetitive, insistent, and aimed at getting something. Their tenacious, persistent stubbornness carries directly into how they communicate, and when they want something they are hard-wired to keep pushing until they get it. Unlike herding or working breeds, Bulldogs bark less out of alertness and more out of frustration, boredom, or entitlement, making the triggers different and the motivation surprisingly strong for such a low-energy dog."
+    },
+    {
+      "id": "5103389e-dd00-471e-a29b-e4e1aa25b1bd",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport that required them to grip and hold with tremendous jaw strength and persistence — instincts that don't simply disappear in the modern companion dog. Their powerful, undershot jaws were purpose-built for sustained biting pressure, meaning when they do chew, they are extraordinarily effective at destroying objects. Combined with their brachycephalic build, which limits aerobic exercise and can lead to frustration and boredom more quickly than other breeds, destructive chewing becomes a natural outlet for pent-up energy.",
+      "new": "When a Bulldog chews, the damage is serious, because those powerful, undershot jaws are built for sustained biting pressure and for gripping and holding with tremendous strength and persistence, instincts that don't simply disappear in the modern companion dog. That makes them extraordinarily effective at destroying objects. Their brachycephalic build also limits aerobic exercise and can lead to frustration and boredom more quickly than in other breeds, so destructive chewing becomes a natural outlet for pent-up energy."
+    },
+    {
+      "id": "5513f914-e35c-4d9d-8712-8bbd1d919503",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "English Bulldogs were bred for bull-baiting, a role that selected heavily for tenacity, stubbornness, and an almost reckless disregard for discomfort — traits that now translate into extreme resistance to confinement they didn't choose. Unlike herding or sporting breeds that adapt readily to structured environments, Bulldogs have a low drive for compliance and a high threshold for simply refusing to cooperate. Compounding this, their brachycephalic anatomy makes them prone to overheating and respiratory distress in enclosed spaces, making the crate a genuinely uncomfortable environment rather than just an unfamiliar one.",
+      "new": "Confinement they didn't choose brings out extreme resistance in a Bulldog, partly because the crate can be a genuinely uncomfortable environment rather than just an unfamiliar one: brachycephalic anatomy makes them prone to overheating and respiratory distress in enclosed spaces. Temperament piles on top of that. Tenacity, stubbornness, and an almost reckless disregard for discomfort make refusal easy, and unlike herding or sporting breeds that adapt readily to structured environments, Bulldogs have a low drive for compliance and a high threshold for simply refusing to cooperate."
+    },
+    {
+      "id": "22ddd191-86b7-419b-92a0-4685299231e2",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport that required persistent, tenacious behavior and low-to-the-ground physical engagement — traits that can translate into determined digging when bored or overheated. Unlike terriers or Nordic breeds, Bulldogs are not purpose-bred diggers, but their stubborn, single-minded temperament means once they start a digging habit, they commit to it with surprising dedication. Bulldogs are also extremely heat-sensitive due to their brachycephalic anatomy and will dig to reach cool soil as a self-regulating thermoregulation behavior.",
+      "new": "Heat is a big part of why Bulldogs dig: their brachycephalic anatomy makes them extremely heat-sensitive, and they will dig to reach cool soil as a self-regulating thermoregulation behavior. Boredom can set it off too. Unlike terriers or Nordic breeds, Bulldogs are not purpose-bred diggers, but their persistent, tenacious, stubborn, single-minded temperament and low-to-the-ground build mean that once they start a digging habit, they commit to it with surprising dedication."
+    },
+    {
+      "id": "d385ecd4-09fa-477c-be15-7094b60c8bf5",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "English Bulldogs were bred for bull-baiting, a stationary, grip-and-hold style of work — not the fluid, movement-chasing instincts found in herding breeds. When ankle nipping does occur in Bulldogs, it is almost never true herding behavior but rather a misdirected play drive or attention-seeking behavior rooted in their history as tenacious, persistent working dogs. Their stubborn, low-energy nature means this behavior, while uncommon, can become a deeply ingrained habit once it is accidentally reinforced.",
+      "new": "Ankle nipping in a Bulldog is almost never true herding. It is usually a misdirected play drive or attention-seeking behavior, powered by the tenacious, persistent streak of a working dog. Bulldogs lack the fluid, movement-chasing instincts found in herding breeds; their style is stationary, grip-and-hold. Their stubborn, low-energy nature means this behavior, while uncommon, can become a deeply ingrained habit once it is accidentally reinforced."
+    },
+    {
+      "id": "7b68f90d-a772-42d9-a7ea-65ab7282a2aa",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport demanding explosive bursts of intense, fearless aggression and physical engagement — that underlying drive for sudden, high-arousal activity still lives in the breed's DNA. Despite their reputation as couch dogs, young Bulldogs cycle between lethargy and intense zoomie-style arousal spikes that owners rarely see coming. Their brachycephalic anatomy means they can't sustain prolonged exercise, so energy is poorly regulated and often released in chaotic, impulsive bursts rather than steady, manageable activity.",
+      "new": "Young Bulldogs cycle between lethargy and intense zoomie-style arousal spikes that owners rarely see coming, despite their reputation as couch dogs. Their brachycephalic anatomy means they can't sustain prolonged exercise, so energy is poorly regulated and often released in chaotic, impulsive bursts rather than steady, manageable activity. Behind it sits a drive for sudden, high-arousal physical engagement, explosive and fearless, that still lives in the breed's DNA."
+    },
+    {
+      "id": "e54ef754-4d4c-46eb-a432-337a0edc1a1e",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport requiring bold, tenacious contact with large animals — physical engagement is deeply wired into the breed. Despite their calm reputation, Bulldogs are intensely people-focused and use body-to-body contact as their primary social currency, making jumping a natural greeting expression rather than an excitable impulse. Their low center of gravity and stocky build mean they can apply significant force when they lunge upward, even though they don't jump high, making the behavior deceptively problematic.",
+      "new": "Body-to-body contact is the Bulldog's primary social currency, which makes jumping a natural greeting expression rather than an excitable impulse. Despite their calm reputation, Bulldogs are intensely people-focused, and bold, tenacious physical engagement is deeply wired into the breed. Their low center of gravity and stocky build mean they can apply significant force when they lunge upward, even though they don't jump high, making the behavior deceptively problematic."
+    },
+    {
+      "id": "814d9b6b-c82c-45af-8fc1-aea1bd275303",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "English Bulldogs were originally bred for bull-baiting, a task requiring them to charge forward with tremendous low-to-the-ground force and stubborn persistence — traits that directly translate into leash pulling behavior. Their compact, muscular build and low center of gravity make them surprisingly powerful pullers despite their moderate size, capable of generating force disproportionate to their weight. Additionally, Bulldogs are notoriously self-directed and not naturally handler-focused, meaning they tend to set their own pace rather than deferring to their owner's lead.",
+      "new": "A Bulldog's compact, muscular build and low center of gravity make them surprisingly powerful pullers despite their moderate size, capable of generating force disproportionate to their weight. Tenacious, stubborn persistence and a tendency to charge forward with low-to-the-ground force translate directly into leash pulling. Additionally, Bulldogs are notoriously self-directed and not naturally handler-focused, so they tend to set their own pace rather than deferring to their owner's lead."
+    },
+    {
+      "id": "cdba621a-4fb3-4a1d-8c47-b017db5c3e25",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport that required them to grip and hold with tremendous jaw strength — mouthing and gripping behavior is therefore deeply embedded in their genetic makeup. Despite centuries of selective breeding away from aggression, the oral fixation and tenacious grip drive remain strong, particularly during puppyhood when bite inhibition is still developing. Bulldogs also have an unusually strong sense of physical play and use their mouths as a primary tool for engagement and communication.",
+      "new": "Mouthing comes naturally to Bulldogs, who have an unusually strong sense of physical play and use their mouths as a primary tool for engagement and communication. The oral fixation and tenacious grip drive, with its tremendous jaw strength, are deeply embedded in their genetic makeup. Despite centuries of selective breeding away from aggression, that drive remains strong, particularly during puppyhood when bite inhibition is still developing."
+    },
+    {
+      "id": "eb8b39a3-35c8-4245-ba56-6876db6dd7a0",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "English Bulldogs were selectively bred for low energy, stubbornness, and a high pain tolerance — traits that make them notoriously indifferent to owner frustration or mild discomfort from holding their bladder. Their compact, low-slung body structure contributes to a smaller bladder capacity relative to their body mass, meaning they physically need to eliminate more frequently than many other breeds their size. Centuries of breeding for tenacity and an independent, unmovable temperament means they are not naturally motivated to please owners the way herding or sporting breeds are, making reward-based communication slower to take hold.",
+      "new": "Indifference to owner frustration, or to the mild discomfort of holding a bladder, is typical of Bulldogs, thanks to their low energy, stubbornness, and high pain tolerance. Their compact, low-slung body structure contributes to a smaller bladder capacity relative to body mass, meaning they physically need to eliminate more frequently than many other breeds their size. Tenacity and an independent, unmovable temperament also mean they are not naturally motivated to please owners the way herding or sporting breeds are, making reward-based communication slower to take hold."
+    },
+    {
+      "id": "2d30ceaf-b8e9-432b-98b9-0fa45f653bdd",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "English Bulldogs were originally bred for bull-baiting, a sport requiring them to charge and grip large, unpredictable animals — this history hardwired a tendency toward bold, confrontational responses to perceived threats or excitement. Despite centuries of selective breeding toward a calmer companion temperament, that underlying tenacity and stubbornness remains, meaning once a Bulldog decides something is worth reacting to, they commit fully and are slow to de-escalate. Their flat face (brachycephalic anatomy) also causes chronic low-grade breathing discomfort, which elevates baseline stress and lowers the threshold at which they tip into a reactive state.",
+      "new": "Chronic low-grade breathing discomfort, caused by the flat face (brachycephalic anatomy), elevates a Bulldog's baseline stress and lowers the threshold at which they tip into a reactive state. On top of that sits a bold, confrontational tendency toward perceived threats or excitement. Despite centuries of selective breeding toward a calmer companion temperament, that underlying tenacity and stubbornness remains, meaning once a Bulldog decides something is worth reacting to, they commit fully and are slow to de-escalate."
+    },
+    {
+      "id": "19c4fb12-609e-4daf-a6ba-71c4acda1fe3",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "English Bulldogs were bred for bull-baiting, a task that required them to work independently and with extreme tenacity once locked onto a target — not to take direction from a handler mid-task. This deep-seated independence means that when a Bulldog is engaged with something interesting, human recall cues simply fail to register as relevant. Unlike herding or gun dog breeds hardwired to check in with their handler, Bulldogs have no historical reason to prioritize a human's voice over their own agenda.",
+      "new": "When a Bulldog is engaged with something interesting, human recall cues simply fail to register as relevant. This deep-seated independence means they tend to work on their own with extreme tenacity once locked onto a target, rather than taking direction from a handler mid-task. Unlike herding or gun dog breeds hardwired to check in with their handler, Bulldogs have little reason to prioritize a human's voice over their own agenda."
+    },
+    {
+      "id": "3021fa5e-4e9c-465b-a279-af99aa73d867",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "English Bulldogs were originally bred for bull-baiting, a high-stakes activity that rewarded tenacity, stubbornness, and an iron grip — traits that translate directly into possessive behavior around valued items. Unlike working breeds that were selected to defer to handlers, Bulldogs were bred to be self-directed and hold their ground under extreme pressure, meaning they don't naturally yield resources when challenged. Their low energy and sedentary lifestyle also makes food, toys, and resting spots disproportionately high-value to them, intensifying their motivation to guard.",
+      "new": "Food, toys, and resting spots are disproportionately high-value to a Bulldog, because their low energy and sedentary lifestyle intensify the motivation to guard them. Tenacity, stubbornness, and an iron grip turn that into possessive behavior around valued items. Unlike working breeds selected to defer to handlers, Bulldogs are self-directed and hold their ground under extreme pressure, so they don't naturally yield resources when challenged."
+    },
+    {
+      "id": "5734ad09-a008-444f-8b3e-4861f219b7af",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "English Bulldogs were selectively bred for centuries to work in close, constant partnership with humans in the bull-baiting pit, making them highly attuned to human presence and deeply uncomfortable when left alone. Unlike working breeds that were bred for independent problem-solving, Bulldogs were developed to be companion animals after bull-baiting was banned in 1835, reinforcing their dependence on human companionship as their primary purpose. Their low energy and minimal need for independent exercise also means they have few self-soothing outlets, leaving them emotionally reliant on their owners in a way that many higher-drive breeds are not.",
+      "new": "Being left alone sits badly with a Bulldog, who is highly attuned to human presence and deeply uncomfortable without it. Low energy and a minimal need for independent exercise leave few self-soothing outlets, so they stay emotionally reliant on their owners in a way many higher-drive breeds are not. That dependence runs deep: unlike working breeds developed for independent problem-solving, Bulldogs became companion animals after bull-baiting was banned in 1835, reinforcing human companionship as their primary purpose."
+    }
+  ]
+}

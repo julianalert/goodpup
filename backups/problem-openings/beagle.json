@@ -1,0 +1,113 @@
+{
+  "breed_slug": "beagle",
+  "breed_name": "Beagle",
+  "model": "claude-opus-5-5",
+  "created_at": "2026-12-07T12:14:05.261Z",
+  "sections": [
+    {
+      "id": "f89f6ab3-d33b-4c59-9504-93c15f455289",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Beagles were bred as pack hounds and are generally sociable with other dogs, which is why true aggression is less common than in many breeds. However, their strong resource-guarding instincts and scent-driven tunnel vision can cause explosive reactive outbursts when another dog approaches during a highly arousing moment — like sniffing a scent trail or guarding food. Additionally, some Beagles develop 'small pack' mentality and become intensely protective of their bonded household dogs, responding aggressively to unfamiliar dogs they perceive as outsiders.",
+      "new": "True dog aggression is less common in Beagles than in many breeds, because they are generally sociable with other dogs. When problems do appear, they tend to be explosive reactive outbursts that happen when another dog approaches during a highly arousing moment, like sniffing a scent trail or guarding food, where strong resource-guarding instincts and scent-driven tunnel vision take over. Some Beagles also develop a 'small pack' mentality, becoming intensely protective of their bonded household dogs and responding aggressively to unfamiliar dogs they perceive as outsiders."
+    },
+    {
+      "id": "38e1f199-b1e4-4821-a2a8-1e5095e18fad",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Beagles were selectively bred for centuries as pack hunting hounds, and their distinctive bay, howl, and bark were intentional working tools used to alert hunters to scent trails and quarry locations. This vocalization was so prized that dogs who barked readily were preferentially bred, essentially hardwiring excessive barking deep into the breed's genetics. Unlike nuisance barking in other breeds, a Beagle's bark is a deeply instinctual, self-reinforcing behavior triggered by scent, sound, movement, and even boredom — all things that occur constantly in a domestic environment.",
+      "new": "A Beagle's bay, howl, and bark are not random noise; they are deeply instinctual, self-reinforcing behaviors set off by scent, sound, movement, and even boredom, all of which a domestic environment supplies constantly. That vocal drive is no accident. In the breed's pack-hunting past, the voice was an intentional working tool for alerting hunters to scent trails and quarry locations, and it was prized enough that dogs who barked readily were preferentially bred for centuries, essentially hardwiring excessive barking into the breed's genetics. That's what sets it apart from nuisance barking in other breeds."
+    },
+    {
+      "id": "5e291392-c946-4399-99f8-eb34a7f83e44",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Beagles were bred for hours of sustained scent-driven hunting, meaning their brains are wired for near-constant sensory stimulation and physical activity. When that drive goes unmet indoors, chewing becomes a self-rewarding outlet that satisfies both the need for oral engagement and stress relief. Their pack-oriented history also means they experience boredom and separation anxiety more acutely than independent breeds, which dramatically amplifies destructive behavior when left alone.",
+      "new": "Destructive chewing in Beagles usually traces back to under-stimulation, since their brains are wired for hours of sustained, scent-driven activity and near-constant sensory stimulation. When that drive goes unmet indoors, chewing becomes a self-rewarding outlet that satisfies both the need for oral engagement and stress relief. Their pack-oriented nature also means they feel boredom and separation anxiety more acutely than independent breeds, which dramatically amplifies destructive behavior when left alone."
+    },
+    {
+      "id": "4b8cb30b-8bb8-471b-8c9f-367d687f35e4",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Beagles were bred to work in packs for hours on end, making isolation in a confined space fundamentally at odds with their social and working nature. Their scent hound lineage means they are driven by smell and exploration, and a crate offers zero of either stimulus — creating frustration and boredom almost immediately. Compounding this, Beagles are famously vocal dogs bred to bay loudly to alert hunters, so distress in the crate is rarely silent.",
+      "new": "Isolation in a confined space is fundamentally at odds with a Beagle's social, pack-minded nature and its drive to stay busy for hours on end. A crate also offers zero of what moves a scent hound, smell and exploration, so frustration and boredom set in almost immediately. Compounding this, Beagles are famously vocal dogs with a loud bay, so distress in the crate is rarely silent."
+    },
+    {
+      "id": "6b12b410-69e6-45a8-a608-fdabd5f87b1b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Beagles were bred for centuries to track ground-dwelling quarry like rabbits, and digging was a natural extension of that hunt — flushing prey from burrows and dens was part of the job. Their exceptional nose drives them to follow scent trails directly into the earth, and when they catch an interesting underground smell, their instinct is to excavate without hesitation. Unlike breeds where digging is boredom-driven, Beagle digging is deeply scent-motivated, meaning a freshly turned garden or a whiff of a mole tunnel can trigger obsessive digging regardless of how much exercise they've had.",
+      "new": "Beagle digging is deeply scent-motivated rather than boredom-driven, which sets it apart from digging in many other breeds. Their exceptional nose follows scent trails straight into the earth, and when they catch an interesting underground smell, their instinct is to excavate without hesitation, a natural extension of a small-game hunter's urge to flush ground-dwelling quarry like rabbits from burrows and dens. That's why a freshly turned garden or a whiff of a mole tunnel can trigger obsessive digging no matter how much exercise they've had."
+    },
+    {
+      "id": "ecfba2ca-6d62-4774-a676-d07fd8f12285",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Beagles were bred exclusively as scent hounds for tracking small game, giving them virtually no herding instinct in their genetic makeup. Unlike herding breeds, Beagles lack the predatory motor pattern sequence that drives heel nipping — any ankle nipping seen in Beagles is almost always rooted in excitement, play solicitation, or puppy mouthiness rather than a true herding drive. Their pack-hunting heritage does make them highly social and easily overstimulated in motion-rich environments, which can occasionally mimic herding behavior on the surface.",
+      "new": "Ankle nipping in a Beagle is almost always about excitement, play solicitation, or puppy mouthiness, not a true herding drive. As pure scent hounds, Beagles have virtually no herding instinct in their genetic makeup and lack the predatory motor pattern sequence that drives heel nipping in herding breeds. What they do have is a highly social temperament that gets overstimulated easily in motion-rich environments, and that can occasionally look like herding behavior on the surface."
+    },
+    {
+      "id": "4df5556e-b202-4235-a651-dcd5c743315d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Beagles were selectively bred for centuries to work in packs, running for hours on end while following scent trails with relentless, single-minded focus — a drive that does not simply switch off when they enter a home environment. Their nose is hardwired to the excitement centers of their brain, meaning any interesting scent can trigger an immediate, full-body arousal response that bypasses rational impulse control entirely. Unlike breeds selected for close handler cooperation, Beagles were bred to make independent decisions on the hunt, which means deferring to a human before acting is a fundamentally unnatural behavior for them.",
+      "new": "An interesting smell can flip a Beagle from calm to full-body arousal in an instant, because their nose is hardwired to the excitement centers of the brain and that response bypasses rational impulse control entirely. Underneath it sits a relentless, single-minded drive to run for hours following scent trails alongside other dogs, and that drive does not simply switch off when they enter a home environment. Unlike breeds built around close cooperation with a handler, Beagles are independent decision-makers by nature, so deferring to a human before acting is a fundamentally unnatural behavior for them."
+    },
+    {
+      "id": "e8407aa0-a145-48c4-a77c-340cfa2e8c95",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Beagles were bred as pack hounds that worked in tight social groups, making intense physical greeting rituals deeply hardwired into their DNA. Their entire working history rewarded enthusiastic connection with both dogs and humans, so jumping is essentially a supercharged social greeting rather than dominance or anxiety. Compounding this, Beagles are scent-driven and jumping brings their nose closer to your face and hands — the richest sources of information about where you've been.",
+      "new": "Jumping on people is essentially a supercharged social greeting for a Beagle, not a sign of dominance or anxiety. These are pack-minded dogs with intense physical greeting rituals hardwired into them, and they're naturally enthusiastic about connecting with both dogs and humans. Add to that the fact that Beagles are scent-driven, and jumping brings their nose closer to your face and hands, the richest sources of information about where you've been."
+    },
+    {
+      "id": "f81590b6-2205-4a68-ad07-f2fe232dd7fc",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Beagles were bred for centuries to follow scent trails independently, covering ground ahead of hunters with their nose locked to the earth — moving forward at pace is literally their genetic purpose. Their olfactory system contains approximately 225 million scent receptors, meaning every walk is an overwhelming flood of information that creates an almost irresistible neurological pull toward the next smell. Unlike herding or working breeds that are bred to check in with a human handler, Beagles were specifically selected to work independently of human direction, making leash compliance feel fundamentally unnatural to them.",
+      "new": "Every walk is an overwhelming flood of information for a Beagle, whose olfactory system contains approximately 225 million scent receptors, and that creates an almost irresistible neurological pull toward the next smell. Moving forward at pace with the nose locked to the ground is what a scent hound's whole body is built to do. And unlike herding or working breeds that naturally check in with a human handler, Beagles are wired to follow a trail independently of human direction, so leash compliance feels fundamentally unnatural to them."
+    },
+    {
+      "id": "b818fa30-9a83-4ecf-8fd4-42928b4126f5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Beagles were bred as pack hunting dogs who used their mouths to handle game and communicated physical feedback with their littermates constantly during play. This pack-oriented upbringing means mouthing is deeply ingrained as a social bonding and communication tool, not just puppy curiosity. Their scent-driven, high-arousal hunting drive also means they can escalate from calm to overstimulated quickly, and the mouth is their first response when excitement peaks.",
+      "new": "Mouthing is a social bonding and communication tool for Beagles, not just a phase of puppy curiosity. These pack-minded dogs use their mouths readily and trade constant physical feedback with littermates during play, so the habit is deeply ingrained. Their scent-driven, high-arousal temperament also lets them escalate from calm to overstimulated quickly, and when excitement peaks, the mouth is their first response."
+    },
+    {
+      "id": "b96ed9ac-c885-4799-9903-21a945fa2e8b",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Beagles were bred for centuries as pack scent hounds who lived and eliminated outdoors communally, meaning they never developed a strong instinct to keep a den clean the way some breeds did. Their extraordinarily powerful nose means that any trace of a previous accident inside the home — no matter how well cleaned — will draw them back to that exact spot to eliminate again. Additionally, their scent-driven, easily distracted temperament makes it genuinely difficult for them to stay focused on the task of going potty outside when the world is full of far more compelling smells.",
+      "new": "A weak den-cleanliness instinct is the first hurdle in potty training a Beagle, who never developed a strong drive to keep a den clean the way some breeds did. Their extraordinarily powerful nose adds to the problem: any trace of a previous accident inside the home, no matter how well cleaned, will draw them back to that exact spot to eliminate again. On top of that, their scent-driven, easily distracted temperament makes it genuinely difficult for them to stay focused on the task of going potty outside when the world is full of far more compelling smells."
+    },
+    {
+      "id": "0f9a7258-6367-46fd-aeb1-6a74b5f59a3e",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Beagles were bred for centuries to work in packs, tracking scent and vocalizing loudly when they located quarry — reactive alerting was literally their job description. Their highly tuned senses, particularly smell and hearing, mean they detect and process environmental stimuli far more intensely than most breeds, making the threshold between 'noticing' and 'reacting' extremely thin. Because pack hound work rewarded persistence and arousal, Beagles have a deeply ingrained tendency to escalate rather than de-escalate once triggered.",
+      "new": "Reactivity in Beagles grows out of senses that are tuned unusually high, particularly smell and hearing, so they detect and process environmental stimuli far more intensely than most breeds and the line between 'noticing' and 'reacting' is extremely thin. Alerting loudly to what they find is instinctive for them, too. And because they are persistent, easily aroused dogs, Beagles have a deeply ingrained tendency to escalate rather than de-escalate once triggered."
+    },
+    {
+      "id": "e2e3119e-16e8-4a6f-9ebf-4fc45ab2bec3",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "The Beagle was bred to follow a scent trail independently for hours, making its own decisions with no handler input required. When a Beagle's nose locks onto a scent, the olfactory system effectively shuts out all other input — including your voice.",
+      "new": "Recall breaks down the moment a Beagle's nose locks onto a scent, because the olfactory system effectively shuts out all other input, including your voice. This is an independent dog wired to follow a trail for hours and make its own decisions with no handler input required."
+    },
+    {
+      "id": "397a7733-90d7-4aa5-a8f6-65c04ce32cef",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Beagles were bred as pack hunting dogs where competition over food and prey was a daily survival reality — individuals who held their ground over a kill were more likely to eat. This deeply ingrained 'possession is survival' mentality means Beagles have an unusually strong instinct to control access to food, bones, and high-value items. Their scent-driven brain also assigns extraordinary value to objects through smell, meaning items humans consider worthless can trigger intense guarding responses.",
+      "new": "A strong urge to control access to food, bones, and high-value items runs unusually deep in Beagles. It's a 'possession is survival' mentality rooted in their pack-hunting past, where competition over food and prey was a daily survival reality and the dogs that held their ground over a kill were more likely to eat. Their scent-driven brain also assigns extraordinary value to objects through smell, so items humans consider worthless can trigger intense guarding responses."
+    },
+    {
+      "id": "25dc6882-c3d8-4d4d-9dd3-aeabd3044fa0",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Beagles were bred for centuries to hunt in tight-knit packs, meaning their entire psychological framework is built around constant companionship with other dogs and humans. This pack-oriented hardwiring makes solitude feel genuinely threatening rather than merely uncomfortable, triggering a panic response that goes far deeper than typical boredom. Their exceptionally sensitive nose also means they can detect the precise scent cues of your departure routine — grabbing keys, putting on shoes — causing anticipatory anxiety to spike well before you even leave the house.",
+      "new": "Solitude feels genuinely threatening to a Beagle rather than merely uncomfortable, and the resulting panic goes far deeper than typical boredom. Their whole psychological framework is built around constant companionship with other dogs and humans, a pack-oriented hardwiring that makes being left alone hard to bear. Their exceptionally sensitive nose adds another layer: they can detect the precise scent cues of your departure routine, like grabbing keys or putting on shoes, so anticipatory anxiety spikes well before you even leave the house."
+    }
+  ]
+}

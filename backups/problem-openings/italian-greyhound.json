@@ -1,0 +1,113 @@
+{
+  "breed_slug": "italian-greyhound",
+  "breed_name": "Italian Greyhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:18.777Z",
+  "sections": [
+    {
+      "id": "498eea1c-7342-476f-aeec-43b9494b27e6",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Italian Greyhounds are ancient sighthounds bred for coursing small, fast-moving prey, which means their visual tracking instinct is exquisitely sensitive — unfamiliar dogs moving unpredictably can trigger a chase-and-snap response rooted in prey drive rather than true dominance aggression. Despite their delicate appearance, IGs carry the sighthound's 'alarm and react' nervous system, making them prone to reactive displays when startled or overwhelmed. Their historically close bond with a single owner or small household group also fosters a cliquish social structure where unfamiliar dogs are viewed as intruders rather than neutral strangers.",
+      "new": "A startled snap at an unfamiliar dog usually has more to do with prey drive than with dominance in an Italian Greyhound. Their visual tracking is exquisitely sensitive, so a dog moving unpredictably can trigger a chase-and-snap response. Despite their delicate appearance, IGs carry the sighthound's 'alarm and react' nervous system, which makes them prone to reactive displays when startled or overwhelmed. Their close bond with a single owner or small household group also fosters a cliquish social structure, where unfamiliar dogs are viewed as intruders rather than neutral strangers."
+    },
+    {
+      "id": "6c6ffd78-aadd-4e10-b90b-03660347c820",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Italian Greyhounds were bred as sight hounds and palace companions, making them acutely attuned to both movement and their owner's emotional state — two triggers that easily activate alarm barking. Their thin skin, low body fat, and sensitive nervous system mean they startle easily and vocalize as a first-line stress response. Unlike working breeds that bark with purpose, IGs bark from anxiety and vigilance, which is deeply wired into their companionship-oriented temperament.",
+      "new": "Alarm barking comes quickly to an IG because two things set it off: movement and the owner's emotional state, and the breed is acutely attuned to both, a legacy of sight hound and palace companion work. Their thin skin, low body fat, and sensitive nervous system mean they startle easily and vocalize as a first-line stress response. Unlike working breeds that bark with purpose, IGs bark from anxiety and vigilance, which is deeply wired into their companionship-oriented temperament."
+    },
+    {
+      "id": "bb045c99-0fdf-4d9d-824d-eb374a003470",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Italian Greyhounds were bred as ancient coursing sighthounds with an extremely high prey drive and a nervous, sensitive temperament that makes them exceptionally prone to anxiety-driven behaviors. Their thin skin, minimal body fat, and inability to self-regulate body temperature means they spend significant time inactive indoors, where pent-up sighthound energy has nowhere productive to go. Unlike scent hounds or herding breeds, IGs lack natural 'busy work' instincts and instead redirect arousal and separation anxiety into opportunistic chewing of whatever is within reach.",
+      "new": "Anxiety is the engine behind most chewing in an Italian Greyhound, since this nervous, sensitive temperament is exceptionally prone to anxiety-driven behaviors on top of an extremely high prey drive. Their thin skin, minimal body fat, and inability to self-regulate body temperature mean they spend significant time inactive indoors, where pent-up sighthound energy has nowhere productive to go. Unlike scent hounds or herding breeds, IGs lack natural 'busy work' instincts and instead redirect arousal and separation anxiety into opportunistic chewing of whatever is within reach."
+    },
+    {
+      "id": "8cfce885-c1dc-4595-a7ec-56de9e5355fc",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Italian Greyhounds were bred for centuries as intimate companion dogs living in royal courts and noble households, sleeping in beds and laps — confinement in a crate is profoundly contrary to their entire genetic purpose. As sighthounds, they are also acutely sensitive to spatial restriction, as their breed history required open-field sprinting freedom rather than denning behavior. This combination of extreme human-bonding drives and low tolerance for physical confinement makes crate resistance nearly universal in the breed.",
+      "new": "Most IGs resist a crate because confinement runs profoundly contrary to how they are built to live: in beds and on laps, close to their people. Extreme human-bonding drives combine with a low tolerance for physical confinement, since as sighthounds they are acutely sensitive to spatial restriction and need open-field sprinting freedom rather than denning behavior. The result is that crate resistance is nearly universal in the breed."
+    },
+    {
+      "id": "f3304958-7f5b-456a-b76f-6f0c64cce20a",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Italian Greyhounds are a sighthound breed with ancient coursing instincts, and digging was historically used to flush out small prey like rabbits and rodents. Despite their delicate, almost cat-like appearance, IGs retain a surprisingly tenacious prey drive that can trigger digging when they detect underground scents or small animals. They also dig for thermoregulation — their extremely low body fat and thin coat make them highly sensitive to temperature, so they'll excavate cool soil in summer or burrow into soft ground to conserve warmth in cooler weather.",
+      "new": "Digging in an IG has two separate roots, and the first is thermoregulation. Their extremely low body fat and thin coat make them highly sensitive to temperature, so they'll excavate cool soil in summer or burrow into soft ground to conserve warmth in cooler weather. The second is prey drive: despite their delicate, almost cat-like appearance, IGs retain a surprisingly tenacious chase instinct that can trigger digging when they detect underground scents or small animals, much as their coursing ancestors dug to flush out rabbits and rodents."
+    },
+    {
+      "id": "d0d223b9-6106-41a3-925a-8ecf27fe4920",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Italian Greyhounds are sighthounds bred for coursing small, fast-moving prey across open terrain — movement triggers a deep prey-chase instinct rather than a true herding drive. When ankles and feet dart across their field of vision, the IG's highly sensitive prey-detection wiring can misfire, causing them to dart, nip, and chase in a pattern that mimics herding but is actually rooted in predatory arousal. Unlike true herding breeds, the IG has no 'gather and hold' instinct; the behavior is purely chase-and-contact, which makes it feel more frantic and erratic than classic herding nipping.",
+      "new": "What looks like herding in an Italian Greyhound is really predatory arousal, because movement triggers a deep prey-chase instinct rather than a true herding drive. When ankles and feet dart across their field of vision, the IG's highly sensitive prey-detection wiring can misfire, causing them to dart, nip, and chase in a pattern that mimics herding. Unlike true herding breeds, the IG has no 'gather and hold' instinct; the behavior is purely chase-and-contact, which makes it feel more frantic and erratic than classic herding nipping."
+    },
+    {
+      "id": "d2eefe8e-240e-4eff-a0eb-08c75005cc1e",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Italian Greyhounds are descendants of ancient coursing sighthounds bred to sprint at explosive speeds the moment prey was spotted — their nervous system is literally wired for instantaneous, full-throttle reaction rather than measured decision-making. This prey-triggered reactivity, combined with an extraordinarily sensitive and high-strung temperament, means their arousal threshold is extremely low and their ability to self-regulate once stimulated is minimal. Unlike scent hounds that pace themselves, IGs operate in an all-or-nothing mode: total stillness or total chaos, with very little middle ground.",
+      "new": "Total stillness or total chaos, with very little middle ground, is how an IG tends to operate. Their nervous system is literally wired for instantaneous, full-throttle reaction rather than measured decision-making, a sprinter's wiring. That prey-triggered reactivity, combined with an extraordinarily sensitive and high-strung temperament, means their arousal threshold is extremely low and their ability to self-regulate once stimulated is minimal. Unlike scent hounds that pace themselves, IGs run in an all-or-nothing mode."
+    },
+    {
+      "id": "d909d620-e1dd-46cb-83c0-db6b08059e6c",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Italian Greyhounds were bred for centuries as companion dogs to nobility, spending their lives in physical contact with humans and receiving near-constant affection. This deep-rooted need for human closeness, combined with their exceptionally springy, athletic build and naturally high excitement levels, makes launching themselves upward toward a person's face or chest feel completely instinctive. Unlike working breeds that jump from prey or herding drives, the IG jumps purely from social desire — they are wired to get as close to your face as physically possible.",
+      "new": "An IG jumps purely from social desire: they are wired to get as close to your face as physically possible. A deep-rooted need for human closeness, from a breed that spends its life in physical contact with people and receives near-constant affection, combines with an exceptionally springy, athletic build and naturally high excitement levels. Launching toward a person's face or chest therefore feels completely instinctive. Unlike working breeds that jump from prey or herding drives, this is all about connection."
+    },
+    {
+      "id": "663f4882-6a98-4c65-bfd7-bfa4e8aea435",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Italian Greyhounds are miniature sighthounds descended from ancient coursing dogs bred to sprint after fast-moving prey using their exceptional vision and speed — when something catches their eye outdoors, their instinct to chase overrides almost everything else. Despite their small, delicate frame, IGs possess a surprisingly explosive burst of speed and drive that translates directly into forward-lunging leash behavior. Their hypersensitivity to visual stimuli means even a distant leaf blowing across a yard can trigger the full-body forward surge that a much larger dog might exhibit.",
+      "new": "Something catching the eye outdoors is what sends an IG surging forward, because the instinct to chase overrides almost everything else. Their hypersensitivity to visual stimuli means even a distant leaf blowing across a yard can trigger the full-body forward surge that a much larger dog might exhibit. Despite their small, delicate frame, IGs have a surprisingly explosive burst of speed and drive that translates directly into forward-lunging leash behavior, a miniature sighthound's coursing instinct in action."
+    },
+    {
+      "id": "a3da90ab-e908-4a58-8219-2bb0eb27374a",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Italian Greyhounds are sighthounds bred for centuries to chase and catch small prey, which means their mouths are hardwired to engage quickly with fast-moving objects — including hands and feet. They are also an intensely social, velcro breed that communicates affection and excitement through physical contact, and without proper bite inhibition, that contact often manifests as nipping. Their exceptionally fine muzzle and needle-sharp teeth mean even playful mouthing causes noticeable pain, making the behavior feel more alarming than it might in a softer-mouthed breed.",
+      "new": "Fine muzzles and needle-sharp teeth make even playful mouthing from an IG noticeably painful, so the behavior feels more alarming than it might in a softer-mouthed breed. Underneath is an intensely social, velcro temperament that communicates affection and excitement through physical contact, and without proper bite inhibition, that contact often manifests as nipping. Their sighthound chase-and-catch wiring also means their mouths engage quickly with fast-moving objects, including hands and feet."
+    },
+    {
+      "id": "b7825a51-ecf8-445b-b354-dbf82c9daa67",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Italian Greyhounds were bred as companion dogs and indoor lapdogs for nobility, meaning they never developed the working-dog drive to perform behaviors that earn human approval the way herding or hunting breeds did. Their extremely small bladder combined with a lightning-fast metabolism means they physically cannot hold elimination as long as other breeds, creating a physiological disadvantage before training even begins. Additionally, their ancient sighthound lineage gives them an independent, low-compliance temperament that makes them less motivated by correction or pressure-based training methods.",
+      "new": "An extremely small bladder and a lightning-fast metabolism mean an IG physically cannot hold elimination as long as other breeds, which creates a physiological disadvantage before training even begins. Temperament adds to it: as companion dogs and indoor lapdogs, they never developed the working-dog drive to perform behaviors that earn human approval the way herding or hunting breeds did. Their sighthound lineage also gives them an independent, low-compliance streak that makes them less motivated by correction or pressure-based training methods."
+    },
+    {
+      "id": "e0cfd14b-1507-429b-86e6-76fcb335deaa",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Italian Greyhounds are ancient sighthounds bred to detect and react to fast-moving targets at a distance, meaning their nervous systems are hardwired for rapid, high-intensity arousal responses to visual stimuli. Unlike many breeds, IGs also carry a strong neophobic streak — a deeply sensitive temperament that made them alert companions in Renaissance courts but predisposes them to fear-based reactivity toward unfamiliar dogs, people, and sudden movements. Their exceptionally thin skin, low body fat, and fragile bone structure mean they have legitimate physical vulnerability, which many behavioral experts believe compounds their anxiety and lowers their threshold for reactive outbursts.",
+      "new": "Fear is behind much of the reactivity in Italian Greyhounds. They carry a strong neophobic streak, a deeply sensitive temperament that predisposes them to reactions toward unfamiliar dogs, people, and sudden movements. Their nervous systems are also hardwired for rapid, high-intensity arousal responses to visual stimuli, a sighthound's gift for reacting to fast-moving targets at a distance. Their exceptionally thin skin, low body fat, and fragile bone structure mean they have legitimate physical vulnerability, which many behavioral experts believe compounds their anxiety and lowers their threshold for reactive outbursts."
+    },
+    {
+      "id": "f845dc16-2353-4486-9884-2a3d4f25b5b8",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Italian Greyhounds are sighthounds bred over centuries to chase moving prey at high speed the moment visual contact is made — a hardwired prey drive that bypasses conscious decision-making entirely. Once a squirrel, bird, or even a blowing leaf triggers their chase instinct, the dog is operating on ancient instinct that was specifically selected to ignore handler interruptions. Unlike herding or working breeds bred to take directional cues from humans, IGs were bred to work independently at distance, making human recall cues functionally irrelevant mid-chase.",
+      "new": "A squirrel, a bird, or even a blowing leaf can switch an IG into chase mode, and from that moment the prey drive bypasses conscious decision-making entirely. The dog is operating on an instinct that was specifically selected to ignore handler interruptions. Unlike herding or working breeds that take directional cues from humans, sighthounds like the IG were bred to work independently at distance, which makes human recall cues functionally irrelevant mid-chase."
+    },
+    {
+      "id": "a93f5e3f-d948-4b12-87e3-fcb0148fdbba",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Italian Greyhounds descend from ancient coursing sighthounds bred to hunt small prey independently, which hardwired a strong sense of personal possession over captured quarry. Despite centuries of companion breeding, IGs retain a surprisingly intense 'what's mine is mine' instinct disproportionate to their tiny frame, often fixating on toys, food, warm resting spots, and even favored people. Their naturally anxious, sensitive temperament also means they perceive competition for resources as a genuine threat, triggering guarding responses that can escalate quickly despite their small size.",
+      "new": "A surprisingly intense 'what's mine is mine' instinct, out of proportion to their tiny frame, is what drives guarding in IGs, often fixating on toys, food, warm resting spots, and even favored people. It traces to a sighthound's strong sense of personal possession over captured quarry, which persists despite centuries of companion breeding. Their naturally anxious, sensitive temperament also means they perceive competition for resources as a genuine threat, triggering guarding responses that can escalate quickly despite their small size."
+    },
+    {
+      "id": "0ab0b51e-41fb-418b-86b7-0acd1604846f",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Italian Greyhounds were bred for centuries as devoted companion dogs to nobility, living in close physical contact with their owners rather than working independently in the field. Unlike working breeds with strong self-reliance instincts, IGs were literally selected for hyper-attachment — their entire purpose was to be bonded lap dogs. This means separation is not just emotionally uncomfortable for them; it conflicts with their deepest genetic programming.",
+      "new": "Being left alone conflicts with an IG's deepest genetic programming, so separation is not just emotionally uncomfortable for them. Unlike working breeds with strong self-reliance instincts, IGs were literally selected for hyper-attachment, as devoted lap dogs living in close physical contact with their owners rather than working independently in the field."
+    }
+  ]
+}

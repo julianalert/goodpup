@@ -1,0 +1,113 @@
+{
+  "breed_slug": "plott-hound",
+  "breed_name": "Plott Hound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:27:47.800Z",
+  "sections": [
+    {
+      "id": "eb5ac88a-df4d-49f4-a08f-3294e2446ab1",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Plott Hounds were selectively bred in the Appalachian Mountains for centuries to hunt large, dangerous game — including bear and boar — often working in competitive pack situations where rank and resource-guarding were matters of survival. Unlike many pack hounds that developed cooperative temperaments, Plotts were bred to be tenacious, bold, and unyielding, traits that translate directly into dog-dog conflict when not carefully managed. Their prey drive is also exceptionally high, meaning unfamiliar dogs can trigger a chase-to-confront response rather than a social greeting instinct.",
+      "new": "Tenacity is the root of most Plott conflicts with other dogs: these hounds are bold, unyielding, and far less cooperative than many pack hounds, and those traits translate directly into dog-dog conflict when not carefully managed. Rank and resource-guarding, the legacy of competitive pack hunting, still color how they deal with unfamiliar dogs. Their prey drive is also exceptionally high, meaning unfamiliar dogs can trigger a chase-to-confront response rather than a social greeting instinct."
+    },
+    {
+      "id": "fce0096f-30d8-451d-90bc-b058cbfafb4d",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Plott Hounds were selectively bred for centuries in the Appalachian Mountains to track and bay large game like bears and boars, meaning their distinctive loud, resonant bark was not just tolerated but actively rewarded and preserved through breeding. The 'baying' vocalization is hardwired into their hunting sequence — they are genetically compelled to announce and hold quarry with sustained barking until the hunter arrives. Unlike other hound breeds, Plotts were developed to work independently in dense mountain terrain, reinforcing a self-directed, persistent vocal drive that operates entirely without human permission.",
+      "new": "That loud, resonant bay is the Plott's signature, and it is hardwired into their hunting sequence: they are genetically compelled to announce quarry and hold it with sustained barking until the hunter arrives. The voice is not just tolerated in this breed but actively rewarded and preserved. Unlike other hound breeds, Plotts also work independently in dense terrain, which reinforces a self-directed, persistent vocal drive that operates entirely without human permission."
+    },
+    {
+      "id": "e4ee2d78-fbfd-4846-b273-26a1bb86ba1f",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Plott Hounds were bred in the Appalachian Mountains specifically to track and bay large game like bear and boar for hours on end, giving them an exceptionally high-drive, tenacious temperament that demands serious physical and mental output daily. When that drive has nowhere to go, it redirects into oral fixation and destruction — chewing mimics the persistent, forceful work their jaws were built for during a hunt. Unlike scenthounds bred for pack work, Plotts were often hunted in smaller groups and expected to work independently, making them self-reliant problem-solvers who don't wait for permission to find their own stimulation.",
+      "new": "A Plott with drive and nowhere to put it will redirect that energy into oral fixation and destruction. Chewing mimics the persistent, forceful work their jaws were built for, and an exceptionally high-drive, tenacious temperament demands serious physical and mental output every day. Unlike scenthounds bred for pack work, Plotts are self-reliant problem-solvers who are used to working independently and don't wait for permission to find their own stimulation, which is how your furniture ends up as the answer."
+    },
+    {
+      "id": "9a6604f6-47f3-4205-8d91-a55e32a8fdb8",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Plott Hounds were bred in the Appalachian Mountains for days-long bear and boar hunts, making them exceptionally high-endurance dogs with a deep-seated need for sustained physical movement and mental stimulation. This working heritage means confinement feels profoundly unnatural to a dog whose entire genetic purpose was covering vast mountain terrain alongside a pack. Additionally, Plotts are a highly vocal scent hound breed — when frustrated or anxious in a crate, they will bay loudly and persistently, a trait that was selectively encouraged over generations of hunting development.",
+      "new": "Loud, persistent baying is what a frustrated or anxious Plott does in a crate, because these scent hounds are highly vocal and the trait runs deep in the breed. Confinement also feels profoundly unnatural to such a high-endurance dog, one with a deep-seated need for sustained physical movement and mental stimulation. Their genetic makeup is built for covering vast ground alongside a pack, so being shut in a small space goes against everything their body and brain expect."
+    },
+    {
+      "id": "a9d5039f-192c-4b7d-ba51-8eabdc4df3d4",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Plott Hounds were bred in the Appalachian Mountains specifically to track and bay large game like bear and boar, which required them to follow scent trails obsessively and investigate terrain thoroughly — including digging out burrowed or cornered prey. Their powerful prey drive and scenthound instincts mean any interesting odor beneath the soil becomes an irresistible excavation target. Unlike many breeds where digging is boredom-based, Plott Hounds dig as a purposeful, instinct-driven hunting behavior that feels deeply rewarding to them.",
+      "new": "An interesting odor beneath the soil is an irresistible excavation target for a Plott, thanks to a powerful prey drive and scenthound instincts. Where digging in many breeds is boredom-based, Plotts dig as a purposeful, instinct-driven hunting behavior that feels deeply rewarding to them. It ties into an obsessive habit of following scent trails and investigating terrain thoroughly, right down to digging out burrowed or cornered prey."
+    },
+    {
+      "id": "122861ad-2481-49bf-bea9-a7a7d1d95c20",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Plott Hounds were developed in North Carolina specifically for big-game hunting — tracking and baying bear and boar — not herding livestock. Because herding and ankle nipping are not part of their working heritage, this behavior typically stems from prey drive and excitement rather than any instilled herding instinct. When a Plott does exhibit nipping at heels or ankles, it is almost always an expression of their intense chase drive activating in response to fast-moving feet or legs, mimicking the pursuit behavior they were bred to direct toward game.",
+      "new": "Chase drive, not herding instinct, is what sends a Plott after heels and ankles. Herding and ankle nipping were never part of their working heritage as big-game hunters, so the behavior typically stems from prey drive and excitement rather than any instilled herding instinct. When a Plott does nip at heels or ankles, it is almost always intense chase drive activating in response to fast-moving feet or legs, mimicking the pursuit behavior aimed at game."
+    },
+    {
+      "id": "57241be1-c7b9-46fd-b913-fecb538d28ab",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Plott Hounds were selectively bred for over 200 years in the Appalachian mountains to hunt bear and boar for hours — sometimes days — on end, requiring an almost inexhaustible engine and the drive to push through discomfort without hesitation. This stamina-first breeding means their default arousal threshold is calibrated for extreme sustained exertion, not domestic life. When that engine has nowhere to go, it expresses itself as frantic, impulsive behavior that can look like a dog that simply cannot settle.",
+      "new": "Settling down doesn't come easily to a Plott, whose almost inexhaustible engine and drive to push through discomfort without hesitation don't switch off in a living room. Their default arousal threshold is calibrated for extreme sustained exertion, not domestic life. When that engine has nowhere to go, it expresses itself as frantic, impulsive behavior that can look like a dog that simply cannot settle."
+    },
+    {
+      "id": "9439cf42-cd89-4d7c-a2a7-7d320cd400ab",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Plott Hounds were bred in the mountains of North Carolina as pack hunters, relying on intense physical and social bonding with their hunting partners to coordinate during bear and boar hunts. This deep-rooted need for physical contact and enthusiastic greeting behavior translates directly into jumping, as they use their body to make connection with the people they love. Additionally, their high-drive, athletic build means when excitement kicks in — especially at greetings — they launch themselves upward with surprising force and momentum.",
+      "new": "Physical contact is how a Plott connects with the people they love, and jumping is the body-first way they go about it. A pack hound's deep-rooted need for close contact and enthusiastic greeting behavior translates directly into leaps at the door. Their high-drive, athletic build adds to the problem: when excitement kicks in, especially at greetings, they launch themselves upward with surprising force and momentum."
+    },
+    {
+      "id": "39eed43f-7bb2-4297-ae48-74c74ff5acba",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Plott Hounds were bred in the Appalachian Mountains for relentless big-game hunting, specifically tracking and treeing bears and boars across rugged terrain for hours on end. Their drive to move forward, follow a scent, and cover ground is deeply hardwired — a leash is fundamentally incompatible with what their body and brain are telling them to do. Unlike many sporting breeds, Plotts were selectively bred to work independently ahead of the hunter, which means deferring to a slow human on a six-foot leash goes against every instinct they possess.",
+      "new": "Following a scent, pushing forward, and covering ground are deeply hardwired drives in the Plott, so a leash is fundamentally incompatible with what their body and brain are telling them to do. Unlike many sporting breeds, Plotts are built to work independently ahead of the hunter rather than beside one. Deferring to a slow human on a six-foot leash therefore goes against every instinct they possess."
+    },
+    {
+      "id": "2b71c125-44e0-4e34-aa0b-205258ea7149",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Plott Hounds were bred in the mountains of North Carolina specifically to bay, pursue, and physically engage large game like bears and boars — work that requires a highly tactile, mouth-forward hunting style. This heritage means Plotts have a stronger-than-average oral drive, using their mouths to investigate, interact, and communicate in ways that feel completely natural to the dog. Additionally, their pack-hunting background means they learned bite inhibition primarily from littermates and other hounds rather than from human-directed feedback, making mouthing on people a deeply ingrained default behavior.",
+      "new": "Mouths are a Plott's main tool for investigating, interacting, and communicating, and a stronger-than-average oral drive makes all of it feel completely natural to the dog. Their tactile, mouth-forward style shows up in everyday play. Because Plotts learned bite inhibition primarily from littermates and other hounds rather than from human-directed feedback, mouthing on people becomes a deeply ingrained default behavior."
+    },
+    {
+      "id": "abb4d77e-08c9-4440-b7be-be9fdc6792c7",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Plott Hounds were bred in the mountains of North Carolina as relentless big-game hunters, spending long hours in dense wilderness where eliminating anywhere outdoors was not only acceptable but the norm. Their strong independence and single-minded drive mean they don't naturally defer to human-imposed rules about where to go, and their scent-driven nature makes them highly motivated to mark and re-mark areas based on smell rather than location boundaries. Additionally, Plotts have a high pain tolerance and physical resilience bred into them for enduring rough hunts, which means they are less sensitive to discomfort cues that might otherwise prompt more cautious behavior indoors.",
+      "new": "Strong independence and single-minded drive mean a Plott doesn't naturally defer to human-imposed rules about where to go. Their scent-driven nature makes them highly motivated to mark and re-mark areas based on smell rather than location boundaries, and eliminating anywhere outdoors has always been the norm for them. Plotts also have a high pain tolerance and physical resilience, which means they are less sensitive to discomfort cues that might otherwise prompt more cautious behavior indoors."
+    },
+    {
+      "id": "33bdc5c7-6398-4265-ab10-9234afd6a5f6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Plott Hounds were bred in the Appalachian Mountains specifically to track and bay large game like bears and boars — animals that would fight back. This heritage hardwired them with an intense prey drive, a hair-trigger alert system, and a tendency to escalate arousal quickly when they detect movement, scent, or sound. Unlike scenthounds bred for pack cooperation, Plotts were selectively developed for bold, tenacious solo or small-team hunting, meaning they are genetically inclined to commit hard to a perceived threat rather than back down.",
+      "new": "Arousal escalates quickly in a Plott whenever movement, scent, or sound registers, courtesy of an intense prey drive and a hair-trigger alert system. Plotts are also bold and tenacious, and unlike scenthounds known for pack cooperation, they handle a perceived threat on their own or in a small team. That makes them genetically inclined to commit hard to whatever has alarmed them rather than back down."
+    },
+    {
+      "id": "6c02af56-f5d1-445e-a61e-8e6d1a340230",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Plott Hounds were bred in the Appalachian Mountains specifically to track and pursue game — including bear and boar — independently over rugged terrain for hours without handler direction. This deep genetic wiring means that once a scent trail is engaged, the dog's brain essentially disconnects from human input and locks onto the hunt. Unlike retriever breeds shaped to work in close partnership with a human, Plotts were selected for generations to make autonomous decisions far from their owners.",
+      "new": "A trail is all it takes to switch off a Plott's recall: once a scent is engaged, the dog's brain essentially disconnects from human input and locks onto the hunt. This deep genetic wiring favors independent pursuit over rugged terrain, for hours, without handler direction. Unlike retriever breeds shaped to work in close partnership with a human, Plotts make autonomous decisions far from their owners."
+    },
+    {
+      "id": "f793d9b9-2305-4ca6-8c6b-6a0ef172889d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Plott Hounds were selectively bred for centuries in the Appalachian Mountains to hunt big game — including bear and boar — often in packs where competition over kills was a survival reality. This heritage hardwired a strong possessive instinct around high-value items, particularly food, carcasses, and toys that mimic prey. Their tenacious, independent nature means they are less naturally deferential to human authority than many companion breeds, making them more likely to hold their ground when challenged over a resource.",
+      "new": "High-value items bring out a hardwired possessive instinct in Plotts, particularly food, carcasses, and toys that mimic prey. Add a tenacious, independent nature and you get a dog that is less naturally deferential to human authority than many companion breeds. That combination makes a Plott more likely to hold its ground when challenged over a resource, rather than simply give way."
+    },
+    {
+      "id": "57b7e3d6-438d-490a-9434-5acd8085cd2b",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Plott Hounds were bred in the mountains of North Carolina to hunt in tight-knit packs alongside their human hunters for days at a time, making constant companionship deeply hardwired into their psychology. Unlike solitary hunting breeds, pack-oriented hounds like the Plott experience isolation as a genuine threat state, not mere preference. Their intense loyalty to a single family unit — a hallmark of the breed since the Plott family selectively bred them for generations — means they form exceptionally deep bonds that make abrupt solitude genuinely distressing.",
+      "new": "Constant companionship is deeply hardwired into a Plott's psychology, so isolation registers as a genuine threat state, not mere preference. As pack-oriented hounds, unlike solitary hunting breeds, they are used to working alongside their people. Their intense loyalty to a single family unit, a hallmark of the breed, means they form exceptionally deep bonds that make abrupt solitude genuinely distressing."
+    }
+  ]
+}

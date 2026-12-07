@@ -1,0 +1,113 @@
+{
+  "breed_slug": "golden-retriever-mini",
+  "breed_name": "Mini Golden Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:38.653Z",
+  "sections": [
+    {
+      "id": "ef83aaed-75c5-43e0-bd68-7456d97cf318",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Mini Golden Retrievers are a hybrid, typically crossing Golden Retrievers with Cocker Spaniels or Poodles, and this mixed genetic background can produce unpredictable social temperaments — particularly when the Cocker Spaniel lineage contributes a stronger territorial streak or touch sensitivity. While Golden Retrievers are historically bred for cooperative, human-directed fieldwork with low dog-to-dog conflict, the smaller stature of the Mini Golden can trigger a defensive reactivity pattern where the dog feels more vulnerable and lashes out preemptively. Additionally, inconsistent hybrid breeding standards mean some lines carry significantly more social anxiety than the Golden Retriever name implies.",
+      "new": "A small dog that feels vulnerable around other dogs may lash out first, and that defensive reactivity is how dog aggression tends to appear in a Mini Golden. The mixed genetic background, typically Golden Retriever crossed with Cocker Spaniel or Poodle, can produce unpredictable social temperaments, particularly when the Cocker side contributes a stronger territorial streak or touch sensitivity. Goldens carry a cooperative, human-directed fieldwork heritage with low dog-to-dog conflict, but the smaller stature of the Mini can leave the dog feeling exposed enough to act preemptively. Inconsistent hybrid breeding standards also mean some lines carry significantly more social anxiety than the Golden Retriever name implies."
+    },
+    {
+      "id": "3bb50873-76b3-4a61-8e26-0f742fd59f70",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting alert, people-oriented instincts from all contributing breeds. Cocker Spaniels in the mix were historically bred as flushing dogs that used vocalization as part of their hunting role, making bark thresholds naturally lower. Combined with the Golden Retriever's deep social dependency, these dogs bark to communicate need, excitement, and distress when their high companionship requirements aren't met.",
+      "new": "Barking from a Mini Golden is usually communication: need, excitement, or distress when their high companionship requirements aren't met. The cross of Golden Retriever with Cocker Spaniel or Poodle brings alert, people-oriented instincts from every contributing breed, and the Golden's deep social dependency pushes the dog to speak up when it wants company. The Cocker Spaniel's flushing background, where vocalization was part of the job, adds a naturally lower bark threshold."
+    },
+    {
+      "id": "9ce841a9-38e4-4290-84da-00ad62974efe",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Mini Golden Retrievers are typically a cross of Golden Retriever, Cocker Spaniel, and sometimes Poodle — all breeds with strong oral fixations rooted in retrieving and flushing work. The Golden Retriever heritage in particular means these dogs were selectively bred for generations to carry game in their mouths, creating an innate compulsion to hold, chew, and mouth objects. When that drive isn't directed appropriately, household items become the outlet, especially during periods of under-stimulation or anxiety.",
+      "new": "Household items become the outlet when a Mini Golden's strong oral fixation has nowhere better to go, especially during under-stimulation or anxiety. The mix of Golden Retriever, Cocker Spaniel, and sometimes Poodle brings a deep drive rooted in retrieving and flushing work. The Golden side in particular was selectively bred for generations to carry game in the mouth, which leaves an innate compulsion to hold, chew, and mouth objects, and it needs to be directed appropriately."
+    },
+    {
+      "id": "612d38c5-db72-4ed5-a2ec-a5c99379ff2c",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Mini Golden Retrievers are a hybrid of Golden Retriever and Cocker Spaniel or Poodle lineage, inheriting the Golden's deeply people-bonded, pack-oriented temperament that makes isolation in a crate feel genuinely distressing rather than simply inconvenient. Golden Retrievers were bred to work in constant close partnership with hunters, meaning prolonged separation from their human triggers real anxiety rather than mere preference. The added sensitivity from Cocker Spaniel or Poodle genetics can amplify this emotional response, making crate resistance more vocally and physically pronounced than in less handler-dependent breeds.",
+      "new": "Isolation in a crate feels genuinely distressing to a Mini Golden rather than simply inconvenient, because the Golden side brings a deeply people-bonded, pack-oriented temperament. Prolonged separation from their human triggers real anxiety rather than mere preference, a trait that traces to the Golden's close partnership with hunters. The added sensitivity from Cocker Spaniel or Poodle genetics can amplify that emotional response, so crate resistance can be more vocal and physical than in less handler-dependent breeds."
+    },
+    {
+      "id": "020ade70-3168-48e7-8588-b4723248b61c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting scent-driven curiosity and burrowing instincts from both lineages. Golden Retrievers were bred to work long days in the field, and when that energy has nowhere to go in a suburban yard, redirected digging becomes a natural outlet. The spaniel influence in particular adds a prey-driven, nose-to-ground quality that makes investigating underground scents — roots, grubs, burrowing animals — almost compulsive.",
+      "new": "Redirected digging is a natural outlet when a Mini Golden's energy has nowhere to go in a suburban yard. Scent-driven curiosity and burrowing instincts come from both sides of the cross, and the Golden's capacity for long field days means plenty of energy to burn. The spaniel influence in particular adds a prey-driven, nose-to-ground quality that makes investigating underground scents, like roots, grubs, and burrowing animals, almost compulsive."
+    },
+    {
+      "id": "ec21f2b8-5bc0-43e2-8227-2228609d61e1",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Mini Golden Retrievers are a hybrid typically crossed with Cocker Spaniels or Poodles, both of which carry working dog genetics — Cocker Spaniels were bred to flush and chase birds, while Poodles have retrieving and herding ancestry. This blend can surface chase-and-nip instincts that are uncommon in purebred Golden Retrievers, whose selective breeding heavily emphasized soft-mouth retrieval and human cooperation over movement-triggered prey drives. When moving feet or running children trigger that latent chase response, the dog's mixed working heritage can express itself as ankle nipping in a way a standard Golden Retriever rarely would.",
+      "new": "Chase-and-nip behavior around moving feet or running children can surface in a Mini Golden in a way a standard Golden Retriever rarely shows. The Cocker Spaniel and Poodle crosses both carry working dog genetics, with Cockers flushing and chasing birds and Poodles having retrieving and herding ancestry. Purebred Goldens were selected heavily for soft-mouth retrieval and human cooperation over movement-triggered prey drives, so when a latent chase response is set off, the mixed working heritage can express itself as ankle nipping."
+    },
+    {
+      "id": "72214806-d3d8-46b3-92d3-2f5b4e6e4678",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Mini Golden Retrievers are typically crossed with Cocker Spaniels or Poodles to achieve their smaller size, and this hybrid blend combines the Golden Retriever's famously high-energy, people-driven enthusiasm with the Poodle or Cocker Spaniel's intense alertness and quick-trigger reactivity. Golden Retrievers were bred as working gun dogs designed to retrieve repeatedly for hours, meaning sustained arousal and a hair-trigger readiness to move is literally in their DNA. The miniaturization process doesn't reduce these working drives — it packages them into a smaller body that owners often underestimate, leading to chronic under-stimulation and escalating impulsivity.",
+      "new": "Chronic under-stimulation and escalating impulsivity tend to follow when owners underestimate how much drive is packed into a Mini Golden's smaller body. Crossing with Cocker Spaniels or Poodles for size blends the Golden's high-energy, people-driven enthusiasm with intense alertness and quick-trigger reactivity. Sustained arousal and a hair-trigger readiness to move are literally in the Golden's DNA from retrieving repeatedly for hours as a gun dog, and miniaturization doesn't reduce those working drives."
+    },
+    {
+      "id": "70cdbbe9-0ed3-4966-814c-42054a462e0e",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting the Golden's famously exuberant, people-obsessed greeting drive that was never bred out because it didn't interfere with their retrieving work. Goldens were specifically selected for generations to be enthusiastic, soft-mouthed partners who actively sought human contact and approval, making physical closeness feel deeply rewarding to them. The 'mini' size reduction doesn't diminish this intense social drive — it just means the behavior comes in a slightly smaller but equally persistent package.",
+      "new": "Physical closeness feels deeply rewarding to a Mini Golden, so jumping is how an exuberant, people-obsessed greeting drive comes out. The Golden side was selected for generations to be an enthusiastic, soft-mouthed partner who sought human contact and approval, and that greeting drive was never bred out because it didn't interfere with retrieving work. The mini size doesn't diminish the social drive; the behavior just arrives in a slightly smaller but equally persistent package, across the Golden, Cocker Spaniel, and Poodle mix."
+    },
+    {
+      "id": "ea5531d9-0bb3-4315-b1de-dd4d391a785d",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting the Golden's strong forward momentum and people-oriented enthusiasm that was originally bred for active field work and retrieving over long distances. Their Golden lineage gives them an almost compulsive eagerness to move toward interesting stimuli — people, dogs, and scents — with a joyful exuberance that translates directly into leash pressure. Unlike breeds bred for close heelwork, these dogs were never selected for restraint or proximity, making loose-leash walking feel fundamentally unnatural to them.",
+      "new": "Joyful exuberance turns directly into leash pressure with a Mini Golden, whose almost compulsive eagerness to move toward people, dogs, and scents comes from the Golden side. That strong forward momentum and people-oriented enthusiasm, along with the Cocker Spaniel or Poodle cross, was originally suited to active field work and retrieving over long distances. Unlike breeds developed for close heelwork, these dogs were never selected for restraint or proximity, so loose-leash walking feels fundamentally unnatural to them."
+    },
+    {
+      "id": "2096b20a-1e6d-4b8e-bedc-95afbe080486",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Mini Golden Retrievers inherit strong retrieving instincts from their Golden Retriever lineage, which was selectively bred to carry game in a 'soft mouth' — meaning their mouths are naturally their primary tool for interaction with the world. The Cocker Spaniel or Poodle crosses used to create the Mini Golden also contribute high energy, playful drive, and a tendency toward enthusiastic physical engagement. Combined with a deeply social, people-focused temperament, these dogs default to mouthing as their primary way to initiate play, seek attention, and explore their environment.",
+      "new": "Mouthing is the Mini Golden's default way to start play, seek attention, and explore the world. The mouth is their primary tool for interacting with their surroundings, a legacy of the Golden's retrieving instincts and its selective breeding to carry game in a soft mouth. The Cocker Spaniel or Poodle crosses add high energy, playful drive, and a tendency toward enthusiastic physical engagement, and all of it sits on top of a deeply social, people-focused temperament."
+    },
+    {
+      "id": "981ad574-76f2-45c8-825a-18b7324dfcee",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Mini Golden Retrievers are a designer hybrid typically blending Golden Retriever with Cocker Spaniel or Poodle, which creates unpredictable bladder maturity timelines depending on which parent's genetics dominate. Golden Retrievers were bred to work closely with humans in the field and are highly people-pleasing, but their smaller hybrid counterparts often inherit a smaller bladder capacity from Cocker or Poodle lines, making physical control genuinely harder even when the dog is mentally willing. Additionally, the breed's eager-to-please temperament can mask accidents — these dogs may sneak off quietly rather than signal loudly, leaving owners unaware of a developing pattern.",
+      "new": "Unpredictable bladder maturity is the first hurdle with a Mini Golden, since the timeline depends on which parent's genetics dominate in this designer blend of Golden Retriever with Cocker Spaniel or Poodle. These dogs are highly people-pleasing, yet they often inherit a smaller bladder capacity from the Cocker or Poodle lines, so physical control is genuinely harder even when the dog is mentally willing. The eager-to-please temperament can also mask accidents, because these dogs may sneak off quietly rather than signal loudly, leaving owners unaware of a developing pattern."
+    },
+    {
+      "id": "b7f0633b-8c62-4bf7-a631-13cc6af683fb",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Mini Golden Retrievers are a hybrid typically crossed with Cocker Spaniels and/or Poodles, and both contributing breeds carry strong emotional sensitivity and arousal thresholds that can produce reactive responses when understimulated or overwhelmed. The Golden Retriever lineage creates a dog that is deeply attuned to human and environmental cues, meaning they readily pick up on owner anxiety and escalate accordingly. The Poodle or Cocker Spaniel influence can add a sharper startle response and heightened vigilance that the full-sized Golden typically lacks, making this mix more prone to threshold-breaking reactions than most owners expect.",
+      "new": "Reactive responses in a Mini Golden come from emotional sensitivity and arousal thresholds that both the Cocker Spaniel and Poodle sides carry, and they can appear when the dog is understimulated or overwhelmed. The Golden lineage makes the dog deeply attuned to human and environmental cues, so it readily picks up on owner anxiety and escalates accordingly. The Poodle or Cocker influence can add a sharper startle response and heightened vigilance the full-sized Golden typically lacks, making this mix more prone to threshold-breaking reactions than most owners expect."
+    },
+    {
+      "id": "89b5845e-914a-45d3-b731-4d166ff1b99d",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting the Golden's strong environmental curiosity and the scent-driven independence of the Spaniel or the Poodle's problem-solving confidence. This combination creates a dog that is highly social and affectionate indoors but easily distracted by scent trails, wildlife, and other dogs once outside, causing them to selectively 'tune out' their owner. Unlike a purebred Golden whose eager-to-please nature often overrides distraction, the Mini Golden's hybrid drives can compete directly with the recall cue at inopportune moments.",
+      "new": "A Mini Golden that is highly social and affectionate indoors can selectively tune out its owner once outside, distracted by scent trails, wildlife, and other dogs. The cross inherits the Golden's strong environmental curiosity, plus the scent-driven independence of the Spaniel or the Poodle's problem-solving confidence. A purebred Golden's eager-to-please nature often overrides distraction, but the Mini's hybrid drives can compete directly with the recall cue at inopportune moments."
+    },
+    {
+      "id": "c70155e4-be5a-45a2-b454-574a920289bc",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Mini Golden Retrievers are a hybrid, typically crossing Golden Retrievers with Cocker Spaniels or Poodles, and the Cocker Spaniel lineage introduces a historically documented predisposition toward possessive and food-driven behavior that the Golden Retriever parent rarely exhibits alone. The Golden Retriever's soft, biddable temperament can mask early warning signs, causing owners to be caught off guard when the Cocker or Poodle drives surface around high-value items. Additionally, the Mini's smaller stature means owners often reach over or crowd them during feeding and play, which can inadvertently trigger a defensive guarding response that compounds over time.",
+      "new": "Owners are often caught off guard by guarding in a Mini Golden, because the Golden's soft, biddable temperament can mask the early warning signs until Cocker or Poodle drives surface around high-value items. The Cocker Spaniel lineage brings a documented predisposition toward possessive, food-driven behavior that the Golden parent rarely shows alone. The Mini's smaller stature adds another factor: owners often reach over or crowd them during feeding and play, which can inadvertently trigger a defensive guarding response that compounds over time."
+    },
+    {
+      "id": "33220b0a-b1a0-436f-9424-8942daa195e3",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Mini Golden Retrievers are typically a cross between a Golden Retriever and a Cocker Spaniel or Poodle, inheriting the Golden's famously deep human-bonding drive and the emotional sensitivity of both parent breeds. Golden Retrievers were selectively bred for generations to work in constant sync with a human handler, making solitude feel genuinely unnatural to them at a neurological level. The miniaturization process often amplifies emotional reactivity, as Cocker Spaniels in particular carry a strong predisposition to anxious attachment behaviors.",
+      "new": "Solitude feels genuinely unnatural to a Mini Golden, down to a neurological level, because of the Golden's famously deep human-bonding drive and the emotional sensitivity of both parent breeds. Goldens were selectively bred for generations to work in constant sync with a human handler. Miniaturization often amplifies emotional reactivity, and Cocker Spaniels in particular carry a strong predisposition to anxious attachment behaviors."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "miniature-schnauzer",
+  "breed_name": "Miniature Schnauzer",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:18:11.693Z",
+  "sections": [
+    {
+      "id": "c542fb94-01c8-4029-9417-6ae07d3a0df2",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Miniature Schnauzers were bred as ratting and farm guard dogs in Germany, giving them a bold, tenacious temperament that does not naturally defer to other animals. Unlike herding or sporting breeds that evolved to work cooperatively alongside other dogs, Schnauzers were selected to work independently and hold their ground against perceived threats. This feisty, high-alert character means they often perceive unfamiliar dogs as rivals or intruders rather than neutral parties, triggering reactive or outright aggressive responses.",
+      "new": "Unfamiliar dogs tend to register as rivals or intruders rather than neutral parties to a Miniature Schnauzer, and that triggers reactive or outright aggressive responses. The cause is a bold, tenacious temperament that does not naturally defer to other animals. This feisty, high-alert character holds its ground against perceived threats. Unlike herding or sporting breeds that work cooperatively alongside other dogs, Schnauzers were selected as ratters and farm guards to work independently, and that independent streak still shapes how they meet dogs they don't know."
+    },
+    {
+      "id": "9859ad9a-fcd3-4be7-82a3-3d2f4680fcff",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Miniature Schnauzers were bred in 19th-century Germany as farm ratters and vermin hunters, a job that rewarded alert, vocal dogs who sounded the alarm at any movement or intruder. Their terrier heritage amplifies this tendency, giving them a hair-trigger threshold for perceived threats and a deeply ingrained belief that barking is productive, purposeful work. Unlike many breeds where barking is a secondary behavior, in the Miniature Schnauzer it is hardwired into their core function — they were literally selected for generations to make noise.",
+      "new": "Barking is not a side behavior in the Miniature Schnauzer; it sits at the core of the breed's character. Their terrier heritage gives them a hair-trigger threshold for perceived threats and a deeply ingrained belief that barking is productive, purposeful work, so any movement or stranger calls for an alarm. Unlike many breeds where barking is secondary, Schnauzers were selected for generations as vermin hunters and farm alert dogs to make noise, and they still treat sounding off as their job."
+    },
+    {
+      "id": "9c1082b8-dbbe-4fc1-9e38-6632a39e9e2e",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Miniature Schnauzers were bred as versatile farm dogs and ratters in Germany, giving them a strong prey drive and a compulsive need to use their mouths to investigate, grab, and dispatch objects. Their terrier heritage means they have a naturally high energy output and an obsessive, tenacious quality — once fixated on something chewable, they commit fully. When their need for mental stimulation and physical engagement goes unmet, that drive redirects itself toward whatever is available in the environment.",
+      "new": "A compulsive need to use the mouth to investigate, grab, and dispatch objects is what lies behind a Miniature Schnauzer's destructive chewing. They have a strong prey drive, plus a naturally high energy output and an obsessive, tenacious terrier quality, so once they fixate on something chewable they commit fully. When their need for mental stimulation and physical engagement goes unmet, that drive redirects itself toward whatever is available in the environment."
+    },
+    {
+      "id": "c131c52b-3a1e-4921-8d91-d6c3f172c9f9",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Miniature Schnauzers were bred as tenacious ratters and farm dogs expected to work independently and make their own decisions — a trait that makes confinement feel fundamentally unnatural to their assertive temperament. Their strong attachment to family members, combined with a vocal nature originally used to alert farmers, means isolation in a crate often triggers persistent barking and whining as a protest rather than anxiety. Unlike more biddable breeds, Schnauzers have a stubborn, self-directed personality that causes them to resist management tools they perceive as unnecessary or unrewarding.",
+      "new": "Persistent barking and whining in the crate is usually protest rather than anxiety in a Miniature Schnauzer. Their strong attachment to family members, combined with a vocal nature that once alerted farmers, makes isolation hard to accept. Confinement also feels fundamentally unnatural to an assertive, tenacious terrier temperament made for independent decisions. Unlike more biddable breeds, Schnauzers have a stubborn, self-directed personality that resists management tools they perceive as unnecessary or unrewarding."
+    },
+    {
+      "id": "1978652c-c431-41ef-b743-fdd4bb5d24ec",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Miniature Schnauzers were bred in Germany as farm ratters and vermin hunters, giving them a deeply ingrained instinct to dig out prey from burrows and underground dens. Their terrier heritage means this digging drive is hardwired as purposeful, predatory behavior — not casual boredom. When a Miniature Schnauzer catches a scent trail from a mole, vole, or even an earthworm, the urge to excavate is nearly compulsive and feels biologically rewarding to them.",
+      "new": "When a Miniature Schnauzer catches the scent trail of a mole, vole, or even an earthworm, the urge to excavate is nearly compulsive and feels biologically rewarding. This is purposeful, predatory behavior, not casual boredom, and it comes from a deeply ingrained terrier instinct to dig prey out of burrows and underground dens. The drive is hardwired in the breed, which is why a yard can be torn up so quickly."
+    },
+    {
+      "id": "b1cdebc5-f0e1-432d-81ed-4d1dea7387b7",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Miniature Schnauzers were bred in 19th-century Germany as versatile farm dogs tasked with ratting, guarding, and working closely alongside livestock — behaviors that involved darting, chasing, and controlling movement. While they are not true herding dogs, their strong prey drive and history of controlling small, fast-moving animals translates directly into nipping at moving feet and ankles. This drive is compounded by their bold, tenacious terrier-like temperament, which makes them persistent and quick to rehearse the behavior repeatedly.",
+      "new": "Nipping at moving feet and ankles in a Miniature Schnauzer comes from a strong prey drive rather than true herding. Their long history of controlling small, fast-moving animals, through darting, chasing, and working close to livestock, translates directly into going after ankles. A bold, tenacious terrier-like temperament compounds this, making them persistent and quick to rehearse the behavior repeatedly."
+    },
+    {
+      "id": "7f14c911-1519-4602-bfe6-467f2e0abec1",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Miniature Schnauzers were bred in 19th-century Germany as working farm ratters, requiring explosive bursts of energy, quick decision-making, and relentless persistence to hunt vermin — traits that translate directly into hyperactive, impulsive behavior in a household setting. Their terrier-adjacent tenacity means they are hardwired to act first and think later, lunging at stimuli, spinning with excitement, and struggling to self-regulate when aroused. Unlike many breeds that have had impulse control bred in for cooperative work like retrieving or herding, Schnauzers were selected for independent, reactive drives that rewarded immediate physical action.",
+      "new": "Spinning with excitement, lunging at stimuli, and struggling to self-regulate when aroused are everyday signs of the Miniature Schnauzer's impulsive side. Their terrier-adjacent tenacity means they are hardwired to act first and think later. Explosive bursts of energy, quick decision-making, and relentless persistence suited vermin hunting but become hyperactive, impulsive behavior in a household. Unlike breeds with impulse control bred in for cooperative work like retrieving or herding, Schnauzers were selected for independent, reactive drives that rewarded immediate physical action."
+    },
+    {
+      "id": "1da23a1e-6275-4440-bff6-6cf713dc0164",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Miniature Schnauzers were bred as versatile farm dogs and ratters in Germany, selected specifically for bold, assertive personalities and an eagerness to engage with humans for direction and reward. This working drive translates into intense social energy and a compulsion to make direct eye contact and physical contact with people — jumping is their way of demanding the interaction their breeding wired them to seek. Coupled with their naturally high energy and extroverted temperament, Miniature Schnauzers are relentless greeters who have little natural inhibition about launching themselves at people.",
+      "new": "Miniature Schnauzers jump because they want direct eye contact and physical contact with people, and jumping is how they demand that interaction. Intense social energy, a naturally high energy level, and an extroverted temperament make them relentless greeters with little natural inhibition about launching themselves at people. Their bold, assertive personality and eagerness to engage with humans for direction and reward, wired in by their farm-dog breeding, push the habit further."
+    },
+    {
+      "id": "cd3526d6-7b57-4fae-9e5b-2925ff39dfe2",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Miniature Schnauzers were bred as versatile farm dogs and ratters, hardwired to independently investigate every scent, sound, and movement in their environment — their nose and curiosity are always working ahead of their brain. This self-directed terrier tenacity means they naturally prioritize their own agenda over their handler's pace, making loose-leash walking feel completely unnatural to them. Their bold, confident temperament amplifies this further, as they were never bred to defer to humans in the field but rather to make quick, independent decisions.",
+      "new": "A Miniature Schnauzer's nose and curiosity are always working ahead of its brain, so every scent, sound, and movement pulls it forward. This self-directed terrier tenacity means the dog prioritizes its own agenda over the handler's pace, and loose-leash walking feels completely unnatural. Their bold, confident temperament amplifies this further, since they were never bred to defer to humans in the field but to make quick, independent decisions."
+    },
+    {
+      "id": "26580416-5324-4e87-9ff4-9c39c8cb604c",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Miniature Schnauzers were bred as ratters and farm dogs in Germany, giving them a strong prey drive and a deeply ingrained instinct to chase, grab, and bite moving targets. Their terrier heritage means mouth use is not incidental — it was the entire point of their working function, and that instinct doesn't disappear simply because they now live in a suburban home. Combined with their notably high energy and sharp, reactive temperament, Mini Schnauzers tend to escalate arousal quickly, which is when nipping and mouthing becomes most intense.",
+      "new": "Nipping and mouthing become most intense in a Miniature Schnauzer when arousal escalates quickly, which this notably high-energy, sharp, reactive dog tends to do. Mouth use is not incidental in the breed. A strong prey drive and a deeply ingrained terrier instinct to chase, grab, and bite moving targets made it the entire point of their working function, and that instinct doesn't disappear simply because they now live in a suburban home."
+    },
+    {
+      "id": "03aa21e6-8e52-4d89-b242-50bb448bf85d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Miniature Schnauzers were bred as tenacious ratters and farm dogs, giving them an independent, stubborn streak that makes them slow to defer to human-set rules — including where to eliminate. Their small bladder capacity combined with a naturally high-strung, excitable temperament means they are prone to submissive urination and excitement accidents that owners often misread as deliberate defiance. Additionally, their intelligence works against training when owners are inconsistent, as Schnauzers are quick to find and exploit any loophole in the housetraining routine.",
+      "new": "Accidents in a Miniature Schnauzer often come from a small bladder capacity combined with a naturally high-strung, excitable temperament, which makes submissive urination and excitement accidents common, and owners often misread them as deliberate defiance. An independent, stubborn streak also makes the dog slow to defer to human-set rules, including where to eliminate. Their intelligence can work against training when owners are inconsistent, as Schnauzers are quick to find and exploit any loophole in the housetraining routine."
+    },
+    {
+      "id": "5be5968e-9ca9-4fb4-84d5-762d2f66ef61",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Miniature Schnauzers were bred as ratting and farm guard dogs in Germany, giving them a deeply ingrained vigilance toward anything that moves, enters their territory, or looks unfamiliar. Their alert, sentinel temperament means they are hardwired to notice, assess, and vocally announce perceived threats — a trait that translates directly into leash reactivity toward dogs, strangers, bikes, and small animals. Combined with a bold, tenacious terrier personality that refuses to back down, their reactive outbursts tend to be loud, intense, and persistent.",
+      "new": "Leash reactivity toward dogs, strangers, bikes, and small animals is the form this problem usually takes in a Miniature Schnauzer. An alert, sentinel temperament means they are hardwired to notice, assess, and vocally announce perceived threats. That comes with a deeply ingrained vigilance toward anything that moves, enters their territory, or looks unfamiliar, a legacy of ratting and farm guard work. Combined with a bold, tenacious terrier personality that refuses to back down, their outbursts tend to be loud, intense, and persistent."
+    },
+    {
+      "id": "81ace7a0-3e35-4463-b25a-f4d442ded065",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Miniature Schnauzers were bred in Germany as tenacious ratters and farm guardians, selecting for a dog that could make independent decisions while pursuing vermin — a trait that directly competes with reliable recall. Their powerful prey drive means that once a scent trail or small animal activates their hunting instincts, the cognitive 'switch' to respond to their owner's call is essentially overridden. Unlike retriever breeds wired to seek human approval, Schnauzers were bred to complete the job autonomously, making 'come' feel optional rather than compulsory.",
+      "new": "Once a scent trail or small animal activates a Miniature Schnauzer's hunting instincts, the cognitive 'switch' to respond to the owner's call is essentially overridden. Their powerful prey drive competes directly with reliable recall, along with a tenacious habit of making independent decisions while pursuing vermin. Unlike retriever breeds wired to seek human approval, Schnauzers were bred to complete the job autonomously, making 'come' feel optional rather than compulsory."
+    },
+    {
+      "id": "ab4713e4-7861-495e-aa98-5cea8665ec57",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Miniature Schnauzers were bred as working ratters and farm dogs in Germany, tasked with independently hunting, catching, and possessing vermin — a job that required them to claim and hold their quarry without giving it up. This deeply ingrained 'catch and keep' mentality transfers directly onto food, toys, and high-value objects in a domestic setting. Their strong terrier-adjacent tenacity and self-reliant decision-making mean they are hardwired to defend resources rather than defer to humans about what belongs to whom.",
+      "new": "A 'catch and keep' mentality shows up in the Miniature Schnauzer as guarding of food, toys, and high-value objects in the home. It is deeply ingrained, a carryover from independently hunting, catching, and possessing vermin without giving it up. Their strong terrier-adjacent tenacity and self-reliant decision-making mean they are hardwired to defend resources rather than defer to humans about what belongs to whom."
+    },
+    {
+      "id": "4473d396-fff4-45dd-99bb-e011e93f6c36",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Miniature Schnauzers were bred as farm ratters and close-working companions in Germany, designed to work in constant proximity to their handlers rather than independently. This tight human-bonding drive means they naturally orient their entire world around their primary person, making absence feel genuinely threatening to their sense of security. Unlike terriers bred for solo underground work, Schnauzers were selectively bred to stay engaged with and alert to their human partner at all times.",
+      "new": "Absence feels genuinely threatening to a Miniature Schnauzer's sense of security because the breed has a tight human-bonding drive and naturally orients its entire world around its primary person. Unlike terriers bred for solo underground work, Schnauzers were selectively bred to work in constant proximity to their handlers, staying engaged with and alert to their human partner at all times, rather than independently."
+    }
+  ]
+}

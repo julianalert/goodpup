@@ -1,0 +1,113 @@
+{
+  "breed_slug": "keeshond",
+  "breed_name": "Keeshond",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:18.349Z",
+  "sections": [
+    {
+      "id": "a4d90215-dadb-4d28-ab22-58fa3c36f386",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Keeshonds were bred as barge watchdogs on Dutch canals, a role that required them to alert to strangers and protect a confined territory — including other animals that didn't belong on the boat. This territorial instinct can translate into reactivity toward unfamiliar dogs, particularly in tight spaces or on-leash where the dog feels cornered. Additionally, Keeshonds are highly bonded to their human family and can develop protective behaviors that manifest as dog-directed aggression when they perceive a strange dog as a threat to that social unit.",
+      "new": "Reactivity toward unfamiliar dogs shows up most in a Keeshond when the space feels tight or the dog is on leash and feels cornered. Part of the cause is a territorial instinct, a watchdog trait that meant alerting to strangers and guarding a confined space, including other animals that didn't belong. Keeshonds are also highly bonded to their human family, and that bond can produce protective behavior that comes out as dog-directed aggression when they perceive a strange dog as a threat to their social unit."
+    },
+    {
+      "id": "0b7de47a-3a4b-403f-a455-95beef7c9231",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Keeshonden were bred for centuries as Dutch barge watchdogs, tasked specifically with alerting their owners to activity along the canals — barking was literally their job description. This deeply ingrained alerting drive means modern Keeshonden perceive nearly any environmental change, from a distant car door to a squirrel on the lawn, as something worth announcing loudly. Their strong people-bonding instinct also means they vocalize extensively when separated from their family, combining alert barking with separation-driven distress barking.",
+      "new": "Almost any change in the environment, from a distant car door to a squirrel on the lawn, is something a Keeshond feels obliged to announce loudly. That deeply ingrained alerting drive is the heart of the problem, since barking at activity was literally the job description of these watchdogs for centuries. Their strong people-bonding instinct adds a second layer, because they also vocalize extensively when separated from their family, combining alert barking with separation-driven distress barking."
+    },
+    {
+      "id": "53482f6f-83ca-48e2-866f-08a4289d58b7",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Keeshonds were bred as barge watchdogs in the Netherlands, spending their days in constant close contact with humans and always having a job to do — they are psychologically wired for human companionship and purposeful activity. When left alone or understimulated, their high social intelligence turns into anxious energy that gets redirected into chewing as a self-soothing outlet. Unlike working breeds that chew out of prey drive, Keeshond destructive chewing is almost always rooted in separation distress and boredom rather than instinct.",
+      "new": "Anxious energy is what drives most Keeshond chewing, and it grows out of high social intelligence with nowhere to go. These dogs are psychologically wired for human companionship and purposeful activity, so when they are left alone or understimulated, that energy gets redirected into chewing as a self-soothing outlet. Unlike working breeds that chew out of prey drive, Keeshond destructive chewing is almost always rooted in separation distress and boredom rather than instinct."
+    },
+    {
+      "id": "136e0992-a387-4fa5-9ab6-cf79f419b4d9",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Keeshonds were bred as Dutch barge dogs, living in close constant contact with their human families aboard canal boats — confinement away from their people is fundamentally at odds with their entire working heritage. They are exceptionally people-bonded dogs with a strong need for social proximity, meaning isolation in a crate can trigger genuine distress rather than simple stubbornness. Their history also made them highly alert watchdogs, so being enclosed in a small space where they cannot monitor their environment and family feels doubly threatening to them.",
+      "new": "Genuine distress, not simple stubbornness, is what a Keeshond often feels when isolated in a crate. These are exceptionally people-bonded dogs with a strong need for social proximity, and confinement away from their people is fundamentally at odds with how they are built. Their watchdog nature adds to it: being enclosed in a small space where they cannot monitor their environment and family feels doubly threatening to them."
+    },
+    {
+      "id": "352cf384-fa4d-4061-a3bf-e106b9609e9c",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Keeshonden were bred as watchdogs and companions aboard Dutch barges and canal boats, meaning they were never selectively developed for earth-moving work like terriers or hounds. However, their high intelligence and sensitivity to boredom means digging often emerges as a self-directed outlet when mental stimulation or social contact is insufficient. Their dense double coat also makes them prone to heat discomfort, and Keeshonden will instinctively dig cooling pits in warm weather to regulate their body temperature.",
+      "new": "Digging in Keeshonden usually comes from boredom or lack of company, and from heat. Their high intelligence and sensitivity to boredom mean digging often emerges as a self-directed outlet when mental stimulation or social contact is insufficient. Their dense double coat also makes them prone to heat discomfort, so they will instinctively dig cooling pits in warm weather to regulate body temperature. It isn't earth-moving instinct, since they were never developed for that kind of work like terriers or hounds."
+    },
+    {
+      "id": "bfc6cba1-64b8-497a-9af5-6203fc9faf89",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Keeshonds were bred as barge watchdogs on Dutch canals, spending centuries in close quarters with families and occasionally assisting with crowd control on docks — environments that rewarded alert, reactive movement toward motion. While they are not true herding dogs, their spitz heritage includes predatory motor patterns that can express as nipping at moving targets like ankles, especially when aroused or understimulated. This behavior is amplified by the Keeshond's highly social, velcro-dog nature, meaning they often redirect excitement and attention-seeking into physical contact with moving family members.",
+      "new": "Nipping at moving ankles in a Keeshond is not true herding, but it has real roots. Their spitz heritage includes predatory motor patterns that can express as nipping at moving targets, especially when the dog is aroused or understimulated, and a watchdog past that rewarded alert, reactive movement toward motion, including crowd control on docks, reinforces it. The Keeshond's highly social, velcro-dog nature amplifies the behavior, so they often redirect excitement and attention-seeking into physical contact with moving family members."
+    },
+    {
+      "id": "ecb54e53-b01d-4912-b110-b406e86d5e6d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Keeshonds were bred as barge watchdogs on Dutch riverboats, living in close quarters with their families and required to be alert, reactive, and socially engaged at all times — traits that translate directly into high arousal and difficulty settling in domestic environments. Their spitz heritage contributes a naturally intense, quick-trigger nervous system that escalates rapidly in response to stimulation. Unlike working breeds that channel energy into a specific task, Keeshonds are people-focused companion dogs whose energy is broadly directed at everything and everyone around them.",
+      "new": "High arousal and trouble settling are what Keeshond owners tend to notice first. Their spitz heritage gives them a naturally intense, quick-trigger nervous system that escalates rapidly in response to stimulation, and a watchdog's expectation of being alert, reactive, and socially engaged at all times carries straight into the home. Unlike working breeds that channel energy into a specific task, Keeshonds are people-focused companion dogs whose energy is broadly directed at everything and everyone around them."
+    },
+    {
+      "id": "ee877711-38de-48ea-8ef7-93f8849a8b78",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Keeshonden were bred for centuries as Dutch barge dogs and companion animals, living in close quarters with their human families and developing an intense, almost compulsive need for human contact and face-to-face greeting rituals. Their role was never to work independently or at a distance — their entire purpose was social bonding, which means jumping up to reach a human face is deeply hardwired greeting behavior. Combined with their natural exuberance and the breed's signature 'Keeshond smile,' this is a dog that is physically and emotionally driven to close the gap between themselves and the people they love.",
+      "new": "Reaching for a human face is hardwired greeting behavior in a Keeshond, which is why jumping up comes so naturally. These dogs have an intense, almost compulsive need for human contact and face-to-face greeting rituals, and their entire purpose of social bonding never involved working independently or at a distance. Add natural exuberance and the breed's signature 'Keeshond smile,' and you have a dog that is physically and emotionally driven to close the gap between itself and the people it loves."
+    },
+    {
+      "id": "e61c2a8c-3695-429d-b2f0-bad08a85d3ff",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Keeshonds were bred as barge watchdogs on Dutch canals, spending their days alert to every passing person, boat, and animal along busy waterways — a heritage that hardwired them to investigate and engage with everything in their environment. Their naturally outgoing, social temperament means the world on a walk is a magnetic pull of exciting stimuli they feel compelled to move toward. Unlike purpose-bred working dogs with strong handler focus, Keeshonds are people- and environment-oriented by design, making forward momentum toward interesting things their default setting.",
+      "new": "On a walk, a Keeshond feels the world as a magnetic pull of exciting stimuli it is compelled to move toward. That comes from a naturally outgoing, social temperament, plus a watchdog's alertness to every passing person, boat, and animal that hardwired them to investigate and engage with everything around them. Unlike purpose-bred working dogs with strong handler focus, Keeshonds are people- and environment-oriented by design, making forward momentum toward interesting things their default setting."
+    },
+    {
+      "id": "eb48105b-e031-4774-9c0e-479bc0f664cf",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Keeshonden were bred as Dutch barge watchdogs and companion dogs, spending centuries in close physical contact with their human families — mouth-to-hand interaction became deeply ingrained as a social bonding behavior. Their high social intelligence and people-focused nature means they use their mouths expressively to initiate play and communicate excitement, much like they would within a canine social group. Additionally, Keeshonden have a notably playful, spirited temperament that persists well into adulthood, meaning mouthing behaviors tied to arousal and engagement are more sustained than in calmer breeds.",
+      "new": "Keeshonden use their mouths expressively, and that habit runs deep. Mouth-to-hand interaction became ingrained as a social bonding behavior through centuries in close physical contact with their families. Their high social intelligence and people-focused nature mean they initiate play and communicate excitement with their mouths, much like they would within a canine social group. A notably playful, spirited temperament that persists well into adulthood also makes mouthing tied to arousal and engagement more sustained than in calmer breeds."
+    },
+    {
+      "id": "927f8e61-a172-4edd-848e-ff9b31b0f308",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Keeshonds were bred as Dutch barge dogs, living in close quarters with their owners and performing watchdog duties — this created a breed that is hyper-attuned to human emotion and easily distracted by social stimulation, causing them to forget mid-routine why they went outside. Their dense double coat also makes them sensitive to rain and cold weather, leading to strong resistance to eliminating outdoors in unfavorable conditions, a trait that traces back to their North Sea climate adaptations. Additionally, Keeshonds are known for their 'Keeshond smile' submissive grinning and excitement urination, which is a distinct breed-specific challenge layered on top of standard potty training.",
+      "new": "Several obstacles stack up at once when housetraining a Keeshond. Being hyper-attuned to human emotion and easily distracted by social stimulation, they can forget mid-routine why they went outside. Their dense double coat makes them sensitive to rain and cold, leading to strong resistance to eliminating outdoors in unfavorable conditions, a trait tied to their North Sea climate adaptations. On top of that, the 'Keeshond smile' submissive grinning and excitement urination are a distinct breed-specific challenge layered on top of standard potty training."
+    },
+    {
+      "id": "59126f9c-7dd7-416e-b75e-020502d9041c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Keeshonds were bred as barge watchdogs on Dutch riverboats, responsible for alerting their handlers to approaching vessels, strangers, and unusual activity — making alarm barking and heightened environmental awareness deeply hardwired traits. Their strong bond with a single family unit means that unfamiliar dogs and people outside that circle can trigger genuine threat assessments rather than simple curiosity. Combined with their sensitivity and emotional attunement to human anxiety, Keeshonds can easily escalate reactive responses when owners inadvertently signal that a trigger is something to worry about.",
+      "new": "Alarm barking and heightened environmental awareness are deeply hardwired in the Keeshond, and they sit behind most reactive episodes. A strong bond with a single family unit means unfamiliar dogs and people outside that circle can trigger genuine threat assessments rather than simple curiosity. The breed's watchdog job of alerting handlers to approaching vessels and strangers feeds this, and their sensitivity and emotional attunement to human anxiety mean reactive responses easily escalate when owners inadvertently signal that a trigger is something to worry about."
+    },
+    {
+      "id": "e35cc39f-1dbf-4207-bbf4-c65a44c536e1",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Keeshonden were bred as Dutch barge watchdogs, spending their days patrolling a confined vessel while remaining highly attuned to their surrounding environment — every passing boat, bird, and person warranted investigation. This environmental curiosity, combined with their spitz heritage that hardwired independent decision-making, means a Keeshond off-leash can rapidly lock onto a stimulus and tune out their owner entirely. Unlike retrievers bred for handler focus, the Keeshond's historical job rewarded self-initiated alertness, not waiting for human direction.",
+      "new": "A Keeshond off leash can rapidly lock onto a stimulus and tune out its owner entirely. Environmental curiosity is part of the cause, since every passing boat, bird, and person once warranted investigation. Their spitz heritage also hardwired independent decision-making, and unlike retrievers bred for handler focus, the Keeshond's historical job rewarded self-initiated alertness, not waiting for human direction."
+    },
+    {
+      "id": "35cac30f-8dd3-41da-8dee-027a89ef6ebc",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Keeshonden were bred as barge watchdogs on Dutch riverboats, where they were responsible for alerting their working-class owners to intruders and protecting the vessel's limited resources in tight quarters. This watchdog heritage instilled a sense of ownership over their immediate environment and possessions that can manifest as resource guarding, particularly around food and resting spots. Unlike herding or hunting breeds, their drive is rooted in spatial and territorial awareness rather than prey instinct, making their guarding style more about proximity and surveillance than intense predatory fixation.",
+      "new": "Guarding in Keeshonden tends to center on food and resting spots, and it grows from a sense of ownership over their immediate environment and possessions. That comes from a watchdog heritage of protecting a vessel's limited resources in tight quarters. Unlike herding or hunting breeds, their drive is rooted in spatial and territorial awareness rather than prey instinct, making their guarding style more about proximity and surveillance than intense predatory fixation."
+    },
+    {
+      "id": "5e418d43-c598-4d9c-acf9-82128a242519",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Keeshonds were bred for centuries as Dutch barge dogs, living in constant close quarters with their human families as both companion and watchdog — solitude was never part of their working life. This extreme human-bonding history means their nervous system is literally wired to expect constant human presence, making isolation feel genuinely alarming rather than merely unpleasant. Unlike working breeds that had independent jobs to do, the Keeshond's entire purpose was companionship, leaving them with virtually no biological framework for coping alone.",
+      "new": "Being alone feels genuinely alarming to a Keeshond rather than merely unpleasant, because their nervous system is literally wired to expect constant human presence. Centuries as companion and watchdog in close quarters with families meant solitude was never part of their working life. Unlike working breeds that had independent jobs to do, the Keeshond's entire purpose was companionship, leaving them with virtually no biological framework for coping alone."
+    }
+  ]
+}

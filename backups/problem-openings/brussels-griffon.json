@@ -1,0 +1,113 @@
+{
+  "breed_slug": "brussels-griffon",
+  "breed_name": "Brussels Griffon",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:35.156Z",
+  "sections": [
+    {
+      "id": "b957db15-5029-47b0-8361-759950b372b8",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Brussels Griffons were originally bred as tenacious stable ratters in Belgium, giving them a scrappy, fearless temperament that punches well above their weight class. Despite their tiny size, they carry a big-dog mentality and will readily challenge dogs many times their size, showing little of the deference most small dogs display. Their strong personality and low threshold for perceived social threats — combined with being frequently carried or over-coddled — creates a dog that has never learned to negotiate canine social hierarchies appropriately.",
+      "new": "A Griffon will readily challenge dogs many times its size, showing little of the deference most small dogs display, and that big-dog mentality is where trouble with other dogs starts. Their strong personality and low threshold for perceived social threats leave them quick to bristle, and being frequently carried or over-coddled makes it worse, because the dog never learns to negotiate canine social hierarchies appropriately. Their scrappy, fearless, tenacious ratter temperament punches well above its weight class."
+    },
+    {
+      "id": "571b7848-09f4-4143-a95f-cd0da36561fc",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Brussels Griffons were originally bred as stable ratters and watchdogs in 19th-century Belgian carriage houses, hardwired to sound the alarm at every intruder, rodent, or disturbance. Their acute sensitivity to environmental stimuli combined with an outsized personality in a tiny body means they perceive themselves as the primary guardian of the household and vocalize accordingly. This is further compounded by their extreme attachment to their owners — a trait selectively amplified when they transitioned from working dogs to companion dogs of Belgian nobility — making separation, perceived threats, or even minor changes in routine a trigger for persistent barking.",
+      "new": "Griffons sound the alarm at every intruder, rodent, or disturbance, because they perceive themselves as the primary guardian of the household. Their acute sensitivity to environmental stimuli, combined with an outsized personality in a tiny body, makes them vocalize accordingly, a watchdog trait that was hardwired in. Their extreme attachment to their owners, amplified over generations of companion life, adds another layer: separation, perceived threats, or even minor changes in routine can trigger persistent barking."
+    },
+    {
+      "id": "773cb996-9fb4-4ffc-bd6c-27030e3d37c5",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Brussels Griffons were originally bred as ratters in Belgian stables, giving them a tenacious, investigative drive that expresses itself through mouthing and shredding objects when understimulated. Their toy-breed status masks a surprisingly high mental energy requirement, and when that cognitive need goes unmet, chewing becomes a self-rewarding outlet. Additionally, their famously velcro-like attachment to owners means any period of separation — even brief ones — can trigger anxiety-driven destructive chewing.",
+      "new": "Mouthing and shredding objects is how a understimulated Griffon expresses its tenacious, investigative ratter drive. Their toy-breed status masks a surprisingly high mental energy requirement, and when that cognitive need goes unmet, chewing becomes a self-rewarding outlet. Additionally, their famously velcro-like attachment to owners means any period of separation, even a brief one, can trigger anxiety-driven destructive chewing."
+    },
+    {
+      "id": "9bcc746d-5c8b-4648-b05a-97173d9ef6f6",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Brussels Griffons were bred as companion dogs who slept in the beds of Belgian coachmen, meaning close human contact is literally woven into their genetic purpose. Unlike working breeds that tolerate solitude, Griffons developed an intense human-bonding drive that makes physical separation feel genuinely threatening to them. Their small size also means they were almost never required to work independently, leaving them with virtually no instinct for self-soothing or solitary rest.",
+      "new": "Physical separation feels genuinely threatening to a Griffon, which is why a crate door can provoke so much distress. Close human contact is woven into the breed, and the intense human-bonding drive that came from sleeping in the beds of coachmen makes this dog quite unlike working breeds that tolerate solitude. Their small size also means they were almost never required to work independently, leaving them with virtually no instinct for self-soothing or solitary rest."
+    },
+    {
+      "id": "32ec4d44-7660-41b6-91cf-0aaf6df49270",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Brussels Griffons were originally bred in Belgium as stable ratters, tasked with hunting and flushing out rodents and vermin from hay and ground burrows — digging is a deeply embedded prey-drive behavior for this breed. Their terrier-like heritage means they retain an instinct to investigate, scratch, and excavate anything that smells alive underground, even in a suburban backyard. Combined with their curious, high-energy temperament, boredom or the scent of a small animal can trigger obsessive digging episodes.",
+      "new": "Digging is a deeply embedded prey-drive behavior for the Griffon, even in a suburban backyard. Their terrier-like heritage leaves them with an instinct to investigate, scratch, and excavate anything that smells alive underground, a leftover from flushing rodents out of hay and ground burrows. Combined with their curious, high-energy temperament, boredom or the scent of a small animal can trigger obsessive digging episodes."
+    },
+    {
+      "id": "574dee69-cd24-49d5-8496-5d434a41af83",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Brussels Griffons were originally bred as ratters and stable dogs in Belgium, giving them a prey-driven, tenacious temperament that can redirect into nipping at moving feet and ankles. Unlike true herding breeds, their nipping stems from terrier-like predatory chase instincts rather than a herding drive — fast-moving feet trigger the same pursuit response they once used to chase rodents. Their outsized personality and stubbornness in a small body means this behavior, once self-rewarded by the excitement of the chase, becomes quickly entrenched.",
+      "new": "Fast-moving feet set off the same pursuit response a Griffon once used on rodents, which is why this breed nips at ankles. It isn't a herding drive; unlike true herding breeds, the nipping stems from terrier-like predatory chase instincts, and it can redirect from a prey-driven, tenacious temperament. Their outsized personality and stubbornness in a small body mean the behavior, once self-rewarded by the excitement of the chase, becomes quickly entrenched."
+    },
+    {
+      "id": "bd1be18c-c0c8-4939-bef3-ba81e48eacbe",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Brussels Griffons were bred as ratters in Belgian stables, requiring quick reflexes, explosive bursts of energy, and a hair-trigger response to movement — traits that translate directly into impulsive, reactive behavior in the home. Despite their tiny size, they carry a working terrier-like intensity that owners consistently underestimate, assuming a small dog equals a calm dog. Their strong attachment to human companions also amplifies arousal levels, as they feed off household energy and escalate quickly when stimulation is high.",
+      "new": "Quick reflexes, explosive bursts of energy, and a hair-trigger response to movement translate directly into impulsive, reactive behavior in a Griffon at home. Owners consistently underestimate the working terrier-like intensity behind that tiny size, assuming a small dog equals a calm dog. Their strong attachment to human companions also amplifies arousal levels, as they feed off household energy and escalate quickly when stimulation is high."
+    },
+    {
+      "id": "48c72846-a456-4c71-81e4-605bd1ab1cb0",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Brussels Griffons were bred as companion dogs in Belgian stables, selected specifically to bond intensely with humans and seek constant close contact — jumping is a natural extension of this desperate need for face-level connection. Their toy-breed size means owners rarely took the behavior seriously during puppyhood, allowing it to become deeply ingrained before correction was ever considered. Additionally, Griffons are highly emotionally reactive dogs who escalate greeting behaviors dramatically when excited, making jumping a reflexive social expression rather than a deliberate choice.",
+      "new": "For a Griffon, jumping is a natural extension of a desperate need for face-level connection, since the breed bonds intensely with humans and seeks constant close contact. Their toy-breed size means owners rarely took the behavior seriously during puppyhood, allowing it to become deeply ingrained before correction was ever considered. Additionally, Griffons are highly emotionally reactive dogs who escalate greeting behaviors dramatically when excited, making jumping a reflexive social expression rather than a deliberate choice."
+    },
+    {
+      "id": "db79d40b-fc33-4a97-b0db-74dcd8d65574",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Brussels Griffons were originally bred as ratters in Belgian stables, giving them a terrier-like tenacity and an intense drive to investigate every scent and movement in their environment. Despite their small size, they carry a bold, almost arrogant confidence that leads them to charge forward on leash as though they were a much larger working dog. Their strong-willed, emotionally sensitive temperament means they bond deeply with their owners but simultaneously resist any perceived restriction on their autonomy.",
+      "new": "Charging forward on leash as though they were a much larger working dog comes from a bold, almost arrogant confidence that Griffons carry despite their small size. Terrier-like tenacity and an intense drive to investigate every scent and movement in their environment keep them leaning into the line. Their strong-willed, emotionally sensitive temperament means they bond deeply with their owners but simultaneously resist any perceived restriction on their autonomy."
+    },
+    {
+      "id": "eea86299-99d1-4ffe-9720-65cc1e64c2fc",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Brussels Griffons were originally bred as ratters in Belgian stables, giving them a tenacious, mouthy drive that remains deeply embedded in the breed. Their terrier-like temperament means they interact with the world through their mouth and are quick to use it when overstimulated, frustrated, or seeking attention. Combined with their big-dog personality in a small body, Griffons often don't self-regulate arousal well, making nipping a go-to communication tool.",
+      "new": "Griffons interact with the world through their mouths, and they are quick to use them when overstimulated, frustrated, or seeking attention. That mouthy, tenacious drive is terrier-like and remains deeply embedded in the breed. Combined with their big-dog personality in a small body, Griffons often don't self-regulate arousal well, making nipping a go-to communication tool."
+    },
+    {
+      "id": "0e8fd20e-012d-42e8-ad54-d47c336e2ceb",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Brussels Griffons were bred as stable ratters in Belgium, spending their working lives in loose, unstructured environments where eliminating wherever convenient was never a problem. Unlike working dogs bred to operate in close partnership with humans under strict behavioral expectations, Griffons developed an independent streak and a low threshold for discomfort, meaning they will readily choose to relieve themselves indoors rather than tolerate cold, rain, or even mild inconvenience. Their toy breed physiology compounds this further, as a smaller bladder capacity means genuinely shorter hold times that owners frequently underestimate.",
+      "new": "A Griffon will readily choose to relieve itself indoors rather than tolerate cold, rain, or even mild inconvenience, because the breed has an independent streak and a low threshold for discomfort. Unlike working dogs expected to operate in close partnership with humans under strict behavioral expectations, these dogs came from loose, unstructured environments where eliminating wherever convenient was never a problem. Their toy breed physiology compounds this further, as a smaller bladder capacity means genuinely shorter hold times that owners frequently underestimate."
+    },
+    {
+      "id": "7f9f20da-00cd-4724-92e1-0706bb42c1e6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Brussels Griffons were originally bred as rat-catching stable dogs in Belgium, giving them a sharp, vigilant awareness of their environment and a strong instinct to react to movement and unfamiliar stimuli. Their later role as cherished companion dogs intensified their bond with a single person or household, making the outside world feel particularly threatening and unpredictable. Combined with their surprisingly bold temperament packed into a tiny body, they are quick to go over threshold and vocal about perceived threats.",
+      "new": "Griffons are quick to go over threshold and vocal about perceived threats, a result of a bold temperament packed into a tiny body. A sharp, vigilant awareness of their environment gives them a strong instinct to react to movement and unfamiliar stimuli, a trait from their rat-catching background. Their role as cherished companions intensified their bond with a single person or household, making the outside world feel particularly threatening and unpredictable."
+    },
+    {
+      "id": "33172145-15b4-4bbc-b609-591d6a5f93f0",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Brussels Griffons were bred as ratting dogs in Belgian stables, a job that rewarded independent decision-making and self-directed pursuit — not waiting for human commands. Despite their companion dog evolution, that stubborn, self-reliant streak remains hardwired, meaning a Griffon who spots something interesting will prioritize their own agenda over your recall cue every time. They are also intensely sensitive and emotionally reactive dogs, which means a poorly timed or frustrated recall attempt can cause them to shut down or actively avoid the owner rather than comply.",
+      "new": "A Griffon who spots something interesting will prioritize its own agenda over your recall cue every time, thanks to a stubborn, self-reliant streak that remains hardwired. That streak comes from ratting work that rewarded independent decision-making and self-directed pursuit rather than waiting for human commands, and it persists despite the breed's companion dog evolution. They are also intensely sensitive and emotionally reactive dogs, which means a poorly timed or frustrated recall attempt can cause them to shut down or actively avoid the owner rather than comply."
+    },
+    {
+      "id": "2b348d68-35fc-4179-8064-a997f2413e03",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Brussels Griffons were bred as tenacious ratters in Belgian stables, a job that rewarded self-sufficiency and possessive drive over food and prey items. Their small size has historically made them vulnerable to resource loss around larger animals and humans, which has amplified an instinctive 'hold and defend' mentality around valued items. Combined with their famously strong-willed, almost terrier-like personality, Griffons are dogs who genuinely believe ownership is nine-tenths of the law.",
+      "new": "Griffons are dogs who genuinely believe ownership is nine-tenths of the law, and that conviction pairs a famously strong-willed, almost terrier-like personality with a possessive drive over food and prey items. Their small size has historically made them vulnerable to resource loss around larger animals and humans, which has amplified an instinctive 'hold and defend' mentality around valued items. Self-sufficiency has long served this breed well."
+    },
+    {
+      "id": "f61c7252-b56f-4ac2-980a-ae0ba3d0ca82",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Brussels Griffons were bred specifically to be close companions to Belgian coachmen, spending virtually every waking hour in physical proximity to a single person — their entire genetic purpose is human attachment. Unlike working breeds that can self-occupy, Griffons have no independent job or drive to fall back on when left alone, making solitude feel genuinely contrary to their instincts. Their unusually human-like emotional sensitivity, noted across the breed for centuries, means they don't simply wait out an absence — they experience it as a crisis.",
+      "new": "To a Griffon, an absence is not something to wait out but a crisis, because their unusually human-like emotional sensitivity, noted across the breed for centuries, makes solitude feel genuinely contrary to their instincts. Human attachment is the whole point of this dog, a genetic purpose shaped by close companionship with a single person nearly every waking hour. Unlike working breeds that can self-occupy, Griffons have no independent job or drive to fall back on when left alone."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "maltese",
+  "breed_name": "Maltese",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:47.153Z",
+  "sections": [
+    {
+      "id": "95f06162-3bba-45dc-8d88-40b53a95c507",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Maltese were bred as companion lap dogs for aristocratic households, which means they developed a strong sense of personal space and a surprisingly bold, confident temperament disproportionate to their tiny size. This 'big dog in a small body' psychology makes them quick to challenge other dogs rather than defer, as they were never selectively bred for pack work or cooperative social behavior. Their centuries of close human bonding also means they can become intensely possessive of their owners, triggering reactive aggression when other dogs approach what they perceive as their person.",
+      "new": "A bold, confident streak far out of proportion to their tiny size makes Maltese quick to challenge other dogs rather than defer. This 'big dog in a small body' psychology comes with a strong sense of personal space, and they were never selectively bred for pack work or cooperative social behavior. Centuries of close human bonding also mean they can become intensely possessive of their owners, and that possessiveness can trigger reactive aggression when another dog approaches what they perceive as their person."
+    },
+    {
+      "id": "973f85ec-2fdd-4c71-9da5-acdbd69368a9",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Maltese were bred for centuries as companion and lapdog royalty, selected specifically to be alert and vocal — their bark was their primary value as a watchdog in noble households. This deep-seated alerting instinct means they are hardwired to vocalize at any perceived change in their environment, from a doorbell to a leaf blowing past a window. Combined with their intense human-bonding drive, Maltese also bark as a primary communication tool to maintain proximity to their owners, making the behavior doubly reinforced.",
+      "new": "Any perceived change in the environment, from a doorbell to a leaf blowing past a window, can set a Maltese off, because they are hardwired to vocalize at it. That alerting instinct was selected for in noble households, where the bark was their primary value as a watchdog. On top of that, their intense human-bonding drive makes barking a primary communication tool for staying close to their owners, so the behavior is doubly reinforced."
+    },
+    {
+      "id": "25d3b911-1541-4413-8718-99fc4e2ee70b",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Maltese were bred for centuries as companion dogs to nobility, meaning their entire purpose was close human contact — prolonged separation or inactivity triggers significant anxiety that often manifests as destructive chewing. Despite their small size, they are alert, mentally active dogs who become easily under-stimulated in quiet households that underestimate their need for engagement. Their strong attachment bonds, while endearing, make them particularly prone to separation-related chewing when left alone even for short periods.",
+      "new": "Prolonged separation or inactivity triggers significant anxiety in a Maltese, and that anxiety often shows up as destructive chewing. Despite their small size, they are alert, mentally active dogs who become easily under-stimulated in quiet households that underestimate their need for engagement. Their strong attachment bonds, while endearing, make them particularly prone to separation-related chewing when left alone even for short periods."
+    },
+    {
+      "id": "eb2402c3-16d1-43d1-98a0-4673db867033",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Maltese were bred for centuries as lap companions to royalty and nobility, meaning their entire genetic purpose revolves around constant human proximity and physical contact. Unlike working breeds that can self-occupy, the Maltese brain is literally wired to treat separation from their person as a threat signal. This deep attachment drive, combined with their reputation for vocalizing distress, makes confinement feel genuinely alarming rather than merely inconvenient to this breed.",
+      "new": "Confinement feels genuinely alarming to a Maltese rather than merely inconvenient. Unlike working breeds that can self-occupy, the Maltese brain is literally wired to treat separation from their person as a threat signal, and their entire genetic purpose revolves around constant human proximity and physical contact. Combine that deep attachment drive with their reputation for vocalizing distress, and a closed crate becomes a very hard sell."
+    },
+    {
+      "id": "d2ef9b3d-f94e-4254-b604-3f9990421366",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Maltese were bred as ancient companion dogs for Mediterranean nobility, but their ancestors likely worked alongside humans in port cities where scavenging and exploratory behaviors were advantageous for survival. While not a purpose-bred earth dog, their terrier-adjacent lineage and high sensitivity to boredom and anxiety means digging often emerges as a self-soothing or attention-seeking outlet. The Maltese's strong emotional attunement to their owners also means stress and separation anxiety — both powerful digging triggers — are disproportionately common in this breed.",
+      "new": "Digging in a Maltese often emerges as a self-soothing or attention-seeking outlet, because they are highly sensitive to boredom and anxiety. They are not a purpose-bred earth dog, but their terrier-adjacent lineage, and ancestors who likely scavenged and explored in port cities alongside people, add to the urge. Their strong emotional attunement to their owners also means stress and separation anxiety, both powerful digging triggers, are disproportionately common in this breed."
+    },
+    {
+      "id": "0e424bed-3671-4374-9b15-10b4f9c14a8d",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Maltese was bred exclusively as a companion lapdog for Mediterranean aristocracy, meaning they carry virtually no herding instinct in their genetic lineage. When ankle nipping does occur in Maltese, it is almost always rooted in overexcitement, play mouthing, or attention-seeking behavior rather than any true herding drive. Their long history of close human bonding makes them highly reactive to movement and stimulation, which can manifest as nipping at feet during high-energy moments.",
+      "new": "When ankle nipping does occur in a Maltese, it is almost always rooted in overexcitement, play mouthing, or attention-seeking rather than any true herding drive, since they carry virtually no herding instinct in their lineage. What they do have is a close bond with people that makes them highly reactive to movement and stimulation. That can come out as nipping at feet during high-energy moments."
+    },
+    {
+      "id": "b742eebd-230b-4f8d-b570-c436aa91e2d6",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Maltese were bred for centuries as companion dogs to aristocracy, selected specifically to be alert, engaging, and responsive to human attention — traits that easily tip into frantic, overstimulated behavior when not properly channeled. Despite their tiny size, they carry a surprisingly bold, energetic temperament with a hair-trigger arousal response, meaning they escalate quickly from calm to zoomies or frenzied barking with minimal provocation. Their deep drive to solicit and hold human attention also makes impulse control difficult, as any interaction — even correction — can feel like a reward to them.",
+      "new": "Frantic, overstimulated behavior comes easily to a Maltese, whose alert, engaging, attention-focused traits tip over when not properly channeled. Despite their tiny size, they have a surprisingly bold, energetic temperament with a hair-trigger arousal response, so they escalate quickly from calm to zoomies or frenzied barking with minimal provocation. Their deep drive to solicit and hold human attention also makes impulse control difficult, as any interaction, even correction, can feel like a reward."
+    },
+    {
+      "id": "4953788c-0d1f-4a69-96d8-412927ee3f92",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Maltese were bred for centuries as pure companion dogs to aristocrats and royalty, making human proximity and attention-seeking deeply hardwired into their genetic makeup. Unlike working breeds that have competing drives, the Maltese has one primary drive: human connection. Their small stature also means jumping brings them physically closer to faces and hands, and it has historically worked remarkably well at getting the lap time they were literally bred for.",
+      "new": "Human connection is the Maltese's one primary drive, and jumping serves it directly. Unlike working breeds with competing drives, they have deeply hardwired proximity and attention-seeking. Their small stature also means a jump brings them physically closer to faces and hands, and it has historically worked remarkably well at getting the lap time they were literally bred for."
+    },
+    {
+      "id": "e627ff4d-4257-423f-984e-57223389272e",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Maltese were bred as companion lap dogs for Maltese and Mediterranean aristocracy, spending centuries in close proximity to humans indoors — making outdoor environments genuinely novel and overstimulating for them. Despite their small size, they carry a surprisingly bold, curious temperament that causes them to charge toward anything interesting with little sense of self-restraint. Their long history of being indulged by owners who found their pulling 'adorable' due to their tiny stature has also reinforced the behavior across generations of selective breeding toward a confident, attention-seeking personality.",
+      "new": "Charging toward anything interesting with little self-restraint is typical of the Maltese, who has a surprisingly bold, curious temperament despite a tiny frame. Outdoor environments can also feel genuinely novel and overstimulating, since the breed spent centuries in close proximity to humans indoors. Owners who found the pulling 'adorable' because of their tiny stature have reinforced it too, across generations of selective breeding toward a confident, attention-seeking personality."
+    },
+    {
+      "id": "2472ee1f-1f91-4384-8ec2-691af0021301",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Maltese were bred as aristocratic lap companions for centuries, a role that rewarded persistent, attention-seeking behaviors — including using their mouths to demand engagement. Unlike working breeds, Maltese never had a strong bite inhibition refined through roughhousing with littermates in a working context, making them slower to self-regulate oral pressure. Their small size also means owners rarely take early nipping seriously, allowing the habit to become deeply ingrained before it's addressed.",
+      "new": "Using the mouth to demand engagement comes naturally to a Maltese, because persistent, attention-seeking behaviors were rewarded in their lap-companion role. Unlike working breeds, they never had a strong bite inhibition refined through roughhousing with littermates in a working context, so they are slower to self-regulate oral pressure. Their small size also means owners rarely take early nipping seriously, allowing the habit to become deeply ingrained before it's addressed."
+    },
+    {
+      "id": "53e7e340-ffe0-4014-9d96-201694b7fb07",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Maltese were bred for centuries as pampered lap companions in Mediterranean noble households, meaning they were never selectively pressured to perform outdoor elimination — shelter, warmth, and proximity to humans were always their priority over outdoor routines. Their tiny bladders physically hold very little urine, and their small body size means signals between the brain and bladder travel faster, leaving almost no warning window between the urge to go and the act itself. Additionally, the Maltese's deep desire to please can work against potty training when owners inadvertently reward indoor accidents with attention, even negative attention.",
+      "new": "A Maltese's tiny bladder physically holds very little urine, and their small body size means signals between the brain and bladder travel faster, leaving almost no warning window between the urge to go and the act itself. They were also never selectively pressured to perform outdoor elimination, since shelter, warmth, and proximity to humans always came first. On top of that, their deep desire to please can work against potty training when owners inadvertently reward indoor accidents with attention, even negative attention."
+    },
+    {
+      "id": "91479243-7344-473a-84ac-5bdc092111e9",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Maltese were bred for centuries as companion dogs to Maltese nobility, which means their entire genetic purpose was to be hyper-attuned to their owner's emotional state and immediate environment — a trait that easily tips into hypervigilance and reactive alarm barking. Despite their small size, Maltese carry a surprisingly bold and tenacious temperament, meaning they do not default to avoidance when startled; they go on offense. Their long history as lap dogs with limited exposure to the outside world means their threshold for perceiving strangers, dogs, and novel stimuli as threats is genetically lower than many working breeds.",
+      "new": "Hypervigilance and reactive alarm barking come easily to a Maltese, whose genetic purpose was to be hyper-attuned to an owner's emotional state and immediate environment. Despite their small size, they have a surprisingly bold and tenacious temperament, so they do not default to avoidance when startled; they go on offense. Limited exposure to the outside world over a long history as lap dogs also means their threshold for perceiving strangers, dogs, and novel stimuli as threats is genetically lower than many working breeds."
+    },
+    {
+      "id": "0be3a5ed-ac10-4b11-a561-9bc90c50c3ee",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Maltese were bred for centuries as companion dogs to nobility, selected specifically to stay close to their owners and thrive in lap-dog roles — yet this same closeness created an independent, self-sufficient streak that kicks in the moment something more interesting than their owner appears. Their small size and low prey drive can mislead owners into thinking recall isn't critical, but Maltese are surprisingly bold and curious explorers who will confidently wander when their interest is piqued. Additionally, their history of being fussed over and catered to means they've learned that ignoring commands often carries no real consequence.",
+      "new": "A self-sufficient streak kicks in the moment something more interesting than the owner appears, and that is odd for a breed selected to stay close and thrive in lap-dog roles. Their small size and low prey drive can mislead owners into thinking recall isn't critical, but Maltese are surprisingly bold, curious explorers who will confidently wander when their interest is piqued. Being fussed over and catered to has also taught them that ignoring commands often carries no real consequence."
+    },
+    {
+      "id": "5c4459bb-3d40-4ad9-90c7-84d19469a4a6",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Maltese were bred for centuries as treasured companion dogs to nobility and aristocracy, meaning they learned early that proximity to humans and possession of comfort resources was linked to survival and status. This deeply ingrained sense of 'what's mine stays mine' can make them surprisingly assertive despite their small size. Additionally, their history as lap dogs means they can develop intense possessiveness over their primary caregiver, treating that person almost like a resource to be guarded.",
+      "new": "A deeply ingrained sense of 'what's mine stays mine' can make a Maltese surprisingly assertive despite their small size. Over centuries, proximity to humans and possession of comfort resources were linked to survival and status, and the dogs learned that early. Their lap-dog background also means they can develop intense possessiveness over their primary caregiver, treating that person almost like a resource to be guarded."
+    },
+    {
+      "id": "042fa41b-f1e9-4564-8e47-045232b3287f",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Maltese were bred for centuries as pure companion dogs to Maltese nobility, with their entire genetic purpose being to bond intensely with one person and remain physically close at all times. Unlike working breeds that have independent tasks in their DNA, the Maltese has no 'job' other than human proximity, making solitude feel genuinely unnatural and threatening to them. This extreme people-orientation means their nervous system is wired to treat separation as a survival-level stressor rather than a minor inconvenience.",
+      "new": "Solitude feels genuinely unnatural and threatening to a Maltese, whose nervous system is wired to treat separation as a survival-level stressor rather than a minor inconvenience. Unlike working breeds with independent tasks in their DNA, they have no 'job' other than human proximity. That extreme people-orientation, a drive to bond intensely with one person and stay physically close at all times, is the root of the problem."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "sheepadoodle",
+  "breed_name": "Sheepadoodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:19:36.248Z",
+  "sections": [
+    {
+      "id": "cc3eb68b-10f8-4fce-ae2b-de070b3587c8",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's strong herding instinct, which can manifest as controlling, pushy, or corrective behavior toward other dogs who don't 'comply' with their attempts to direct movement and space. The Poodle side contributes high intelligence and sensitivity, meaning a single negative dog interaction can be catalogued and generalized into a broader reactive pattern faster than in less cognitively complex breeds. This combination creates a dog that may read neutral dog behavior as a challenge to their instinct to control social dynamics.",
+      "new": "A dog that bosses, blocks, or snaps at other dogs who won't \"comply\" is usually acting on a strong urge to direct movement and space, and in the Sheepadoodle that urge comes from the Old English Sheepdog's herding instinct. The Poodle side contributes high intelligence and sensitivity, meaning a single negative dog interaction can be catalogued and generalized into a broader reactive pattern faster than in less cognitively complex breeds. This combination creates a dog that may read neutral dog behavior as a challenge to their instinct to control social dynamics."
+    },
+    {
+      "id": "52669070-c9bc-49e1-8b9f-f23bea27be48",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog side, a breed historically selected to bark as a communication and control tool while managing livestock. The Poodle contribution adds high intelligence and alertness, creating a dog that is both highly sensitive to environmental stimuli and highly motivated to vocalize about it. This combination produces a dog that feels genuinely compelled to 'report' on everything it notices — strangers, movement, sounds, and perceived disruptions to its perceived 'flock,' which is usually the family.",
+      "new": "Feeling compelled to \"report\" on everything is what drives a Sheepadoodle's barking: strangers, movement, sounds, and perceived disruptions to its perceived \"flock,\" which is usually the family. The Old English Sheepdog side supplies strong herding instincts, and barking is a communication and control tool for that kind of dog. The Poodle contribution adds high intelligence and alertness, creating a dog that is both highly sensitive to environmental stimuli and highly motivated to vocalize about it."
+    },
+    {
+      "id": "48b978ff-ce1c-4f7c-be8c-92edb53bd279",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's deeply ingrained herding instincts and the Poodle's high working intelligence, creating a dog that was bred to be mentally and physically active for hours at a time. When that drive has nowhere to go, chewing becomes a self-soothing outlet that satisfies both the oral fixation common in working breeds and the need for mental stimulation. The Poodle side amplifies the problem by adding problem-solving curiosity, meaning a bored Sheepadoodle won't just chew — it will systematically seek out the most interesting or scented objects in the home.",
+      "new": "Chewing becomes a self-soothing outlet in a Sheepadoodle whenever mental and physical drive has nowhere to go, satisfying both the oral fixation common in working breeds and the need for mental stimulation. The herding instincts of the Old English Sheepdog and the Poodle's high working intelligence make this a dog built to stay active for hours at a time. The Poodle side amplifies the problem by adding problem-solving curiosity, meaning a bored Sheepadoodle won't just chew; it will systematically seek out the most interesting or scented objects in the home."
+    },
+    {
+      "id": "68097114-e6e9-4ce1-8c82-37cdb076937e",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog side, which historically worked in open fields alongside humans all day — confinement is deeply unnatural to this working drive. The Poodle influence adds high emotional sensitivity and an intense need for social connection, meaning isolation in a crate can trigger genuine distress rather than simple protest. This combination creates a dog that experiences crating not just as boredom, but as a conflict between their working-dog identity and their need for constant human proximity.",
+      "new": "Isolation in a crate can trigger genuine distress rather than simple protest in a Sheepadoodle, because the Poodle influence adds high emotional sensitivity and an intense need for social connection. Confinement also runs against the herding drive from the Old English Sheepdog side, which is wired for working in open fields alongside humans all day. This combination creates a dog that experiences crating not just as boredom, but as a conflict between their working-dog identity and their need for constant human proximity."
+    },
+    {
+      "id": "f91f6ec4-6415-4ea9-8a6d-daabd0bf64a1",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Sheepadoodles inherit strong working instincts from the Old English Sheepdog side, a breed historically tasked with herding across open terrain and bred with high physical and mental stamina. Poodles contribute exceptional intelligence and problem-solving drives that, when understimulated, redirect into environmental manipulation like digging. The combination creates a dog with both the physical energy to dig persistently and the cognitive restlessness to turn it into a self-rewarding hobby.",
+      "new": "Digging turns into a self-rewarding hobby for an understimulated Sheepadoodle, which has both the physical energy to dig persistently and the cognitive restlessness to keep at it. Poodles contribute exceptional intelligence and problem-solving drives that, when unmet, redirect into environmental manipulation. The Old English Sheepdog side adds high physical and mental stamina, so there is plenty of fuel behind the behavior."
+    },
+    {
+      "id": "d15336e8-a7d9-4b28-8ee9-1c32b6187203",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog parent, a breed historically bred to move and control livestock through nipping, stalking, and circling behaviors. Unlike Border Collies who herd with eye contact and body pressure, OES herding style is more physical and contact-driven, making ankle nipping particularly prominent in this mix. The Poodle's high intelligence and energy amplify the drive, giving the dog both the motivation and the mental capacity to obsessively rehearse herding sequences on moving targets like children, joggers, and feet.",
+      "new": "Ankle nipping is especially prominent in the Sheepadoodle because the Old English Sheepdog's herding style is physical and contact-driven, built on nipping, stalking, and circling, unlike Border Collies who herd with eye contact and body pressure. The Poodle's high intelligence and energy amplify the drive, giving the dog both the motivation and the mental capacity to obsessively rehearse herding sequences on moving targets like children, joggers, and feet."
+    },
+    {
+      "id": "95564347-07e7-417a-8a28-6843010a7fcd",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's deeply wired herding instincts and near-constant movement drive, combined with the Poodle's exceptional intelligence and need for mental stimulation — a pairing that produces a dog whose brain and body are always searching for a job to do. When that job isn't provided, the herding impulse misfires into zoomies, nipping, chasing, and frantic attention-seeking behaviors that look like pure chaos. Poodles were also bred as working retrievers with high arousal thresholds, meaning this cross can escalate from calm to overstimulated extremely quickly and struggles to self-regulate back down.",
+      "new": "Zoomies, nipping, chasing, and frantic attention-seeking that look like pure chaos are what a Sheepadoodle's herding impulse becomes when it has no job to do. The cross pairs the Old English Sheepdog's near-constant movement drive with the Poodle's exceptional intelligence and need for mental stimulation, so the brain and body are always searching for work. Poodles' working retriever background also brings high arousal thresholds, meaning this cross can escalate from calm to overstimulated extremely quickly and struggles to self-regulate back down."
+    },
+    {
+      "id": "34d45ff2-f946-44eb-abcd-b32026764318",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog side, which historically used body contact and physical nudging to control flocks — jumping up is a natural extension of that tactile, body-oriented communication style. The Poodle influence adds a highly social, attention-seeking temperament with exceptional intelligence that quickly learns jumping gets a reaction from people. Combined, these drives produce a dog that is both physically motivated to make contact and mentally rewarded by any human response, making jumping an intensely self-reinforcing behavior.",
+      "new": "Jumping becomes an intensely self-reinforcing behavior in a Sheepadoodle because the dog is both physically motivated to make contact and mentally rewarded by any human response. The Old English Sheepdog side favors a tactile, body-oriented communication style that uses contact and nudging, so jumping up is a natural extension of it. The Poodle influence adds a highly social, attention-seeking temperament with exceptional intelligence that quickly learns jumping gets a reaction from people."
+    },
+    {
+      "id": "19d3f24f-72f9-4d02-94f4-034733f00da9",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog side, which was bred to move livestock over long distances with persistent, forward-driving momentum — a trait that directly translates to leash pulling. The Poodle's high intelligence and environmental curiosity compound the problem, as these dogs are constantly scanning and processing their surroundings, pulling toward stimuli with focused intensity. This combination creates a dog with both the physical drive to move purposefully and the mental engagement to pursue every interesting sight, smell, or movement encountered on a walk.",
+      "new": "A Sheepadoodle on leash has a physical drive to move purposefully and the mental engagement to pursue every interesting sight, smell, or movement on a walk. The persistent, forward-driving momentum of the Old English Sheepdog's herding heritage translates directly into pulling. The Poodle's high intelligence and environmental curiosity compound the problem, as these dogs are constantly scanning and processing their surroundings, pulling toward stimuli with focused intensity."
+    },
+    {
+      "id": "e9f16ef2-50fe-44f4-be0d-5587d5752f34",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Sheepadoodles inherit strong herding instincts from the Old English Sheepdog side, a breed historically bred to control livestock movement through physical contact including nipping at heels and flanks. The Poodle contribution adds exceptionally high intelligence and an oral fixation common in retrieving lines, creating a dog that is both motivated to use its mouth as a communication and control tool and clever enough to escalate the behavior when it gets a reaction. This dual-breed heritage means nipping is not random puppy behavior — it is deeply wired, purposeful, and often directionally aimed at moving feet, ankles, and children.",
+      "new": "Nipping in a Sheepadoodle is not random puppy behavior; it is deeply wired, purposeful, and often directionally aimed at moving feet, ankles, and children. The Old English Sheepdog side controls movement through physical contact, including nipping at heels and flanks. The Poodle contribution adds exceptionally high intelligence and an oral fixation common in retrieving lines, creating a dog that is both motivated to use its mouth as a communication and control tool and clever enough to escalate the behavior when it gets a reaction."
+    },
+    {
+      "id": "7a87988b-1876-46b1-af97-ae4a4482fced",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's history of working long hours outdoors across open fields, meaning they were never bred to signal or hold elimination — they simply went wherever they stood. The Poodle side adds high intelligence, which cuts both ways: a Sheepadoodle can learn house rules quickly, but can also learn to 'fake' outdoor trips and return inside to go on a preferred surface. Additionally, the thick, fluffy coat common in this hybrid can mask subtle pre-elimination signals like circling or squatting, causing owners to miss critical cue windows.",
+      "new": "Housetraining a Sheepadoodle is complicated by a thick, fluffy coat that can mask subtle pre-elimination signals like circling or squatting, causing owners to miss critical cue windows. The Old English Sheepdog side was never bred to signal or hold elimination, since working long hours outdoors meant going wherever they stood. The Poodle side adds high intelligence, which cuts both ways: a Sheepadoodle can learn house rules quickly, but can also learn to \"fake\" outdoor trips and return inside to go on a preferred surface."
+    },
+    {
+      "id": "131567d7-ff43-4d5a-a42e-359c96fb9554",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's deeply ingrained herding instincts, which wire the brain to hyper-monitor movement and treat unpredictable stimuli — other dogs, cyclists, children running — as things that need controlling or responding to urgently. Layered on top of this is the Poodle's high sensitivity and emotional intelligence, which amplifies environmental awareness and makes the dog more likely to form strong negative associations after a single startling experience. This dual-breed combination creates a dog that is both physically aroused by motion and emotionally sensitive to perceived threats, a pairing that feeds reactive outbursts readily.",
+      "new": "Reactive outbursts come readily to a Sheepadoodle because the dog is both physically aroused by motion and emotionally sensitive to perceived threats. Herding instincts from the Old English Sheepdog wire the brain to hyper-monitor movement and treat unpredictable stimuli, such as other dogs, cyclists, and children running, as things that need controlling or responding to urgently. Layered on top is the Poodle's high sensitivity and emotional intelligence, which amplifies environmental awareness and makes the dog more likely to form strong negative associations after a single startling experience."
+    },
+    {
+      "id": "1bac80c6-afef-4fb6-9fb4-86523a11e38f",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's deeply ingrained herding instinct, which means their attention is constantly scanning the environment for movement — livestock, cyclists, children, other dogs — making a handler's recall cue feel irrelevant when something compelling is in motion. The Poodle side adds high intelligence and an independent problem-solving drive that allows them to weigh options and decide the environment currently offers a better reward than returning to their owner. This combination produces a dog that is cognitively capable of understanding recall perfectly in a quiet setting but chooses to override it when arousal levels spike.",
+      "new": "A handler's recall cue can feel irrelevant to a Sheepadoodle when something compelling is in motion, because its attention is constantly scanning the environment for movement: cyclists, children, other dogs, even livestock. That scanning comes from the Old English Sheepdog's herding instinct. The Poodle side adds high intelligence and an independent problem-solving drive that allows them to weigh options and decide the environment currently offers a better reward than returning to their owner. The result is a dog that understands recall perfectly in a quiet setting but chooses to override it when arousal levels spike."
+    },
+    {
+      "id": "40da56e6-0032-4aeb-a42e-f3fc6c151f1e",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Sheepadoodles inherit the Old English Sheepdog's strong instinct to manage and control resources within their perceived 'flock,' which can translate into possessive behavior over food, toys, and resting spaces. The Poodle side adds high intelligence and sensitivity, meaning these dogs quickly learn that guarding behavior produces results and will refine their tactics if the behavior is inadvertently reinforced. This combination of herding-dog control instincts and Poodle-level problem-solving ability can make resource guarding more calculated and persistent than in many other breeds.",
+      "new": "Possessive behavior over food, toys, and resting spaces in a Sheepadoodle often traces to a strong instinct to manage and control resources within their perceived \"flock,\" which they inherit from the Old English Sheepdog. The Poodle side adds high intelligence and sensitivity, meaning these dogs quickly learn that guarding behavior produces results and will refine their tactics if the behavior is inadvertently reinforced. Herding-dog control instincts plus Poodle-level problem-solving can make resource guarding more calculated and persistent than in many other breeds."
+    },
+    {
+      "id": "4c8ee998-8d46-4a4c-bc4a-78d91e2a1639",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Sheepadoodles inherit intense human-bonding drives from both parent breeds — Old English Sheepdogs were bred to work in constant proximity to shepherds for hours on end, while Poodles were developed as attentive companion and working dogs who read human emotion with remarkable sensitivity. This double-dose of 'velcro dog' genetics means Sheepadoodles are neurologically wired to monitor and respond to their owner's presence at all times. Unlike breeds with more independent histories, Sheepadoodles experience genuine physiological stress when that proximity is broken, not simply boredom or frustration.",
+      "new": "Genuine physiological stress, not simply boredom or frustration, is what a Sheepadoodle experiences when proximity to its owner is broken. This double dose of \"velcro dog\" genetics leaves them neurologically wired to monitor and respond to their owner's presence at all times. Old English Sheepdogs were bred to work in constant proximity to shepherds for hours on end, while Poodles read human emotion with remarkable sensitivity as attentive companion and working dogs. Unlike breeds with more independent histories, Sheepadoodles have little to fall back on when alone."
+    }
+  ]
+}

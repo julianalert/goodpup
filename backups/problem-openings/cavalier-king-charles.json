@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cavalier-king-charles",
+  "breed_name": "Cavalier King Charles Spaniel",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:05.207Z",
+  "sections": [
+    {
+      "id": "254e53a2-a35e-42cd-9cb9-56e1d3ca528f",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Cavalier King Charles Spaniels were bred for centuries as devoted companion dogs to royalty, selected almost exclusively for gentleness, sociability, and human attachment rather than any guarding or territorial function. When aggression does appear, it is often rooted in fear or anxiety rather than dominance, as their low reactivity threshold combined with a sensitive nervous system can cause them to snap defensively when overwhelmed. Additionally, their history of being lap dogs means some Cavaliers are poorly socialized to other dogs and can develop resource-guarding behaviors centered around their primary human.",
+      "new": "Snapping at another dog is rarely a Cavalier's first choice, and when it happens it is usually rooted in fear or anxiety rather than dominance. Their low reactivity threshold combined with a sensitive nervous system can cause them to snap defensively when overwhelmed. Some Cavaliers are also poorly socialized to other dogs, since a lifestyle built around lap time with people gives them little practice, and they can develop resource-guarding behaviors centered around their primary human. Selection for gentleness and sociability, rather than any guarding or territorial function, is why the problem looks like this."
+    },
+    {
+      "id": "9e0d07ec-5a8d-4ad0-819b-929adf505bdf",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Cavalier King Charles Spaniels were bred for centuries as companion dogs to royalty, meaning their entire genetic purpose revolves around human proximity and social connection. This deep-seated attachment makes them highly alert to anything that threatens their environment or signals separation from their person, triggering vocalization as a primary response. Their spaniel heritage also gives them a light prey drive and environmental awareness that makes them quick to bark at movement, strangers, or sounds — even in a domestic setting.",
+      "new": "Barking in a Cavalier is mostly about connection: a deep attachment to their person makes them highly alert to anything that threatens their environment or signals separation, and vocalizing is their primary response. Their companion-dog wiring puts human proximity and social connection at the center of everything. A spaniel's light prey drive and environmental awareness add to it, making them quick to bark at movement, strangers, or sounds, even in a domestic setting."
+    },
+    {
+      "id": "a18ee595-df3a-47aa-8c86-bd58ad09f728",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cavalier King Charles Spaniels were bred as companion dogs who spent centuries in near-constant physical contact with their owners, making them exceptionally prone to separation-related anxiety that often manifests as destructive chewing. Their spaniel heritage also gives them a soft-mouthed, oral fixation tendency originally used for flushing and retrieving game, meaning their instinct to carry and mouth objects runs deep. Unlike working breeds that chew from frustration or excess energy, Cavaliers typically chew as a self-soothing response to emotional distress rather than boredom alone.",
+      "new": "Most Cavalier chewing is self-soothing, a response to emotional distress rather than boredom alone, and that sets them apart from working breeds that chew from frustration or excess energy. Separation-related anxiety is the usual driver, since these dogs are exceptionally prone to it after centuries of near-constant physical contact with their owners, and it often shows up as destructive chewing. A soft-mouthed spaniel's oral fixation, with an instinct to carry and mouth objects that runs deep, gives the anxiety an easy outlet."
+    },
+    {
+      "id": "a28fa3a6-709e-4798-acf1-0b9b82fb122c",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cavalier King Charles Spaniels were bred for centuries as lap dogs and human companions to royalty, meaning their entire genetic purpose is close physical proximity to people. Unlike working breeds that tolerate solitude, Cavaliers experience isolation as a deeply unnatural state, making confinement in a crate feel genuinely distressing rather than simply inconvenient. Their exceptionally low independence threshold also means even short crating sessions can trigger anxiety responses that other breeds would shrug off entirely.",
+      "new": "A crate can feel genuinely distressing to a Cavalier rather than simply inconvenient, because close physical proximity to people is what the breed is built for. Unlike working breeds that tolerate solitude, Cavaliers experience isolation as a deeply unnatural state. Their exceptionally low independence threshold also means even short crating sessions can trigger anxiety responses that other breeds would shrug off entirely."
+    },
+    {
+      "id": "b57ab3b1-59d5-45ea-91cd-1f3a926589f8",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cavalier King Charles Spaniels were bred as companion spaniels with a shared working heritage — their spaniel roots include flushing game through undergrowth, which required investigative ground-level behavior including pawing and digging. While far softer in drive than working spaniels, Cavaliers retain enough of this instinct to dig when bored, anxious, or stimulated by interesting scents. Their deeply social nature also means digging frequently emerges as a displacement behavior when they experience separation anxiety or under-stimulation.",
+      "new": "Cavaliers dig when they are bored, anxious, or stimulated by interesting scents, though far less intensely than working spaniels. A trace of the spaniel's ground-level investigating, the pawing and digging used to flush game through undergrowth, is still there. Their deeply social nature adds another cause, since digging frequently emerges as a displacement behavior when they experience separation anxiety or under-stimulation."
+    },
+    {
+      "id": "384f8e87-4d02-4491-8325-94bba6629950",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cavalier King Charles Spaniels were bred exclusively as companion and lap dogs for British royalty, with absolutely no herding heritage in their lineage whatsoever. When ankle nipping does occur in Cavaliers, it typically stems from their spaniel flushing instincts — a low-level prey drive that triggers excitement-based mouthing during fast movement rather than any true herding impulse. The behavior is almost always rooted in over-arousal, puppy play behavior that was never redirected, or under-stimulation rather than a deeply embedded genetic drive.",
+      "new": "Cavaliers have no herding drive at all, so when ankle nipping does occur it comes from somewhere else: a spaniel's low-level prey drive that triggers excitement-based mouthing during fast movement. It is not a true herding impulse. The behavior is almost always rooted in over-arousal, puppy play behavior that was never redirected, or under-stimulation rather than a deeply embedded genetic drive."
+    },
+    {
+      "id": "e64c3bcb-9aa1-46a8-98c6-a0c6e155f6ee",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cavalier King Charles Spaniels were bred as companion dogs and lap warmers for British nobility, selected specifically for their eager-to-please, socially excitable temperaments that kept them attuned and responsive to their owners at all times. This hyper-social drive means they become easily over-aroused by human attention, other animals, and novel environments, struggling to self-regulate once excitement escalates. Their spaniel heritage also contributes a prey-driven, alert quality that can manifest as frantic bursting energy when stimulation thresholds are crossed.",
+      "new": "Frantic, bursting energy in a Cavalier tends to show up once excitement escalates and the dog struggles to self-regulate. Their eager-to-please, socially excitable temperament means they become easily over-aroused by human attention, other animals, and novel environments, because they are so attuned and responsive to their owners. A spaniel's prey-driven, alert quality adds to this whenever stimulation thresholds are crossed."
+    },
+    {
+      "id": "daf36146-f2f5-4d40-be46-70cd8ac1abc5",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cavalier King Charles Spaniels were bred for centuries as lap dogs and close human companions to royalty, making intense physical closeness with people their deepest genetic drive. Unlike working breeds that channel energy into tasks, Cavaliers channel nearly all of their emotional energy into human contact, making jumping a natural expression of their core purpose. Their spaniel heritage also contributes a soft-mouthed, eager-to-please exuberance that amplifies greeting behaviors to an extreme degree.",
+      "new": "For a Cavalier, jumping is a natural expression of the need for human contact, because they channel nearly all of their emotional energy into people rather than into tasks the way working breeds do. Intense physical closeness is their deepest drive. A soft-mouthed, eager-to-please spaniel exuberance then amplifies their greeting behaviors to an extreme degree."
+    },
+    {
+      "id": "a34278ba-7924-4108-a7ba-7e6658a08739",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cavalier King Charles Spaniels were bred as companion spaniels with a deeply social nature, meaning they are intensely motivated to reach people, dogs, and interesting stimuli as quickly as possible. Their spaniel heritage also gives them a scent-driven curiosity that compels them to forge ahead toward enticing smells on the ground. Despite their small, gentle appearance, they carry a surprising amount of forward drive that owners frequently underestimate.",
+      "new": "Pulling on a walk comes from a surprising amount of forward drive that owners frequently underestimate, given the Cavalier's small, gentle appearance. Their deeply social nature leaves them intensely motivated to reach people, dogs, and interesting stimuli as quickly as possible. A spaniel's scent-driven curiosity also compels them to forge ahead toward enticing smells on the ground."
+    },
+    {
+      "id": "27fb8a5d-a9d6-4abc-abb6-12438ee297c0",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Cavalier King Charles Spaniels were bred as companion spaniels, sharing their lineage with working spaniels bred to use their mouths during retrieving and flushing activities. This soft-mouthed spaniel heritage means oral engagement comes naturally to them, even when the working instinct is diluted by generations of lap-dog breeding. Additionally, Cavaliers are intensely people-focused and use mouthing as a primary form of social interaction and affection-seeking, making it feel like play rather than aggression.",
+      "new": "Cavaliers mouth people because they are intensely people-focused and use it as a primary form of social interaction and affection-seeking, which makes it feel like play rather than aggression. Oral engagement also comes naturally to them thanks to a soft-mouthed spaniel's use of the mouth in retrieving and flushing, even when that working instinct is diluted by generations of lap-dog breeding."
+    },
+    {
+      "id": "8209a69c-3529-45a6-8011-bb8be90e748a",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cavalier King Charles Spaniels were bred for centuries as lap dogs and close human companions, which means their entire behavioral wiring is oriented toward pleasing people in social contexts — not independent environmental awareness like outdoor elimination habits require. Their small bladder capacity combined with a naturally gentle, easily distracted temperament means they struggle to signal reliably and often forget mid-play that they need to go. Additionally, their spaniel heritage includes a tendency toward scent-following and sniffing behavior, which can derail an outdoor potty trip into an exploratory mission before elimination occurs.",
+      "new": "Reliable potty habits are hard for a Cavalier partly because their wiring is oriented toward pleasing people in social contexts, not toward the independent environmental awareness that outdoor elimination habits require. A small bladder capacity combined with a naturally gentle, easily distracted temperament means they struggle to signal reliably and often forget mid-play that they need to go. A spaniel's tendency toward scent-following and sniffing can also derail an outdoor potty trip into an exploratory mission before elimination occurs."
+    },
+    {
+      "id": "770584dd-7f2c-4452-8ecd-f8c18c11876f",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cavalier King Charles Spaniels were bred as companion dogs and lap warmers for royalty, meaning they were selectively developed to be hyper-attuned to human emotion and proximity — a trait that can make them surprisingly sensitive to environmental stressors. Unlike high-drive working breeds, Cavalier reactivity typically stems from anxiety and insecurity rather than predatory or territorial instincts, as they were never bred to independently patrol or assess threats. Their strong social attachment means they are highly vulnerable to under-socialization and can develop fearful, reactive responses when they feel their proximity to their owner is threatened by an approaching dog or stranger.",
+      "new": "Cavalier reactivity typically stems from anxiety and insecurity rather than predatory or territorial instincts, since they were never meant to independently patrol or assess threats. Being hyper-attuned to human emotion and proximity can make them surprisingly sensitive to environmental stressors. Their strong social attachment also leaves them highly vulnerable to under-socialization, and they can develop fearful, reactive responses when they feel their proximity to their owner is threatened by an approaching dog or stranger."
+    },
+    {
+      "id": "b453d423-27db-40e5-99d0-36f0bca5b9c8",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cavalier King Charles Spaniels were bred as companion dogs who closely shadowed their owners, but they also carry a surprising amount of spaniel hunting instinct that activates around scent trails, birds, and small animals. When a scent or moving target captures their attention, that soft, velvet-eared sweetness evaporates and the nose-to-ground spaniel takes over completely. Unlike working breeds trained for off-lead distance, Cavaliers were never selectively bred for the kind of handler-focus that makes reliable recall easier to install.",
+      "new": "Recall breaks down for a Cavalier when a scent or moving target captures their attention, and that soft, velvet-eared sweetness evaporates as the nose-to-ground spaniel takes over completely. They carry a surprising amount of hunting instinct that activates around scent trails, birds, and small animals, even though they closely shadow their owners. Unlike working breeds trained for off-lead distance, Cavaliers were never selectively bred for the kind of handler-focus that makes reliable recall easier to install."
+    },
+    {
+      "id": "04adb5e0-4e16-45e8-a0c7-5b704923b076",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cavalier King Charles Spaniels were bred as companion lapdogs for nobility, spending centuries in close quarters competing with other household dogs for the prime spot beside their owner — a resource in itself. This intimacy-driven history means some Cavaliers develop a heightened sense of ownership over high-value items like food, toys, or sleeping spots near their beloved human. While the breed is generally gentle and eager to please, individual Cavaliers with anxiety tendencies (which are prevalent in the breed) may guard resources as a stress-coping mechanism rather than from dominant intent.",
+      "new": "Some Cavaliers develop a heightened sense of ownership over high-value items like food, toys, or sleeping spots near their beloved human. The prime spot beside their owner is a resource in itself, and an intimacy-driven past of competing for it with other household dogs feeds this. The breed is generally gentle and eager to please, but individual Cavaliers with anxiety tendencies, which are prevalent in the breed, may guard resources as a stress-coping mechanism rather than from dominant intent."
+    },
+    {
+      "id": "af41014d-cc04-4dcf-b2fb-5386fa7baf82",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cavalier King Charles Spaniels were selectively bred for centuries as royal lap dogs and constant human companions — their entire genetic purpose was to never leave their owner's side. Unlike working breeds that developed independence to perform tasks away from handlers, Cavaliers were optimized for proximity, emotional attunement, and following human cues, making solitude feel fundamentally unnatural to them. This deep co-dependency is further compounded by their unusually sensitive nervous systems, which cause them to perceive isolation as a genuine threat rather than a neutral inconvenience.",
+      "new": "Solitude feels fundamentally unnatural to a Cavalier, whose genetic purpose was to never leave their owner's side. Unlike working breeds that developed independence to perform tasks away from handlers, Cavaliers were optimized for proximity, emotional attunement, and following human cues. This deep co-dependency is further compounded by unusually sensitive nervous systems, which cause them to perceive isolation as a genuine threat rather than a neutral inconvenience."
+    }
+  ]
+}

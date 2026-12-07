@@ -1,0 +1,113 @@
+{
+  "breed_slug": "pug",
+  "breed_name": "Pug",
+  "model": "claude-opus-5-5",
+  "created_at": "2026-12-07T12:12:34.995Z",
+  "sections": [
+    {
+      "id": "bd9a57dc-f2a2-420d-8edf-9141bdad9a98",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese royalty, meaning they developed as a breed with little prey drive or working purpose — aggression toward other dogs is not deeply hardwired into their genetics the way it is in terriers or guardian breeds. However, their flat-faced (brachycephalic) anatomy distorts their facial expressions and body language signals, making them chronically misread by other dogs, which leads to repeated negative social encounters that can compound into reactive or defensive aggression over time. Additionally, Pugs are often over-coddled due to their small size and comical appearance, which stunts their social confidence and leaves them poorly equipped to navigate normal canine social hierarchies.",
+      "new": "Aggression toward other dogs isn't deeply hardwired into the Pug the way it is in terriers or guardian breeds, since this is a dog with little prey drive and no working purpose. The trouble usually comes from their flat-faced (brachycephalic) anatomy, which distorts their facial expressions and body language signals so that other dogs chronically misread them. Those repeated negative social encounters can compound over time into reactive or defensive aggression. On top of that, Pugs are often over-coddled because of their small size and comical appearance, which stunts their social confidence and leaves them poorly equipped to navigate normal canine social hierarchies."
+    },
+    {
+      "id": "5efcb78f-39e5-448b-96bc-775b119b60e5",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Pugs were bred for centuries as companion dogs to Chinese emperors, living in close quarters with humans and relying entirely on social connection for their sense of security — this makes them acutely sensitive to being ignored, left alone, or separated from their people. Unlike working breeds who bark with purpose, Pugs bark primarily as an emotional outlet, using vocalization to demand attention, express anxiety, or communicate frustration when their social needs go unmet. Their flat-faced anatomy also means they cannot self-soothe through heavy panting as efficiently as other breeds, which can amplify stress-driven barking episodes.",
+      "new": "Most Pug barking is an emotional outlet rather than a job. Unlike working breeds that bark with purpose, a Pug uses its voice to demand attention, express anxiety, or vent frustration when its social needs go unmet. Because they rely so heavily on close social connection for their sense of security, Pugs are acutely sensitive to being ignored, left alone, or separated from their people. Their flat-faced anatomy adds another layer, since they can't self-soothe through heavy panting as efficiently as other breeds, which can amplify stress-driven barking episodes."
+    },
+    {
+      "id": "c12cc768-f284-4abf-bf52-84499ccbd916",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors, meaning their entire genetic purpose revolves around human proximity and interaction — not independent work or self-entertainment. When left without adequate stimulation or company, they experience genuine distress that manifests physically through oral fixation and destructive chewing. Their flat-faced brachycephalic structure also limits how they can play and exercise, making chewing one of the few high-satisfaction physical outlets available to them.",
+      "new": "Destructive chewing in a Pug is usually a sign of genuine distress: left without adequate stimulation or company, they show it physically through oral fixation and gnawing on whatever is nearby. This is a dog built around human proximity and interaction, not independent work or self-entertainment. Their flat-faced brachycephalic structure also limits how they can play and exercise, making chewing one of the few high-satisfaction physical outlets available to them."
+    },
+    {
+      "id": "f66590ac-8741-4dcb-b178-f613ca31b210",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors and European nobility, meaning their entire genetic purpose is human proximity — they are physiologically and psychologically wired to be lapdog shadows. Unlike working breeds that can self-occupy, Pugs have virtually no independent drive, making physical separation feel genuinely distressing rather than merely inconvenient. Compounding this, their brachycephalic anatomy means stress triggers rapid overheating and labored breathing inside an enclosed space, which can escalate anxiety into a genuine physical crisis.",
+      "new": "Physical separation feels genuinely distressing to a Pug, not merely inconvenient, and a crate is separation in its most obvious form. These dogs are physiologically and psychologically wired to be lapdog shadows, and unlike working breeds that can self-occupy, they have virtually no independent drive to fall back on. Compounding this, their brachycephalic anatomy means stress triggers rapid overheating and labored breathing inside an enclosed space, which can escalate anxiety into a genuine physical crisis."
+    },
+    {
+      "id": "ac4d34d6-c10a-4c39-b161-61cb69fbbcdd",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Pugs were bred as companion dogs for Chinese emperors and have no working or earth-dog heritage, meaning digging is rarely instinct-driven but instead rooted in boredom, thermal regulation, or anxiety. Their flat faces make them highly heat-sensitive, so they will dig cool patches of soil or grass to create a comfortable resting spot — a self-preservation behavior rather than a prey drive behavior. As a brachycephalic breed prone to overheating, this temperature-seeking digging can be surprisingly persistent despite their otherwise low-energy reputation.",
+      "new": "Heat, more than instinct, is behind a lot of digging in Pugs. Their flat faces make them highly heat-sensitive, so they'll dig cool patches of soil or grass to create a comfortable resting spot, a self-preservation behavior rather than a prey drive behavior. With no earth-dog instinct to speak of, the rest of their digging is rarely instinct-driven and tends to come from boredom or anxiety. And because overheating is a constant risk for a brachycephalic breed, this temperature-seeking digging can be surprisingly persistent despite their otherwise low-energy reputation."
+    },
+    {
+      "id": "3caa7604-1d7b-4c34-bb99-e607b99949e7",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese royalty, with absolutely no herding instinct in their lineage — making true herding behavior genuinely unusual for the breed. When ankle nipping does occur in Pugs, it is almost never herding-driven but rather stems from their strong desire for attention and play, combined with their clownish, mischievous temperament that was selectively reinforced over centuries. Their history as lap dogs means they are acutely attuned to human movement and can fixate on feet and ankles as interactive targets when they feel understimulated or ignored.",
+      "new": "When a Pug nips at ankles, it's almost never herding: true herding behavior is genuinely unusual in this breed, which has absolutely no herding instinct. Instead, the nipping stems from a strong desire for attention and play, combined with the clownish, mischievous temperament Pugs are known for. As devoted lap dogs who keep close track of their people, they are acutely attuned to human movement, and they can fixate on feet and ankles as interactive targets when they feel understimulated or ignored."
+    },
+    {
+      "id": "424e4be5-c6ca-4608-9e07-be0b9bf7518d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors, selected for centuries to be constantly engaged with and stimulated by human interaction — making them highly attuned to social excitement and prone to explosive bursts of energy when their social needs are activated. Despite their small, stocky build and brachycephalic limitations, Pugs experience intense 'zoomie' episodes and impulsive social behaviors because their entire genetic purpose is to seek and respond to human attention. Unlike working breeds that have drives channeled toward tasks, Pugs have drives channeled entirely toward people, meaning any social trigger — a visitor, eye contact, or a leash appearing — can cause immediate loss of impulse control.",
+      "new": "Explosive bursts of energy can catch Pug owners off guard, but they make sense once you see how thoroughly this dog is wired for social excitement. Pugs are highly attuned to human interaction and expect to be constantly engaged and stimulated by it, so when their social needs are activated, the energy comes out all at once. Despite their small, stocky build and brachycephalic limitations, they have intense 'zoomie' episodes and impulsive social behaviors because seeking and responding to human attention is what they're built for. Unlike working breeds whose drives are channeled toward tasks, Pugs channel their drives entirely toward people, meaning any social trigger — a visitor, eye contact, or a leash appearing — can cause immediate loss of impulse control."
+    },
+    {
+      "id": "3f18fe4c-ec1e-409d-b6c7-fedcbbb1c9b1",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors and European nobility, making human proximity and attention-seeking their entire genetic purpose. Unlike working breeds that jump out of excitement or herding instinct, Pugs jump because face-to-face contact with humans is literally their biological mission. Their flat, expressive faces were selectively bred to be 'read' by humans at eye level, which reinforces the Pug's drive to get as close to your face as physically possible.",
+      "new": "Jumping up is a Pug's way of closing the distance to your face, which is exactly where this breed wants to be. Human proximity and attention-seeking sit at the core of who they are, and unlike working breeds that jump out of excitement or herding instinct, Pugs jump because face-to-face contact with people is essentially their biological mission. Their flat, expressive faces are made to be 'read' by humans at eye level, which reinforces the drive to get as close to you as physically possible."
+    },
+    {
+      "id": "e412e136-5ddc-4c72-a460-8c711dd39417",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors, meaning their entire genetic purpose was to stay close to humans and follow their person everywhere — which sounds helpful until that person isn't moving fast enough. Despite their small size, Pugs have a surprisingly sturdy, muscular build and a stubborn, single-minded temperament that makes them surprisingly effective pullers when motivated by a scent or sight. Their brachycephalic (flat-faced) anatomy also means they breathe inefficiently during exertion, yet they routinely ignore this discomfort in favor of reaching the next interesting smell.",
+      "new": "A Pug's urge to stay close to its person and follow them everywhere sounds helpful on a walk, right up until that person isn't moving fast enough. Despite their small size, Pugs have a surprisingly sturdy, muscular build and a stubborn, single-minded temperament, which makes them surprisingly effective pullers when they're motivated by a scent or sight. Their brachycephalic (flat-faced) anatomy also means they breathe inefficiently during exertion, yet they routinely ignore that discomfort in favor of reaching the next interesting smell."
+    },
+    {
+      "id": "1c6c4d9d-2352-470b-8dc4-375abcc8d294",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors, selected for centuries to demand and hold human attention through persistent, interactive behavior — mouthing is a direct extension of that attention-seeking drive. Unlike working breeds that mouth from prey instinct, Pugs mouth primarily as a social and communicative tool, making it feel playful and harmless to owners who inadvertently reward it. Their flat muzzles also mean their bite pressure is low, which causes owners to dismiss the behavior far longer than they should.",
+      "new": "Mouthing in Pugs is a direct extension of their attention-seeking drive: these dogs demand and hold human attention through persistent, interactive behavior, and a mouth on your hand is one more way to do it. Unlike working breeds that mouth from prey instinct, Pugs mouth primarily as a social and communicative tool, which makes it feel playful and harmless to owners who inadvertently reward it. Their flat muzzles also mean their bite pressure is low, so owners tend to dismiss the behavior far longer than they should."
+    },
+    {
+      "id": "6c568faf-31ad-4051-980c-5b2ee742f73a",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Pugs were bred for centuries as lap companions to Chinese emperors and European royalty, living almost exclusively indoors with little need to develop strong outdoor elimination habits — their entire genetic purpose was to be pampered house dogs, not working animals with outdoor routines. Their brachycephalic (flat-faced) anatomy also means they tire quickly and resist going outside in hot, cold, or wet weather, making consistent outdoor reinforcement difficult. Combined with their famously stubborn, low-motivation temperament, Pugs simply lack the eagerness to please that makes other breeds respond quickly to housetraining pressure.",
+      "new": "Housetraining a Pug tends to run into several obstacles at once. Their brachycephalic (flat-faced) anatomy means they tire quickly and resist going outside in hot, cold, or wet weather, which makes consistent outdoor reinforcement difficult. Their long history as pampered indoor lap dogs, rather than working animals with outdoor routines, left them little need to develop strong outdoor elimination habits. And their famously stubborn, low-motivation temperament means they simply lack the eagerness to please that makes other breeds respond quickly to housetraining pressure."
+    },
+    {
+      "id": "3f6a3cc5-988a-462c-8113-9390a4b2e4c4",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese royalty, meaning their entire genetic purpose revolves around close human attachment and social bonding — not independent working tasks. This extreme people-orientation can make unfamiliar dogs or strangers feel genuinely threatening to their sense of social security, triggering reactive outbursts. Compounding this, their flat faces (brachycephalic anatomy) restrict airflow, meaning even mild arousal rapidly escalates into physical stress, making it harder for them to self-regulate once triggered.",
+      "new": "Reactive outbursts in Pugs usually trace back to how tightly their sense of security is tied to close human attachment and social bonding rather than any independent working task. That extreme people-orientation can make unfamiliar dogs or strangers feel genuinely threatening to their social security, which is what triggers the outburst. Compounding this, their flat faces (brachycephalic anatomy) restrict airflow, so even mild arousal rapidly escalates into physical stress, making it harder for them to self-regulate once triggered."
+    },
+    {
+      "id": "81b1a299-a753-430f-8dc1-d447cecc8561",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Pugs were bred for centuries as companion dogs to Chinese emperors, selected specifically for their desire to stay close to humans — yet this same history produced a breed with a stubborn, self-directed streak that prioritizes personal comfort and curiosity over compliance. Unlike working breeds bred to take direction, Pugs were never developed to respond to commands at a distance, making formal recall an entirely unnatural behavior for them. Their brachycephalic anatomy also means they tire and overheat quickly, so when recalled mid-sniff or mid-exploration, their body literally discourages the sprint back to their owner.",
+      "new": "Recall failures in Pugs come from a stubborn, self-directed streak that puts personal comfort and curiosity ahead of compliance, even though these dogs genuinely want to stay close to their people. Unlike working breeds bred to take direction, Pugs were never developed to respond to commands at a distance, so formal recall is an entirely unnatural behavior for them. Their brachycephalic anatomy also means they tire and overheat quickly, so when they're called away mid-sniff or mid-exploration, their body literally discourages the sprint back to their owner."
+    },
+    {
+      "id": "53783880-dbfe-48ed-bd3d-e2b1e6d8bc5f",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese royalty, living lives of luxury where resources — food, lap space, and human attention — were both precious and competed for among multiple palace dogs. This history of communal living in resource-rich but socially competitive environments wired Pugs to be acutely aware of what belongs to them. Combined with their brachycephalic anatomy that makes eating physically effortful, Pugs can develop an intense, almost anxious relationship with food and objects that represent comfort.",
+      "new": "Pugs tend to be acutely aware of what belongs to them, whether that's food, lap space, or human attention. That awareness has roots in palace life, where multiple companion dogs lived in luxury yet competed for those same precious resources, a setting that was resource-rich but socially competitive. Combined with brachycephalic anatomy that makes eating physically effortful, this can lead a Pug to develop an intense, almost anxious relationship with food and objects that represent comfort."
+    },
+    {
+      "id": "44133d02-0f1c-4acd-a3a9-3b4517d243a9",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Pugs were bred exclusively as companion dogs for Chinese emperors, spending centuries living in close physical proximity to humans with no working role outside of providing companionship — their entire genetic purpose is human attachment. Unlike breeds with independent hunting or herding instincts to fall back on, Pugs have no behavioral 'off switch' from human dependence, making solitude feel genuinely unnatural to them. This extreme people-orientation means even brief absences can trigger a stress response that working breeds would never experience.",
+      "new": "Solitude feels genuinely unnatural to a Pug. This is a dog whose whole makeup centers on human attachment and close physical proximity to its people, with no role to play beyond providing companionship. Unlike breeds with independent hunting or herding instincts to fall back on, Pugs have no behavioral 'off switch' from human dependence. That extreme people-orientation means even brief absences can trigger a stress response that working breeds would never experience."
+    }
+  ]
+}

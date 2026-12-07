@@ -1,0 +1,113 @@
+{
+  "breed_slug": "poodle-standard",
+  "breed_name": "Standard Poodle",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:28:29.387Z",
+  "sections": [
+    {
+      "id": "46f84334-473b-4aa3-a6e4-9531c65f6a7c",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Standard Poodles were originally bred as versatile working retrievers and later as highly responsive companion dogs, giving them a sharp sensitivity to social dynamics and a strong preference for known, trusted companions over strangers — including other dogs. Their high intelligence means they form strong opinions about other dogs quickly and remember negative encounters vividly, making a single bad experience disproportionately impactful. Additionally, their working-dog confidence and athletic build can tip into reactive or dominant behavior, especially with same-sex dogs, if their social environment wasn't carefully managed during adolescence.",
+      "new": "A Poodle's long memory for bad dog encounters sits at the root of most dog-directed aggression. Standard Poodles are sharply sensitive to social dynamics and prefer known, trusted companions over strangers, including other dogs. Their high intelligence means they form strong opinions about other dogs quickly and remember negative encounters vividly, so a single bad experience carries disproportionate weight. Add working-dog confidence and an athletic build, and that wariness can tip into reactive or dominant behavior, especially with same-sex dogs, if their social environment wasn't carefully managed during adolescence."
+    },
+    {
+      "id": "db0902a4-7de1-428b-9db8-3fd6f1d3f53d",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Standard Poodles were originally bred as working retrievers and later as highly social companion dogs, making them acutely attuned to their environment and deeply reliant on human interaction. Their exceptional intelligence means they process and react to environmental stimuli faster than most breeds, and barking becomes a primary outlet when that mental energy goes unspent. As a breed historically expected to communicate with hunters in the field, vocalizing comes naturally and purposefully to them.",
+      "new": "Barking becomes a primary outlet for a Standard Poodle whose mental energy goes unspent. Their exceptional intelligence means they process and react to environmental stimuli faster than most breeds, and they are acutely attuned to their surroundings and deeply reliant on human interaction. Vocalizing also comes naturally and purposefully to them, a holdover from retrieving for hunters who expected them to communicate in the field."
+    },
+    {
+      "id": "03bd8abc-2f3d-4e46-95d8-860afd97c277",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Standard Poodles were originally bred as active water retrievers with exceptional intelligence and a strong oral fixation — their mouths were their primary working tools for retrieving waterfowl. This high-drive working heritage means they require significant mental and physical stimulation daily, and when that need goes unmet, their problem-solving intelligence quickly redirects toward destructive outlets like chewing. Unlike many breeds where chewing is purely boredom-based, Poodle chewing is often anxiety-driven or cognitively motivated — they are literally trying to occupy an under-stimulated brain.",
+      "new": "Poodle chewing is often anxiety-driven or cognitively motivated rather than purely boredom-based: they are literally trying to occupy an under-stimulated brain. Standard Poodles are a high-drive breed that needs significant mental and physical stimulation daily, and when that need goes unmet, their problem-solving intelligence quickly redirects toward destructive outlets like chewing. A strong oral fixation makes the mouth the obvious tool, a trait from retrieving waterfowl, where their mouths were their primary working tools."
+    },
+    {
+      "id": "65bc7531-186a-4c1d-991f-d351df473847",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Standard Poodles were bred as versatile working retrievers requiring constant human partnership, making prolonged isolation in a crate feel fundamentally at odds with their core drive to be near their people. Their exceptional intelligence means they quickly learn that vocalizing or scratching produces a human response, which they will exploit with remarkable persistence. Unlike more independent breeds, Standard Poodles are emotionally sensitive dogs that can develop genuine anxiety when confined, rather than simply protesting out of stubbornness.",
+      "new": "Genuine anxiety, rather than simple stubbornness, shows up when a Standard Poodle is confined, because these emotionally sensitive dogs are unlike more independent breeds. Prolonged isolation in a crate feels fundamentally at odds with their core drive for constant human partnership. Their exceptional intelligence also means they quickly learn that vocalizing or scratching produces a human response, which they will exploit with remarkable persistence."
+    },
+    {
+      "id": "1beb22a4-8d61-4a50-9fae-4cabd949eee4",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Standard Poodles were originally bred as water retrievers and working hunters, giving them a strong problem-solving drive and high intelligence that quickly turns destructive when understimulated. Their history retrieving waterfowl also includes flushing and searching behaviors that translate naturally into digging when they detect scents underground or become bored. Unlike scenthound breeds, Poodle digging is almost always rooted in cognitive frustration rather than instinct — a highly intelligent dog finding an outlet.",
+      "new": "Cognitive frustration is behind most Standard Poodle digging: a highly intelligent dog finding an outlet, rather than following instinct the way scenthound breeds do. Their problem-solving drive and high intelligence quickly turn destructive when they are understimulated. Searching and flushing behaviors from their waterfowl retrieving days also translate naturally into digging when they detect scents underground or become bored."
+    },
+    {
+      "id": "6bb5f577-b2b7-4029-89b2-60ddfb173d61",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Standard Poodles were originally bred as versatile working retrievers and later developed strong herding instincts through their history as multi-purpose farm dogs in Germany and France. Their exceptionally high intelligence and sensitivity to movement means they quickly fixate on the rhythmic motion of moving legs and feet, triggering an innate impulse to control and gather. Unlike true herding breeds, this behavior in Poodles is driven more by boredom-induced problem-solving and under-stimulation than deep-seated instinct, making their herding tendency an outlet for a brilliant mind without a job.",
+      "new": "Fixation on the rhythmic motion of moving legs and feet is what sets off a Standard Poodle's herding-style nipping, because their exceptionally high intelligence and sensitivity to movement trigger an innate impulse to control and gather. Unlike true herding breeds, though, this behavior in Poodles is driven more by boredom-induced problem-solving and under-stimulation than deep-seated instinct. Their herding tendency is really an outlet for a brilliant mind without a job."
+    },
+    {
+      "id": "135b70f0-bc4d-4bbd-ad20-613c1d905f51",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Standard Poodles were originally bred as athletic water retrievers requiring intense bursts of energy, quick responsiveness, and sharp situational awareness — traits that translate directly into a high-arousal, reactive temperament in domestic settings. Their exceptional intelligence means they process and respond to environmental stimuli faster than most breeds, making impulse inhibition genuinely harder to establish because their brains are always 'on.' Without outlets that match both their physical stamina and cognitive demands, this arousal has nowhere constructive to go.",
+      "new": "Always-on brains make impulse control genuinely harder to establish in a Standard Poodle, because their brains are always 'on.' Their exceptional intelligence means they process and respond to environmental stimuli faster than most breeds. Athletic stamina, quick responsiveness, and sharp situational awareness translate directly into a high-arousal, reactive temperament in domestic settings. Without outlets that match both their physical stamina and cognitive demands, this arousal has nowhere constructive to go."
+    },
+    {
+      "id": "ef9a2c6f-eaa1-4d68-a813-b3948cba4d43",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Standard Poodles were bred as retrieving water dogs with an exceptionally high drive for human interaction and partnership, making physical greeting rituals deeply ingrained in their behavioral DNA. Their intelligence means they quickly learn that jumping produces an emotional reaction from people, and their natural exuberance combined with a tall, athletic build turns what starts as puppyhood excitement into a full-body collision as adults. Unlike more independent breeds, Poodles are acutely attuned to human emotional states and use proximity-seeking behaviors like jumping to maintain the close bond they were bred to sustain.",
+      "new": "A tall, athletic build turns puppyhood excitement into a full-body collision once a Standard Poodle is grown. Their natural exuberance and exceptionally high drive for human interaction make physical greeting rituals deeply ingrained, and their intelligence teaches them quickly that jumping produces an emotional reaction from people. Unlike more independent breeds, Poodles are acutely attuned to human emotional states and use proximity-seeking behaviors like jumping to maintain the close bond they are built to sustain."
+    },
+    {
+      "id": "8abca426-faad-4231-b23e-5558aaf92d13",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Standard Poodles were originally bred as working retrievers for waterfowl hunting, a job that demanded athleticism, endurance, and bold forward movement through challenging terrain. Their high intelligence and drive to investigate the environment means they are constantly mentally engaged with the world around them, making focused leash walking feel restrictive and unnatural. Combined with their significant size and physical power, a Standard Poodle that has decided to move forward is a genuinely forceful dog despite their elegant appearance.",
+      "new": "Constant mental engagement with the world around them makes focused leash walking feel restrictive and unnatural to a Standard Poodle, whose high intelligence comes with a drive to investigate the environment. Athleticism, endurance, and bold forward movement through challenging terrain are all part of the package. Combined with their significant size and physical power, a Standard Poodle that has decided to move forward is a genuinely forceful dog despite their elegant appearance."
+    },
+    {
+      "id": "6f20ecd8-d6aa-4d97-96f4-4e9dbba5c4ba",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Standard Poodles were originally bred as water retrievers, meaning their mouths were their primary working tools for fetching waterfowl — a heritage that makes oral engagement deeply hardwired into the breed. They are also exceptionally intelligent and socially driven dogs that use mouthing as a form of communication, play initiation, and attention-seeking with a persistence that matches their problem-solving intellect. When under-stimulated mentally or physically, Standard Poodles channel this retrieving instinct and social energy directly into nipping and mouthing the nearest available human.",
+      "new": "Under-stimulation, mental or physical, sends a Standard Poodle's retrieving instinct and social energy straight into nipping and mouthing whichever human happens to be nearest. Oral engagement is deeply hardwired in the breed, which makes mouthing an easy habit to fall into. They are also exceptionally intelligent, socially driven dogs that use mouthing as a form of communication, play initiation, and attention-seeking with a persistence that matches their problem-solving intellect."
+    },
+    {
+      "id": "8a4b9094-908d-4169-a35b-f7b5940be75d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Standard Poodles were bred as working retrievers with high intelligence and an exceptional ability to read human cues, which actually accelerates house training when owners are consistent. However, their sensitivity to stress and environmental change means that disruptions to routine — new homes, schedules, or people — can trigger regression even in otherwise reliable dogs. Their working-dog heritage also means they need mental stimulation alongside potty training; a bored Standard Poodle may lose focus on house rules entirely.",
+      "new": "Sharp intelligence and an exceptional ability to read human cues actually accelerate house training in a Standard Poodle when owners are consistent. However, their sensitivity to stress and environmental change means that disruptions to routine — new homes, schedules, or people — can trigger regression even in otherwise reliable dogs. As working dogs, they also need mental stimulation alongside potty training; a bored Standard Poodle may lose focus on house rules entirely."
+    },
+    {
+      "id": "a9af9daf-f9b7-40f5-8ceb-2f0fff0af2fb",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Standard Poodles were originally bred as versatile working retrievers with exceptional environmental awareness — they had to scan water, land, and sky simultaneously while hunting. This finely tuned sensitivity to movement, sound, and novelty means their nervous systems are wired to notice and react to everything in their environment. Combined with their high intelligence, a Standard Poodle that hasn't been methodically socialized will begin forming strong opinions about what belongs in the world and what doesn't, leading to reactive outbursts at triggers that calmer, less observant breeds would simply ignore.",
+      "new": "Exceptional environmental awareness and finely tuned sensitivity to movement, sound, and novelty mean a Standard Poodle's nervous system is wired to notice and react to everything around it, like a dog scanning water, land, and sky simultaneously. Combined with their high intelligence, a Standard Poodle that hasn't been methodically socialized will begin forming strong opinions about what belongs in the world and what doesn't, leading to reactive outbursts at triggers that calmer, less observant breeds would simply ignore."
+    },
+    {
+      "id": "92b3c641-093b-4e3c-ac46-fa7735dce6ad",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Standard Poodles were originally bred as retrieving water dogs, which means they have strong independent problem-solving instincts and were historically expected to make decisions in the field without constant handler direction. This self-sufficiency, combined with an exceptionally high intelligence, means a Standard Poodle that has found something more stimulating than their owner will actively choose to ignore the recall — they've simply made a smarter cost-benefit analysis. Their heightened scent drive and social curiosity, remnants of working alongside hunters in complex environments, give them an endless supply of competing motivators.",
+      "new": "Choosing to ignore the recall is a calculated call for a Standard Poodle that has found something more stimulating than its owner; they've simply made a smarter cost-benefit analysis. Exceptionally high intelligence combines with strong independent problem-solving instincts and a self-sufficiency that lets them decide without constant handler direction. Their heightened scent drive and social curiosity give them an endless supply of competing motivators in complex environments."
+    },
+    {
+      "id": "a8f2a448-ea03-40d0-9ba5-d126527bb103",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Standard Poodles were originally bred as working retrievers tasked with collecting and holding waterfowl, which hardwired a strong 'possession drive' into the breed — they were literally selected to acquire and hold objects. Combined with their exceptional intelligence and memory, Standard Poodles quickly learn that certain resources have high value and can develop sophisticated, calculated guarding strategies rather than simple reactive snapping. Their sensitivity to household dynamics and sharp awareness of owner behavior also means they can begin testing resource boundaries early, especially when they sense inconsistency in household rules.",
+      "new": "Calculated guarding strategies, rather than simple reactive snapping, are what Standard Poodles tend to develop, because their exceptional intelligence and memory teach them quickly that certain resources have high value. A hardwired 'possession drive' to acquire and hold objects feeds into it. Their sensitivity to household dynamics and sharp awareness of owner behavior also means they can begin testing resource boundaries early, especially when they sense inconsistency in household rules."
+    },
+    {
+      "id": "22f2d051-056d-48b3-a3ef-75d4bfbd8fb2",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Standard Poodles were bred as working retrievers requiring constant close coordination with a human handler, making deep human attachment literally hardwired into their genetics. Their exceptional intelligence — one of the highest of any breed — means they are acutely aware of owner departure cues, routines, and absences in ways most breeds simply are not. This same cognitive sharpness that makes them brilliant learners also means they process and catastrophize solitude with far greater emotional intensity than lower-drive breeds.",
+      "new": "Acute awareness of owner departure cues, routines, and absences is what sets a Standard Poodle up for separation anxiety, in ways most breeds simply are not. Deep human attachment is hardwired into their genetics, and their exceptional intelligence, one of the highest of any breed, sharpens that awareness. This same cognitive sharpness that makes them brilliant learners also means they process and catastrophize solitude with far greater emotional intensity than lower-drive breeds."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "basenji",
+  "breed_name": "Basenji",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:47.945Z",
+  "sections": [
+    {
+      "id": "90f29efc-8450-40fd-95cf-40fbccf862a0",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Basenjis were bred as independent hunting dogs in Central Africa, working in packs but fiercely competing for resources and social standing — a dynamic that translates directly into dog-dog tension in modern households. Unlike many breeds selectively softened for companionship, Basenjis retain strong prey drive and a low tolerance for perceived social challenges from unfamiliar dogs. Their sighthound-terrier hybrid instincts mean arousal escalates quickly and de-escalation is slow, making reactive encounters difficult to interrupt once triggered.",
+      "new": "Tension with other dogs tends to flare fast in Basenjis and fade slowly, because arousal escalates quickly and de-escalation is slow, which makes reactive encounters difficult to interrupt once triggered. They have a low tolerance for perceived social challenges from unfamiliar dogs, and they keep a strong prey drive that many companion breeds have had selectively softened. Competition over resources and social standing runs through how they deal with other dogs, and that dynamic translates directly into dog-dog tension in modern households. Their sighthound-terrier hybrid instincts only add to the problem."
+    },
+    {
+      "id": "fc360fda-e9bf-40b3-9239-5c3f7232f9f5",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Basenjis are famously known as the 'barkless dog,' a trait rooted in their ancient African hunting heritage where silence was essential to avoid alerting prey or predators in the bush. Instead of barking, they produce a distinctive yodel-like sound called a 'barroo,' along with whines, howls, and screams. When a Basenji does develop excessive vocalization, it is almost never true barking — it is these primitive vocalizations triggered by frustration, separation anxiety, or under-stimulation, which owners often misidentify as a barking problem.",
+      "new": "A Basenji with a vocal problem is almost never actually barking. What owners hear instead is the breed's distinctive yodel-like 'barroo,' along with whines, howls, and screams, and these primitive sounds are usually triggered by frustration, separation anxiety, or under-stimulation. Owners often misidentify the noise as a barking problem, even though this is the famous 'barkless dog,' whose silence in the bush once kept it from alerting prey or predators."
+    },
+    {
+      "id": "eee2a322-e554-4c69-b95a-f345e9a35437",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Basenjis were bred as independent hunting dogs in Central Africa, relying on problem-solving and self-directed activity to track and flush game without human guidance. This deep-rooted autonomy means they don't wait for permission or redirection — when bored or under-stimulated, they self-entertain through chewing with zero guilt or hesitation. Unlike many breeds, Basenjis lack the pack-oriented desire to please that makes correction-based approaches effective, making the chewing habit particularly resistant to standard deterrence methods.",
+      "new": "Boredom turns into chewing quickly in a Basenji, because this dog doesn't wait for permission or redirection. When under-stimulated, it self-entertains with zero guilt or hesitation, relying on the same problem-solving, self-directed autonomy that defines the breed. Unlike many dogs, Basenjis lack the pack-oriented desire to please that makes correction-based approaches effective, so the chewing habit is particularly resistant to standard deterrence methods."
+    },
+    {
+      "id": "59cd30ca-31e3-4fe0-9ea4-7f14057a74c2",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Basenjis are an ancient African hunting breed that spent thousands of years roaming vast territories semi-independently alongside humans, never bred for confinement or close-quarter compliance. Their strong prey drive and exceptional sensory awareness mean they experience crate confinement as intensely frustrating rather than simply uncomfortable. Unlike many modern breeds, Basenjis have unusually low tolerance for restricted movement and will escalate protest behaviors — including their signature yodeling and screaming — far beyond what most owners anticipate.",
+      "new": "Crate confinement is intensely frustrating to a Basenji rather than simply uncomfortable, thanks to a strong prey drive and exceptional sensory awareness. These dogs have unusually low tolerance for restricted movement, and they will escalate protest behaviors, including their signature yodeling and screaming, far beyond what most owners anticipate. The breed was never made for confinement or close-quarter compliance, unlike many modern breeds, and it shows the moment the door closes."
+    },
+    {
+      "id": "cbddb942-372f-4d29-8c2a-2888ff5fde6e",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Basenjis were developed in Central Africa as independent hunting dogs who used digging to flush out prey and create cool resting spots in the heat — behaviors deeply embedded in their genetic code over thousands of years. Unlike many breeds, Basenjis retain a strong primitive drive and were never selectively bred to defer to human preferences, making instinctual behaviors like digging exceptionally self-reinforcing. Their high prey drive also means any scent of burrowing insects, rodents, or small animals underground can trigger frantic, focused excavation that is nearly impossible to interrupt mid-session.",
+      "new": "A frantic, focused hole can appear in minutes whenever a Basenji catches the scent of burrowing insects, rodents, or small animals underground, and it is nearly impossible to interrupt mid-session. Their high prey drive fuels it, along with a strong primitive streak that makes digging exceptionally self-reinforcing. Basenjis also dig to flush out prey and to create cool resting spots in the heat, behaviors deeply embedded in their genetic code, and they were never selectively bred to defer to human preferences."
+    },
+    {
+      "id": "3910b002-c8ad-4f97-a24b-e200617f5ffb",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Basenjis were bred in Central Africa as sight-and-scent hunters that worked independently alongside humans, using quick bursts of speed to chase and corner small game — not herd livestock. Their ankle nipping stems not from herding instinct but from predatory chase drive and prey-oriented play behavior triggered by fast-moving targets. Because Basenjis operated with minimal human direction in the field, they have a deeply ingrained tendency to act on their own impulses rather than deferring to an owner's cues.",
+      "new": "Ankle nipping in a Basenji is not herding. It comes from predatory chase drive and prey-oriented play triggered by fast-moving targets, such as quick feet. Basenjis also have a deeply ingrained tendency to act on their own impulses rather than defer to an owner's cues, a habit from working with minimal human direction, which means the nipping is hard to talk them out of once something moves."
+    },
+    {
+      "id": "1024390e-b0da-4195-9318-aa6197b33ea4",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Basenjis were bred in Central Africa as independent, coursing hunters who had to make split-second decisions without human direction — impulse control was literally bred out of their working style. Their prey drive is explosive and their arousal threshold is extremely low, meaning they go from calm to full-speed pursuit mode with almost no warning. Unlike breeds selectively shaped to defer to humans, Basenjis evolved to trust their own instincts first, making the pause-and-check-in behavior that underlies impulse control deeply unnatural for them.",
+      "new": "Going from calm to full-speed pursuit mode with almost no warning is normal for a Basenji, because its prey drive is explosive and its arousal threshold is extremely low. Impulse control was literally bred out of their working style as independent coursing hunters, who had to make split-second decisions without human direction. Basenjis trust their own instincts first, so the pause-and-check-in behavior that underlies impulse control is deeply unnatural for them, unlike breeds shaped to defer to humans."
+    },
+    {
+      "id": "bb7642ac-96ac-4095-98f0-64713a7b93e2",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Basenjis were bred in Central Africa as independent hunting dogs who worked in close partnership with their human handlers, forming intensely strong bonds with their chosen people. This deep attachment, combined with their cat-like agility and explosive athleticism, means they greet favored humans with full-body enthusiasm — launching upward is a natural extension of their expressive, physical communication style. Unlike many breeds, Basenjis also lack the social deference that makes other dogs more responsive to correction, making 'just stop doing that' a hard sell to a dog who has always solved problems on its own terms.",
+      "new": "Launching upward is a natural extension of the Basenji's expressive, physical communication style. These dogs form intensely strong bonds with their chosen people, and that deep attachment, combined with cat-like agility and explosive athleticism, means they greet favored humans with full-body enthusiasm. Unlike many breeds, Basenjis also lack the social deference that makes other dogs more responsive to correction, so 'just stop doing that' is a hard sell to a dog that has always solved problems on its own terms, much as it did working in close partnership with handlers."
+    },
+    {
+      "id": "2c752805-31c3-43f0-9098-706954686d87",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Basenjis were developed in Central Africa as sight and scent hounds that hunted independently alongside humans — not following commands, but self-directing across vast terrain. This deeply ingrained autonomy means the leash feels fundamentally unnatural to them, as their entire evolutionary purpose was to move forward and investigate without deferring to a handler. Their exceptional prey drive and curiosity mean any environmental stimulus — a scent trail, a moving animal, a rustling leaf — triggers an instinct to pursue that overrides social compliance.",
+      "new": "To a Basenji the leash feels fundamentally unnatural, because its whole purpose as a sight and scent hound was to move forward and investigate without deferring to a handler. Pulling is that autonomy in action. Their exceptional prey drive and curiosity mean any stimulus, whether a scent trail, a moving animal, or a rustling leaf, triggers an instinct to pursue that overrides social compliance."
+    },
+    {
+      "id": "5c0b4b27-d285-4d0f-bfff-77f4bc681fc1",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Basenjis are ancient hunting dogs from Central Africa bred to work independently alongside humans, using their mouths to manipulate prey and navigate dense brush — mouth use is deeply wired into their problem-solving toolkit. Unlike many breeds selectively softened through generations of companion breeding, Basenjis retain strong prey drive and a feline-like curiosity that expresses itself physically, including through mouthing and nipping. Their low barkability masks just how stimulation-hungry they are; when under-stimulated or aroused, mouthing is a primary outlet.",
+      "new": "Mouthing is a primary outlet for a Basenji that is under-stimulated or aroused, and their low barkability masks just how stimulation-hungry they are. Basenjis retain strong prey drive and a feline-like curiosity that expresses itself physically, including through mouthing and nipping, unlike many breeds selectively softened through generations of companion breeding. Mouth use is deeply wired into their problem-solving toolkit, a legacy of manipulating prey and navigating dense brush."
+    },
+    {
+      "id": "f1e20637-4450-4966-94b7-0a9288e5498b",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Basenjis are an ancient, semi-feral breed from Central Africa that were never selectively bred for close human cooperation or compliance — they operate on instinct and self-interest rather than a desire to please. Their cat-like independence means they don't generalize rules easily; a Basenji that eliminates outside may see no logical reason why the living room rug is off-limits. Additionally, Basenjis are notoriously weather-averse, particularly to rain and cold, and will stubbornly refuse to go outdoors under uncomfortable conditions, creating chronic indoor accidents.",
+      "new": "Weather is often the first obstacle: Basenjis are notoriously averse to rain and cold, and will stubbornly refuse to go outdoors in uncomfortable conditions, creating chronic indoor accidents. Their cat-like independence adds to it, since they don't generalize rules easily, and a Basenji that eliminates outside may see no logical reason why the living room rug is off-limits. This semi-feral, primitive breed was never selectively bred for close cooperation, so it operates on instinct and self-interest rather than a desire to please."
+    },
+    {
+      "id": "3ff129a9-0965-4dba-a471-c7f6967fa0af",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Basenjis were bred in Central Africa as independent hunting dogs that used sight and scent to pursue prey with minimal human direction, meaning their brains are wired to assess threats and make autonomous decisions rather than defer to their owner. Their prey drive is exceptionally high, and anything moving unpredictably — dogs, cyclists, squirrels — can trigger an intense reactive response rooted in thousands of years of predatory instinct. Unlike herding or sporting breeds that developed strong human-partnership drives, Basenjis retained a feral, self-reliant temperament that makes impulse control and redirecting focus toward the owner genuinely difficult.",
+      "new": "Anything moving unpredictably, such as dogs, cyclists, or squirrels, can set off an intense reactive response in a Basenji, because its prey drive is exceptionally high and rooted in thousands of years of predatory instinct. Their brains are wired to assess threats and make autonomous decisions rather than defer to their owner. Unlike herding or sporting breeds with strong human-partnership drives, Basenjis retained a feral, self-reliant temperament that makes impulse control and redirecting focus toward the owner genuinely difficult, a legacy of hunting with sight and scent and minimal human direction."
+    },
+    {
+      "id": "d383acc4-1287-4354-88fa-ceb5a59be2b3",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Basenjis were bred for thousands of years in Central Africa to hunt independently, making autonomous decisions far from their handlers without direction or reinforcement from humans. Unlike herding or sporting breeds that evolved to maintain eye contact and check in with people, Basenjis are hardwired to pursue prey and follow their nose on their own terms. When a scent trail or moving animal activates their prey drive, the human calling them simply becomes irrelevant noise in their sensory landscape.",
+      "new": "When a scent trail or moving animal activates a Basenji's prey drive, the human calling simply becomes irrelevant noise in its sensory landscape. These dogs are hardwired to pursue prey and follow their nose on their own terms, unlike herding or sporting breeds that evolved to maintain eye contact and check in with people. Thousands of years of hunting independently, making autonomous decisions far from handlers without direction or reinforcement, left them with little reason to look back."
+    },
+    {
+      "id": "10610c9c-902a-440e-baf5-2d14f19e72f0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Basenjis are an ancient primitive breed from Central Africa, where they functioned as independent hunting dogs that had to compete for scarce resources in the wild — food was not reliably provided by humans. This survival-wired, self-reliant mentality means Basenjis have a deeply ingrained instinct to hold onto what is theirs, with little of the people-pleasing drive that makes resource guarding easier to resolve in more biddable breeds. Combined with their cat-like independence and low tolerance for perceived threats to their possessions, guarding behavior can escalate quickly and is rarely offered up as negotiable.",
+      "new": "A Basenji has a deeply ingrained instinct to hold onto what is its own, with little of the people-pleasing drive that makes resource guarding easier to resolve in more biddable breeds. This survival-wired, self-reliant mentality is the legacy of an ancient primitive breed that had to compete for scarce resources, since food was not reliably provided by humans. Combined with cat-like independence and a low tolerance for perceived threats to their possessions, guarding behavior can escalate quickly and is rarely offered up as negotiable."
+    },
+    {
+      "id": "ad82d51f-bebc-448f-9a84-41f463ed0d47",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Basenjis were bred in Central Africa to work in tight-knit packs alongside humans and other dogs for days-long hunts, meaning solitude is genuinely unnatural to their wiring. Unlike many breeds domesticated for independent guarding or herding, the Basenji's survival historically depended on constant social contact, making isolation feel like a biological threat rather than mere inconvenience. Their exceptionally high prey drive and acute sensory awareness also mean they stay in a state of heightened arousal when left alone, unable to self-soothe the way lower-drive breeds sometimes can.",
+      "new": "Solitude is genuinely unnatural to a Basenji's wiring, and isolation feels like a biological threat rather than mere inconvenience. Unlike many breeds domesticated for independent guarding or herding, the Basenji historically depended on constant social contact, working in tight-knit packs alongside humans and other dogs. Their exceptionally high prey drive and acute sensory awareness also mean they stay in a state of heightened arousal when left alone, unable to self-soothe the way lower-drive breeds sometimes can."
+    }
+  ]
+}

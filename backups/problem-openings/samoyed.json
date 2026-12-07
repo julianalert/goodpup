@@ -1,0 +1,113 @@
+{
+  "breed_slug": "samoyed",
+  "breed_name": "Samoyed",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:30:10.599Z",
+  "sections": [
+    {
+      "id": "ddd4f931-a99f-4493-97be-70d07e940f25",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Samoyeds were bred to work in tight-knit sled teams, which means they developed strong opinions about pack hierarchy and social order among dogs. While generally friendly, their herding and hauling background gave them a competitive streak — particularly with dogs of the same sex who challenge their status within a group. This instinct to establish rank, combined with their bold and vocal nature, can escalate quickly into reactive or aggressive displays when social boundaries are tested.",
+      "new": "Status disputes are the usual spark when a Samoyed turns on another dog. Though generally friendly, the breed has strong opinions about pack hierarchy and social order, and a competitive streak, particularly with dogs of the same sex who challenge its standing within a group. That instinct to establish rank, combined with a bold and vocal nature, can escalate quickly into reactive or aggressive displays when social boundaries are tested."
+    },
+    {
+      "id": "a16c6c04-f4f8-41d6-b746-092258b64f54",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Samoyeds were bred for thousands of years as working sled dogs and camp guardians among the Samoyede people of Siberia, where vocalizing served a genuine purpose — alerting the tribe, communicating with the pack, and expressing needs in harsh, isolated environments. Unlike breeds selectively bred for silence or independent work, Samoyeds were actively rewarded for being communicative, social, and expressive with humans. This deeply embedded vocal nature means barking, 'talking,' and howling are not aberrations — they are the breed doing exactly what centuries of selective pressure designed them to do.",
+      "new": "Barking, 'talking,' and howling come as standard equipment in a Samoyed, not as aberrations. Samoyeds were bred for thousands of years as sled dogs and camp guardians, where vocalizing served a genuine purpose: alerting the tribe, communicating with the pack, and expressing needs in harsh, isolated environments. Unlike breeds selected for silence or independent work, they were actively rewarded for being communicative, social, and expressive with humans, so the voice is simply the breed doing exactly what that selective pressure designed it to do."
+    },
+    {
+      "id": "5428c5db-121e-4343-a37c-43ceb07b3477",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Samoyeds were bred for thousands of years in Siberia to work continuously — pulling sleds, herding reindeer, and keeping their Samoyede people warm through the night. This heritage means they carry an exceptionally high activity drive and a deep need for both physical and mental engagement that, when unmet, expresses itself through oral destruction. Additionally, Samoyeds are pack-oriented dogs bred to be in near-constant contact with humans and other animals, making them highly susceptible to separation anxiety-driven chewing when left alone for extended periods.",
+      "new": "Oral destruction is how a Samoyed's unspent energy tends to come out. The breed carries an exceptionally high activity drive and a deep need for both physical and mental engagement, and when those needs go unmet, the mouth takes over. Samoyeds are also pack-oriented dogs that want near-constant contact with humans and other animals, a need that makes them highly susceptible to separation anxiety-driven chewing whenever they are left alone for extended periods."
+    },
+    {
+      "id": "a423fc76-983e-4730-9d3d-1a317f7c30ff",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Samoyeds were bred for thousands of years to work and live in close-knit sled teams, sleeping piled together with their Samoyedic nomadic families in tents — isolation in a confined space is fundamentally at odds with their entire genetic history. They are an intensely pack-oriented breed hardwired to maintain constant proximity to their social group, meaning a crate feels not just uncomfortable but genuinely threatening to their sense of safety. Combine this with their notorious vocal nature — historically used to communicate over vast Siberian tundra — and you get a breed that will protest crating loudly, persistently, and with impressive endurance.",
+      "new": "Loud, persistent protest is what most Samoyeds offer when the crate door closes, and they have the endurance to keep it up. They are an intensely pack-oriented breed hardwired to maintain constant proximity to their social group, so a crate feels not just uncomfortable but genuinely threatening to their sense of safety. Isolation in a confined space is fundamentally at odds with the way the breed is built. Combine that with a notorious vocal nature, a voice made to carry over great distances, and you get a dog that will protest crating loudly, persistently, and with impressive endurance."
+    },
+    {
+      "id": "4d81794b-e380-4a22-be64-07b57def8c58",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia to herd reindeer, haul sleds, and sleep in burrows dug into the snow to survive brutal arctic temperatures — digging is literally wired into their survival instincts. This breed retains a strong self-sufficiency streak, meaning they problem-solve independently and digging is one of their go-to outlets when bored, hot, or understimulated. Their thick double coat also makes them prone to overheating in warmer climates, triggering the ancestral instinct to excavate cool earth to lie in.",
+      "new": "A thick double coat makes Samoyeds prone to overheating in warmer climates, and that sends many of them digging for cool earth to lie in. The ancestral instinct to excavate is triggered by the heat, and it runs deep, since digging is literally wired into the breed's survival instincts. On top of that, Samoyeds keep a strong self-sufficiency streak, so they problem-solve independently, and digging is one of their go-to outlets when bored, hot, or understimulated."
+    },
+    {
+      "id": "206afdf1-2c25-407c-90f9-a87c1cc51707",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia not only for sledding but also for reindeer herding, giving them a genuine instinct to control the movement of animals and people around them. Unlike dedicated herding breeds, this drive is moderate rather than intense, but it is very real — especially in under-stimulated dogs. When a Samoyed nips at heels or ankles, it is following centuries of genetic programming to gather and direct movement, not acting out of aggression.",
+      "new": "Gathering and directing movement is what a Samoyed is doing when it nips at heels or ankles, not acting out of aggression. The breed has a genuine instinct to control the movement of animals and people around it, a leftover of its herding drive. Unlike dedicated herding breeds, this drive is moderate rather than intense, but it is very real, especially in under-stimulated dogs, and it follows long-standing genetic programming."
+    },
+    {
+      "id": "3a397dad-c7d1-4389-9251-0b6b79a6c5c3",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia to haul sleds, herd reindeer, and work alongside humans for extended periods across vast frozen tundra — a lifestyle demanding near-constant physical and mental output. This working heritage means the breed carries a deeply wired need for sustained activity and stimulation that most modern home environments simply cannot satisfy. On top of this, Samoyeds were also bred to be exceptionally social and people-oriented, which amplifies their arousal around humans and makes calm, settled behavior genuinely difficult for them to default to.",
+      "new": "Settling down is genuinely hard for a Samoyed because the breed carries a deeply wired need for sustained activity and stimulation that most modern home environments simply cannot satisfy. That working drive calls for near-constant physical and mental output, the kind of lifestyle few households can match. On top of this, Samoyeds are exceptionally social and people-oriented, which amplifies their arousal around humans and makes calm, settled behavior genuinely difficult for them to default to."
+    },
+    {
+      "id": "f74ab086-cac8-4916-b319-38e6bc548ccc",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Samoyeds were bred for thousands of years to live and work in intimate contact with their Siberian Nenets families, sleeping with humans for warmth and functioning as close social companions rather than purely working dogs. This deep genetic imprint toward human physical closeness means jumping is not misbehavior in their minds — it is a culturally hardwired greeting ritual. Compounding this, Samoyeds are naturally exuberant, high-energy dogs whose enthusiasm for human interaction is essentially boundless, making them highly motivated to initiate face-level contact at every opportunity.",
+      "new": "A jumping Samoyed isn't misbehaving in its own mind; it is greeting you. The breed has a deep genetic imprint toward human physical closeness, which makes jumping a hardwired greeting ritual rather than rudeness. Compounding this, Samoyeds are naturally exuberant, high-energy dogs whose enthusiasm for human interaction is essentially boundless, making them highly motivated to initiate face-level contact at every opportunity."
+    },
+    {
+      "id": "7e791481-9e0c-43c2-b50c-24946dff3567",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Samoyeds were bred for centuries to pull sleds across the Siberian tundra, meaning forward momentum against a harness is literally hardwired into their genetics as a rewarding, purposeful behavior. Their working heritage gave them exceptional stamina and a self-directed drive to cover ground efficiently, which directly conflicts with the concept of a loose leash. Unlike herding breeds that look to a human for directional cues, Samoyeds were selected to make independent decisions and power through resistance — the exact opposite of leash compliance.",
+      "new": "Straining into the leash feels rewarding and purposeful to a Samoyed, because forward momentum against a harness is hardwired from centuries of sled pulling. That heritage also gave the breed exceptional stamina and a self-directed drive to cover ground efficiently, which directly conflicts with the concept of a loose leash. Unlike herding breeds that look to a human for directional cues, Samoyeds were selected to make independent decisions and power through resistance, the exact opposite of leash compliance."
+    },
+    {
+      "id": "fa1f2843-6733-437c-87b9-0be4dba609bd",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Samoyeds were bred for centuries as pack-working sled dogs who communicated extensively through physical contact, including mouth-to-mouth and mouth-to-body interactions within the pack. Their history of close-quarters living with humans in Siberian nomadic camps — often sharing sleeping quarters — reinforced physical, mouthy play as a primary bonding behavior. Additionally, their herding and reindeer-tending background means using their mouths to direct and interact is deeply hardwired into their behavioral repertoire.",
+      "new": "Physical, mouthy play is how a Samoyed bonds, and it reflects how the breed communicates. Samoyeds interact extensively through physical contact, including mouth-to-mouth and mouth-to-body interactions within the pack, and close-quarters living with humans reinforced mouthy play as a primary bonding behavior. Additionally, their herding instinct means using the mouth to direct and interact is deeply hardwired into their behavioral repertoire."
+    },
+    {
+      "id": "7219f35e-c32f-427d-80e5-7b254ec55ec1",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Samoyeds were bred to work and live in close-knit Siberian nomadic camps, sleeping inside tents with their human families, which paradoxically gave them a strong desire to be near people rather than a strong instinct to eliminate away from the den. Their independent, free-thinking nature — developed to make decisions while hauling sleds across vast tundra — means they often question the logic of rules rather than automatically complying. Additionally, their thick double coat makes them remarkably cold-tolerant, so trips outside in poor weather feel like a reward rather than a chore, yet they may still refuse to focus long enough to actually eliminate before rushing back to their owners.",
+      "new": "Staying near people outweighs any urge to eliminate away from home for most Samoyeds, and that is where potty training stalls. The breed has a strong desire to be close to its humans rather than a strong instinct to eliminate away from the den. Their independent, free-thinking nature means they often question the logic of rules rather than automatically complying. Additionally, their thick double coat makes them remarkably cold-tolerant, so trips outside in poor weather feel like a reward rather than a chore, yet they may still refuse to focus long enough to actually eliminate before rushing back to their owners."
+    },
+    {
+      "id": "f12040aa-69ca-44de-80b8-24a6d0e20924",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia to work in tight-knit pack units alongside humans and other dogs, making them acutely attuned to social dynamics and perceived threats to their group. Their centuries of work as reindeer herders and sled dogs gave them a heightened environmental awareness and a hair-trigger alertness to anything unfamiliar entering their space. This sensitivity, combined with their vocal nature — bred into them as a communication tool in harsh Arctic conditions — means that reactive barking and lunging can escalate quickly and feel deeply rewarding to the dog.",
+      "new": "Hair-trigger alertness to anything unfamiliar entering their space is what drives a Samoyed's reactive outbursts. The breed is acutely attuned to social dynamics and perceived threats to its group, with a heightened environmental awareness that keeps it scanning. This sensitivity, combined with a vocal nature that works as a built-in communication tool, means that reactive barking and lunging can escalate quickly and feel deeply rewarding to the dog."
+    },
+    {
+      "id": "de3f7807-22e7-463a-9f5e-edef66e0fbb4",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia to work independently across vast tundra landscapes, making autonomous decision-making a deeply ingrained trait rather than a flaw. Unlike herding breeds wired to constantly check in with a handler, Samoyeds were selected over thousands of years to self-direct while hunting, herding reindeer, and hauling sleds across open terrain with minimal human guidance. When something interesting — a scent, a moving animal, or a distant sound — captures their attention, their ancestral programming overrides any trained recall cue because independent action was literally their job.",
+      "new": "Checking in with a handler is not a habit a Samoyed brings to open ground, because autonomous decision-making is a deeply ingrained trait rather than a flaw. Unlike herding breeds wired to constantly check in, Samoyeds are self-directed, comfortable acting with minimal human guidance. When something interesting, a scent, a moving animal, or a distant sound, captures their attention, that programming overrides any trained recall cue, because acting on their own judgment comes naturally to them."
+    },
+    {
+      "id": "3694de41-78ac-444e-bdb7-59fa33bd0e4c",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Samoyeds were bred by the Samoyedic peoples of Siberia to work cooperatively with humans in harsh, resource-scarce environments where food, warmth, and equipment were survival commodities — guarding high-value resources is therefore deeply instinctual. Their pack-oriented sled dog heritage means they developed clear social hierarchies around resources like food and resting spots, behaviors that transferred directly into domestic life. Unlike some breeds selectively bred for deference, Samoyeds retain a strong independent streak and self-reliance that makes them more likely to negotiate resource ownership on their own terms.",
+      "new": "Negotiating ownership on their own terms is how Samoyeds tend to handle food, resting spots, and other valued items. Guarding high-value resources is deeply instinctual in the breed, and their pack-oriented nature produces clear social hierarchies around things like food and resting spots, behaviors that transfer directly into domestic life. Unlike some breeds selected for deference, Samoyeds retain a strong independent streak and self-reliance, which makes them more likely to settle the question of who owns what by themselves."
+    },
+    {
+      "id": "27fc636e-9be8-482d-9df0-8c8566a112e8",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Samoyeds were bred for thousands of years by the Samoyedic peoples of Siberia to live, work, and sleep in direct physical contact with their human families — often sharing body heat inside tents during brutal Arctic winters. This created a breed with an unusually deep biological need for constant human companionship, far beyond what most other working breeds require. Unlike livestock guardian breeds that developed independence, the Samoyed's entire evolutionary purpose was cooperative closeness, making solitude genuinely distressing rather than merely unpleasant.",
+      "new": "Constant human company is a deeper biological need for a Samoyed than for most other working breeds, which is why being alone hits so hard. Samoyeds were bred for thousands of years to live, work, and sleep in direct physical contact with their human families, often sharing body heat inside tents through brutal Arctic winters. Unlike livestock guardian breeds that developed independence, the Samoyed's entire purpose was cooperative closeness, making solitude genuinely distressing rather than merely unpleasant."
+    }
+  ]
+}

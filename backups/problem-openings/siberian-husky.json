@@ -1,0 +1,113 @@
+{
+  "breed_slug": "siberian-husky",
+  "breed_name": "Siberian Husky",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:31:52.871Z",
+  "sections": [
+    {
+      "id": "bf612226-0e53-4117-889a-4859ae8433ec",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Siberian Huskies were bred to work in large pack teams under high-stress conditions, which means they developed a complex social hierarchy system with a very low tolerance for perceived challenges from unfamiliar dogs. Their prey drive, honed for centuries of hunting small game in Siberia, can also cause arousal to escalate rapidly when they encounter dogs that display erratic or submissive movement. Unlike breeds selected for dog-dog neutrality, Huskies were never bred to ignore or defer to unfamiliar canines — they were expected to sort out pack rank quickly and decisively.",
+      "new": "Very little tolerance for perceived challenges from unfamiliar dogs is what sets a Husky off, because the breed carries a complex social hierarchy system shaped by high-stress pack living. Their prey drive, a hunter's instinct for small game, can also make arousal escalate rapidly when they meet dogs that move erratically or submissively. Unlike breeds selected for dog-dog neutrality, Huskies were never meant to ignore or defer to unfamiliar canines; they were expected to sort out pack rank quickly and decisively."
+    },
+    {
+      "id": "3251ebe0-3ede-4cf5-a237-2d9224cb9a8d",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Siberian Huskies were bred by the Chukchi people of northeastern Siberia to work in large, vocal pack groups across vast frozen terrain, where vocal communication was essential for coordinating the team. Unlike guarding breeds that bark as an alarm, Huskies vocalize — howling, 'talking,' and woo-wooing — as a deeply ingrained social and communicative behavior that served real functional purpose for thousands of years. This means their vocalizations are not reactive noise but an expressive, self-reinforcing drive that exists largely independent of external triggers.",
+      "new": "Husky noise is mostly conversation, not alarm. Unlike guarding breeds that bark to warn, Huskies vocalize, howling, 'talking,' and woo-wooing as a deeply ingrained social and communicative behavior. It served a real purpose for thousands of years, when a team strung across vast frozen terrain had to coordinate by voice. That means the noise is not reactive; it is an expressive, self-reinforcing drive of its own that exists largely independent of external triggers."
+    },
+    {
+      "id": "b1a52b33-9c83-480b-9250-478e5996bf86",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Siberian Huskies were bred by the Chukchi people to run 100+ miles per day in sub-zero conditions, giving them an extraordinarily high energy threshold that most domestic environments simply cannot meet. When that massive physical and mental drive has no outlet, chewing becomes a self-soothing and self-stimulating behavior — it's not defiance, it's a working dog coping with under-stimulation. Huskies also have strong pack-oriented social needs, meaning isolation or long periods alone dramatically accelerate destructive chewing compared to most other breeds.",
+      "new": "Under-stimulation is what drives Husky chewing, not defiance. A dog with an extraordinarily high energy threshold that most domestic environments simply cannot meet will turn to chewing as a self-soothing and self-stimulating outlet once that massive physical and mental drive has nowhere to go; it's a working dog coping. Huskies also have strong pack-oriented social needs, so isolation or long stretches alone dramatically accelerate destructive chewing compared to most other breeds."
+    },
+    {
+      "id": "edcb1ed4-5f91-4ed0-aa76-9a4fe7046040",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Siberian Huskies were bred for centuries to run 100+ miles per day in open Arctic tundra as part of a pack, making physical confinement feel genuinely distressing rather than simply inconvenient. Their pack-oriented sled dog heritage means isolation in a crate triggers intense separation anxiety on top of the claustrophobic response. Unlike den-dwelling breeds that take naturally to enclosed spaces, Huskies are wired for vast open spaces and constant social contact with both humans and other dogs.",
+      "new": "Open space and constant company are what a Husky is wired for, so a crate feels genuinely distressing rather than simply inconvenient. A latched door also triggers intense separation anxiety on top of the claustrophobic response, because the breed is so pack-oriented. Unlike den-dwelling breeds that take naturally to enclosed spaces, Huskies want vast open spaces and constant social contact with both humans and other dogs."
+    },
+    {
+      "id": "66456630-44a5-4779-aee5-083b01072753",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Siberian Huskies were bred by the Chukchi people of Siberia to work in extreme arctic conditions, where digging into snow and ice was a survival behavior used to create shelter from brutal temperatures. This instinct to excavate is deeply hardwired into the breed's DNA over thousands of years of selective pressure. Combined with their extraordinarily high energy output and a strong independent problem-solving drive, Huskies dig with purpose and intensity that far exceeds most other breeds.",
+      "new": "Huskies dig with purpose and intensity that far exceeds most other breeds, and the reasons stack up. The instinct to excavate is deeply hardwired into the breed's DNA, a survival behavior for burrowing into snow and ice to create shelter from brutal temperatures. Combined with extraordinarily high energy output and a strong independent problem-solving drive, it turns into relentless, purposeful excavation."
+    },
+    {
+      "id": "6bc0b55f-f9a5-4fb0-b3ac-fef201f6ef30",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Siberian Huskies were bred by the Chukchi people of Siberia to work cooperatively in sled teams, which required them to respond intensely to movement and maintain tight group cohesion — behaviors that can translate into chasing and nipping at moving feet or ankles. Unlike true herding breeds, Huskies don't herd livestock by instinct, but their prey drive and movement-triggered arousal can produce very similar nipping behaviors, especially in young or under-stimulated dogs. Their pack-oriented nature also means they may attempt to 'control' the movement of family members, mimicking how they would manage position within a running team.",
+      "new": "Husky nips at passing ankles look like herding, though Huskies don't herd livestock by instinct. What actually drives them is prey drive and movement-triggered arousal, which can produce very similar nipping, especially in young or under-stimulated dogs. An intense response to movement and a pull toward tight group cohesion can also translate into chasing and nipping at feet. Their pack-oriented nature also means they may attempt to 'control' the movement of family members, mimicking how they would manage position within a running team."
+    },
+    {
+      "id": "4d454dcc-cb8c-45c3-bbf6-5c78f02e68bb",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Siberian Huskies were selectively bred by the Chukchi people to run 100+ miles per day across Arctic tundra, meaning their baseline arousal level and energy output is biologically set far above most breeds. This working drive doesn't simply disappear in a suburban home — it manifests as frantic, seemingly purposeless activity when the dog has no appropriate outlet. Compounding this, Huskies were bred to make independent decisions on the trail without constant handler direction, which means impulse inhibition in response to human cues is genuinely foreign to their genetic programming.",
+      "new": "Frantic, seemingly purposeless activity is what a Husky produces when its massive physical and mental drive has no appropriate outlet. Their baseline arousal level and energy output are biologically set far above that of most breeds, and that working drive doesn't simply disappear in a suburban home. Compounding this, the breed is wired to make independent decisions without constant handler direction, which means impulse inhibition in response to human cues is genuinely foreign to their genetic programming."
+    },
+    {
+      "id": "0e929f56-c672-4f15-890f-9fc47225376c",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Siberian Huskies were bred by the Chukchi people to work in close physical partnership with humans, living inside family dwellings and sleeping with children for warmth — physical contact with people is deeply hardwired into their social DNA. They are an intensely pack-oriented breed with an exuberant, wolfish greeting style that naturally involves full-body engagement, face-seeking, and vocalization. Combined with their athletic build and boundless energy, a Husky's jump isn't casual — it's a passionate, breed-typical social overture that feels entirely natural to them.",
+      "new": "Wolfish exuberance explains most Husky jumping, because the breed's greeting style naturally involves full-body engagement, face-seeking, and vocalization. Physical contact with people is deeply hardwired into their social DNA, and they are an intensely pack-oriented breed. Combined with their athletic build and boundless energy, a Husky's jump isn't casual; it's a passionate, breed-typical social overture that feels entirely natural to them."
+    },
+    {
+      "id": "eb210b95-2164-4e45-adb9-0714823f0a13",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Siberian Huskies were selectively bred for thousands of years by the Chukchi people to pull sleds across vast Arctic terrain — forward momentum against a harness is literally hardwired into their DNA. Unlike most breeds, the physical act of pulling is not a bad habit for a Husky; it is an instinctive, self-rewarding behavior that feels completely natural and correct to them. Add to that an exceptional cardiovascular system and near-limitless endurance, and you have a dog that is biologically engineered to sustain pulling pressure that would tire most other breeds into compliance.",
+      "new": "Unlike in most breeds, pulling isn't a bad habit for a Husky; it is an instinctive, self-rewarding behavior that feels completely natural and correct to them. That comes from selective breeding over thousands of years to pull sleds across vast Arctic terrain, so forward momentum against a harness is literally hardwired into their DNA. Add an exceptional cardiovascular system and near-limitless endurance, and you have a dog biologically engineered to sustain pulling pressure that would tire most other breeds into compliance."
+    },
+    {
+      "id": "a9886102-bbfe-4fc1-955b-4c4d67bac473",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Siberian Huskies were bred to work in close physical contact with large pack groups, using mouth-to-mouth communication and play-biting as a primary social language among sled dogs. Their high prey drive and history as a working breed means their mouths are constantly engaged — from carrying, tugging harness lines, and rough pack play that was never discouraged in their working environment. Unlike herding breeds that nip with purpose or terriers that bite defensively, Husky mouthing is rooted in social bonding and overstimulation, making it feel affectionate to the dog even when it draws blood.",
+      "new": "Mouthing in a Husky feels affectionate to the dog even when it draws blood. Unlike herding breeds that nip with purpose or terriers that bite defensively, it is rooted in social bonding and overstimulation. Play-biting and mouth-to-mouth communication are a primary social language for the breed, and their high prey drive and working-dog makeup keep their mouths constantly engaged, through carrying, tugging, and the kind of rough pack play that was never discouraged among dogs in close physical contact."
+    },
+    {
+      "id": "29c30fd4-1f86-41af-b7b3-7784749dd280",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Siberian Huskies were bred by the Chukchi people to work and roam vast frozen tundra landscapes, meaning they have an ingrained sense that the entire world is their territory with no fixed 'den' boundaries. Unlike breeds selectively developed to work in close partnership with humans indoors, Huskies have a strong independent streak and low motivation to seek human approval, making them less responsive to praise-based potty training reinforcement. Their high threshold for distraction — developed to stay focused on sled work amid chaos — also means outdoor sights, sounds, and smells routinely override the urge to eliminate on cue.",
+      "new": "A designated potty spot is a hard sell to a Husky, who has an ingrained sense that the entire world is territory with no fixed 'den' boundaries. A strong independent streak and low motivation to seek human approval make them less responsive to praise-based potty training reinforcement, unlike breeds selectively developed to work in close partnership with humans indoors. Their high threshold for distraction, which lets them stay focused amid chaos, also means outdoor sights, sounds, and smells routinely override the urge to eliminate on cue."
+    },
+    {
+      "id": "bc871f42-473d-476f-80fa-8c13dc23dfe5",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Siberian Huskies were bred by the Chukchi people to work in large packs across vast Arctic terrain, making them acutely sensitive to the movement and behavior of other animals and humans in their environment. Their high prey drive, combined with a strong pack-oriented social hierarchy, means they are wired to assess and react to perceived threats or exciting stimuli with intense vocalizations and physical arousal. Unlike breeds bred to work closely with a single handler, Huskies operate with a degree of independence that makes impulse control around triggers genuinely difficult to override.",
+      "new": "Intense vocalizations and physical arousal are a Husky's usual answer to anything threatening or exciting, because their high prey drive and strong pack-oriented social hierarchy wire them to assess and react. They are also acutely sensitive to the movement and behavior of other animals and humans around them. Unlike breeds bred to work closely with a single handler, Huskies operate with a degree of independence of their own that makes impulse control around perceived triggers genuinely difficult to override."
+    },
+    {
+      "id": "fbe584b4-b5e5-40eb-b196-9cfd0c799834",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Siberian Huskies were selectively bred for centuries to run long distances with minimal handler direction, making independent decision-making a core survival trait rather than a flaw. Unlike herding or sporting breeds that were developed to constantly check in with a human, Huskies were specifically bred to tune out commands and keep moving when conditions demanded it. Their prey drive combined with an extremely low 'owner-orientation' instinct means that once a scent or movement captures their attention, the human handler simply stops registering as relevant.",
+      "new": "Handlers stop registering as relevant to a Husky as soon as a scent or movement captures its attention, thanks to prey drive combined with an extremely low 'owner-orientation' instinct. Independent decision-making is a core trait of the breed rather than a flaw, and unlike herding or sporting breeds that constantly check in with a human, Huskies are specifically built to tune out commands and keep moving when conditions demand it."
+    },
+    {
+      "id": "588316f5-7468-4ad2-99e3-542d5f7b1f99",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Siberian Huskies were developed by the Chukchi people to survive harsh Arctic conditions where food was scarce and competition among sled dogs was real — guarding a hard-earned meal was a survival strategy, not a behavioral flaw. Their pack-oriented sled dog heritage means they understand resource hierarchy instinctively, and individuals who ranked higher in a working team naturally claimed priority access to food and valued items. Unlike breeds bred for human compliance, Huskies retained a strong independent streak that makes them more likely to self-advocate rather than defer to human authority around high-value resources.",
+      "new": "Self-advocacy over high-value resources comes naturally to a Husky, because they keep a strong independent streak that makes them more likely to stand up for themselves than defer to human authority, unlike breeds bred for human compliance. Resource hierarchy is understood instinctively in the pack-oriented Husky, and individuals who ranked higher in a working team naturally claimed priority access to food and valued items. Guarding a hard-earned meal is a survival strategy, not a behavioral flaw, in a breed shaped by scarce food and real competition among dogs."
+    },
+    {
+      "id": "1a6a8f3c-aa19-417d-af4c-5623ede335c4",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Siberian Huskies were selectively bred for thousands of years to work in tight-knit sled teams, running alongside 6–12 other dogs for hours at a time — solitude was never part of their genetic blueprint. Their pack-oriented Spitz heritage means isolation feels genuinely threatening to them at a neurological level, not just uncomfortable. Unlike more independent breeds, Huskies experience aloneness as an unnatural state, which is why their distress responses — howling, destruction, escape attempts — are so intense and persistent.",
+      "new": "Howling, destruction, and escape attempts are so intense and persistent when a Husky is left alone because aloneness is, to them, an unnatural state rather than a mere inconvenience. Their pack-oriented Spitz nature means isolation feels genuinely threatening to them at a neurological level, not just uncomfortable. Unlike more independent breeds, Huskies carry no genetic blueprint for solitude; being in a tight-knit group is simply the normal condition."
+    }
+  ]
+}

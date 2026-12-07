@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cocker-spaniel",
+  "breed_name": "Cocker Spaniel",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:15:23.229Z",
+  "sections": [
+    {
+      "id": "d9d6705e-4a98-4f4a-bd56-66043deba861",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Cocker Spaniels were bred as close-working gun dogs that operated in dense cover, requiring intense focus and a high degree of independence from their handler — traits that can translate into reactive, poorly-filtered social responses toward unfamiliar dogs. Additionally, the breed carries a well-documented genetic predisposition toward 'rage syndrome' and resource-related aggression, particularly in solid-colored lines, which can make inter-dog aggression unpredictable rather than purely fear-based. Their hunting heritage also wired them with strong arousal thresholds that, once crossed, are difficult to interrupt.",
+      "new": "Reactive, poorly filtered responses toward unfamiliar dogs are how aggression tends to show up in Cockers, and part of the cause is genetic. The breed carries a well-documented predisposition toward 'rage syndrome' and resource-related aggression, particularly in solid-colored lines, which can make inter-dog aggression unpredictable rather than purely fear-based. Close-working gun dogs needed intense focus and a high degree of independence from the handler, and those traits can feed that social reactivity. Strong arousal thresholds, once crossed, are also difficult to interrupt."
+    },
+    {
+      "id": "e9fc55f9-3193-410a-831e-33914d07ae25",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Cocker Spaniels were bred as flushing and retrieving gun dogs, hardwired to vocalize and alert hunters to the presence of birds in dense cover — barking was literally a working function of the breed. Their acute sensitivity to sound and movement, combined with a strong desire to communicate with their human partners, means alarm barking and attention-seeking barking come naturally and feel rewarding to them. Additionally, Cockers are highly people-oriented dogs prone to separation anxiety, which frequently manifests as sustained barking when left alone.",
+      "new": "Alarm barking and attention-seeking barking come naturally to Cockers and feel rewarding to them. They are acutely sensitive to sound and movement, and they have a strong desire to communicate with their human partners. Vocalizing is hardwired too, since barking to alert hunters to birds in dense cover was literally a working function of the breed. Cockers are also highly people-oriented dogs prone to separation anxiety, which frequently shows up as sustained barking when left alone."
+    },
+    {
+      "id": "c572d83b-e905-4b20-a440-304eb93239e0",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cocker Spaniels were bred as flushing and retrieving gun dogs, meaning they were selected for generations to use their mouths constantly — carrying birds, working through dense cover, and staying orally engaged throughout a hunt. This deeply wired oral drive doesn't disappear in a pet home; it redirects onto furniture, shoes, and baseboards when the dog has no legitimate outlet. Additionally, Cockers are highly sensitive, emotionally reactive dogs who are prone to anxiety-driven chewing when under-stimulated or left alone, compounding the purely instinctual drive with an emotional trigger.",
+      "new": "When a Cocker has no legitimate outlet, a deeply wired oral drive redirects onto furniture, shoes, and baseboards. Generations of selection for carrying birds, working through dense cover, and staying orally engaged throughout a hunt mean that drive doesn't disappear in a pet home. Emotion adds a second trigger: Cockers are highly sensitive, reactive dogs prone to anxiety-driven chewing when under-stimulated or left alone, which compounds the purely instinctual urge."
+    },
+    {
+      "id": "08bf1027-c1fd-4c9d-82e6-c69b4920c647",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cocker Spaniels were bred as close-working hunting companions, spending long days in constant physical and emotional partnership with a single hunter — isolation feels fundamentally unnatural to their deeply bonded temperament. Their sensitive, people-oriented nature means confinement triggers genuine distress rather than simple stubbornness, often escalating into vocalization and anxious behavior. Combined with their historically high emotional reactivity, Cockers struggle more than many sporting breeds to self-soothe when separated from their person.",
+      "new": "Confinement triggers genuine distress in a Cocker rather than simple stubbornness, often escalating into vocalization and anxious behavior. Their sensitive, people-oriented nature makes isolation feel fundamentally unnatural to such a deeply bonded temperament. Add their historically high emotional reactivity, and Cockers struggle more than many sporting breeds to self-soothe when separated from their person. Long days of constant physical and emotional partnership with a single hunter left them with little practice at it."
+    },
+    {
+      "id": "850ae443-d618-4386-9487-10418a3a96ae",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cocker Spaniels were selectively bred for centuries to flush woodcock and other ground-dwelling birds from dense cover, which required intense nose-to-ground investigation and persistent rooting behavior through undergrowth. This flushing heritage hardwired them with a powerful scent-driven compulsion to investigate and disturb ground surfaces wherever interesting smells are present. Combined with their naturally energetic and curious temperament, digging becomes a highly rewarding self-reinforcing outlet when their mental and physical stimulation needs go unmet.",
+      "new": "A powerful, scent-driven compulsion to investigate and disturb the ground wherever interesting smells are present is what sends a Cocker to the dirt. Their flushing heritage, centuries of nose-to-ground investigation and persistent rooting through undergrowth for woodcock and other ground-dwelling birds, hardwired it. Pair that with a naturally energetic, curious temperament, and digging becomes a highly rewarding, self-reinforcing outlet whenever mental and physical stimulation needs go unmet."
+    },
+    {
+      "id": "ba2becd7-1ac1-42c7-b47c-1eab87711b9c",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cocker Spaniels were bred as flushing and retrieving spaniels, not herding dogs, so true herding behavior is uncommon in the breed. However, their high prey drive and arousal threshold — developed to chase and flush game birds — can misfire into nipping at moving feet and ankles, particularly in puppies and under-stimulated adults. This is better classified as prey-drive displacement than true herding instinct, but the result looks nearly identical to ankle nipping seen in herding breeds.",
+      "new": "True herding behavior is uncommon in Cockers, so nipping at moving feet and ankles has a different source. A high prey drive and arousal threshold, developed to chase and flush game birds, can misfire into ankle grabs, particularly in puppies and under-stimulated adults. This is better classified as prey-drive displacement than true herding instinct, but the result looks nearly identical to the ankle nipping seen in herding breeds."
+    },
+    {
+      "id": "854f66d4-d3fc-4205-b7ab-9d5ce8dfc849",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cocker Spaniels were bred as flushing and retrieving gun dogs, engineered to work at high intensity in dense cover for hours without losing enthusiasm — that relentless drive doesn't switch off when they enter your living room. Their nervous system is wired for constant sensory scanning and rapid reaction to movement and scent, meaning ordinary household stimuli like a rustling bag or a child running can trigger explosive arousal spikes. This high baseline excitement, combined with generations of selective pressure for biddable eagerness rather than calm deliberation, makes impulse control genuinely difficult for the breed to self-regulate.",
+      "new": "Ordinary household stimuli like a rustling bag or a child running can set off explosive arousal spikes in a Cocker. Their nervous system is wired for constant sensory scanning and rapid reaction to movement and scent. Their relentless drive to work at high intensity for hours without losing enthusiasm doesn't switch off in your living room, either. Generations of selective pressure for biddable eagerness rather than calm deliberation, combined with high baseline excitement, make impulse control genuinely difficult for the breed to self-regulate."
+    },
+    {
+      "id": "1cd13ac5-527e-44ea-8ab1-70ee316ce3b2",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cocker Spaniels were bred as flushing and retrieving dogs working in close partnership with hunters, which created a breed that is intensely people-focused and emotionally expressive. Their greeting behavior is rooted in centuries of selective pressure toward enthusiastic human engagement — jumping is essentially their hardwired 'hello.' Cockers also carry a notably high emotional sensitivity that amplifies excitement during reunions, making calm greetings genuinely difficult for them to self-regulate.",
+      "new": "Jumping is essentially a Cocker's hardwired 'hello.' Greeting behavior is rooted in centuries of selective pressure toward enthusiastic human engagement, which created an intensely people-focused, emotionally expressive dog from close partnership with hunters. Cockers also carry a notably high emotional sensitivity that amplifies excitement during reunions, making calm greetings genuinely difficult for them to self-regulate."
+    },
+    {
+      "id": "76a8ead7-99aa-428e-9f31-5856f523bf23",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cocker Spaniels were bred as flushing and retrieving bird dogs, engineered to work ahead of the hunter and cover ground quickly with their nose driving every decision. That deeply ingrained scent-following instinct means the moment they hit fresh air, their nose locks onto a trail and their body follows — the leash becomes an afterthought. Their cheerful, eager-to-please nature can mask just how environmentally stimulated they become on walks, making the pulling feel gentler but no less persistent.",
+      "new": "The moment a Cocker hits fresh air, the nose locks onto a trail and the body follows, which leaves the leash an afterthought. That deeply ingrained scent-following instinct comes from working ahead of the hunter and covering ground quickly with the nose driving every decision. Their cheerful, eager-to-please nature can mask just how environmentally stimulated they become on walks, making the pulling feel gentler but no less persistent."
+    },
+    {
+      "id": "4a0076a7-97ea-43cb-bc9c-9f15de805d2d",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Cocker Spaniels were bred as flushing and retrieving gun dogs, meaning their mouths were their primary working tools — they were selected for generations to use their mouths gently but persistently to retrieve downed birds. This deep-rooted oral drive means mouthing and nipping feel completely natural and satisfying to the breed, not corrective in the way it might feel to a terrier or herding dog. Combined with their high emotional sensitivity and people-oriented temperament, they often escalate mouthing when overstimulated by play or petting.",
+      "new": "Mouthing and nipping feel completely natural and satisfying to a Cocker, not corrective in the way it might feel to a terrier or herding dog. A deep-rooted oral drive explains it: their mouths were primary working tools, and they were selected for generations to use them gently but persistently. Combined with high emotional sensitivity and a people-oriented temperament, that drive often escalates into more mouthing when they are overstimulated by play or petting."
+    },
+    {
+      "id": "0b1c178e-88a6-4799-9a3a-184ff3af4a40",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cocker Spaniels were bred as scent-driven flushing dogs, meaning their noses are hardwired to follow smells rather than focus on handler cues — this same instinct causes them to become easily distracted mid-potty trip, sniffing the yard instead of eliminating on schedule. They are also emotionally sensitive dogs with a strong desire to please, which paradoxically complicates potty training because any perceived disappointment or harsh correction can cause submissive urination, creating a separate but overlapping housetraining problem. Additionally, their long, dense ear feathering and silky coats can mask early elimination signals that owners would otherwise notice in shorter-coated breeds, leading to missed potty windows.",
+      "new": "Easily distracted potty trips are the first hurdle: a Cocker's nose is hardwired to follow smells rather than handler cues, so they sniff the yard instead of eliminating on schedule. Emotional sensitivity and a strong desire to please paradoxically complicate things, because any perceived disappointment or harsh correction can cause submissive urination, a separate but overlapping housetraining problem. Additionally, long, dense ear feathering and silky coats can mask early elimination signals that owners would otherwise notice in shorter-coated breeds, leading to missed potty windows."
+    },
+    {
+      "id": "e19ba502-3d8c-4820-a2f0-156eab7357c6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cocker Spaniels were bred as flushing and retrieving dogs, requiring a highly alert, stimulus-sensitive nervous system that could detect and react instantly to movement and sound in dense cover. This same hair-trigger awareness that made them exceptional gun dogs translates directly into reactive responses to unexpected stimuli in modern environments. Additionally, generations of selective breeding for biddability and emotional sensitivity means they bond intensely and can develop anxiety-driven reactivity when they feel uncertain or unsupported by their handler.",
+      "new": "Hair-trigger awareness translates directly into reactive responses to unexpected stimuli in a Cocker's modern surroundings. It comes from a highly alert, stimulus-sensitive nervous system that detects and reacts instantly to movement and sound, which made them exceptional gun dogs in dense cover. Additionally, generations of selective breeding for biddability and emotional sensitivity mean they bond intensely and can develop anxiety-driven reactivity when they feel uncertain or unsupported by their handler."
+    },
+    {
+      "id": "8f88cd0a-d839-4da9-bb93-628b186fc9bc",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cocker Spaniels were bred as flushing and retrieving gun dogs, purpose-built to work independently at a distance from the hunter while following their nose through dense cover. This deep-rooted scenting drive means the moment an interesting smell hits the ground, their brain essentially disconnects from the handler — recall commands become background noise against the overwhelming biological reward of a hot scent trail. Their soft, eager-to-please temperament is deceptive; in the field or on a stimulating walk, that people-pleasing nature is rapidly outcompeted by centuries of selective breeding for independent scent-driven pursuit.",
+      "new": "The moment an interesting smell hits the ground, a Cocker's brain essentially disconnects from the handler, and recall commands become background noise against the overwhelming biological reward of a hot scent trail. That deep-rooted scenting drive was built for working independently at a distance while following the nose through dense cover. Their soft, eager-to-please temperament is deceptive; in the field or on a stimulating walk, that people-pleasing nature is rapidly outcompeted by centuries of selective breeding for independent scent-driven pursuit."
+    },
+    {
+      "id": "43672c5c-0d10-4ee3-a601-646230439639",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cocker Spaniels were bred as flushing and retrieving dogs, meaning holding game in their mouths and controlling what they carried was a core function of their work. This deep retrieving instinct translates directly into a strong sense of ownership over objects, food, and spaces. Additionally, the breed is known for a sensitive, emotionally reactive temperament that causes them to perceive threats to their resources more readily than more stoic breeds.",
+      "new": "A strong sense of ownership over objects, food, and spaces is typical of a Cocker. Their deep retrieving instinct translates directly into it, since holding game in the mouth and controlling what they carried was a core function of their work. Additionally, the breed is known for a sensitive, emotionally reactive temperament that causes them to perceive threats to their resources more readily than more stoic breeds."
+    },
+    {
+      "id": "831d76e9-cd1f-4cce-b7d1-e66a9515a0f7",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cocker Spaniels were bred for centuries to work in tight partnership with a single hunter, reading their handler's every move and staying within close range at all times. This deep-rooted need for human proximity makes solitude feel genuinely threatening rather than merely inconvenient. Their famously sensitive temperament, which makes them so responsive to training, also means they register your departure emotionally at a far more intense level than many other breeds.",
+      "new": "Solitude feels genuinely threatening to a Cocker rather than merely inconvenient, because of a deep-rooted need for human proximity. Working in tight partnership with a single hunter, reading the handler's every move and staying within close range at all times, built that need over centuries. Their famously sensitive temperament, which makes them so responsive to training, also means they register your departure emotionally at a far more intense level than many other breeds."
+    }
+  ]
+}

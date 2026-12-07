@@ -1,0 +1,113 @@
+{
+  "breed_slug": "affenpinscher",
+  "breed_name": "Affenpinscher",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:30.997Z",
+  "sections": [
+    {
+      "id": "098400bb-58d9-4fba-8713-c72a933df47c",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratting dogs, selecting heavily for tenacity, fearlessness, and a willingness to engage with creatures their own size or larger without backing down. This same terrier-like grit that made them effective working dogs translates directly into confrontational behavior with other dogs, particularly those who approach with assertive energy. Despite their toy-breed classification, Affenpinschers carry the psychological wiring of a working ratter — they do not register their own small size as a reason to yield.",
+      "new": "An Affenpinscher that squares up to a much bigger dog, particularly one that approaches with assertive energy, is acting on grit rather than bad manners. The terrier-like tenacity and fearlessness behind it translates directly into confrontational behavior, and a willingness to engage with animals their own size or larger without backing down is part of the package. Despite their toy-breed classification, Affenpinschers carry the psychological wiring of a working ratter, and they do not register their own small size as a reason to yield."
+    },
+    {
+      "id": "801b83c3-9542-43ef-bef9-77443ae71507",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratters and stable dogs, roles that demanded they alert humans to intruders, vermin, and disturbances — barking was a functional job requirement, not a flaw. Their terrier-adjacent heritage wired them with a hair-trigger alert response and an outsized sense of responsibility for guarding their territory despite their toy-sized body. This 'big dog in a small package' mentality means they bark not out of anxiety, but out of genuine conviction that their vigilance is necessary and correct.",
+      "new": "Barking, for an Affenpinscher, is a job they believe in rather than a nervous habit. They have a hair-trigger alert response and an outsized sense of responsibility for guarding their territory, despite the toy-sized body, and their ratter's alarm-raising role left them treating every intruder, critter, or disturbance as worth announcing. This 'big dog in a small package' mentality means they bark not out of anxiety, but out of genuine conviction that their vigilance is necessary and correct."
+    },
+    {
+      "id": "e65a049b-1a1b-492b-9303-28281e82b80b",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratters and stable dogs, giving them powerful prey drives and an instinct to grip, shake, and destroy small objects — behaviors that translate directly into destructive chewing. Their terrier-like tenacity means they pursue chewing with unusual persistence and intensity for such a small dog. Combined with their high intelligence and low boredom threshold, an understimulated Affenpinscher will redirect that working-dog drive onto whatever is available.",
+      "new": "Few small dogs go after a shoe or a table leg with the persistence of an Affenpinscher. Their powerful prey drive gives them an instinct to grip, shake, and destroy small objects, and their terrier-like tenacity means they pursue chewing with unusual intensity for such a small dog. Combined with their high intelligence and low boredom threshold, an understimulated Affenpinscher will redirect that working-dog drive onto whatever is available."
+    },
+    {
+      "id": "c6c97bb0-d961-401e-be75-262ff19add6e",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Affenpinschers were bred as ratters in 17th-century Germany, working independently and making their own decisions without handler direction — a trait that makes confinement feel deeply unnatural to them. Their terrier-like stubbornness and self-sufficient nature means they resist situations they perceive as imposed rather than chosen. Unlike breeds selected for compliance, Affenpinschers have a strong-willed 'little devil' temperament that causes them to vocalize and protest confinement with remarkable persistence.",
+      "new": "To an Affenpinscher, a crate feels like a decision made for them, and they resist anything they perceive as imposed rather than chosen. Their independent, self-sufficient nature, the habit of making their own decisions without handler direction, makes confinement feel deeply unnatural, and their terrier-like stubbornness backs that up. Unlike breeds selected for compliance, Affenpinschers have a strong-willed 'little devil' temperament that causes them to vocalize and protest confinement with remarkable persistence."
+    },
+    {
+      "id": "a2b58fcb-77ab-4b29-9df2-b3457563822b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratters and stable dogs, tasked with hunting vermin in underground burrows and beneath floorboards — digging was a core functional behavior hardwired into their working lineage. Despite their toy classification today, they retain strong terrier-like prey drive and a compulsive need to investigate and excavate anything that smells interesting underground. Their bold, stubborn temperament means they pursue digging with remarkable persistence and self-rewarding satisfaction, making it feel instinctively correct to them regardless of owner disapproval.",
+      "new": "Dirt, floorboards, and anything that smells interesting underground can set an Affenpinscher off on a dig. They have a strong terrier-like prey drive and a compulsive need to investigate and excavate, a behavior hardwired from hunting vermin in burrows. Despite their toy classification, their bold, stubborn temperament means they pursue digging with remarkable persistence and self-rewarding satisfaction, making it feel instinctively correct to them regardless of owner disapproval."
+    },
+    {
+      "id": "57c7ca99-22a3-4bba-b715-281970c0387d",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratters and small vermin hunters, giving them sharp predatory instincts and a strong drive to chase and grab fast-moving objects — including ankles and feet. Unlike true herding breeds, their nipping stems from predatory motor patterns rather than stock-moving instincts, making the behavior feel explosive and opportunistic rather than calculated. Their terrier-adjacent tenacity means once the behavior is rehearsed, they commit to it with impressive stubbornness.",
+      "new": "When an Affenpinscher grabs at ankles and feet, it is predatory rather than pastoral. Their sharp instincts and strong drive to chase and grab fast-moving objects fuel it, and unlike true herding breeds, their nipping stems from predatory motor patterns rather than stock-moving instincts, so it feels explosive and opportunistic rather than calculated. Their terrier-adjacent tenacity means once the behavior is rehearsed, they commit to it with impressive stubbornness."
+    },
+    {
+      "id": "b7798a61-b304-4c54-b63f-c67fd9a32cdf",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratting dogs, requiring explosive bursts of energy, quick reactive decisions, and relentless prey drive to chase and dispatch vermin. This working heritage hardwired them for high arousal thresholds and impulsive 'act first, think later' behavior that served them perfectly in pest control but translates poorly to a domestic setting. Their terrier-adjacent temperament means they carry a natural resistance to deferring to human direction when their instincts are screaming at them.",
+      "new": "An Affenpinscher can go from zero to full throttle in a heartbeat, acting first and thinking later. Their high arousal thresholds, explosive bursts of energy, quick reactive decisions, and relentless prey drive made them superb at pest control but translate poorly to a domestic setting. Their terrier-adjacent temperament means they carry a natural resistance to deferring to human direction when their instincts are screaming at them."
+    },
+    {
+      "id": "321aff53-1400-47c8-9b49-fe2bed17d4bb",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Affenpinschers were bred as ratters in 17th-century German households, developing bold, tenacious personalities far outsized for their small frames — they genuinely do not register their own diminutive stature. This confident, attention-seeking nature means they learned historically to insert themselves into human activity aggressively, and jumping is a direct extension of that pushy, 'demand-what-I-want' temperament. Combined with their monkey-like agility and love of being at face level with humans, jumping becomes a deeply ingrained social strategy for this breed.",
+      "new": "Jumping is a deeply ingrained social strategy for an Affenpinscher, a pushy 'demand-what-I-want' move that grows from a confident, attention-seeking nature. They genuinely do not register their own diminutive stature, and their bold, tenacious personality is far outsized for their small frame, so inserting themselves into human activity comes naturally. Combined with their monkey-like agility and love of being at face level with humans, the habit sticks."
+    },
+    {
+      "id": "27c3c0fd-fdbe-4ba0-82ba-f27c53ce44d9",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratting dogs, tasked with independently pursuing vermin through stables and kitchens without human direction. This self-directed hunting heritage means they are wired to follow their nose and chase stimuli rather than defer to a handler's pace. Their terrier-like tenacity and bold, fearless temperament cause them to push forward with surprising force for such a small dog, treating every walk as an independent hunting expedition.",
+      "new": "Watch an Affenpinscher on a walk and you'll see a dog treating every outing as an independent hunting expedition. They push forward with surprising force for such a small dog, thanks to terrier-like tenacity and a bold, fearless temperament. Their self-directed hunting heritage means they are wired to follow their nose and chase stimuli rather than defer to a handler's pace."
+    },
+    {
+      "id": "72f50f7e-b41d-44f0-99c1-a1d45c78ee74",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Affenpinschers were bred in 17th-century Germany as rat and mouse catchers, giving them a deeply ingrained predatory bite reflex that makes mouth-to-object contact feel instinctively rewarding. Their terrier-like tenacity means once they engage in mouthing, they are unusually persistent and resistant to redirecton compared to companion breeds. Compounding this, the breed's bold, 'devil-may-care' temperament means they rarely back down from the interaction, interpreting any physical or vocal response from the owner as continued engagement.",
+      "new": "Mouth-to-object contact feels instinctively rewarding to an Affenpinscher, thanks to a deeply ingrained predatory bite reflex. Their terrier-like tenacity means once they engage in mouthing, they are unusually persistent and resistant to redirection compared to companion breeds. Compounding this, the breed's bold, 'devil-may-care' temperament means they rarely back down from the interaction, interpreting any physical or vocal response from the owner as continued engagement."
+    },
+    {
+      "id": "bbde31c1-a113-43ba-ad77-032547af8b6c",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Affenpinschers were bred as ratters in German homes and stables, giving them an independent, self-sufficient temperament that makes them resistant to deferring to human-set schedules. Their small bladder capacity combined with a terrier-like stubbornness means they are physically challenged and motivationally disinclined to hold elimination on anyone else's terms. This breed operates with a 'what's in it for me' mindset rooted in centuries of working autonomously, making rule-following feel optional to them.",
+      "new": "Housetraining runs into an independent, self-sufficient streak in the Affenpinscher, which makes them resistant to deferring to human-set schedules. Their small bladder capacity combined with a terrier-like stubbornness means they are physically challenged and motivationally disinclined to hold elimination on anyone else's terms. This breed operates with a 'what's in it for me' mindset, rooted in a long line of working autonomously, making rule-following feel optional to them."
+    },
+    {
+      "id": "a7bbe4c0-2af2-4cb6-9744-a80f8064afd8",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratting dogs, requiring them to be alert, bold, and willing to confront vermin and intruders far larger than themselves. This 'big dog in a small body' mentality means they have a hair-trigger threat-detection system that was historically an asset, not a flaw. Their terrier-like tenacity and low threshold for perceived danger translates directly into reactive outbursts toward other dogs, strangers, and sudden stimuli.",
+      "new": "Outbursts at other dogs, strangers, and sudden stimuli come easily to an Affenpinscher, whose threat-detection system is set on a hair trigger. Their terrier-like tenacity and low threshold for perceived danger drive the explosions. This 'big dog in a small body' mentality, a willingness to confront things far larger than themselves, was historically an asset, not a flaw."
+    },
+    {
+      "id": "3bcae91f-18c4-4d28-a3b3-ec9bb3d7d0c8",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Affenpinschers were bred in 17th-century Germany as ratters and stable dogs, selected for independent decision-making and self-directed hunting — traits that directly compete with reliable recall. When a scent, movement, or perceived quarry captures their attention, their terrier-like prey drive and stubborn self-reliance override any learned cue to return. Unlike breeds developed to work closely with a handler, Affenpinschers were built to operate autonomously, making 'check back with the human' a low biological priority.",
+      "new": "When a scent, movement, or perceived quarry captures an Affenpinscher's attention, any learned cue to return gets overridden by their terrier-like prey drive and stubborn self-reliance. Independent decision-making and self-directed hunting directly compete with reliable recall. Unlike breeds developed to work closely with a handler, Affenpinschers were built to operate autonomously, making 'check back with the human' a low biological priority."
+    },
+    {
+      "id": "4ee4fc25-911c-4335-82ac-5ce569260f6e",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Affenpinschers were bred in 17th-century Germany specifically to hunt and kill rats in kitchens and stables, meaning they had to work independently and fiercely defend their kills and territory without handler direction. This deeply ingrained 'possession is survival' mentality translates directly into modern resource guarding behaviors around food, toys, and favored resting spots. Their terrier-adjacent tenacity and fearless small-dog attitude mean they will escalate quickly and without the same appeasement signals larger breeds typically display.",
+      "new": "Food, toys, and favored resting spots can feel like possessions worth fighting for to an Affenpinscher, a 'possession is survival' mentality that translates directly into guarding. Their terrier-adjacent tenacity and fearless small-dog attitude mean they will escalate quickly and without the same appeasement signals larger breeds typically display. Their ratting past, working independently and fiercely defending kills and territory without handler direction, is part of why."
+    },
+    {
+      "id": "32069c73-6b56-4e94-bc8c-60973f564cda",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Affenpinschers were bred as close-quarters ratting dogs and companion animals in German households, spending virtually all of their time bonded tightly to a single person or small family unit. This centuries-long selection for human proximity hardwired them to treat alone time as genuinely abnormal rather than tolerable. Their terrier-adjacent tenacity also means their anxiety response tends to be loud, persistent, and resistant to extinction once the pattern is established.",
+      "new": "Alone time feels genuinely abnormal to an Affenpinscher rather than tolerable, because they are hardwired for tight bonds to a single person or small family unit and for human proximity. Their terrier-adjacent tenacity also means their anxiety response tends to be loud, persistent, and resistant to extinction once the pattern is established. Their companion-dog background, spent close by in German households, helps explain it."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "dachshund",
+  "breed_name": "Dachshund",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:21.143Z",
+  "sections": [
+    {
+      "id": "9bc09807-3699-4cd1-b6b8-026f30d901f4",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Dachshunds were bred for centuries as independent hunting dogs tasked with tracking and confronting badgers and other animals underground, where backing down was not an option. This selective pressure produced a dog with an outsized confidence and combative tenacity completely disproportionate to their body size, making them quick to challenge other dogs rather than defer. Combined with their strong prey drive and territorial nature developed to guard burrows, Dachshunds are predisposed to view unfamiliar dogs as competitors or threats rather than neutral passersby.",
+      "new": "Outsized confidence and combative tenacity, completely out of proportion to their body size, make Dachshunds quick to challenge other dogs rather than defer. Their strong prey drive and a territorial nature built around guarding burrows add to it, so a Dachshund is predisposed to view unfamiliar dogs as competitors or threats rather than neutral passersby. That confidence traces back to centuries of independent work confronting badgers and other animals underground, where backing down was not an option."
+    },
+    {
+      "id": "443745b8-a5eb-4cec-b58d-b87ae750bd87",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Dachshunds were bred in Germany to hunt badgers independently underground, a job that required them to bark loudly and persistently to signal their location to hunters above ground. This bark-to-communicate drive is deeply hardwired into the breed — their barrel-shaped chest produces a surprisingly large, penetrating bark designed to travel through soil and dense brush. Combined with their naturally high prey drive and tendency to scan their environment for threats, they treat nearly any stimulus — a passing car, a squirrel, a doorbell — as something worth alerting the entire household about.",
+      "new": "A surprisingly large, penetrating bark comes out of that small barrel-shaped chest, and Dachshunds use it freely. The sound was designed to travel through soil and dense brush, and the urge to bark to communicate is deeply hardwired in the breed. Add a naturally high prey drive and a habit of scanning the environment for threats, and nearly any stimulus, whether a passing car, a squirrel, or a doorbell, becomes something worth alerting the entire household about. Even the original job of signaling their location to hunters above ground depended on loud, persistent barking."
+    },
+    {
+      "id": "2cf3d8a7-e1c3-49a9-8a96-4ef358380eaa",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Dachshunds were bred for centuries to hunt badgers and other burrowing animals, which required intense persistence, strong jaws, and the drive to dig, gnaw, and force their way through obstacles — instincts that translate directly into destructive chewing at home. Their scent-hound heritage also means they are easily triggered by smell, leading them to target items with interesting odors like shoes, leather furniture, or anything carrying their owner's scent. Combined with a stubborn, independent temperament bred for solo decision-making underground, Dachshunds are less naturally inclined to defer to owner rules about what is acceptable to chew.",
+      "new": "Intense persistence and strong jaws, along with the drive to dig, gnaw, and force through obstacles, translate directly into destructive chewing at home for a Dachshund. A scent hound's nose makes them easily triggered by smell, so they target items with interesting odors like shoes, leather furniture, or anything carrying their owner's scent. A stubborn, independent temperament suited to solo decision-making underground also leaves them less naturally inclined to defer to owner rules about what is acceptable to chew."
+    },
+    {
+      "id": "41bd4a5f-3dcf-474c-8a3d-edf2b55b6f4e",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Dachshunds were bred for centuries to work independently underground in tunnels, making their own decisions without handler guidance — this deep-seated autonomy makes confinement feel fundamentally unnatural and anxiety-inducing. Their scent hound lineage also means they are highly alert to environmental stimuli and prone to vocalizing, which turns crate distress into loud, sustained protests. Paradoxically, while burrow-shaped spaces can appeal to them, any sense of forced or abrupt confinement triggers their strong self-preservation instincts.",
+      "new": "Loud, sustained protests are what crate distress sounds like in a Dachshund, because they are highly alert to environmental stimuli and prone to vocalizing, traits that come with a scent hound lineage. Underneath that is a deep-seated autonomy, the habit of making their own decisions without handler guidance, which makes confinement feel unnatural and anxiety-inducing. Paradoxically, burrow-shaped spaces can appeal to them, yet any sense of forced or abrupt confinement triggers their strong self-preservation instincts."
+    },
+    {
+      "id": "44848467-65b4-4056-95a8-c5feb84b6795",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Dachshunds were purpose-bred in Germany to hunt badgers and other burrowing animals, literally meaning 'badger dog' in German. Their entire anatomical design — long bodies, short powerful legs, and paddle-shaped paws — was engineered for digging into tunnels and dens to flush out prey. This means digging isn't a bad habit for a Dachshund; it is a deeply hardwired, centuries-old genetic drive that feels as natural and rewarding to them as fetching does to a retriever.",
+      "new": "Digging isn't a bad habit for a Dachshund; it is a deeply hardwired, centuries-old genetic drive that feels as natural and rewarding to them as fetching does to a retriever. Their entire anatomical design, with a long body, short powerful legs, and paddle-shaped paws, is built for digging into tunnels and dens to flush out prey. The breed's German name even means 'badger dog.'"
+    },
+    {
+      "id": "0a1d98d2-07c1-48db-9cf6-603e75f24929",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Dachshunds were bred in Germany to hunt badgers and other burrowing animals, giving them a strong prey drive and an instinct to chase and control moving targets. While not a herding breed by classification, their tenacious hunting drive and low-to-the-ground build makes ankle nipping a natural outlet — moving feet and legs trigger the same predatory motor sequence as fleeing quarry. This behavior is compounded by the Dachshund's famously stubborn, independent temperament, which was deliberately selected to help them work alone underground without human direction.",
+      "new": "Moving feet and legs trigger the same predatory motor sequence as fleeing quarry in a Dachshund, which is why ankle nipping becomes such a natural outlet. They are not a herding breed by classification, but a strong prey drive brings an instinct to chase and control moving targets, and a tenacious hunting drive and low-to-the-ground build do the rest. The behavior is compounded by the famously stubborn, independent temperament that was deliberately selected to help them work alone underground without human direction."
+    },
+    {
+      "id": "d2a9daf0-44b0-4f89-8edd-afa876f17195",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Dachshunds were bred for hours of independent, relentless pursuit of badgers and other burrow-dwelling prey, which hardwired them with an intense, self-sustaining drive that doesn't simply switch off when the hunt is over. Their scent hound heritage means their nervous system is constantly scanning for stimulation, making calm, settled behavior feel genuinely unnatural to them. This persistent arousal state — combined with a stubborn, self-directed temperament bred to make decisions underground without handler guidance — makes impulse control especially difficult to establish.",
+      "new": "Calm, settled behavior feels genuinely unnatural to a Dachshund, whose scent hound nervous system is constantly scanning for stimulation. The intense, self-sustaining drive behind relentless pursuit doesn't simply switch off when the hunt is over, and that persistent arousal state keeps them wound up. Combined with a stubborn, self-directed temperament bred to make decisions underground without handler guidance, it makes impulse control especially difficult to establish."
+    },
+    {
+      "id": "de6c14d9-18b7-4506-824d-031bbff832ce",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Dachshunds were bred as pack-hunting scenthounds who worked in close, enthusiastic contact with both their hunting partners and handlers, making physical greeting rituals deeply ingrained in their social DNA. Their elongated, low-to-the-ground body means jumping is their primary strategy for closing the height gap and making face-to-eye contact with humans, a drive that feels biologically urgent to them. Dachshunds are also famously bold and persistent — traits that made them fearless enough to follow badgers into burrows — which means they will repeat jumping attempts far longer than most breeds before giving up.",
+      "new": "Closing the height gap is the main reason a Dachshund jumps, since their elongated, low-to-the-ground body leaves them far below human faces, and the urge to make face-to-eye contact feels biologically urgent to them. Physical greeting rituals are also deeply ingrained in their social makeup, as pack-hunting scenthounds who worked in close, enthusiastic contact with partners and handlers. Boldness and persistence, the same traits that made them fearless enough to follow badgers into burrows, mean they will repeat jumping attempts far longer than most breeds before giving up."
+    },
+    {
+      "id": "3464d693-72ad-4889-a7db-fcf6b49bef11",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Dachshunds were bred in Germany for centuries to independently track and pursue badgers and other burrowing animals underground, which required them to forge ahead relentlessly without waiting for human direction. Their powerful scenting ability — estimated to be 125 times stronger than a human's — means every walk is an overwhelming flood of olfactory information that their hunting instincts compel them to investigate at full speed. This self-directed, 'follow the nose at all costs' drive is deeply hardwired, making leash compliance feel fundamentally unnatural to the breed.",
+      "new": "Walks are an overwhelming flood of olfactory information for a Dachshund, whose scenting ability is estimated to be 125 times stronger than a human's, and their hunting instincts compel them to investigate it at full speed. This self-directed, 'follow the nose at all costs' drive is deeply hardwired, making leash compliance feel fundamentally unnatural to the breed. It also echoes the way they forged ahead relentlessly without waiting for human direction when tracking prey underground."
+    },
+    {
+      "id": "c662a511-f0cd-4ee5-8739-0229c080d078",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Dachshunds were bred for centuries to hunt badgers and other burrow-dwelling prey, requiring them to grip, shake, and dispatch animals with their mouths — making oral fixation deeply ingrained in their genetics. Their scent hound and terrier-adjacent heritage means they have a high prey drive that easily transfers to hands, feet, and ankles moving past them. Unlike retrievers bred with a 'soft mouth,' Dachshunds were selected specifically for tenacious, hard-mouthed biting behavior that made them effective hunters.",
+      "new": "A high prey drive that easily transfers to hands, feet, and ankles moving past them is typical of the Dachshund, a scent hound with terrier-adjacent heritage. Oral fixation is deeply ingrained in their genetics, because the work of gripping, shaking, and dispatching animals fell to their mouths. Unlike retrievers bred with a 'soft mouth,' Dachshunds were selected specifically for tenacious, hard-mouthed biting behavior that made them effective hunters."
+    },
+    {
+      "id": "5300ff51-7b4d-4282-91f7-66ba45928dd8",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Dachshunds were bred for centuries as independent-minded scent hounds who made decisions underground without human direction, which translates directly into a dog that sees no compelling reason to defer to your schedule over their own comfort. Their low-slung body means their elimination urge can be triggered rapidly by cold, wet, or unfamiliar outdoor surfaces, making them highly motivated to find a warm indoor spot instead. Combined with a stubborn streak hardwired for persistence in the field, a Dachshund that decides the corner behind the couch is acceptable will hold that opinion firmly and long.",
+      "new": "A low-slung body means a Dachshund's elimination urge can be triggered rapidly by cold, wet, or unfamiliar outdoor surfaces, which makes them highly motivated to find a warm indoor spot instead. Add the independent mind of a scent hound that sees no compelling reason to defer to your schedule over their own comfort, and a stubborn streak hardwired for persistence, and a Dachshund that decides the corner behind the couch is acceptable will hold that opinion firmly and long."
+    },
+    {
+      "id": "4d51035a-bb92-4b09-975a-1827679bc3bb",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Dachshunds were bred to hunt badgers and other burrowing animals independently, requiring intense tenacity, a loud alarm bark, and the courage to confront dangerous prey without backing down. This heritage hardwired them to detect and loudly signal threats, making them hyper-vigilant to anything approaching their perceived territory. Their elongated, low-to-the-ground body also means other dogs and people loom over them constantly, triggering a 'big dog in a small body' defensive response that manifests as explosive reactivity.",
+      "new": "Explosive reactivity in a Dachshund often comes from a 'big dog in a small body' defensive response, since their elongated, low-to-the-ground body means other dogs and people loom over them constantly. It is fed by a hardwired readiness to detect and loudly signal threats, which leaves them hyper-vigilant to anything approaching their perceived territory. That readiness comes with intense tenacity, a loud alarm bark, and the courage to confront dangerous prey without backing down, as in their badger-hunting past."
+    },
+    {
+      "id": "f0fb683c-8257-420b-9cff-c910730ddd51",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Dachshunds were bred for centuries to hunt badgers and rabbits independently underground, making autonomous decision-making a deeply hardwired survival trait — they were literally selected to ignore the hunter above ground and follow their nose. Their exceptional scenting ability, estimated to be 125 times more powerful than a human's, means a compelling scent trail creates a neurological pull that overrides learned commands almost completely. Unlike herding breeds wired to check back with a handler, Dachshunds were purpose-built to self-direct once a scent is locked.",
+      "new": "A compelling scent trail creates a neurological pull that overrides learned commands almost completely in a Dachshund, whose exceptional scenting ability is estimated to be 125 times more powerful than a human's. Autonomous decision-making is a deeply hardwired survival trait in the breed, which was literally selected to ignore the hunter above ground and follow its nose. Unlike herding breeds wired to check back with a handler, Dachshunds were purpose-built to self-direct once a scent is locked."
+    },
+    {
+      "id": "e9834b1c-2b0d-4322-88e8-c6c02d5599bd",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Dachshunds were bred for centuries to hunt badgers and small game independently underground, where they had to locate, fight for, and hold prey entirely on their own without handler intervention — possessiveness was literally a survival trait. This deep genetic wiring means a Dachshund's brain is hardwired to treat valued items as things worth fighting to keep, not share. Their small size also means they've historically been coddled by owners and allowed to 'win' resource disputes, which rapidly reinforces the underlying instinct.",
+      "new": "Valued items are things worth fighting to keep, not share, as far as a Dachshund's hardwired brain is concerned, and possessiveness was literally a survival trait for dogs that had to locate, fight for, and hold prey entirely on their own underground. Small size makes it worse, because owners have historically coddled these dogs and allowed them to 'win' resource disputes, which rapidly reinforces the underlying instinct."
+    },
+    {
+      "id": "e86d7187-8122-48cf-84c0-66f9355912b8",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Dachshunds were bred for centuries to work in tight-knit packs, hunting badgers and other burrowing animals in close coordination with both their canine companions and human hunters — isolation is fundamentally at odds with their genetic wiring. Their keen scent-tracking instinct also means they remain acutely aware of their owner's lingering scent long after departure, heightening distress rather than providing comfort. This pack-bonded history, combined with their notorious stubborn streak, means once anxious patterns are established, Dachshunds hold onto them with the same tenacity they'd use to grip a badger underground.",
+      "new": "Isolation is fundamentally at odds with a Dachshund's genetic wiring, a legacy of tight-knit pack work in close coordination with both canine companions and human hunters. A keen scent-tracking instinct keeps them acutely aware of their owner's lingering scent long after departure, heightening distress rather than providing comfort. Because of this pack-bonded history and a notorious stubborn streak, once anxious patterns are established, Dachshunds hold onto them with the same tenacity they'd use to grip a badger underground."
+    }
+  ]
+}

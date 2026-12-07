@@ -1,0 +1,113 @@
+{
+  "breed_slug": "cairn-terrier",
+  "breed_name": "Cairn Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:26.359Z",
+  "sections": [
+    {
+      "id": "9e1d2bb3-5cb8-4eea-879d-8ed0670c7bc9",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Cairn Terriers were bred on the Scottish Highlands to hunt and dispatch vermin independently, which required tenacity, boldness, and a willingness to engage without backing down — traits that translate directly into dog-on-dog confrontation. Their small stature is genuinely irrelevant to them; they were never selected to defer to larger animals, and they carry a hard-wired confidence that makes them poor judges of when they're outmatched. Unlike herding or working breeds that developed alongside pack dynamics, Cairns worked solo and have little innate social motivation to maintain peace with unfamiliar dogs.",
+      "new": "A Cairn's confidence in a face-off with another dog has nothing to do with size, and that is exactly what gets it into trouble. Tenacity, boldness, and a willingness to engage without backing down translate directly into dog-on-dog confrontation. Their small stature is genuinely irrelevant to them; they were never selected to defer to larger animals, and they carry a hard-wired confidence that makes them poor judges of when they're outmatched. Unlike herding or working breeds that developed alongside pack dynamics, Cairns worked solo and have little innate social motivation to maintain peace with unfamiliar dogs."
+    },
+    {
+      "id": "5a06e3c5-ed1f-4353-b4db-c1313b4dc83e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to hunt and flush foxes, otters, and other vermin from rocky cairns, where barking was a functional working tool used to signal prey location and communicate with hunters across rugged terrain. This centuries-old selection pressure means barking is deeply hardwired as a rewarding, purposeful behavior — not an annoyance they accidentally developed. Their high prey drive and acute sensitivity to movement and sound also means their threshold for alerting is extremely low compared to most other breeds.",
+      "new": "Barking is deeply hardwired in the Cairn as a rewarding, purposeful behavior, not an annoyance they accidentally developed. It is a functional working tool for signaling where prey is and communicating across rugged terrain, and that selection pressure hasn't faded. Their high prey drive and acute sensitivity to movement and sound also mean their threshold for alerting is extremely low compared to most other breeds."
+    },
+    {
+      "id": "39773116-a496-4f5d-8158-e58ec1a2406a",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to hunt and dispatch vermin by digging, pouncing, and biting through burrows and dens — their jaws were literally a working tool. This heritage means chewing is not misbehavior for a Cairn; it is a deeply wired, self-reinforcing motor pattern that satisfies the same instinctual drive as a successful hunt. Unlike many companion breeds, Cairns retain an unusually high prey-chase-and-destroy sequence, meaning once they engage with an object they are neurologically compelled to 'finish' it.",
+      "new": "Chewing is not misbehavior for a Cairn; it is a deeply wired, self-reinforcing motor pattern that satisfies the same instinctual drive as a successful hunt. Their jaws are a working tool, made for digging, pouncing, and biting through burrows and dens. Unlike many companion breeds, Cairns retain an unusually high prey-chase-and-destroy sequence, meaning once they engage with an object they are neurologically compelled to 'finish' it."
+    },
+    {
+      "id": "28cd2c18-6088-4425-a6bf-6fa8941ed17b",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to bolt foxes and otters from rocky cairns, meaning confinement in tight spaces was historically associated with intense prey pursuit and self-directed action — not rest. Their deeply independent, stubborn nature means they resist any situation where a human imposes restriction, viewing the crate as a trap rather than a den. Unlike retrievers or herding breeds that evolved working in close cooperation with humans, Cairns were selectively bred to make solo decisions underground, which makes them far less inclined to defer to owner-imposed boundaries.",
+      "new": "Seeing the crate as a trap rather than a den is typical for a Cairn. Their deeply independent, stubborn nature means they resist any situation where a human imposes restriction. Confinement in a tight space has always been tied to intense prey pursuit and self-directed action for this dog, not to rest. Unlike retrievers or herding breeds that evolved working in close cooperation with humans, Cairns were selectively bred to make solo decisions underground, which makes them far less inclined to defer to owner-imposed boundaries."
+    },
+    {
+      "id": "27fc9640-9923-4444-81d6-e75dd4318013",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Cairn Terriers were purpose-bred in the Scottish Highlands to hunt and bolt prey — specifically foxes, otters, and other vermin — from rocky cairns and underground dens, meaning digging is literally hardwired into their working DNA. Unlike recreational diggers, the Cairn's drive is predatory and self-rewarding: the act of digging itself triggers the same neurochemical satisfaction as a successful hunt. Centuries of selective breeding for persistence and independent problem-solving means this behavior runs far deeper than boredom alone.",
+      "new": "Earth-moving is literally hardwired into the Cairn's working DNA, and it runs far deeper than boredom alone. Unlike recreational diggers, the Cairn's drive is predatory and self-rewarding: the act of digging itself triggers the same neurochemical satisfaction as a successful hunt. Centuries of selective breeding for persistence and independent problem-solving keep that drive burning, whether or not there is anything underground to find."
+    },
+    {
+      "id": "dbca205a-48c2-4535-a0a3-2ea645b15fbb",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to bolt and dispatch vermin from rocky cairns, requiring explosive bursts of movement, tenacity, and a hair-trigger prey response to fast-moving targets. Unlike true herding breeds, their nipping is driven by predatory chase instinct rather than a herding motor pattern — moving feet and ankles mimic fleeing prey and trigger an almost involuntary snap-and-grab response. This instinct is deeply hardwired through centuries of independent working selection, meaning it activates quickly and without the dog perceiving any wrongdoing.",
+      "new": "Fleeing prey is what flashing ankles look like to a Cairn, and the snap-and-grab that follows is almost involuntary. Unlike true herding breeds, their nipping is driven by predatory chase instinct rather than a herding motor pattern. A hair-trigger response to fast-moving targets, together with explosive bursts of movement and tenacity, is deeply hardwired through centuries of independent working selection, so it activates quickly and without the dog perceiving any wrongdoing."
+    },
+    {
+      "id": "38fa18b6-f244-4b9e-b5ac-cc2577d7f995",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to independently hunt and bolt foxes, otters, and vermin from rocky cairns — work that demanded explosive bursts of energy, fearless self-initiation, and zero hesitation. That hardwired 'act first, think never' mentality is the root of nearly every impulse control problem owners face today. Unlike herding or sporting breeds whose working drives include a strong handler-check-in, the Cairn's entire job history rewarded doing things without being asked.",
+      "new": "Acting first and thinking never is the Cairn's default setting, and that 'act first, think never' mentality is the root of nearly every impulse control problem owners face. Fearless self-initiation, zero hesitation, and sudden bursts of energy come as standard equipment. Unlike herding or sporting breeds whose working drives include a strong handler check-in, the Cairn's drive has always rewarded doing things without being asked."
+    },
+    {
+      "id": "16c8caea-d58c-4c98-9831-b54588052bb4",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to work independently, flushing and pursuing prey from rocky cairns — a job that rewarded bold, pushy, self-initiated behavior. Their history as scrappy working dogs means they are hardwired to demand engagement on their own terms, and jumping is a direct expression of that assertive, persistent drive to make things happen. Unlike breeds bred to defer to humans, Cairns were selected to act first and ask permission never.",
+      "new": "Demanding engagement on their own terms is how a Cairn greets people, and jumping is a direct expression of that assertive, persistent drive to make things happen. Bold, pushy, self-initiated behavior is hardwired in these scrappy working dogs. Unlike breeds bred to defer to humans, Cairns were selected to act first and ask permission never."
+    },
+    {
+      "id": "96cf9704-b265-4304-86a0-039ba250dea7",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to independently hunt and flush prey from rocky cairns, meaning their entire genetic makeup rewards self-directed movement toward interesting targets. Their nose is constantly processing environmental data, and their instinct is to pursue whatever scent, sound, or movement catches their attention — with zero deference to a human's pace. Unlike herding breeds that are wired to check in with a handler, Cairns were selected specifically to work ahead of and away from people.",
+      "new": "Self-directed movement toward interesting targets is what a Cairn wants on every walk, with zero deference to a human's pace. Their nose is constantly processing environmental data, and their instinct is to pursue whatever scent, sound, or movement catches their attention. Unlike herding breeds that are wired to check in with a handler, Cairns were selected specifically to work ahead of and away from people, so their entire genetic makeup rewards this forward pull."
+    },
+    {
+      "id": "2f60d5c2-a0da-4530-88b7-eb8457967715",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to hunt and dispatch vermin by gripping, shaking, and biting — mouth pressure and jaw engagement are literally hardwired into their working instinct. Unlike retrievers whose mouths were shaped for gentleness, the Cairn's bite was meant to be fast, decisive, and repeated. This predatory motor sequence — stalk, pounce, grab — activates easily during play, arousal, or frustration, making nipping feel completely natural to the dog even when it's unwanted.",
+      "new": "Mouth pressure and jaw engagement are literally hardwired into the Cairn's working instinct, so nipping feels completely natural to the dog even when it's unwanted. Unlike retrievers whose mouths were shaped for gentleness, the Cairn's bite was meant to be fast, decisive, and repeated. That predatory motor sequence of gripping, shaking, stalk, pounce, and grab activates easily during play, arousal, or frustration."
+    },
+    {
+      "id": "f5ac04ab-f4b0-4e92-9b44-7f2fa886ba95",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to hunt and flush vermin from rocky cairns, spending long days outdoors eliminating wherever the terrain allowed — there was no concept of a designated toilet spot in their working heritage. Their legendary independence and stubbornness, traits essential for a dog that had to make split-second hunting decisions without handler input, means they are slow to defer to human-set rules including where to toilet. Additionally, their small bladder size combined with a high-energy, always-moving temperament means accidents happen fast and with little warning.",
+      "new": "Sudden accidents are common with a Cairn, because a small bladder combines with a high-energy, always-moving temperament, so they happen fast and with little warning. Their legendary independence and stubbornness, traits essential for a dog that makes split-second decisions without handler input, mean they are slow to defer to human-set rules, including where to toilet."
+    },
+    {
+      "id": "3a515466-00a8-4fa7-96d7-839a16bdb8c7",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to independently hunt and dispatch vermin from rocky cairns, which required them to make fast, decisive responses to movement and sound without waiting for handler input. This hardwired vigilance means their nervous systems are tuned to detect and react to environmental stimuli that most breeds would ignore. Their strong prey drive also means that dogs, squirrels, cyclists, and joggers can all trigger an explosive reactive response rooted in hunting instinct rather than fear.",
+      "new": "Dogs, squirrels, cyclists, and joggers can all set off an explosive reactive response in a Cairn, one rooted in hunting instinct rather than fear. Their strong prey drive pairs with hardwired vigilance, so their nervous systems are tuned to detect and react to environmental stimuli that most breeds would ignore. They are built to make fast, decisive responses to movement and sound without waiting for handler input."
+    },
+    {
+      "id": "592f0668-2c4d-473a-92ea-ded020344a6f",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Cairn Terriers were bred in the Scottish Highlands specifically to hunt and bolt foxes, otters, and other quarry from rocky cairns — a job that required them to work independently and make split-second decisions without waiting for human direction. This deep-rooted autonomous decision-making means a scent or movement will override your recall cue in an instant, because historically, hesitation meant losing the prey. Their prey drive is relentless and their nose is extraordinarily sensitive, creating a dog that is genuinely neurologically captivated by environmental stimuli in ways that drown out your voice entirely.",
+      "new": "Your recall cue loses to a scent or movement in an instant with a Cairn, because deep-rooted autonomous decision-making is part of the package; for a terrier after quarry, hesitation meant losing the prey. Their prey drive is relentless and their nose is extraordinarily sensitive, creating a dog that is genuinely neurologically captivated by environmental stimuli in ways that drown out your voice entirely, and no human direction is needed to make split-second choices."
+    },
+    {
+      "id": "fa0af3c1-9310-4475-9461-1a2c16600a6a",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Cairn Terriers were bred in the Scottish Highlands to hunt and dispatch vermin independently, which required them to fiercely possess and dispatch prey without giving it up to another animal or human. This hardwired 'keep what you catch' mentality transfers directly onto food, toys, and high-value objects in a domestic setting. Their self-reliant, tenacious temperament means they don't naturally defer to humans the way more handler-focused breeds do, making resource guarding feel instinctively justified to them.",
+      "new": "Fierce possession of food, toys, and high-value objects comes from a hardwired 'keep what you catch' mentality, which in a Cairn transfers directly to the domestic setting. They are inclined to hold on to what they claim without giving it up to another animal or human. Their self-reliant, tenacious temperament means they don't naturally defer to humans the way more handler-focused breeds do, making resource guarding feel instinctively justified to them."
+    },
+    {
+      "id": "eb3af606-8be5-4751-b3e9-a112525a151c",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Cairn Terriers were bred to work in close partnership with Scottish hunters, operating as a tight unit to flush prey from rocky cairns — a job that required constant human direction and proximity. This centuries-old cooperative working bond means Cairns are hardwired to monitor and stay near their person, making extended solitude feel genuinely unnatural to them. Compounding this, their high prey drive and alert temperament means anxiety doesn't stay quiet — it escalates quickly into destructive, vocal, and obsessive behavior when left alone.",
+      "new": "Staying near their person is what a Cairn is hardwired to do, constantly monitoring where that person is, which makes extended time alone feel genuinely unnatural. This close cooperative bond calls for constant human direction and proximity. Compounding it, their high prey drive and alert temperament mean anxiety doesn't stay quiet: it escalates quickly into destructive, vocal, and obsessive behavior when left alone."
+    }
+  ]
+}

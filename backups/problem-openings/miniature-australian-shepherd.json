@@ -1,0 +1,113 @@
+{
+  "breed_slug": "miniature-australian-shepherd",
+  "breed_name": "Miniature American Shepherd",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:56.990Z",
+  "sections": [
+    {
+      "id": "8523c06c-7e40-489c-8b6d-9395de342e94",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Miniature American Shepherds were selectively bred as herding dogs with strong prey drive, intense environmental awareness, and a hardwired instinct to control the movement of other animals — including other dogs. Their herding heritage means they are naturally reactive to fast-moving or unpredictable dogs, and they may attempt to 'correct' or chase other dogs as an extension of their livestock-management instincts. Combined with their high intelligence and sensitivity, MAS dogs can also develop frustration-based or fear-based aggression when they lack sufficient mental stimulation or structured socialization early in life.",
+      "new": "A fast-moving or unpredictable dog across the park can flip a Miniature American Shepherd from watchful to pushy, because the breed is naturally reactive to that kind of movement. Strong prey drive, intense awareness of the environment, and a hardwired urge to control how other animals move mean these dogs may try to 'correct' or chase other dogs, an extension of their livestock-management instincts. Add high intelligence and sensitivity, and MAS dogs can also develop frustration-based or fear-based aggression when they lack enough mental stimulation or structured socialization early in life."
+    },
+    {
+      "id": "d5ba4749-7ff1-4b5e-a99b-7d8e02cd5e7e",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Miniature American Shepherds were bred down from Australian Shepherds to work livestock, which required them to use their voice as an active herding tool — barking to move, warn, and communicate within a working environment. This vocal heritage means barking is deeply hardwired as a functional, purposeful behavior rather than simply a reactive one. Their high intelligence and situational awareness also means they are constantly scanning their environment, making them quick to alert bark at anything they perceive as a change in their territory or routine.",
+      "new": "Quick alert barking at any change in the yard, the street, or the household routine is the typical pattern in a Miniature American Shepherd. These dogs are constantly scanning their surroundings, and their high intelligence and situational awareness make them fast to announce anything they see as a change in their territory. Barking is also deeply hardwired as a functional, purposeful behavior rather than simply a reactive one, since their herding work used the voice as an active tool to move, warn, and communicate."
+    },
+    {
+      "id": "6126b487-9bac-4ca4-a866-e68b1af09d64",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Miniature American Shepherds were bred to herd livestock all day, requiring both intense physical stamina and constant mental problem-solving — drives that don't simply switch off in a suburban home. When their herding instincts and high-octane intelligence aren't adequately channeled, they redirect that energy into oral fixation and environmental manipulation through chewing. Their small but mighty work ethic means even a 'tired' Mini American Shepherd still has significant cognitive restlessness that demands an outlet.",
+      "new": "Chewing in a Miniature American Shepherd is usually energy with nowhere to go, redirected into oral fixation and environmental manipulation. Their stamina and constant mental problem-solving don't simply switch off in a suburban home, and when that herding drive and high-octane intelligence aren't adequately channeled, the mouth takes over. Their small but mighty work ethic means even a 'tired' Mini American Shepherd still has significant cognitive restlessness that demands an outlet."
+    },
+    {
+      "id": "05664453-739c-4258-8d7c-2f21babb1238",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Miniature American Shepherds were bred as working herding dogs that spent long hours moving alongside ranchers and livestock, making confinement feel deeply unnatural to their highly active, work-oriented temperament. Their intense human-bonding instinct — a trait deliberately selected to keep them attentive to their handler — means isolation in a crate can trigger anxiety faster than in more independent breeds. Additionally, their high intelligence causes them to quickly associate the crate with boredom or abandonment, and they will vocalize or problem-solve their way out rather than settling quietly.",
+      "new": "Shutting a Miniature American Shepherd in a crate runs against a highly active, work-oriented temperament that finds confinement deeply unnatural. Their intense human-bonding instinct, a trait selected to keep them attentive to their handler, means isolation in a crate can trigger anxiety faster than in more independent breeds. Additionally, their high intelligence causes them to quickly associate the crate with boredom or abandonment, and they will vocalize or problem-solve their way out rather than settling quietly."
+    },
+    {
+      "id": "760f7909-6651-4994-85e0-a7a8fb3f747d",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Miniature American Shepherds were developed from small herding stock and retain a strong working drive that demands a physical outlet — when that energy has nowhere to go, digging becomes a self-rewarding release valve. Their herding lineage also includes a natural instinct to control and manipulate their environment, and earth-moving behavior satisfies that same urge to 'do something' with purpose. Additionally, their high intelligence means they quickly learn that digging produces results — cool soil, hidden smells, escape routes — reinforcing the behavior faster than it does in lower-drive breeds.",
+      "new": "A Miniature American Shepherd with energy and no outlet will often turn to digging as a self-rewarding release valve. The strong working drive behind it demands a physical outlet, and a natural instinct to control and manipulate the environment makes earth-moving satisfying, since it lets them 'do something' with purpose. Additionally, their high intelligence means they quickly learn that digging produces results, such as cool soil, hidden smells, and escape routes, reinforcing the behavior faster than it does in lower-drive breeds."
+    },
+    {
+      "id": "79338942-4e1a-41c1-886b-18437ee2a185",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Miniature American Shepherds were selectively bred from Australian Shepherd lines specifically to retain full herding instinct in a compact body, meaning their drive to chase, gather, and control moving things is just as intense as their full-sized ancestors. Moving feet, running children, and joggers trigger an innate 'grip and redirect' reflex that was historically used to move stubborn livestock. Unlike some herding breeds that primarily use eye or stalk methods, MAS dogs were bred to physically contact and pressure stock, making ankle nipping a deeply hardwired response rather than a simple bad habit.",
+      "new": "Moving feet, running children, and joggers trigger an innate 'grip and redirect' reflex in the Miniature American Shepherd, the same reflex once used to move stubborn livestock. Their drive to chase, gather, and control moving things is just as intense as in their full-sized Australian Shepherd ancestors, only in a compact body. Unlike some herding breeds that primarily use eye or stalk methods, MAS dogs were bred to physically contact and pressure stock, making ankle nipping a deeply hardwired response rather than a simple bad habit."
+    },
+    {
+      "id": "ae90f982-1d4f-4beb-b563-14f7e84c3319",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Miniature American Shepherds were bred from working Australian Shepherd lines to herd livestock all day, requiring an engine that never quits and a brain that constantly scans for tasks to perform. That same high-octane herding drive lives intact inside a smaller body, meaning their arousal threshold is extremely low and they hit peak excitement rapidly over ordinary stimuli. Unlike breeds developed for less demanding work, their nervous systems are wired to stay 'on' — waiting for a job that most suburban households never provide.",
+      "new": "A very low arousal threshold means a Miniature American Shepherd hits peak excitement rapidly over ordinary stimuli. The engine that never quits and the brain that constantly scans for tasks to perform live intact inside a smaller body, a high-octane herding drive that doesn't shrink with size. Unlike breeds developed for less demanding work, their nervous systems are wired to stay 'on', waiting for a job that most suburban households never provide."
+    },
+    {
+      "id": "c5dbfc97-26b7-4858-92e0-b7db7558c202",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Miniature American Shepherds were bred from Australian Shepherd lines to work closely alongside humans, making intense human engagement a deeply hardwired drive rather than a learned preference. Their herding heritage rewards eye contact, proximity, and physical interaction with the people they consider their 'flock,' and jumping is a natural extension of this bid for connection and control. Unlike breeds with more independence, MAS dogs are velcro dogs by design — they evolved to check in constantly with their handler, and jumping is their instinctive way of doing exactly that.",
+      "new": "Jumping in a Miniature American Shepherd is a bid for connection and control, aimed at the people they consider their 'flock.' Intense human engagement is a deeply hardwired drive rather than a learned preference, and their herding heritage rewards eye contact, proximity, and physical interaction. Unlike breeds with more independence, MAS dogs are velcro dogs by design, built to check in constantly with their handler, and jumping is their instinctive way of doing exactly that."
+    },
+    {
+      "id": "6b718301-3a63-4191-a7e5-92e91d326d2b",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Miniature American Shepherds were bred from herding stock to work long hours covering ground quickly across varied terrain, giving them a strong forward-movement drive that translates directly into pulling toward anything interesting. Their high environmental awareness — originally used to scan pastures for stock movement — means every walk is an overwhelming flood of stimuli demanding investigation. Combined with their natural intensity and work ethic, a MAS that isn't mentally engaged on a walk will simply take the job into their own paws and set the pace.",
+      "new": "A strong forward-movement drive sends a Miniature American Shepherd pulling toward anything interesting, which is why walks so often turn into tugging. Their high environmental awareness, a trait that once scanned pastures for stock movement, makes every outing an overwhelming flood of stimuli demanding investigation. Combined with their natural intensity and work ethic, a MAS that isn't mentally engaged on a walk will simply take the job into their own paws and set the pace."
+    },
+    {
+      "id": "aa9cea6f-7541-47b4-a3bc-3df0d2d163f6",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Miniature American Shepherds were selectively bred from Australian Shepherd lines to herd livestock, meaning using their mouth to control movement is deeply hardwired into their behavioral DNA. Their herding instinct causes them to nip at heels, ankles, and hands — especially when people or children are running — because movement triggers their stock-work drive. This breed also has an exceptionally high arousal threshold and strong eye-stalk-chase sequences, meaning the nipping often escalates quickly once they are mentally stimulated or excited.",
+      "new": "Heels, ankles, and hands are the usual targets when a Miniature American Shepherd nips, especially when people or children are running, because movement triggers their stock-work drive. Using the mouth to control movement is deeply hardwired into their behavioral DNA as part of their herding instinct. This breed also has an exceptionally high arousal threshold and strong eye-stalk-chase sequences, meaning the nipping often escalates quickly once they are mentally stimulated or excited."
+    },
+    {
+      "id": "37dfd10b-bd89-448c-8624-078a9b57cff4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Miniature American Shepherds were bred as compact working herding dogs, meaning they were historically kept outdoors or in kennels with constant access to open land — the concept of indoor elimination boundaries is somewhat foreign to their ancestral working lifestyle. Their high intelligence can actually complicate potty training because they quickly learn to 'game' the process, going outside just enough to earn a reward without fully committing to the habit. Additionally, their herding instinct makes them highly reactive to environmental stimuli, which means outdoor bathroom trips can easily become distracted scouting missions rather than focused elimination opportunities.",
+      "new": "Outdoor bathroom trips can easily become distracted scouting missions rather than focused elimination opportunities for a Miniature American Shepherd, since their herding instinct makes them highly reactive to environmental stimuli. Their high intelligence can also complicate potty training because they quickly learn to 'game' the process, going outside just enough to earn a reward without fully committing to the habit. Add a working background of living outdoors or in kennels with constant access to open land, and the concept of indoor elimination boundaries is somewhat foreign to them."
+    },
+    {
+      "id": "0d8ec0fd-bebf-462c-90f6-e2ecc1f950bb",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Miniature American Shepherds were selectively bred as working herding dogs with an acute sensitivity to movement, sound, and environmental changes — traits essential for reading livestock but that translate directly into hyper-vigilance toward everyday triggers like bikes, joggers, and other dogs. Their strong herding instinct creates a compulsive need to control or respond to moving objects, which the reactive brain interprets as a job that must be done. Coupled with a deeply loyal, handler-focused temperament, these dogs also tend to be emotionally attuned to owner anxiety, meaning tension on the leash or nervous body language from their person rapidly amplifies their own arousal threshold.",
+      "new": "Hyper-vigilance toward everyday triggers like bikes, joggers, and other dogs is how reactivity usually appears in a Miniature American Shepherd, thanks to an acute sensitivity to movement, sound, and environmental changes. Their strong herding instinct creates a compulsive need to control or respond to moving objects, which the reactive brain interprets as a job that must be done. Coupled with a deeply loyal, handler-focused temperament, these dogs also tend to be emotionally attuned to owner anxiety, meaning tension on the leash or nervous body language from their person rapidly amplifies their own arousal threshold."
+    },
+    {
+      "id": "bb480674-1443-4fa2-bf85-b6cff669e833",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Miniature American Shepherds were bred as working herding dogs with strong independent problem-solving instincts, meaning they are wired to make autonomous decisions in the field rather than defer constantly to a handler. When something activates their herding drive — moving animals, cyclists, running children, or wildlife — the breed's instinct to pursue and control movement overrides any trained recall response. Unlike purely biddable breeds, MAS dogs were selectively bred to think for themselves when stock required it, making mid-distraction compliance genuinely competing with deep genetic programming.",
+      "new": "When something activates a Miniature American Shepherd's herding drive, whether moving animals, cyclists, running children, or wildlife, the instinct to pursue and control movement overrides any trained recall response. Strong independent problem-solving instincts leave them wired to make autonomous decisions rather than defer constantly to a handler. Unlike purely biddable breeds, MAS dogs were bred to think for themselves when stock required it, making mid-distraction compliance genuinely competing with deep genetic programming."
+    },
+    {
+      "id": "3757a151-ecd3-46f1-bd6d-3df6ae2ace19",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Miniature American Shepherds were selectively bred from herding stock to independently control and manage livestock, which required a strong sense of ownership over their working space and resources. This deeply ingrained 'possession drive' can transfer easily onto high-value items like food, toys, and resting spots in a domestic setting. Additionally, their high intelligence means they quickly learn that guarding behavior is effective, making the habit self-reinforcing far faster than in less cognitively driven breeds.",
+      "new": "A strong sense of ownership over space and belongings can transfer easily onto food, toys, and resting spots in a Miniature American Shepherd's home. This deeply ingrained 'possession drive' traces back to herding work that required independently controlling and managing livestock. Additionally, their high intelligence means they quickly learn that guarding behavior is effective, making the habit self-reinforcing far faster than in less cognitively driven breeds."
+    },
+    {
+      "id": "f5dd0530-b700-411e-811e-b3ccb756a8cb",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Miniature American Shepherds were bred as working herding dogs that operated in close, constant partnership with their humans, making solitude fundamentally at odds with their genetic wiring. Their intense people-focus and high emotional sensitivity — traits that make them exceptional partners — also mean they monitor and react to their owner's every movement, quickly learning to predict departures and building anxiety around them. Unlike independent breeds, the MAS was never designed to self-occupy; they thrive on having a job and a person, and without both, distress escalates rapidly.",
+      "new": "Being left alone is fundamentally at odds with how a Miniature American Shepherd is wired. Their intense people-focus and high emotional sensitivity, traits that make them exceptional partners, also mean they monitor and react to their owner's every movement, quickly learning to predict departures and building anxiety around them. Unlike independent breeds, the MAS was never designed to self-occupy, as their close, constant partnership with humans shows; they thrive on having a job and a person, and without both, distress escalates rapidly."
+    }
+  ]
+}

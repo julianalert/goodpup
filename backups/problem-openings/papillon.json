@@ -1,0 +1,113 @@
+{
+  "breed_slug": "papillon",
+  "breed_name": "Papillon",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:18:28.556Z",
+  "sections": [
+    {
+      "id": "00cc253b-4020-4d81-a4c1-7e5c7f51666c",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Papillons were developed as alert, confident companion spaniels bred to hold their own in European courts, giving them a bold, fearless temperament that does not scale with their tiny size. This 'big dog in a small body' self-perception means they frequently challenge dogs many times their size without hesitation or social deference. Their high prey drive and quick reactivity, inherited from their spaniel and toy breed lineage, also makes them prone to intense arousal around unfamiliar dogs, which can escalate into aggressive displays.",
+      "new": "A Papillon walking up to a dog many times their size without a flicker of hesitation is the picture of this problem. It comes from a bold, fearless temperament that does not scale with their tiny size, and that 'big dog in a small body' self-perception means they frequently challenge dogs without any social deference. Their high prey drive and quick reactivity, which come from their spaniel and toy breed lineage, also make them prone to intense arousal around unfamiliar dogs, and that arousal can escalate into aggressive displays."
+    },
+    {
+      "id": "9ab01c3c-4d92-4a77-9051-690952b355d5",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Papillons were bred as alert companion dogs for European nobility, with a core function of notifying their owners of any changes in the environment — barking was literally their job description for centuries. Their exceptionally large, satellite-dish ears pick up sounds that most other breeds miss entirely, meaning their threshold for triggering an alert is far lower than average. Combined with a surprisingly bold, high-energy temperament packed into a tiny body, Papillons feel a strong compulsion to vocalize and will do so persistently until they feel the 'threat' has been acknowledged.",
+      "new": "Those exceptionally large, satellite-dish ears are the first thing to blame when a Papillon will not stop barking. They pick up sounds that most other breeds miss entirely, so the threshold for triggering an alert is far lower than average. Add a surprisingly bold, high-energy temperament packed into a tiny body, and the result is a strong compulsion to vocalize. Their job as alert companions for centuries was to announce changes, and they will keep at it persistently until they feel the 'threat' has been acknowledged."
+    },
+    {
+      "id": "fae11de2-5712-4622-8259-1b7ff3060346",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Papillons were bred as alert, energetic companion dogs to European nobility, selected specifically for high mental engagement and close human interaction — a dog that was never meant to be left alone or unstimulated. Their surprisingly high prey drive and terrier-like tenacity means they fixate intensely on objects, and their small mouths make paper, fabric, and thin wood especially satisfying to shred. Despite their delicate appearance, Papillons have the mental energy of a working dog trapped in a toy breed body, and chewing becomes a primary outlet when that energy has nowhere constructive to go.",
+      "new": "Mental energy with nowhere constructive to go is what sends a Papillon to the nearest chewable object. Despite the delicate appearance, they have the mind of a working dog trapped in a toy breed body, and they need high mental engagement and close human interaction, so being left alone or unstimulated is a recipe for trouble. A surprisingly high prey drive and terrier-like tenacity make them fixate intensely on objects, and their small mouths make paper, fabric, and thin wood especially satisfying to shred."
+    },
+    {
+      "id": "3d4dd825-d323-409c-9a0e-ba4f1706f35a",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Papillons were bred for centuries as lap dogs and close companions to European nobility, meaning their entire genetic purpose revolves around constant human proximity — isolation in a crate directly conflicts with their core programming. Despite their small size, Papillons possess a surprisingly high-energy, alert temperament and an exceptionally sensitive nervous system that amplifies stress responses to confinement. Their intelligence, which ranks among the highest of toy breeds, also means they quickly associate the crate with abandonment and can catastrophize the experience faster than less cognitively sharp breeds.",
+      "new": "Shutting a Papillon in a crate directly conflicts with how strongly they are wired for constant human proximity, which is their core programming as a lap-dog companion. Despite their small size, they have a surprisingly high-energy, alert temperament and an exceptionally sensitive nervous system that amplifies stress responses to confinement. Their intelligence, which ranks among the highest of toy breeds, also means they quickly associate the crate with abandonment and can catastrophize the experience faster than less cognitively sharp breeds."
+    },
+    {
+      "id": "fb6b9681-4c87-49f1-a8df-263428270cf6",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Papillons were bred as companion spaniels with spaniel-rooted hunting instincts, giving them a prey drive that can translate into digging after scents, insects, or small underground creatures. Their high intelligence and relentless curiosity mean they actively seek stimulation, and unsupervised yard time quickly becomes an exploratory digging project. Despite their small size and elegant appearance, Papillons have surprising stamina and focus that can make even casual digging escalate into a committed habit.",
+      "new": "Unsupervised yard time quickly turns into an exploratory digging project for a Papillon, because high intelligence and relentless curiosity make them actively seek stimulation. Spaniel-rooted hunting instincts add a prey drive that can translate into digging after scents, insects, or small underground creatures. Despite their small size and elegant appearance, they have surprising stamina and focus, which can make even casual digging escalate into a committed habit."
+    },
+    {
+      "id": "ce497229-b9b0-4ee4-9bfd-ce0e88e7cc8d",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Although Papillons are classified as toy companion dogs, they carry a surprisingly strong working-dog temperament inherited from their spaniel ancestors, who were bred to track, chase, and respond to fast-moving targets. Their high prey drive and sharp reactivity to motion means that darting feet and shuffling ankles naturally trigger a chase-and-nip response. Additionally, Papillons are exceptionally intelligent and energetic for their size, and when their mental and physical needs go unmet, they redirect that drive into controlling the movement of people around them.",
+      "new": "Darting feet and shuffling ankles naturally trigger a chase-and-nip response in a Papillon, thanks to a high prey drive and sharp reactivity to motion. Although they are classified as toy companion dogs, they carry a surprisingly strong working-dog temperament from spaniel ancestors who tracked, chased, and responded to fast-moving targets. They are also exceptionally intelligent and energetic for their size, and when their mental and physical needs go unmet, they redirect that drive into controlling the movement of people around them."
+    },
+    {
+      "id": "313e404b-301b-45c8-9d54-b3515ecfd487",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Papillons were bred as alert, quick-reacting companion dogs favored by European nobility, but their spaniel heritage gives them sharp prey drive, fast reflexes, and a mind that is constantly scanning for stimulation. Despite their small size, they carry the mental energy of a working dog and were never bred to simply sit still — they thrive on interaction, movement, and novelty. This combination of high alertness, fast neural processing, and an eagerness to engage means impulse control does not come naturally; their default setting is 'react first, think never.'",
+      "new": "'React first, think never' is the default setting of a Papillon, and impulse control does not come naturally to them. A mind constantly scanning for stimulation, sharp prey drive inherited from their spaniel heritage, and fast reflexes combine with high alertness, fast neural processing, and an eagerness to engage. Despite their small size, they carry the mental energy of a working dog and were never meant to simply sit still, so they thrive on interaction, movement, and novelty."
+    },
+    {
+      "id": "a04d3a8b-944b-4adf-9e76-9f22272844e8",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Papillons were bred for centuries as companion lap dogs to European nobility, selected specifically for their enthusiasm to seek human attention and physical closeness. This deeply ingrained drive to be near faces and make contact with people makes jumping a natural default greeting behavior. Their small size also means owners rarely discourage the behavior early on, since a 6-pound dog jumping feels harmless compared to a Labrador doing the same thing.",
+      "new": "Jumping is a natural default greeting for a Papillon because of a deeply ingrained drive to be near faces and make contact with people, an enthusiasm for human attention and physical closeness that was selected for over centuries as companion lap dogs. Their small size also means owners rarely discourage the behavior early on, since a 6-pound dog jumping feels harmless compared to a Labrador doing the same thing."
+    },
+    {
+      "id": "da0c26b2-5744-44bd-815c-b9768dac4e20",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Papillons were bred as alert, energetic companion dogs who accompanied European nobility and were expected to keep pace with their owners across estates and courts — movement and forward momentum are deeply wired into them. Despite their small size, they carry the drives of a much larger sporting dog, with quick reflexes and an intense curiosity about their environment that propels them forward on walks. Their butterfly-wing ears aren't just decorative — they're tuned to pick up every sound and stimulus, and the brain behind those ears is constantly urging the body to investigate it all at once.",
+      "new": "Walks turn into a tug-of-war because a Papillon's brain is constantly urging the body to investigate everything at once. Those butterfly-wing ears aren't just decorative; they're tuned to pick up every sound and stimulus. Despite their small size, they carry the drives of a much larger sporting dog, with quick reflexes and an intense curiosity about their environment that propels them forward. Movement and forward momentum are deeply wired into them, a legacy of keeping pace with owners across estates and courts."
+    },
+    {
+      "id": "2654ca4e-bef5-4ad1-b89f-cd19d1df05ca",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Papillons were bred as alert, quick-reacting companion spaniels with a surprisingly high prey drive for their size, which manifests as fast, darting mouth behavior triggered by movement — especially fluttering hands, feet, and fabric. Their spaniel heritage includes flushing and chasing game, meaning the instinct to use their mouths in response to stimulation is deeply wired, not simply puppy misbehavior. Combined with their exceptional intelligence and high energy, an under-stimulated Papillon will redirect that drive into nipping as a primary form of engagement.",
+      "new": "Fast, darting mouth behavior triggered by movement, especially fluttering hands, feet, and fabric, is how this problem shows up in a Papillon. It comes from a surprisingly high prey drive for their size, and the instinct to use their mouths in response to stimulation is deeply wired, not simply puppy misbehavior, since their spaniel heritage includes flushing and chasing game. Combined with exceptional intelligence and high energy, an under-stimulated Papillon will redirect that drive into nipping as a primary form of engagement."
+    },
+    {
+      "id": "4e5517c5-5389-4ce8-b79a-99d6a67e43a4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Papillons were bred for centuries as refined lap dogs in European courts, spending the majority of their time indoors on furniture and laps rather than roaming outdoors — this means they have little instilled drive to seek out a specific outdoor elimination spot. Their tiny bladders physically hold less urine than larger breeds, requiring far more frequent opportunities to void, and their small body size makes indoor accidents easy to overlook and therefore under-corrected. Additionally, Papillons are highly sensitive, people-focused dogs who respond poorly to inconsistency, meaning any gap in supervision or scheduling is immediately exploited.",
+      "new": "Tiny bladders that physically hold less urine than those of larger breeds are the first hurdle, requiring far more frequent opportunities to void. Their small body size also makes indoor accidents easy to overlook and therefore under-corrected. Papillons have little instilled drive to seek out a specific outdoor elimination spot, since lap dogs spent most of their time indoors on furniture and laps rather than roaming outdoors. They are also highly sensitive, people-focused dogs who respond poorly to inconsistency, so any gap in supervision or scheduling is immediately exploited."
+    },
+    {
+      "id": "f4b223ba-ab5a-4dee-9b21-f0745bb255f3",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Papillons were developed as alert companion dogs in European noble courts, selectively bred to notice and react to anything unusual in their environment — a trait that made them valued watchdogs despite their small size. Their large, sail-like ears are not just decorative; they are highly sensitive sensory organs that make Papillons acutely aware of sounds and movements that other breeds might ignore entirely. Combined with a surprisingly bold, high-drive temperament that defies their tiny frame, Papillons often respond to perceived threats with outsized alarm reactions toward dogs, strangers, or sudden stimuli.",
+      "new": "Outsized alarm reactions toward dogs, strangers, or sudden stimuli are how reactivity looks in a Papillon. Those large, sail-like ears are not just decorative; they are highly sensitive sensory organs that make the dog acutely aware of sounds and movements that other breeds might ignore entirely. Add a surprisingly bold, high-drive temperament that defies the tiny frame, and perceived threats get a big response. Selective breeding to notice and react to anything unusual made them valued watchdogs despite their small size."
+    },
+    {
+      "id": "502c49d0-65c0-424e-933b-77513452a044",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Papillons were bred as alert, curious companion spaniels with a sharp eye for movement and an independent streak that belies their dainty appearance. Their spaniel heritage gives them a strong prey drive and environmental sensitivity, meaning a butterfly, squirrel, or rustling leaf can instantly override any learned recall cue. Despite their high trainability and eagerness to please, their self-directed curiosity and confidence mean they will readily choose environmental rewards over returning to their owner if the foundation of recall is weak.",
+      "new": "A butterfly, squirrel, or rustling leaf can instantly override any learned recall cue in a Papillon, who has a sharp eye for movement and an independent streak that belies a dainty appearance. Their spaniel heritage gives them a strong prey drive and environmental sensitivity. Despite their high trainability and eagerness to please, their self-directed curiosity and confidence mean they will readily choose environmental rewards over returning to their owner if the foundation of recall is weak."
+    },
+    {
+      "id": "184128a1-d7bc-480e-a19c-2dd90d196aaf",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Papillons were bred for centuries as lap dogs and companions to European nobility, where they often had exclusive access to their owner's personal space and belongings — a lifestyle that reinforced possessive tendencies. Despite their small size, they carry a surprisingly bold, tenacious temperament inherited from their spaniel ancestry, giving them the confidence to defend resources they consider theirs. Their intelligence also means they quickly learn that stiffening, snapping, or growling successfully keeps people and other animals away from prized items.",
+      "new": "Stiffening, snapping, or growling works so well at keeping people and other animals away from prized items that a smart Papillon quickly learns to keep using it. Despite their small size, they have a surprisingly bold, tenacious temperament from their spaniel ancestry, giving them the confidence to defend resources they consider theirs. Their history as lap dogs with exclusive access to an owner's personal space and belongings also reinforced possessive tendencies."
+    },
+    {
+      "id": "5519b7f9-838e-4306-afc7-87d097adf24e",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Papillons were bred for centuries as companion dogs to European nobility, spending their entire existence in close physical proximity to their owners — often carried, lap-sat, and rarely left alone. This centuries-long selection for intense human bonding means their nervous systems are genuinely wired to treat human presence as their baseline state of safety. Unlike working breeds that can self-occupy, a Papillon's entire behavioral repertoire centers on its person, making solitude feel biologically abnormal rather than simply uncomfortable.",
+      "new": "Solitude feels biologically abnormal rather than simply uncomfortable to a Papillon, because their nervous system is genuinely wired to treat human presence as their baseline state of safety. Unlike working breeds that can self-occupy, their entire behavioral repertoire centers on their person. Centuries of selection for intense human bonding, as companions who were often carried, lap-sat, and rarely left alone, built that dependence in."
+    }
+  ]
+}

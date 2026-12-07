@@ -1,0 +1,113 @@
+{
+  "breed_slug": "catahoula-leopard-dog",
+  "breed_name": "Catahoula Leopard Dog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:51.680Z",
+  "sections": [
+    {
+      "id": "819aac30-8894-47cf-8fc5-b0e411c03c94",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Catahoulas were selectively bred in Louisiana as independent hunting and hog-catching dogs that used intense pressure, encirclement tactics, and physical confrontation to bay and hold wild boar — behaviors that translate directly into dog-on-dog aggression when triggered. Their strong prey drive combined with a dominant, self-sufficient temperament means they often perceive unfamiliar dogs as competition or threats rather than potential companions. Unlike pack-oriented herding breeds, Catahoulas were not bred to work cooperatively alongside other dogs, making social deference to other animals deeply unnatural for them.",
+      "new": "Unfamiliar dogs often look like competition or threats to a Catahoula, not potential friends, and that perception is what sets off dog-on-dog aggression. A strong prey drive combined with a dominant, self-sufficient temperament feeds it. Intense pressure, encirclement, and physical confrontation, the tactics of a boar-baying dog, translate directly into aggression once triggered. Unlike pack-oriented herding breeds, Catahoulas weren't built to work cooperatively beside other dogs, so social deference to other animals feels deeply unnatural to them."
+    },
+    {
+      "id": "57b318ef-f2fd-4e1e-9855-d68cae147842",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Catahoulas were bred in Louisiana to independently bay wild hogs and bears, using their voice as a primary working tool to hold and circle livestock until hunters arrived. This vocal behavior is deeply hardwired — barking and howling aren't a bad habit for this breed, they are the job. Combined with their intense prey drive and high environmental sensitivity, Catahoulas will bark at movement, sounds, and perceived territorial threats with a persistence that reflects generations of selection for exactly that behavior.",
+      "new": "For a Catahoula, barking and howling aren't a bad habit; they are the job. This vocal behavior is deeply hardwired, because the voice was a primary tool for holding and circling animals until hunters arrived. Combined with intense prey drive and high environmental sensitivity, it means Catahoulas bark at movement, sounds, and perceived territorial threats with a persistence that reflects generations of selection for exactly that behavior."
+    },
+    {
+      "id": "b422a842-c735-4c88-b1a6-2b4450c9921c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Catahoula Leopard Dogs were bred in Louisiana to track and bay wild boar and feral hogs — work that demands relentless physical stamina, powerful jaw engagement, and an independent problem-solving mind that never truly switches off. When that prey-driven, high-octane brain is left under-stimulated, destructive chewing becomes a self-employed job. Unlike sporting breeds that can wind down with moderate exercise, Catahoulas carry a working-dog intensity that requires true mental and physical exhaustion to prevent displacement behaviors like chewing.",
+      "new": "A prey-driven, high-octane brain left under-stimulated will turn destructive chewing into a self-employed job for a Catahoula. Relentless stamina, powerful jaw engagement, and an independent problem-solving mind that never truly switches off all feed it. Unlike sporting breeds that can wind down with moderate exercise, Catahoulas carry a working-dog intensity that takes true mental and physical exhaustion to settle, or displacement behaviors like chewing take over."
+    },
+    {
+      "id": "92cb30a9-c538-4daa-b3d6-81f69791e4d2",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Catahoulas were bred as working hog and hunting dogs in the Louisiana bayou, expected to range freely across vast terrain and make independent decisions — confinement is fundamentally at odds with their genetic wiring. They are intensely pack-bonded and become highly distressed when isolated, which a crate often amplifies rather than resolves. Their high prey drive and problem-solving intelligence mean they will work tirelessly and destructively against crate containment rather than accepting it passively.",
+      "new": "Confinement is fundamentally at odds with a Catahoula's genetic wiring, since this is a dog meant to range freely and make independent decisions. Catahoulas are intensely pack-bonded and become highly distressed when isolated, which a crate often amplifies rather than resolves. Their high prey drive and problem-solving intelligence mean they will work tirelessly and destructively against crate containment rather than accepting it passively."
+    },
+    {
+      "id": "d47eb0de-a5af-476a-ab2b-109daa47487d",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Catahoula Leopard Dogs were bred in Louisiana to track and bay wild boar and hog in dense swampland, developing an intense prey drive and a compulsion to investigate anything underground — roots, burrows, and scent trails that disappear beneath the soil. Their working-dog stamina means digging is not a casual pastime but a sustained, driven behavior they will pursue with relentless focus. This breed also historically worked independently from their handler, making self-directed problem-solving like excavation deeply hardwired into their decision-making.",
+      "new": "Digging in a Catahoula is not a casual pastime but a sustained, driven behavior pursued with relentless focus. An intense prey drive and a compulsion to investigate anything underground, such as roots, burrows, and scent trails that vanish beneath the soil, fuel it. Working-dog stamina keeps them at it. Because this breed worked independently from the handler, self-directed problem-solving like excavation is deeply hardwired into its decision-making."
+    },
+    {
+      "id": "74c6516b-23db-462f-ab0b-c6284925d210",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Catahoulas were selectively bred for centuries in Louisiana to herd and bay wild hogs and cattle — animals that actively fight back — which required them to be intensely persistent, independent, and willing to use their mouths to control movement. Unlike traditional herding breeds who circle and stare, Catahoulas use a 'catch dog' style that involves physical contact, making ankle nipping deeply hardwired rather than a soft behavioral quirk. Their high prey drive combined with an unusually strong instinct to control the movement of anything running or fleeing makes human ankles and feet an almost irresistible trigger.",
+      "new": "Human ankles and feet are an almost irresistible trigger for a Catahoula, thanks to a high prey drive and an unusually strong instinct to control the movement of anything running or fleeing. Unlike traditional herding breeds that circle and stare, Catahoulas use a 'catch dog' style that involves physical contact, so ankle nipping is deeply hardwired rather than a soft behavioral quirk. Working animals that fight back demanded persistence, independence, and willingness to use the mouth to control movement."
+    },
+    {
+      "id": "951ca8b7-1ccc-4ece-bc3e-889abc55dfa8",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Catahoulas were selectively bred for grueling all-day hog and bay hunts in the Louisiana swamps, requiring explosive energy, relentless drive, and the independence to make split-second decisions without handler input — traits that translate directly into impulsive, high-intensity behavior in a domestic setting. Their working roots demanded that they never quit and never wait, making impulse control feel fundamentally unnatural to the breed. Unlike herding breeds that were shaped to defer to a human, Catahoulas were bred to act first and fast, which makes waiting, settling, and self-regulation genuinely difficult for them neurologically.",
+      "new": "Impulse control feels fundamentally unnatural to a Catahoula, which shows up as impulsive, high-intensity behavior at home. Explosive energy, relentless drive, and the independence to make split-second decisions without handler input are all part of the wiring, and the breed's working roots meant never quitting and never waiting. Unlike herding breeds shaped to defer to a human, Catahoulas were bred to act first and fast, which makes waiting, settling, and self-regulation genuinely difficult for them neurologically."
+    },
+    {
+      "id": "3caf6dd5-2d2c-41ee-a469-5120d6036012",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Catahoula Leopard Dogs were bred as intense working dogs in the Louisiana bayous, requiring bold, assertive personalities to bay and control feral hogs — a job that demanded physical confidence and direct engagement with targets. This hardwired drive for forceful physical contact, combined with their exceptional athleticism and powerful hindquarters built for rough terrain, makes jumping a natural and deeply ingrained expression of their energy and assertiveness. Unlike breeds selected for human deference, Catahoulas were developed to work independently and push back against resistance, meaning social pressure from owners often reads as engagement rather than correction.",
+      "new": "Jumping is a natural, deeply ingrained expression of a Catahoula's energy and assertiveness. A hardwired drive for forceful physical contact, exceptional athleticism, and powerful hindquarters built for rough terrain all push in that direction, and a bold personality with physical confidence and direct engagement behind it makes things worse. Unlike breeds selected for human deference, Catahoulas were developed to work independently and push back against resistance, so social pressure from owners often reads as engagement rather than correction."
+    },
+    {
+      "id": "68031775-b748-438a-aac5-e73d0c07bfb0",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Catahoulas were bred in Louisiana to track and bay wild hogs and bears through dense swampland, requiring them to move fast, cover ground independently, and follow scent with intense drive. This hardwired need to range widely and investigate terrain makes leash restraint feel fundamentally unnatural to them. Combined with their exceptional prey drive and sensory awareness, every walk becomes a high-stakes scouting mission their genetics are screaming at them to complete on their own terms.",
+      "new": "Leash restraint feels fundamentally unnatural to a Catahoula, because the breed has a hardwired need to range widely, move fast, and investigate terrain. Following scent with intense drive was part of tracking work done independently. Combined with exceptional prey drive and sensory awareness, every walk becomes a high-stakes scouting mission their genetics are screaming at them to complete on their own terms."
+    },
+    {
+      "id": "da0967a7-a932-425f-a7e9-761bd8f2b953",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Catahoulas were bred in Louisiana to bay and control feral hogs using intense grip pressure and physical contact, meaning mouth-on-body interaction is deeply wired into their working instinct. They are a high-arousal herding and bay dog, and when overstimulated their default outlet is often the mouth rather than barking or stillness. Unlike retrievers whose soft-mouth genetics were deliberately selected, Catahoulas were never bred with bite inhibition as a priority — pressure and persistence were.",
+      "new": "When overstimulated, a Catahoula's default outlet is often the mouth rather than barking or stillness. This is a high-arousal herding and bay dog, and mouth-on-body interaction is deeply wired into its working instinct through grip pressure and physical contact. Unlike retrievers, whose soft-mouth genetics were deliberately selected, Catahoulas were never bred with bite inhibition as a priority; pressure and persistence were."
+    },
+    {
+      "id": "6cf74ab8-99c5-4f30-8aac-1feb2d3de1da",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Catahoulas were bred as independent hunting and herding dogs in the Louisiana swamps, where self-directed decision-making was essential for survival — this deeply ingrained autonomy means they don't naturally defer to human-set rules, including bathroom schedules. Their high prey drive and intense environmental curiosity cause them to become easily distracted outdoors, often forgetting the purpose of a potty trip entirely when a scent or movement captures their attention. Additionally, their strong-willed, sensitive temperament means they respond poorly to pressure-based correction, which many owners instinctively reach for when accidents occur, creating anxiety rather than clarity.",
+      "new": "Distraction is the biggest hurdle with a Catahoula, whose high prey drive and intense environmental curiosity can make it forget the purpose of a potty trip entirely once a scent or movement captures its attention. Deeply ingrained autonomy, a legacy of self-directed decision-making, means they don't naturally defer to human-set rules, including bathroom schedules. Their strong-willed, sensitive temperament also means they respond poorly to pressure-based correction, which many owners instinctively reach for when accidents occur, creating anxiety rather than clarity."
+    },
+    {
+      "id": "c6b851e1-c0e1-46eb-a2df-00218fa84bb5",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Catahoulas were bred in Louisiana to independently track, bay, and hold feral hogs and bears in dense swamp terrain — work that required intense environmental scanning, quick threat assessment, and explosive response without handler direction. This hardwired vigilance means their nervous systems are tuned to notice and react to movement, sounds, and unfamiliar animals or people at distances most breeds ignore entirely. Their strong prey drive combined with a naturally suspicious temperament toward strangers makes threshold management exceptionally difficult compared to more socially-oriented working breeds.",
+      "new": "A Catahoula's nervous system is tuned to notice and react to movement, sounds, and unfamiliar animals or people at distances most breeds ignore entirely. This hardwired vigilance, with intense environmental scanning, quick threat assessment, and explosive response without handler direction, comes from independent hunting work. Add a strong prey drive and a naturally suspicious temperament toward strangers, and threshold management becomes exceptionally difficult compared to more socially-oriented working breeds."
+    },
+    {
+      "id": "98e31f91-85f2-48cc-96db-e4715872c1b2",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Catahoulas were bred in Louisiana to independently track, bay, and herd wild hogs and bears across dense swampland — often working far out of sight and earshot of their handlers for extended periods. This deep-rooted independent decision-making means the breed is neurologically wired to prioritize scent trails, movement, and prey over human commands. Unlike retrievers or herding dogs bred to look back at their handler for direction, a Catahoula in drive mode has essentially 'turned off' the part of its brain that registers your recall cue.",
+      "new": "A Catahoula in drive mode has essentially 'turned off' the part of its brain that registers your recall cue. The breed is neurologically wired to prioritize scent trails, movement, and prey over human commands, a product of deep-rooted independent decision-making and a history of working far out of sight and earshot of handlers for extended periods. Unlike retrievers or herding dogs bred to look back at their handler for direction, it simply doesn't check in."
+    },
+    {
+      "id": "9347e984-0ec3-4c51-9eba-696212460a1e",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Catahoulas were bred as self-sufficient hunting and hog-driving dogs in the Louisiana bayou, often working independently without handler direction and surviving in harsh conditions where holding onto resources was a genuine survival advantage. Their strong prey drive and deeply territorial nature extends naturally to possessiveness over food, toys, and spaces they perceive as their own. Unlike breeds selectively bred for biddability and handler deference, Catahoulas were shaped to make autonomous decisions, making them more likely to enforce their own rules around valued items.",
+      "new": "Possessiveness over food, toys, and spaces they perceive as their own comes naturally to Catahoulas, whose strong prey drive and deeply territorial nature extend to those items. A self-sufficient dog that often worked without handler direction, in harsh conditions where holding onto resources was a genuine survival advantage, has little reason to share. Unlike breeds selectively bred for biddability and handler deference, Catahoulas were shaped to make autonomous decisions, making them more likely to enforce their own rules around valued items."
+    },
+    {
+      "id": "1d03e5c9-6639-46b6-aed2-184894e11e50",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Catahoula Leopard Dogs were bred to work in close coordination with hunters in the Louisiana wilderness, operating as a pack-oriented working dog that relied on constant human and canine companionship to function. This deeply ingrained social dependency means solitude feels fundamentally unnatural and threatening to them. Unlike independent hunting breeds, Catahoulas are intensely bonded to their people and were never historically left to work or rest alone.",
+      "new": "Solitude feels fundamentally unnatural and threatening to a Catahoula, because of a deeply ingrained social dependency. As a pack-oriented working dog, it relied on constant human and canine companionship to function and was never left to work or rest alone. Unlike independent hunting breeds, Catahoulas are intensely bonded to their people."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "alaskan-malamute",
+  "breed_name": "Alaskan Malamute",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:13:30.443Z",
+  "sections": [
+    {
+      "id": "db8f13bb-e959-4d29-a501-34766a728460",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Alaskan Malamutes were bred to work in sled teams where pack hierarchy and resource competition were daily realities, selecting for dogs that actively challenge social status rather than defer to it. Unlike huskies who tend toward diffuse pack energy, Malamutes are hardwired to assert dominance, particularly toward same-sex dogs, due to centuries of survival-driven competition over food, position, and breeding rights in harsh Arctic conditions. This isn't reactivity born from fear — it's a deeply embedded drive to establish and maintain rank that intensifies with maturity and is extremely difficult to fully extinguish.",
+      "new": "A Malamute that challenges other dogs for status isn't acting out of fear, and that sets this breed apart from most. Many Malamutes actively assert rank rather than defer to it, particularly toward same-sex dogs, and the urge intensifies with maturity. Unlike huskies, who tend toward diffuse pack energy, Malamutes are hardwired to claim position, a drive shaped by centuries of survival-driven competition over food, rank, and breeding rights in harsh Arctic conditions. It is deeply embedded and extremely difficult to fully extinguish."
+    },
+    {
+      "id": "d2b705c5-b5ea-4714-9405-a6fd90cb375c",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Alaskan Malamutes are a primitive Arctic working breed selectively bred for endurance hauling alongside sled teams, where pack communication was essential for survival. Rather than barking, Malamutes are hardwired to vocalize through howling, 'woo-wooing,' and complex vocal sounds — but when their intense need for exercise, mental stimulation, and social interaction goes unmet, these vocalizations can escalate into persistent noise. Their deep pack-oriented instincts mean isolation, boredom, or perceived separation from their 'pack' triggers vocal distress responses that can be mistaken for or develop into problematic barking.",
+      "new": "Howling, 'woo-wooing,' and a whole range of complex vocal sounds are how a Malamute normally talks, and those sounds can turn into persistent noise when the dog's intense need for exercise, mental stimulation, and social interaction goes unmet. Malamutes are primitive Arctic sled dogs, and their pack-oriented instincts mean isolation, boredom, or perceived separation from their 'pack' triggers vocal distress. That distress can be mistaken for, or grow into, problematic barking."
+    },
+    {
+      "id": "1532a7ad-65f5-4c8c-83ab-e2531e54e1d4",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Alaskan Malamutes were bred to haul heavy freight across Arctic terrain for hours on end, giving them an enormous reservoir of physical and mental energy that demands an outlet. When that outlet isn't provided, chewing becomes a self-reinforcing coping mechanism — their powerful jaws and high oral drive make destruction deeply satisfying in a way that mild deterrents simply cannot override. Unlike companion breeds, Malamutes have a strong independent streak inherited from working alongside — not strictly under — humans, meaning they will problem-solve their way to entertainment rather than waiting for your permission.",
+      "new": "An enormous reservoir of physical and mental energy with nowhere to go is what drives most Malamute destruction. When that outlet is missing, chewing becomes a self-reinforcing coping mechanism, and powerful jaws and a high oral drive make wrecking things deeply satisfying in a way mild deterrents simply cannot override. Malamutes also have a strong independent streak, inherited from freight work done alongside, not strictly under, humans, so they will problem-solve their way to entertainment rather than wait for your permission."
+    },
+    {
+      "id": "0abce11b-9b11-4f88-800b-ac7424d7d6b0",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Alaskan Malamutes were bred to work in pack environments across vast Arctic landscapes, making confinement in a small enclosed space deeply contrary to their instincts. As a working sled dog, the Malamute's entire evolutionary purpose was unrestricted movement, endurance, and close social bonding with a team — isolation in a crate triggers genuine psychological distress, not mere stubbornness. Their exceptional strength and problem-solving intelligence also mean they can and will physically destroy crates rather than accept containment passively.",
+      "new": "To a Malamute, being shut in a small enclosed space goes against almost everything the dog is wired for. Unrestricted movement, endurance, and close bonding with a team are central to a sled dog's makeup, so isolation in a crate triggers genuine psychological distress, not mere stubbornness. Exceptional strength and problem-solving intelligence add another layer: a Malamute can and will physically destroy a crate rather than accept containment passively."
+    },
+    {
+      "id": "e332a2f4-b388-4e6d-b6d6-e116c6ad4ac2",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Alaskan Malamutes were bred for thousands of years in Arctic conditions where digging dens was essential for survival — it kept them warm during brutal Alaskan winters and was a deeply hardwired survival behavior. Their powerful, shovel-shaped paws are literally anatomically designed for moving large amounts of earth and snow efficiently. Combined with their high prey drive and independent working-dog temperament, Malamutes dig with a purposeful intensity that goes far beyond typical boredom-based digging seen in other breeds.",
+      "new": "Malamute digging goes far beyond ordinary boredom digging, because it is a purposeful, deeply hardwired survival behavior: denning in the snow kept these dogs warm through brutal Alaskan winters. Powerful, shovel-shaped paws are anatomically designed for moving large amounts of earth and snow efficiently. Combined with a high prey drive and an independent working-dog temperament, the result is a dog that digs with real intensity."
+    },
+    {
+      "id": "49532844-28fb-4609-a3d2-7ee1eaa51f53",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Alaskan Malamutes were bred exclusively as freight-hauling sled dogs, not herding dogs, so true herding instinct is largely absent from their genetic makeup. However, their high prey drive, pack-oriented social structure, and intense play drive can manifest as ankle nipping — particularly toward running children or joggers — which mimics predatory chase behavior rather than genuine herding. Their sheer size and strength make even playful nipping a serious safety concern that demands prompt attention.",
+      "new": "When a Malamute nips at ankles, it is rarely herding, since true herding instinct is largely absent from this freight-hauling breed's genetic makeup. The cause is a mix of high prey drive, a pack-oriented social structure, and an intense play drive, which can show up as ankle nipping, particularly toward running children or joggers, and mimics predatory chase behavior. Because of the dog's sheer size and strength, even playful nipping is a serious safety concern that demands prompt attention."
+    },
+    {
+      "id": "e7034d29-c007-4e86-80c3-0d81dbacc78c",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Alaskan Malamutes were selectively bred over thousands of years to haul heavy freight across Arctic terrain for 8–12 hours a day, meaning their baseline arousal and energy output is fundamentally incompatible with typical household life. Unlike sprint breeds, Malamutes possess deep endurance-based drive — they are wired to keep moving long after most dogs would stop, making true physical fatigue genuinely difficult to achieve. Compounding this, their independent sled-dog heritage means they were never bred to defer to human direction the way herding or sporting breeds were, so impulse inhibition does not come naturally to them.",
+      "new": "Baseline arousal and energy output in a Malamute are fundamentally incompatible with typical household life. These dogs possess deep endurance-based drive, unlike sprint breeds, and are wired to keep moving long after most dogs would stop, which makes true physical fatigue genuinely difficult to achieve. Compounding this, their sled-dog heritage of hauling for 8–12 hours a day means they were never bred to defer to human direction the way herding or sporting breeds were, so impulse inhibition does not come naturally."
+    },
+    {
+      "id": "13a85860-9cee-4cf1-910f-1e129bffac1c",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Alaskan Malamutes were bred to work in tight-knit sled teams and form intense social bonds with both humans and pack members, making physical contact and greeting rituals deeply hardwired into their behavior. Their sheer size and strength — often 75–100+ pounds — means what begins as an enthusiastic greeting from a puppy becomes a genuinely dangerous habit by adulthood. Unlike breeds bred for deference to humans, Malamutes have a strong independent streak and treat social interactions as collaborative rather than hierarchical, making them slow to accept corrections they don't see as meaningful.",
+      "new": "What starts as an enthusiastic puppy greeting becomes a genuinely dangerous habit by adulthood, because Malamutes are so big and strong, often 75–100+ pounds. Physical contact and greeting rituals are deeply hardwired in a dog that forms intense social bonds with both humans and pack members, and sled-team life reinforced that. Unlike breeds bred for deference to humans, Malamutes have a strong independent streak and treat social interactions as collaborative rather than hierarchical, making them slow to accept corrections they don't see as meaningful."
+    },
+    {
+      "id": "fd472c9d-dae8-4d9f-9ba2-66f57a910e09",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Alaskan Malamutes were selectively bred for thousands of years to pull heavy freight sleds across Arctic terrain — forward drive against a taut line is literally hardwired into their genetics as a rewarding, self-reinforcing behavior. Unlike sled dogs bred for speed, Malamutes were developed for sustained power and endurance, meaning they possess extraordinary physical strength and an almost inexhaustible motivation to push forward. This breed does not experience leash pressure as a correction the way many dogs do; instead, counter-pressure from a tight leash can actually trigger their opposition reflex and intensify pulling.",
+      "new": "Forward drive against a taut line is a rewarding, self-reinforcing behavior for a Malamute, hardwired into the genetics of a dog developed to pull heavy freight sleds. Unlike sled dogs bred for speed, Malamutes were developed for sustained power and endurance, so they have extraordinary physical strength and an almost inexhaustible motivation to push forward. A tight leash doesn't feel like a correction to this breed; counter-pressure can actually trigger the opposition reflex and intensify pulling."
+    },
+    {
+      "id": "696c9528-992f-4746-82d6-a8e418f78962",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Alaskan Malamutes were bred to work in close-contact pack environments, where mouth-to-mouth and play-biting communication is deeply ingrained social behavior among sled dogs. Their history as freight haulers required physical toughness and high prey drive, which translates into a dog that uses its mouth enthusiastically during play and arousal. Unlike breeds softened by generations of companion selection, Malamutes retain a primitive, wolflike oral communication style that feels natural to them but is jarring and potentially dangerous given their size and jaw strength.",
+      "new": "Using the mouth enthusiastically during play and arousal comes naturally to a Malamute, a dog for whom mouth-to-mouth and play-biting communication is deeply ingrained social behavior. Physical toughness and high prey drive, both needed in freight hauling, add to it. Unlike breeds softened by generations of companion selection, Malamutes retain a primitive, wolflike oral communication style that feels natural to them but is jarring and potentially dangerous given their size and jaw strength."
+    },
+    {
+      "id": "25494d2a-b8fc-479c-802a-5a0f9115469d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Alaskan Malamutes were bred for thousands of years to work and live outdoors in Arctic conditions, making the concept of 'inside' versus 'outside' elimination boundaries fundamentally foreign to their instincts. As pack-oriented sled dogs, they are highly independent thinkers who were never selectively bred to defer to human direction the way retrievers or herding breeds were, making consistent compliance with housetraining rules a slower mental shift. Their sheer size also means accidents are high-volume and difficult to fully clean, which can leave scent markers that repeatedly draw them back to the same indoor spots.",
+      "new": "Accidents from a Malamute are high-volume and difficult to fully clean, and leftover scent markers can repeatedly draw the dog back to the same indoor spots. The dog's mindset doesn't help: the concept of 'inside' versus 'outside' elimination boundaries is fundamentally foreign to a breed that lived and worked outdoors for thousands of years. Malamutes are also highly independent thinkers, never bred to defer to human direction the way retrievers or herding breeds were, so consistent compliance with housetraining rules is a slower mental shift."
+    },
+    {
+      "id": "383b7de0-7380-4f13-acfa-06926747319c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Alaskan Malamutes were bred for thousands of years to work in large, hierarchical pack structures alongside other sled dogs, making them highly attuned to social dynamics and quick to challenge perceived threats to their rank or territory. Their history as freight haulers in harsh Arctic conditions hardwired a strong predatory drive and a low threshold for arousal around moving animals, strangers, and other dogs of the same sex. Unlike herding or retrieval breeds, Malamutes were not selectively bred for human-directed compliance, meaning they make independent threat assessments and act on instinct rather than deferring to handler cues in high-stress moments.",
+      "new": "A low threshold for arousal around moving animals, strangers, and other dogs of the same sex is the heart of Malamute reactivity, along with a strong predatory drive. Malamutes are highly attuned to social dynamics and quick to challenge perceived threats to their rank or territory, traits rooted in large, hierarchical sled-dog packs. Unlike herding or retrieval breeds, they were not selectively bred for human-directed compliance, so they make independent threat assessments and act on instinct rather than deferring to handler cues in high-stress moments."
+    },
+    {
+      "id": "7270bd6d-171e-4c7e-9633-896c1abb39de",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Alaskan Malamutes were selectively bred for thousands of years to make independent navigational decisions while hauling freight across Arctic terrain — a context where ignoring distractions and self-directing was a survival advantage, not a flaw. Unlike herding breeds wired to constantly check in with a human handler, Malamutes were developed to work at a distance with minimal human input, making human recall cues feel largely irrelevant to their core instincts. Add in a powerful prey drive and an extraordinary scenting ability, and once a Malamute locks onto something of interest, the owner effectively ceases to exist.",
+      "new": "Once a Malamute locks onto something of interest, the owner effectively ceases to exist, and a powerful prey drive and extraordinary scenting ability make that happen often. Human recall cues feel largely irrelevant to this breed's core instincts, because unlike herding breeds that constantly check in with a handler, Malamutes were developed to work at a distance with minimal human input. Making independent navigational decisions and ignoring distractions was a survival advantage on Arctic freight runs, not a flaw."
+    },
+    {
+      "id": "f728406f-8d63-4019-b11d-dfedf706c657",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Alaskan Malamutes were bred to survive in brutal Arctic conditions where food was scarce and competition among sled dogs for calories was fierce — guarding resources wasn't aggression, it was survival. As pack animals with strong dominance hierarchies, Malamutes naturally establish and defend status through possession, and their size and intensity mean guarding behaviors carry far more physical risk than in smaller breeds. Unlike retrievers bred to relinquish items to humans, the Malamute's independent, self-sufficient nature means they see no inherent reason why a human's desire for their resource should override their own.",
+      "new": "Guarding behaviors in a Malamute carry far more physical risk than in smaller breeds, because of the dog's size and intensity. Strong dominance hierarchies mean Malamutes naturally establish and defend status through possession, and guarding resources was once survival rather than aggression, in conditions where food was scarce and competition for calories among sled dogs was fierce. Unlike retrievers bred to relinquish items to humans, the independent, self-sufficient Malamute sees no inherent reason why a human's desire for a resource should override its own."
+    },
+    {
+      "id": "b6f46254-7bf9-4d4e-bd79-0fab8384f99e",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Alaskan Malamutes were bred for thousands of years to work in tightly bonded sled teams, functioning as a collective unit where isolation from the pack was genuinely life-threatening in Arctic conditions. This deep-wired need for social cohesion means a lone Malamute at home isn't simply bored — they experience isolation as a biological alarm state. Unlike more independent working breeds, Malamutes bond intensely to their human 'pack' and have little instinctive capacity for solitude.",
+      "new": "A lone Malamute at home isn't simply bored; the dog experiences isolation as a biological alarm state. That deep-wired need for social cohesion comes from functioning as a collective unit in tightly bonded sled teams, where being cut off from the pack was genuinely life-threatening in Arctic conditions. Unlike more independent working breeds, Malamutes bond intensely to their human 'pack' and have little instinctive capacity for solitude."
+    }
+  ]
+}

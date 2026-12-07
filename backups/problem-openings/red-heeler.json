@@ -1,0 +1,113 @@
+{
+  "breed_slug": "red-heeler",
+  "breed_name": "Red Heeler",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:29:56.118Z",
+  "sections": [
+    {
+      "id": "ab0ea4bc-1ca1-40a8-ba70-8c22ff46ba2d",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Red Heelers were selectively bred over generations to control cattle through intense pressure, gripping, and persistent harassment — behaviors that translate directly into conflict-seeking interactions with other dogs. Their working dog heritage hardwired them for high arousal, quick reactivity, and the drive to establish control over moving or unruly targets. Unlike herding breeds bred to work cooperatively alongside other dogs, Heelers were designed to work independently and assertively, making peaceful coexistence with unfamiliar dogs a significant challenge.",
+      "new": "Conflict with unfamiliar dogs comes quickly to a Red Heeler, because the breed's way of controlling moving targets is intense pressure, gripping, and persistent harassment, behaviors that translate directly into conflict-seeking interactions with other dogs. Heelers are hardwired for high arousal, quick reactivity, and a drive to establish control over moving or unruly targets. Unlike herding breeds that work cooperatively alongside other dogs, they work independently and assertively, making peaceful coexistence with unfamiliar dogs a significant challenge."
+    },
+    {
+      "id": "35e8befe-d0fc-4e1c-9071-1832704e3a4a",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Red Heelers were selectively bred over generations to use a sharp, persistent bark as a primary tool for mustering and controlling cattle across vast Australian outback terrain — barking is literally a working instinct, not a misbehavior. Their heritage also includes Dingo blood, which contributes to an alert, vocal nature that is triggered by movement, sound, and perceived territorial intrusions far more readily than in most other herding breeds. When a Red Heeler lacks the livestock work they were designed for, that barking drive redirects onto cars, joggers, children, other animals, and environmental sounds with the same intensity and tenacity originally reserved for a mob of cattle.",
+      "new": "A sharp, persistent bark is the Red Heeler's primary tool for mustering and controlling cattle across vast outback terrain, so barking is literally a working instinct, not a misbehavior. Dingo blood in the breed's heritage also contributes an alert, vocal nature that is triggered by movement, sound, and perceived territorial intrusions far more readily than in most other herding breeds. When a Red Heeler lacks the livestock work it was designed for, that barking drive redirects onto cars, joggers, children, other animals, and environmental sounds with the same intensity and tenacity originally reserved for a mob of cattle."
+    },
+    {
+      "id": "42fa8223-d46f-4fc3-aa43-5eb5a2afac5f",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Red Heelers were bred to work cattle for 8–12 hours a day, giving them an extraordinarily high energy threshold and a jaw-driven herding style that involves nipping and gripping. When that physical and mental energy has nowhere to go, chewing becomes a self-reinforcing outlet that mimics the muscle engagement of their working role. Their intense prey and motor drive means idle time doesn't just result in boredom — it creates a physiological pressure to do something with their mouth and body.",
+      "new": "Idle time doesn't just bore a Red Heeler; it creates a physiological pressure to do something with its mouth and body, and chewing is where that pressure lands. Their extraordinarily high energy threshold and jaw-driven herding style, which involves nipping and gripping, mean that when physical and mental energy has nowhere to go, chewing turns into a self-reinforcing outlet that mimics the muscle engagement of a working role. Intense prey and motor drive keep that pressure building."
+    },
+    {
+      "id": "40ed6a3e-d90c-49e7-a954-78ae1f3a5e29",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Red Heelers were bred to work cattle across vast Australian outback terrain for 10-12 hours daily, making confinement feel profoundly unnatural to their working-dog psychology. Their intense herding drive and high arousal threshold mean the crate represents enforced inactivity, which conflicts directly with their genetic need to be constantly moving, patrolling, and engaged. Additionally, Heelers form extremely strong bonds with their primary handler and can experience the crate as social isolation rather than a safe den, triggering anxiety-driven protest behaviors.",
+      "new": "Enforced inactivity is what a crate represents for a Red Heeler, and that clashes directly with a genetic need to be constantly moving, patrolling, and engaged. Their intense herding drive and high arousal threshold make confinement feel profoundly unnatural to their working-dog psychology. Additionally, Heelers form extremely strong bonds with their primary handler and can experience the crate as social isolation rather than a safe den, triggering anxiety-driven protest behaviors."
+    },
+    {
+      "id": "58a7e8e8-d614-4398-8bda-e4a5e02691d1",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Red Heelers were bred to work cattle across the harsh Australian outback for 8-12 hours a day, giving them a relentless physical and mental work capacity that rarely gets fully satisfied in a suburban environment. When that drive has nowhere productive to go, digging becomes a self-reinforcing outlet that engages their body, nose, and problem-solving instincts simultaneously. Additionally, their dingo ancestry contributes a natural earth-working instinct that domestic breeding never fully extinguished.",
+      "new": "Suburban life rarely satisfies a Red Heeler's relentless physical and mental work capacity, and digging is where the leftover drive often goes. When that drive has nowhere productive to go, digging becomes a self-reinforcing outlet that engages their body, nose, and problem-solving instincts simultaneously. Additionally, dingo ancestry contributes a natural earth-working instinct that domestic breeding never fully extinguished."
+    },
+    {
+      "id": "f5d2129b-8e09-4368-89e0-74a8d7eb8c71",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Red Heelers (Australian Cattle Dogs) were purpose-bred for over a century to muster cattle across vast Australian terrain by nipping at the heels of livestock — this behavior is literally hardwired into their genetic blueprint, not a bad habit. Moving targets trigger an almost involuntary prey-herding response in this breed, meaning joggers, children, cyclists, and even walking family members activate the same neurological drive that made them elite working dogs. Unlike breeds where herding is a softer instinct, the ACD's style is a forceful, contact-based 'heeling' method, making their nipping harder and more persistent than most other herding breeds.",
+      "new": "Joggers, children, cyclists, and even walking family members all trigger an almost involuntary prey-herding response in this breed, activating the same neurological drive that makes Red Heelers (Australian Cattle Dogs) elite working dogs. Nipping at the heels of anything that moves is literally hardwired into their genetic blueprint, not a bad habit the dog picked up. Unlike breeds where herding is a softer instinct, the ACD's style is a forceful, contact-based 'heeling' method, making their nipping harder and more persistent than most other herding breeds."
+    },
+    {
+      "id": "81c925cd-6341-4888-80cb-ba95cbf0448b",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Red Heelers were bred to work cattle for 10–12 hours a day across rugged Australian terrain, requiring explosive bursts of energy, constant vigilance, and hair-trigger reactivity to movement — all traits that translate directly into hyperactivity and poor impulse control in a domestic setting. Their herding instinct is hardwired to respond to motion before the brain fully processes the situation, meaning they act first and think later. Unlike many working breeds that can 'switch off,' Heelers were selectively bred for near-constant arousal and readiness, making genuine rest and self-regulation genuinely foreign to their genetics.",
+      "new": "Acting first and thinking later is the Red Heeler's default, because their herding instinct is hardwired to respond to motion before the brain fully processes the situation. That hair-trigger reactivity to movement, together with constant vigilance and explosive bursts of energy, all translate directly into hyperactivity and poor impulse control in a domestic setting. Unlike many working breeds that can 'switch off,' Heelers are built for near-constant arousal and readiness, making genuine rest and self-regulation genuinely foreign to their genetics."
+    },
+    {
+      "id": "21a26c12-9195-42a1-9f62-e4199b0b00d9",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Red Heelers were bred to work cattle by nipping and driving livestock across vast Australian terrain, which required them to be intensely physical and persistent in their contact with animals and handlers. This same drive to make bodily contact — combined with their exceptionally high energy and need to engage their working partner — translates directly into jumping as a greeting and attention-seeking behavior. Unlike breeds that jump out of pure excitement, Heelers often jump with a purposeful, almost demanding quality rooted in their herding instinct to initiate and control movement.",
+      "new": "Purposeful, almost demanding jumps are how a Red Heeler greets people and asks for attention, which sets them apart from breeds that jump out of pure excitement. The quality comes from the herding instinct to initiate and control movement. Add the drive to make bodily contact, an exceptionally high energy level, and a need to engage their working partner, and jumping as a greeting and attention-seeking behavior follows directly. A herding style built on nipping and driving makes them intensely physical and persistent in contact with animals and handlers."
+    },
+    {
+      "id": "7efa497b-bf41-42eb-a021-337ef54d9d59",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Red Heelers were purpose-bred to move cattle across vast Australian terrain by nipping at heels and driving livestock forward with relentless forward momentum — pulling ahead is essentially their ancestral job description. Their high-octane working drive means they operate at a constant state of environmental awareness and urgency, treating every walk like a mustering task that demands forward progress. Unlike companion breeds, the Heeler's genetic reward system is deeply wired for sustained physical output and directional decisiveness, making leash restraint feel fundamentally unnatural to them.",
+      "new": "Surging ahead of you comes naturally to a Red Heeler, whose high-octane working drive keeps it in a constant state of environmental awareness and urgency. Every outing becomes a mustering task that demands relentless forward progress, so pulling ahead of the person holding the leash is essentially their job description. Unlike companion breeds, the Heeler's genetic reward system is deeply wired for sustained physical output and directional decisiveness, making leash restraint feel fundamentally unnatural to them."
+    },
+    {
+      "id": "446d4739-2eaa-497b-b837-58dc0cefe1d3",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Red Heelers were selectively bred for over a century to control cattle by nipping at their heels — biting moving targets is not a behavioral flaw in this breed, it is the entire genetic purpose. This herding instinct is deeply hardwired, meaning nipping at running children, joggers, or ankles is the dog executing its core programming rather than displaying aggression or disobedience. Unlike breeds where mouthing is purely play-driven, the Red Heeler's nipping has directional intent, pressure, and persistence bred directly into the behavior.",
+      "new": "Nipping at running children, joggers, or ankles is simply a Red Heeler executing its core programming, not displaying aggression or disobedience. Biting moving targets is not a behavioral flaw in this breed, and the herding instinct behind it is deeply hardwired into the dog's genetics. Unlike breeds where mouthing is purely play-driven, the Red Heeler's nipping has directional intent, pressure, and persistence bred directly into the behavior, so it is far more than casual play."
+    },
+    {
+      "id": "aa68a908-bf80-4024-ba16-a91e1e1deb91",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Red Heelers were bred for relentless endurance work on Australian cattle stations, meaning they have exceptional bladder and bowel control when focused on a task — but this same independence and stubbornness means they won't default to human-preferred elimination spots without a clear reason to do so. Their working dog heritage makes them highly situational learners; they respond to consistency and consequence rather than general guidance, so vague or inconsistent potty routines simply don't register. Additionally, their high-energy, stimulus-driven nature means excitement, new environments, or under-stimulation can easily override early training progress.",
+      "new": "Stubbornness and independence mean a Red Heeler won't default to human-preferred elimination spots without a clear reason, even though the breed's endurance gives it exceptional bladder and bowel control when focused on a task. Their working-dog nature makes Heelers highly situational learners; they respond to consistency and consequence rather than general guidance, so vague or inconsistent potty routines simply don't register. Additionally, their high-energy, stimulus-driven nature means that excitement, new environments, or under-stimulation can easily override whatever early training progress has been made."
+    },
+    {
+      "id": "d771d8a6-f79a-403b-9830-3bb00c43c98c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Red Heelers were selectively bred to control unpredictable cattle by gripping, barking, and using intense pressure — behaviors that require a dog to be hyper-vigilant of movement and space. This deeply wired surveillance instinct means they are constantly scanning their environment for things that move erratically or invade their perceived working zone, which translates directly into reactive responses to dogs, cyclists, joggers, and strangers. Their dingo heritage further compounds this with a strong wariness of the unfamiliar and a tendency to treat novel stimuli as threats until proven otherwise.",
+      "new": "Constant scanning for things that move erratically or invade their perceived working zone is what produces a Red Heeler's reactive responses to dogs, cyclists, joggers, and strangers. This deeply wired surveillance instinct comes with hyper-vigilance of movement and space, plus gripping, barking, and intense pressure as the dog's way of controlling unpredictable animals. Dingo heritage further compounds this with a strong wariness of the unfamiliar and a tendency to treat novel stimuli as threats until proven otherwise."
+    },
+    {
+      "id": "808014b9-d37a-4fc6-8603-2ccd4882a815",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Red Heelers were selectively bred for generations to work cattle independently at long distances from their handlers, making autonomous decision-making hardwired into their DNA — they were never meant to check in constantly. Unlike retrievers bred to orbit their owners, Heelers were designed to assess a situation, commit to a course of action, and execute without waiting for human input. When a high-value distraction like a running animal, jogger, or bicycle appears, their intense herding and chase drive completely overrides any learned recall cue.",
+      "new": "A running animal, jogger, or bicycle is usually enough to wipe out a Red Heeler's recall, because intense herding and chase drive completely overrides any learned recall cue when a high-value distraction appears. Underneath that sits an autonomous streak hardwired into the DNA: these dogs don't check in constantly. Unlike retrievers that orbit their owners, Heelers independently assess a situation, commit to a course of action, and execute without waiting for human input."
+    },
+    {
+      "id": "8269d78e-91d8-44da-b191-bbbe5c13a219",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Red Heelers were selectively bred to control and move livestock over vast Australian territories, which required a strong sense of ownership and territorial decision-making without handler direction. This independent 'possession drive' translates directly into the domestic environment, where food, toys, and resting spots become resources the dog feels entitled to control. Their Dingo heritage compounds this further, introducing a hardwired survival instinct around resource acquisition that is deeply embedded in the breed's genetic makeup.",
+      "new": "Guarding in a Red Heeler comes from feeling entitled to control the resources in its world: food, toys, and resting spots. That independent 'possession drive' rests on a strong sense of ownership and territorial decision-making without handler direction, and it translates directly into the domestic environment. A hardwired survival instinct around resource acquisition, deeply embedded in the breed's genetic makeup, compounds this further."
+    },
+    {
+      "id": "c4a2d5b1-dcc9-4aac-89fd-4e632c549073",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Red Heelers were selectively bred over generations to work in constant physical and psychological partnership with a single drover, moving cattle across vast Australian terrain for hours or days at a time — separation from their person was never part of the job description. This created a breed with an almost hardwired need to monitor and stay close to their bonded human, often fixating on one family member with intense loyalty. Unlike scenthounds or independent breeds, Heelers are cognitively 'on' at all times and treat the absence of their person as an active, unresolved problem that demands a solution.",
+      "new": "An almost hardwired need to monitor and stay close to their bonded human sits behind a Red Heeler's separation anxiety, and the dog often fixates on one family member with intense loyalty. That need grows out of constant physical and psychological partnership with a single person, so being apart is something Heelers are never really prepared for. Unlike scenthounds or independent breeds, Heelers are cognitively 'on' at all times and treat the absence of their person as an active, unresolved problem that demands a solution."
+    }
+  ]
+}

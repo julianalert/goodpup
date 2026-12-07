@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bichon-frise",
+  "breed_name": "Bichon Frise",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:36.110Z",
+  "sections": [
+    {
+      "id": "c859801b-2f78-48af-a2d2-caaf7bea1276",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bichon Frises were bred as companion dogs for French and Spanish nobility, spending centuries in close human company with minimal interaction with other dogs — this history means they weren't selectively bred for strong canine social skills. Their small size combined with a surprisingly bold, confident temperament creates a classic 'small dog syndrome' dynamic where they perceive larger dogs as threats and respond with pre-emptive aggression. Additionally, Bichons bond intensely to their owners and can become territorial and reactive when they feel their exclusive access to their person is being challenged by an approaching dog.",
+      "new": "Pre-emptive snapping at bigger dogs is how aggression usually shows up in a Bichon, and it comes from a small body paired with a surprisingly bold, confident temperament, a classic 'small dog syndrome' dynamic in which larger dogs are perceived as threats. Bichons were also never selectively bred for strong canine social skills, since their long history in close human company meant minimal interaction with other dogs. On top of that, they bond intensely to their owners and can turn territorial and reactive when an approaching dog seems to challenge their exclusive access to their person."
+    },
+    {
+      "id": "75d1f2bc-d1b8-471a-be99-548425be0ffc",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bichon Frises were bred as companion dogs for French and Spanish nobility, meaning their entire genetic purpose was to monitor their owner's environment and alert them to anything unusual — barking was a valued trait, not an accident. Their high social sensitivity means they are acutely tuned to changes in household energy, strangers, sounds, and — critically — their owner's absence, making them prone to both alert barking and separation-triggered vocalization. This breed also has a deeply wired need for constant human presence, so any perceived threat to that bond, including being ignored or left alone, can trigger a vocal response.",
+      "new": "Alerting to anything unusual comes naturally to a Bichon, a companion dog whose barking was a valued trait rather than an accident. Their high social sensitivity means they are acutely tuned to changes in household energy, strangers, sounds, and, critically, their owner's absence, making them prone to both alert barking and separation-triggered vocalization. This breed also has a deeply wired need for constant human presence, so any perceived threat to that bond, including being ignored or left alone, can trigger a vocal response."
+    },
+    {
+      "id": "a98141d9-228c-49b6-9c01-3e97e99d9423",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bichon Frises were bred as companion dogs who spent virtually all of their time in close human contact — aboard Mediterranean sailing vessels and later in French noble households — making them psychologically dependent on companionship in ways most breeds are not. When left alone or understimulated, their anxiety-driven energy has nowhere productive to go, and chewing becomes a self-soothing outlet. Their surprisingly high oral fixation is compounded by a playful, curious nature that was historically encouraged rather than dampened through working tasks.",
+      "new": "Self-soothing is the engine behind most Bichon chewing. These dogs are psychologically dependent on companionship in ways most breeds are not, so when they're left alone or understimulated, their anxiety-driven energy has nowhere productive to go, and chewing becomes the outlet. Their surprisingly high oral fixation makes that outlet very easy to find in any household, and it's compounded by a playful, curious nature that was historically encouraged rather than dampened through working tasks."
+    },
+    {
+      "id": "3b4df4cd-b340-443b-a07e-44b55172e1ef",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bichon Frises were bred exclusively as companion dogs for French and Spanish nobility, spending centuries sleeping in royal bedchambers and rarely left alone — isolation is genuinely foreign to their genetic programming. This extreme human-bonding history means confinement in a crate can trigger acute separation distress rather than the calm den-seeking instinct you see in more independent breeds. Their small size and expressive vocalizations also make owners far more likely to cave to crying, which reinforces the very behavior they're trying to eliminate.",
+      "new": "Acute separation distress, rather than the calm den-seeking instinct you see in more independent breeds, is what confinement in a crate can trigger in a Bichon. Isolation is genuinely foreign to this extremely human-bonded dog, which is why a closed door goes so badly. Their small size and expressive vocalizations also make owners far more likely to cave to crying, which reinforces the very behavior they're trying to eliminate."
+    },
+    {
+      "id": "4ede28e6-1969-49c3-8dd9-b20c0da3300b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bichon Frises descended from water spaniels and were historically used as working companion dogs around Mediterranean sailors, where opportunistic scavenging and exploratory behaviors were tolerated and even encouraged. While not a terrier bred to earth-hunt, Bichons are highly curious, sensory-driven dogs whose boredom threshold is remarkably low — and digging becomes a self-rewarding outlet when their need for mental stimulation goes unmet. Their small size also means even minor digging sessions can produce noticeable yard damage quickly, making the behavior feel more severe than it typically is.",
+      "new": "Boredom drives most Bichon digging, because these curious, sensory-driven dogs have a remarkably low boredom threshold, and digging becomes a self-rewarding outlet when their need for mental stimulation goes unmet. They aren't earth-hunting terriers, but opportunistic, exploratory behavior comes easily to them. Their small size also means even minor digging sessions can produce noticeable yard damage quickly, making the behavior feel more severe than it typically is."
+    },
+    {
+      "id": "713fb9f9-2ba8-4fd2-9c26-29e3dfd26674",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bichon Frises were bred as companion and performance dogs for French nobility, with no herding lineage whatsoever — making true herding behavior genuinely uncommon in the breed. However, Bichons carry a playful, chase-driven energy rooted in their history as circus and trick dogs, and what appears as 'herding' is almost always misdirected play-biting fueled by high arousal and prey-motion response to moving feet. The behavior is less about instinctual herding drive and more about an under-stimulated, overly excited dog with poor bite inhibition and no appropriate outlet for their surprisingly high energy levels.",
+      "new": "Misdirected play-biting is almost always behind what owners call herding in a Bichon, since true herding behavior is genuinely uncommon in a breed with no herding lineage whatsoever. Instead, a playful, chase-driven energy combines with high arousal and a prey-motion response to moving feet. The behavior is less about instinctual herding drive and more about an under-stimulated, overly excited dog with poor bite inhibition and no appropriate outlet for their surprisingly high energy levels."
+    },
+    {
+      "id": "dd2fbd0c-e802-403e-97b1-0154e539e044",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bichon Frises were bred as companion and performance dogs for French nobility and circus entertainers, selecting for high responsiveness, eagerness to engage, and an almost theatrical need for interaction — traits that directly fuel impulsive, excitable behavior. Their small size means owners rarely enforced boundaries early on, and generations of lap-dog breeding have created a dog wired to demand constant attention and react instantly to any social or environmental stimulus. Unlike working breeds that can self-regulate through task completion, Bichons channel their arousal into spinning, jumping, and erratic bursts of energy with little natural off-switch.",
+      "new": "Spinning, jumping, and erratic bursts of energy are how a Bichon's arousal comes out, with little natural off-switch. Unlike working breeds that can self-regulate through task completion, these dogs have no task to wind down on. They're wired for high responsiveness, eagerness to engage, and an almost theatrical need for interaction, traits that directly fuel impulsive, excitable behavior. Their small size also means owners rarely enforce boundaries early, which leaves a lap dog that demands constant attention and reacts instantly to any social or environmental stimulus."
+    },
+    {
+      "id": "5e1eaee7-66fd-47c5-a55c-f0684efb9a91",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bichon Frises were bred for centuries as companion lap dogs whose entire purpose was to charm and delight human companions, making physical closeness with people deeply hardwired into their temperament. Their historical role as circus performers and noble court companions further selected for dogs that actively solicit attention and perform for human reaction. This people-focused drive means jumping is rarely defiance — it is the Bichon expressing its core genetic purpose of seeking human connection and approval.",
+      "new": "Defiance is rarely the reason a Bichon jumps on people; it's the dog seeking human connection and approval. Physical closeness with people is deeply hardwired into their temperament, and these dogs actively solicit attention and perform for human reaction. That people-focused drive means each jump is simply the Bichon expressing its core genetic purpose of charming and delighting the people around it."
+    },
+    {
+      "id": "6cfc3b90-6464-4c2f-bf20-32037d811f0a",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bichon Frises were bred as companion and performance dogs for French and Italian nobility, accustomed to constant social stimulation and eager exploration of new environments. Their naturally high curiosity drive and people-oriented temperament means every walk is an overwhelming sensory event they desperately want to investigate at full speed. Despite their small size, Bichons have a surprisingly bold, confident personality that makes them think they should be leading the expedition rather than following their owner.",
+      "new": "Overwhelming sensory input is what turns a Bichon's walk into a tug-of-war: a naturally high curiosity drive and a people-oriented temperament mean every outing is something they desperately want to investigate at full speed. Despite their small size, Bichons have a surprisingly bold, confident personality that makes them think they should be leading the expedition rather than following their owner. They also expect constant social stimulation and love exploring new environments."
+    },
+    {
+      "id": "3508c2d1-a13e-433f-b08a-e8eb7951287d",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bichon Frises were bred as companion and lap dogs for European nobility, selected specifically for high social engagement and a persistent desire to interact with humans — which naturally expresses itself through mouthing. Their playful, clown-like temperament means they use their mouths as a primary tool for initiating and prolonging play, especially when their significant need for human attention goes unmet. Additionally, their small size means owners often dismiss early mouthing as harmless, allowing the behavior to become deeply ingrained before it's addressed.",
+      "new": "Play is the usual reason a Bichon puts its mouth on you. A playful, clown-like temperament means they use their mouths as a primary tool for initiating and prolonging play, especially when their significant need for human attention goes unmet. High social engagement and a persistent desire to interact with humans naturally express themselves through mouthing. Additionally, their small size means owners often dismiss early mouthing as harmless, allowing the behavior to become deeply ingrained before it's addressed."
+    },
+    {
+      "id": "9a87a63e-17df-43d6-87b1-9beec210da02",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bichon Frises were bred as companion lap dogs with no working function requiring outdoor activity, meaning they never developed a strong instinct to seek out a specific elimination spot away from their living space. Their small bladder capacity combined with a high metabolism means they need to eliminate far more frequently than owners anticipate, and their eagerness to please can actually mask accidents — they'll act unbothered rather than signaling distress. Additionally, centuries of living in close human quarters, including on sailing ships and in royal apartments, may have conditioned the breed to be comfortable eliminating in sheltered, indoor-like environments.",
+      "new": "Bichons need to eliminate far more frequently than owners anticipate, thanks to a small bladder capacity combined with a high metabolism. Their eagerness to please can actually mask accidents, since they'll act unbothered rather than signaling distress. They also lack a strong instinct to seek out a specific elimination spot away from their living space, and they may be perfectly comfortable eliminating in sheltered, indoor-like environments, which makes a reliable outdoor habit slower to form."
+    },
+    {
+      "id": "356f21a3-5830-47dd-832d-a79b2a9752d7",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bichon Frises were bred as companion dogs for French and Spanish nobility, meaning their entire genetic purpose was hyper-attunement to human emotion and social dynamics — a sensitivity that transfers easily into environmental over-arousal. Despite their small size and cheerful reputation, Bichons carry a surprisingly bold, alert temperament that was historically valued for entertaining in busy court environments, making them prone to big reactions when the world feels unpredictable. Their strong social bonding instincts also mean that anything perceived as a threat to their person or their sense of safety can trigger an outsized alarm response.",
+      "new": "Hyper-attunement to human emotion and social dynamics is what sets many Bichons up for reactivity, a sensitivity that transfers easily into environmental over-arousal. Despite their small size and cheerful reputation, Bichons carry a surprisingly bold, alert temperament, making them prone to big reactions when the world feels unpredictable. Their strong social bonding instincts also mean that anything perceived as a threat to their person or their sense of safety can trigger an outsized alarm response."
+    },
+    {
+      "id": "6509b2dc-5ad2-4cba-b7e4-e46c50b5b528",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bichon Frises were bred as companion and entertainer dogs for European nobility, which means their entire behavioral history was shaped around charming humans on their own terms rather than obeying direct commands. Unlike working breeds developed for responsiveness to handlers, Bichons developed an independent, self-directed social intelligence that prioritizes what interests them in the moment over compliance. Their scent-driven curiosity and social butterfly tendencies mean that once off-leash, the environment often becomes far more rewarding than returning to their owner.",
+      "new": "Interest in the moment usually beats compliance with a Bichon, whose independent, self-directed social intelligence prioritizes whatever is fascinating right now over a direct command. Unlike working breeds developed for responsiveness to handlers, Bichons are wired to charm humans on their own terms rather than obey. Their scent-driven curiosity and social butterfly tendencies mean that when they're off-leash, the environment often becomes far more rewarding than returning to their owner."
+    },
+    {
+      "id": "4b6d98e0-c4cd-49e9-ad32-d89ea88c236b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bichon Frises were historically bred as companion and lap dogs for French and Spanish nobility, where they were often pampered, hand-fed, and treated as prized possessions — inadvertently reinforcing a strong sense of personal ownership over objects and people. Their centuries-long role as a favored 'one special dog' in wealthy households cultivated an entitlement-like bond with high-value items and specific individuals. While not bred for guarding in the traditional sense, their highly social and possessive nature around the people and things they treasure can manifest as resource guarding when boundaries are not established early.",
+      "new": "Treasured people and high-value items are what a Bichon is most likely to guard. Pampering a Bichon, hand-feeding it, and treating it as a prized possession can inadvertently reinforce a strong sense of personal ownership over objects and people, creating an entitlement-like bond with high-value items and specific individuals, the 'one special dog' dynamic. They aren't guard dogs in the traditional sense, but their highly social and possessive nature around the people and things they treasure can manifest as resource guarding when boundaries are not established early."
+    },
+    {
+      "id": "a01ba9fa-c878-4f14-bf33-a3a35319a92d",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bichon Frises were bred for centuries as companion dogs to French and Spanish nobility, with their entire purpose being constant human presence and social bonding — they were literally never meant to be alone. Unlike working breeds with independent drives, the Bichon has no historical role that required solitary function, making isolation feel biologically wrong to them. Their exceptionally strong people-attachment instinct, combined with a sensitive temperament, means even brief departures can trigger genuine physiological stress responses.",
+      "new": "Even brief departures can trigger genuine physiological stress responses in a Bichon, thanks to an exceptionally strong people-attachment instinct combined with a sensitive temperament. Constant human presence and social bonding are what this dog is built for, and unlike working breeds with independent drives, the Bichon has no solitary function, so isolation feels biologically wrong to them. They are quite literally not built to be alone."
+    }
+  ]
+}

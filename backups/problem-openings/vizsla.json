@@ -1,0 +1,113 @@
+{
+  "breed_slug": "vizsla",
+  "breed_name": "Vizsla",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:20:07.518Z",
+  "sections": [
+    {
+      "id": "f1b9b369-33b8-4fa7-9e87-ce66896f45b0",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Vizslas were bred as close-working Hungarian hunting dogs that formed intense bonds with a single handler, which can translate into resource guarding of their owner and intolerance of unfamiliar dogs entering their space. Their high arousal threshold combined with a sensitive, emotionally reactive temperament means frustration during on-leash greetings or overstimulation at dog parks can rapidly escalate into reactive or aggressive behavior. Unlike herding breeds, Vizslas lack the social rehearsal instinct, so poor socialization windows during puppyhood leave lasting gaps in their dog-to-dog communication skills.",
+      "new": "Intolerance of unfamiliar dogs entering their space is how trouble tends to show up in a Vizsla, and it grows out of an intense bond with one person that can turn into guarding of the owner. Their high arousal threshold combined with a sensitive, emotionally reactive temperament means frustration during on-leash greetings or overstimulation at dog parks can rapidly escalate into reactive or aggressive behavior. Unlike herding breeds, Vizslas lack the social rehearsal instinct, so poor socialization windows during puppyhood leave lasting gaps in their dog-to-dog communication skills."
+    },
+    {
+      "id": "f89d08b6-a1cc-4210-8b49-69d58557c7a0",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs that worked in close communication with their handler, making vocal signaling a deeply ingrained trait. Their extreme sensitivity and 'velcro dog' temperament means they bark readily when separated, under-stimulated, or emotionally dysregulated — conditions that arise easily in a breed that genuinely requires near-constant human contact. Unlike independent breeds, Vizslas bark as an emotional outlet and a communication tool directed specifically at their people, which makes the behavior feel urgent and relentless.",
+      "new": "Separation, boredom, and emotional overload are what set a Vizsla off, because vocal signaling is a deeply ingrained trait in a dog that worked in close communication with its handler. Their extreme sensitivity and 'velcro dog' temperament means they bark readily when separated, under-stimulated, or emotionally dysregulated, conditions that arise easily in a breed that genuinely requires near-constant human contact. Unlike independent breeds, Vizslas bark as an emotional outlet and a communication tool directed specifically at their people, which makes the behavior feel urgent and relentless."
+    },
+    {
+      "id": "ce439c07-17dc-41e4-b9b8-5b31d2a1b16c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs expected to work relentlessly in the field for hours, using both their nose and mouth to retrieve and track game. This heritage means they carry an extraordinarily high oral drive — their mouths are essentially working tools — and when that energy has nowhere productive to go, chewing becomes the natural outlet. Compounding this is the Vizsla's intense need for human closeness; often called 'Velcro dogs,' they suffer significant separation anxiety that manifests almost immediately as destructive chewing when left alone.",
+      "new": "A Vizsla's mouth is essentially a working tool, and when its energy has nowhere productive to go, chewing becomes the natural outlet. That extraordinarily high oral drive comes from a hunter that used both nose and mouth to retrieve and track game over long hours in the field. Compounding this is the Vizsla's intense need for human closeness; often called 'Velcro dogs,' they suffer significant separation anxiety that manifests almost immediately as destructive chewing when left alone."
+    },
+    {
+      "id": "ae6e6698-fead-4e2c-81a7-94e5c2390d92",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Vizslas were bred for centuries as close-working hunting companions in Hungary, expected to remain within yards of their handler at all times — physical and emotional separation from their person is genuinely contrary to their genetic wiring. Known as 'velcro dogs,' Vizslas form an unusually intense bond with their primary owner, making confinement feel like abandonment rather than rest. Unlike independent hunting breeds, Vizslas were specifically selected to be emotionally dependent on human partnership, which means isolation in a crate triggers a stress response that goes beyond typical puppy adjustment.",
+      "new": "Confinement feels like abandonment rather than rest to a Vizsla, because physical and emotional separation from their person is genuinely contrary to their genetic wiring. Known as 'velcro dogs,' Vizslas form an unusually intense bond with their primary owner, so a closed door between them reads as a loss. Unlike independent hunting breeds, they were specifically selected to be emotionally dependent on human partnership, which means isolation in a crate triggers a stress response that goes beyond typical puppy adjustment."
+    },
+    {
+      "id": "bd9426b7-9be5-4232-9193-f581b497876b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs expected to work independently in the field, quartering ground and investigating scents with persistent intensity — behaviors that translate directly into digging when that drive has nowhere productive to go. Their exceptional nose frequently locks onto underground scents like rodents, grubs, or roots, triggering an instinctive excavation response that feels completely natural to them. Unlike scenthounds or terriers, Vizslas are also emotionally sensitive velcro dogs who dig as an anxiety outlet when under-stimulated or left alone, meaning the problem has both prey-drive and emotional roots.",
+      "new": "Digging in a Vizsla has two roots, prey drive and emotion, and the first starts with an exceptional nose that frequently locks onto underground scents like rodents, grubs, or roots, triggering an instinctive excavation response that feels completely natural to them. Persistent scent-investigating intensity and independent field work translate directly into digging when that drive has nowhere productive to go. Unlike scenthounds or terriers, Vizslas are also emotionally sensitive velcro dogs who dig as an anxiety outlet when under-stimulated or left alone."
+    },
+    {
+      "id": "bc57727b-fb11-4e78-b0ba-ab3227dc61f7",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Vizslas were bred as versatile hunting dogs in Hungary, requiring both pointing and retrieving instincts alongside intense prey drive and high physical energy — not herding livestock. However, their strong drive to chase and control movement, combined with a deeply sensitive and velcro-dog temperament, can redirect into nipping at fast-moving feet when they are under-stimulated or overexcited. Unlike true herding breeds, Vizsla ankle nipping is almost always rooted in arousal, frustrated prey drive, or attention-seeking rather than a genuine instinct to control livestock.",
+      "new": "Nipping at fast-moving feet in a Vizsla isn't herding at all. Their strong drive to chase and control movement, combined with a deeply sensitive and velcro-dog temperament, can redirect into nipping when they are under-stimulated or overexcited. Pointing and retrieving instincts, intense prey drive, and high physical energy are what feed it, and unlike true herding breeds, Vizsla ankle nipping is almost always rooted in arousal, frustrated prey drive, or attention-seeking rather than a genuine instinct to control livestock."
+    },
+    {
+      "id": "d9246a1a-dd0f-4f04-b4be-79769a5cb438",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Vizslas were bred for centuries as versatile Hungarian hunting dogs expected to work all-day bird hunts at a relentless, high-energy pace alongside their handler — meaning intense drive, stamina, and reactivity to environmental stimuli are hardwired into their genetics. Unlike some sporting breeds that can switch off, Vizslas carry an almost constant state of readiness and sensory alertness that translates directly into hyperactive, impulsive behavior in domestic settings. They also have an exceptionally deep emotional bond with their owners, which amplifies arousal levels whenever interaction, attention, or excitement is perceived as possible.",
+      "new": "Almost constant readiness and sensory alertness are the Vizsla's default, and they translate directly into hyperactive, impulsive behavior in domestic settings. Intense drive, stamina, and reactivity to environmental stimuli are hardwired in a dog whose ancestors kept a relentless pace through all-day bird hunts, and unlike some sporting breeds, Vizslas can't easily switch off. They also have an exceptionally deep emotional bond with their owners, which amplifies arousal levels whenever interaction, attention, or excitement is perceived as possible."
+    },
+    {
+      "id": "444f1002-3490-4c2d-9253-60d8d62e444d",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Vizslas were bred for centuries as close-working hunting companions who maintained constant physical and emotional contact with their handlers in the field — earning them the nickname 'Velcro dogs.' This deep-wired need for human proximity means jumping is not simply excitement but a genuine breed-level drive to make face-to-face contact and confirm the bond. Combined with an exceptionally high energy output and a sensitive, people-focused temperament, the Vizsla treats every greeting as a high-stakes reunion that demands full-body expression.",
+      "new": "Jumping in a Vizsla is not simply excitement but a genuine breed-level drive to make face-to-face contact and confirm the bond. That deep-wired need for human proximity, which earned them the nickname 'Velcro dogs,' comes from constant physical and emotional contact with a handler. Combined with an exceptionally high energy output and a sensitive, people-focused temperament, the Vizsla treats every greeting as a high-stakes reunion that demands full-body expression."
+    },
+    {
+      "id": "5e616b07-e9c8-46ca-a8c3-54ebf59fe336",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Vizslas were bred for centuries as versatile Hungarian hunting dogs expected to range widely and work independently across fields and marshes, which hardwired them to cover ground at a pace far beyond a human's walking speed. Their exceptional nose and high prey drive mean every scent trail, squirrel, or rustling leaf becomes a magnetic pull that overrides leash awareness almost entirely. Unlike breeds developed for close heeling work, the Vizsla's default mode is forward momentum — the leash tension itself often registers as excitement rather than a cue to slow down.",
+      "new": "Forward momentum is the Vizsla's default mode, so the leash tension itself often registers as excitement rather than a cue to slow down. Their exceptional nose and high prey drive mean every scent trail, squirrel, or rustling leaf becomes a magnetic pull that overrides leash awareness almost entirely. Unlike breeds developed for close heeling work, they were hardwired to range widely and work independently across fields and marshes, covering ground at a pace far beyond a human's walking speed."
+    },
+    {
+      "id": "272b02ac-28fa-4671-b2d2-3adeab4e02b9",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs with a soft mouth designed to retrieve game without damage, meaning mouth use is deeply hardwired into their working identity. They are also an intensely tactile, velcro breed that uses their mouth as a primary tool for communication, play, and maintaining closeness with their people. Combined with extraordinarily high energy and a sensitive, emotionally reactive temperament, Vizslas experience arousal spikes that almost always express themselves through mouthing.",
+      "new": "Arousal spikes in a Vizsla almost always express themselves through mouthing, and extraordinarily high energy plus a sensitive, emotionally reactive temperament make those spikes frequent. They are also an intensely tactile, velcro breed that uses the mouth as a primary tool for communication, play, and maintaining closeness with their people. Add a soft mouth built to carry game without damage, and mouth use is deeply hardwired into who they are."
+    },
+    {
+      "id": "96bc5a9e-d672-417e-993d-9fb9ad7405d7",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs that spent long days ranging across fields and forests, meaning they have no ingrained instinct to keep a specific den space clean the way some other breeds do. Their exceptionally sensitive nervous system and velcro-dog temperament means stress, excitement, or changes in routine can trigger accidents long after the basics are learned. Additionally, their high arousal threshold makes it difficult for young Vizslas to interrupt play or exploration to signal a bathroom need — they are simply too stimulated to notice until it's too late.",
+      "new": "Accidents long after the basics are learned are common in a Vizsla, because their exceptionally sensitive nervous system and velcro-dog temperament mean stress, excitement, or changes in routine can trigger them. Additionally, their high arousal threshold makes it difficult for young Vizslas to interrupt play or exploration to signal a bathroom need; they are simply too stimulated to notice until it's too late. Long days ranging across fields also left them with no ingrained instinct to keep a specific den space clean the way some other breeds do."
+    },
+    {
+      "id": "39951598-510f-4b9a-b8e6-f6c11559691c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs who worked in close partnership with a single hunter, making them acutely attuned to environmental stimuli and their handler's emotional state. Their highly sensitive nervous system — essential for detecting game and reading subtle field cues — means that novel or threatening stimuli can trigger an outsized alert response. Unlike some sporting breeds, Vizslas have a strong emotional attachment drive ('Velcro dog' tendency) that means frustration at being restrained from investigating a trigger can rapidly escalate into reactive outbursts.",
+      "new": "A highly sensitive nervous system means novel or threatening stimuli can trigger an outsized alert response in a Vizsla. That sensitivity, essential for detecting game and reading subtle field cues, leaves them acutely attuned to environmental stimuli and their handler's emotional state. Unlike some sporting breeds, Vizslas have a strong emotional attachment drive ('Velcro dog' tendency), so frustration at being restrained from investigating a trigger can rapidly escalate into reactive outbursts."
+    },
+    {
+      "id": "15171915-000c-4970-88d4-476c06d7a525",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Vizslas were bred in Hungary as versatile hunting dogs expected to range far and work independently in the field, making them naturally inclined to pursue scent trails and game at significant distances from their handler. Their powerful prey drive combined with an exceptionally sensitive nose means that once a compelling scent locks in, the dog's entire neurological focus shifts away from the handler entirely. Unlike herding breeds that orbit their humans, Vizslas were specifically selected to move away from and ahead of the hunter — recall resistance is quite literally baked into their working genetics.",
+      "new": "Once a compelling scent locks in, a Vizsla's entire neurological focus shifts away from the handler, thanks to a powerful prey drive combined with an exceptionally sensitive nose. They are naturally inclined to pursue scent trails and game at significant distances, and unlike herding breeds that orbit their humans, Vizslas were specifically selected to range far, move away from and ahead of the hunter, and work independently. Recall resistance is quite literally baked into their working genetics."
+    },
+    {
+      "id": "ea7612dd-88e3-4dd3-9950-6d0d90c67ec0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Vizslas were bred as versatile Hungarian hunting dogs who retrieved and held game possessively until commanded to release — that 'soft mouth but firm hold' instinct can easily transfer to valued objects, food, and toys. They are also intensely bonded, velcro dogs who form strong ownership attachments to resources they associate with comfort or play. While not classically prone to aggressive guarding, their sensitivity and emotional intensity mean that mishandled resource disputes can quickly escalate into anxiety-driven guarding behaviors.",
+      "new": "A 'soft mouth but firm hold' instinct, the urge to hold a retrieved item possessively until told to release, can easily transfer to valued objects, food, and toys in a Vizsla. They are also intensely bonded, velcro dogs who form strong ownership attachments to resources they associate with comfort or play. While not classically prone to aggressive guarding, their sensitivity and emotional intensity mean that mishandled resource disputes can quickly escalate into anxiety-driven guarding behaviors."
+    },
+    {
+      "id": "6fb23059-0c56-4176-ac72-72df55fbce8d",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Vizslas were selectively bred for centuries to work in constant physical and visual contact with a single hunter, earning them the nickname 'Velcro dog' — a dog genetically wired to never leave your side. Unlike breeds that worked independently at distance, the Vizsla's entire working purpose demanded hyper-attunement to one human, making solitude feel genuinely unnatural to them at a neurological level. This deeply embedded cooperative drive means even a well-exercised, well-socialized Vizsla can experience true physiological distress when separated, not simply boredom or bad behavior.",
+      "new": "Even a well-exercised, well-socialized Vizsla can experience true physiological distress when separated, not simply boredom or bad behavior. Solitude feels genuinely unnatural to them at a neurological level, a dog genetically wired to never leave your side, earning the nickname 'Velcro dog.' Unlike breeds that worked independently at distance, the Vizsla was selected for hyper-attunement to one human, and that deeply embedded cooperative drive is what makes being alone so hard."
+    }
+  ]
+}

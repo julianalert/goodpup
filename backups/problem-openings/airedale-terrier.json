@@ -1,0 +1,113 @@
+{
+  "breed_slug": "airedale-terrier",
+  "breed_name": "Airedale Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:05.602Z",
+  "sections": [
+    {
+      "id": "4d808aa0-fc7c-40e6-a113-7a6115aaa474",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Airedale Terriers were bred in Yorkshire, England to hunt otters and rats independently alongside other working dogs — but also to confront and hold large, dangerous quarry without backing down. This hardwired tenacity and 'never surrender' attitude transfers directly into dog-to-dog interactions, where an Airedale will rarely disengage once challenged. As the largest of the terrier group, they also carry a strong same-sex aggression predisposition, particularly male-to-male, which intensifies dramatically after social maturity.",
+      "new": "Once challenged, an Airedale will rarely disengage from another dog, because a hardwired 'never surrender' tenacity runs through the breed. That attitude, first needed to confront and hold large, dangerous quarry without backing down, transfers directly into dog-to-dog interactions. As the largest of the terrier group, they also carry a strong same-sex aggression predisposition, particularly male-to-male, which intensifies dramatically after social maturity."
+    },
+    {
+      "id": "7d8900eb-8261-4c9b-b553-b24d14a3dd0d",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Airedale Terriers were bred in Yorkshire, England as versatile working dogs tasked with hunting otters and rats, guarding property, and alerting their handlers to threats — vocalization was a functional and rewarded trait for centuries. As the 'King of Terriers,' they possess an independent, self-appointed watchdog mentality that compels them to announce anything they deem worthy of attention, which in their minds is nearly everything. Their high prey drive and keen environmental awareness mean their brain is constantly scanning and cataloging stimuli, and barking is the natural output of that intense mental engagement.",
+      "new": "Announcing nearly everything is the Airedale's idea of doing its job. This 'King of Terriers' has an independent, self-appointed watchdog mentality that compels it to announce anything it deems worthy of attention, which in its mind is nearly everything. A high prey drive and keen environmental awareness mean its brain is constantly scanning and cataloging stimuli, and barking is the natural output of that intense mental engagement, the voice of a dog that takes its watchdog role seriously."
+    },
+    {
+      "id": "f36ac5fd-b55f-47c3-90fe-de015c268eed",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Airedales were bred in Yorkshire's Aire Valley as versatile hunting and vermin-control dogs, giving them powerful jaws, an intense prey drive, and a compulsive need to use their mouths. As the largest of the terrier group, they carry the breed-wide trait of tenacious oral fixation — originally used to grip and dispatch quarry — which translates directly into destructive chewing when that drive goes unsatisfied. Unlike retrievers who mouth gently, Airedales chew with purpose and pressure, meaning furniture, baseboards, and shoes don't just get nibbled — they get dismantled.",
+      "new": "Powerful jaws, an intense prey drive, and a compulsive need to use their mouths make Airedales serious chewers. As the largest of the terrier group, they carry the breed-wide trait of tenacious oral fixation, the urge to grip and hold, which translates directly into destructive chewing when that drive goes unsatisfied. Unlike retrievers who mouth gently, Airedales chew with purpose and pressure, meaning furniture, baseboards, and shoes don't just get nibbled — they get dismantled."
+    },
+    {
+      "id": "432d51d5-a0eb-4e07-a483-6299106760f2",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Airedale Terriers were bred as versatile working dogs expected to hunt independently across open moorland, making confinement feel fundamentally at odds with their genetic wiring. Their strong terrier independence means they do not naturally defer to human-imposed boundaries the way herding or sporting breeds might. Combined with their exceptional problem-solving intelligence, Airedales will actively work to escape or protest the crate rather than simply accepting it.",
+      "new": "Airedales don't simply accept a crate; they work to escape it or protest it loudly. Being shut in feels fundamentally at odds with their genetic wiring as independent, wide-ranging dogs. Strong terrier independence means they don't naturally defer to human-imposed boundaries the way herding or sporting breeds might, and exceptional problem-solving intelligence gives them the means to act on that."
+    },
+    {
+      "id": "9d2fdfad-46f0-4625-abb4-5baa8360d8c2",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Airedale Terriers were purpose-bred in the Aire Valley of Yorkshire to hunt otters and rats along riverbanks, which required aggressive digging to pursue quarry into burrows and dens. As the 'King of Terriers,' they carry an exceptionally strong earth-dog instinct — digging is not a bad habit for them, it is a deeply wired genetic directive. Unlike many breeds where digging is stress-related, Airedales dig with focused, purposeful intensity because their working terrier brain is always hunting something beneath the surface.",
+      "new": "Airedales dig with focused, purposeful intensity, not out of stress the way many breeds do. Their working terrier brain is always hunting something beneath the surface. As the 'King of Terriers,' they carry an exceptionally strong earth-dog instinct, and digging is not a bad habit for them but a deeply wired genetic directive, one that traces back to chasing otters and rats into riverbank burrows and dens."
+    },
+    {
+      "id": "ff290d6f-3c2e-415d-b3a8-dac379b62092",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Airedale Terriers were bred in Yorkshire as versatile working dogs tasked with hunting, controlling vermin, and even assisting in wartime — not herding livestock — so true herding instinct is not hardwired into the breed. However, their intense prey drive, high energy, and terrier tenacity can manifest as ankle nipping, particularly during excited play or when they attempt to control the movement of fast-moving targets like running children or joggers. This is less a herding behavior and more an expression of their strong chase-and-grab terrier instinct misdirected at anything that moves quickly past them.",
+      "new": "Running children and joggers are the usual targets when an Airedale goes for ankles. The cause isn't a herding instinct, which isn't hardwired into the breed. Instead, intense prey drive, high energy, and terrier tenacity can show up as nipping, particularly during excited play or when the dog tries to control the movement of fast-moving targets. It is less a herding behavior and more an expression of a strong chase-and-grab terrier instinct misdirected at anything that moves quickly past them."
+    },
+    {
+      "id": "d1b2255b-e78d-4399-9dd9-15c704f41a19",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Airedale Terriers were bred in the Aire Valley of Yorkshire as versatile working dogs expected to hunt otter, rat, and game while keeping themselves independently engaged for hours on end — a history that hardwired them for sustained, self-directed arousal. Unlike retrievers bred to work in sync with a handler, Airedales were selected to make split-second decisions without human guidance, which means impulse control is fundamentally at odds with their genetic purpose. This 'King of Terriers' also carries the classic terrier reactive threshold — once aroused, their brain accelerates quickly and takes significantly longer to return to baseline than most working breeds.",
+      "new": "Slow recovery after arousal defines the Airedale's hyperactivity: the brain accelerates quickly and takes significantly longer to return to baseline than most working breeds, the classic terrier reactive threshold of this 'King of Terriers.' Sustained, self-directed arousal is part of the package, since these dogs can keep themselves engaged on their own for hours on end. Unlike retrievers, which work in sync with a handler, Airedales make split-second decisions without human guidance, so impulse control is fundamentally at odds with their genetic purpose and calm is genuinely hard to come by."
+    },
+    {
+      "id": "573588c4-cb3d-4090-acc4-344448c7e567",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Airedale Terriers were bred as versatile working dogs requiring bold, exuberant interaction with both humans and quarry, which hardwired them for enthusiastic physical engagement. As the 'King of Terriers,' they possess an outsized confidence and a deeply social nature that compels them to greet everything at face level — on their terms. Their terrier tenacity means that once jumping becomes a rewarding greeting ritual, they pursue it with the same stubborn persistence they'd apply to flushing prey.",
+      "new": "An outsized confidence and a deeply social nature compel the 'King of Terriers' to greet everything at face level, on its own terms. Bold, exuberant physical engagement is hardwired into the breed, so enthusiastic jumping feels natural to them. Terrier tenacity adds the last piece: once jumping becomes a rewarding greeting ritual, an Airedale pursues it with the same stubborn persistence it would apply to flushing prey."
+    },
+    {
+      "id": "a73ff69d-4d9f-4778-8c8e-f66805f86218",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bred as the 'King of Terriers' to hunt large game including otters and badgers across the rough terrain of Yorkshire, Airedales were developed to work independently at distance from their handlers — following their nose and pursuing quarry with relentless forward drive. This deep-rooted instinct to move forward purposefully and investigate every scent, sound, and movement translates directly into chronic leash pulling on walks. Unlike sporting or herding breeds that look back to their handler for direction, Airedales were specifically selected to make autonomous decisions, meaning they naturally prioritize their own agenda over leash pressure.",
+      "new": "Chronic pulling on walks comes from an Airedale's deep-rooted instinct to move forward purposefully and investigate every scent, sound, and movement. Following the nose with relentless forward drive comes naturally to them, and they're comfortable working independently at distance from their handler. Unlike sporting or herding breeds that look back to their handler for direction, Airedales make autonomous decisions, meaning they naturally prioritize their own agenda over leash pressure. Tension on the leash simply isn't a signal they're inclined to follow."
+    },
+    {
+      "id": "22eb7548-532c-4a34-b1b0-0cb99a74fe99",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Airedale Terriers were bred in Yorkshire as versatile hunting and working dogs, using their mouths to catch rats, otters, and other quarry — mouth contact is literally hardwired into their working DNA. They are intensely prey-driven with a high arousal threshold, meaning excitement escalates quickly and their default response to stimulation is to grab, bite, and hold. Unlike softer breeds that inhibit biting naturally through social sensitivity, Airedales are tenacious and self-rewarding, which means mouthing that goes unchecked simply reinforces itself.",
+      "new": "Grabbing, biting, and holding is an Airedale's default response to stimulation. Mouth contact is literally hardwired into their working DNA, and they are intensely prey-driven with a high arousal threshold, meaning excitement escalates quickly. Unlike softer breeds that inhibit biting naturally through social sensitivity, Airedales are tenacious and self-rewarding, which means mouthing that goes unchecked simply reinforces itself."
+    },
+    {
+      "id": "af87fe05-0530-4600-bd21-29951e5c76a3",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Airedale Terriers were bred as working hunters across vast Yorkshire terrain, giving them an instinct to mark and scent-post widely across large territories — the opposite impulse from confining elimination to one spot. Their notorious terrier stubbornness means they will test boundaries repeatedly and only comply with house rules once they have decided it benefits them personally. Unlike biddable sporting breeds, Airedales do not automatically defer to human preferences, making the early stages of potty training a genuine negotiation of wills.",
+      "new": "Terrier stubbornness is notorious in the Airedale, and it shapes potty training from the start. They test boundaries repeatedly and only comply with house rules once they have decided it benefits them personally. Unlike biddable sporting breeds, they don't automatically defer to human preferences, making the early stages a genuine negotiation of wills. Their instinct to mark and scent-post widely across large territories is also the opposite impulse from confining elimination to one spot."
+    },
+    {
+      "id": "23ddbb4e-5247-412f-914f-acbad88831ae",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Airedale Terriers were bred in Yorkshire as versatile hunting and working dogs, developed to independently track, confront, and dispatch quarry ranging from otters to large game — a heritage that hardwired them to notice, assess, and engage threats without waiting for human direction. Their terrier DNA includes a hair-trigger arousal system and a deeply ingrained 'deal with it yourself' mentality, making threshold management extremely challenging compared to more handler-deferential breeds. Add a robust prey drive and a naturally bold, dominant temperament, and reactive outbursts toward dogs, wildlife, and fast-moving stimuli become a predictable expression of exactly what they were purpose-bred to do.",
+      "new": "Outbursts at dogs, wildlife, and anything moving fast are almost predictable in an Airedale. Terrier DNA brings a hair-trigger arousal system and a deeply ingrained 'deal with it yourself' mentality, making threshold management extremely challenging compared to more handler-deferential breeds. Add a robust prey drive and a naturally bold, dominant temperament, and these dogs notice, assess, and engage threats without waiting for human direction, which is exactly what a tenacious terrier is built to do."
+    },
+    {
+      "id": "80aaea03-e87a-4872-ba52-9f01efffc45d",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Airedale Terriers were bred in Yorkshire to independently hunt otter and rat along riverbanks, making autonomous decision-making a core genetic trait — they were literally selected to act without human direction. Their high prey drive means any scent trail, moving animal, or novel stimulus will instantly outcompete the owner's recall cue in the dog's brain. Unlike herding breeds wired to check back with a handler, Airedales were purpose-built to leave humans behind and solve problems on their own.",
+      "new": "Scent trails, moving animals, and anything novel instantly outcompete the owner's recall cue in an Airedale's brain, thanks to a high prey drive. Autonomous decision-making is a core genetic trait of the breed, so acting without human direction comes naturally. Unlike herding breeds wired to check back with a handler, Airedales are built to leave humans behind and solve problems on their own, and whatever the owner calls, the dog's own agenda tends to win."
+    },
+    {
+      "id": "dbd41166-31eb-436e-b81f-330cb1ed54f0",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Airedale Terriers were bred as self-sufficient hunters and working dogs expected to catch and hold game independently, which hardwired a strong sense of ownership over acquired resources. Their terrier lineage — developed to work independently without handler direction — means they make autonomous decisions about what is 'theirs' and defend those decisions with conviction. Unlike retrievers bred to give up game willingly, Airedales were never selectively bred for resource surrender, making guarding a deeply ingrained default behavior rather than a learned bad habit.",
+      "new": "Airedales make autonomous decisions about what is 'theirs' and defend those decisions with conviction. Self-sufficient terrier wiring gives them a strong sense of ownership over anything they've acquired, and nothing in it pushes them to hand things over. Unlike retrievers, who give up game willingly, Airedales have no built-in tendency toward resource surrender, which makes guarding a deeply ingrained default behavior rather than a learned bad habit."
+    },
+    {
+      "id": "1aa56e2a-9b31-4b72-9a11-8c79e4ed7a19",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Airedale Terriers were bred as versatile working dogs in Yorkshire, expected to hunt, guard, and operate in close partnership with their human handlers — making deep human bonding hardwired into the breed. Unlike independent scent hounds, Airedales were selectively developed to check in with their person and work as a team, which means prolonged solitude cuts against their genetic grain. Their high intelligence compounds the issue, as an under-stimulated Airedale left alone quickly escalates from restlessness to full destructive anxiety.",
+      "new": "Prolonged solitude cuts against the Airedale's genetic grain, since deep human bonding is hardwired into the breed. Unlike independent scent hounds, Airedales check in with their person and work as a team, so being apart from that partner is hard on them. Their high intelligence compounds the issue, as an under-stimulated Airedale left alone quickly escalates from restlessness to full destructive anxiety."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bloodhound",
+  "breed_name": "Bloodhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:18.093Z",
+  "sections": [
+    {
+      "id": "2cbd6dcb-cc02-43f5-a1e2-7b71ef4bc1f5",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bloodhounds were bred as solitary trailing dogs, often working alone or in loose packs on a single scent rather than in tight cooperative social groups like herding breeds — this means their dog-to-dog social wiring is less finely tuned. When on scent, a Bloodhound enters a highly focused, arousal-driven state that can quickly tip into reactive or aggressive behavior if another dog interrupts the trail or enters their space. Additionally, their sheer size and low-hanging, expressive face can be misread by other dogs as threatening posturing, triggering conflicts the Bloodhound then escalates.",
+      "new": "A Bloodhound on scent enters a highly focused, arousal-driven state that can quickly tip into reactive or aggressive behavior if another dog interrupts the trail or enters their space. Their dog-to-dog social wiring is also less finely tuned than that of herding breeds in tight cooperative groups, since trailing hounds often worked alone or in loose packs on a single scent. Additionally, their sheer size and low-hanging, expressive face can be misread by other dogs as threatening posturing, triggering conflicts the Bloodhound then escalates."
+    },
+    {
+      "id": "4c024767-ec4f-4e16-9e24-284758403371",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bloodhounds were selectively bred for centuries to work independently on scent trails, using their deep, resonant bay to communicate their location and progress to hunters far behind them. This vocalization is not a behavioral flaw — it is a deeply hardwired working mechanism that the breed has been genetically reinforced to perform enthusiastically. When a Bloodhound catches an interesting scent, detects a stranger, or simply feels under-stimulated, triggering that instinctive baying sequence is as natural and satisfying to them as breathing.",
+      "new": "That deep, resonant bay is not a behavioral flaw; it is a hardwired working mechanism the breed has been genetically reinforced to perform enthusiastically, and it once told hunters far behind a hound where it was and how the trail was going. When a Bloodhound catches an interesting scent, detects a stranger, or simply feels under-stimulated, triggering that instinctive baying sequence is as natural and satisfying to them as breathing."
+    },
+    {
+      "id": "ac0c3d73-1ecc-4a06-bf43-e133d43da216",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bloodhounds were bred for centuries to work independently for hours on end, following scent trails with intense, single-minded focus — a drive that doesn't simply switch off when they come indoors. When that powerful trailing instinct and physical stamina go unmet, the resulting frustration and boredom express themselves through destructive oral behavior. Their exceptionally large, powerful jaws and loose, heavy musculature mean that when a Bloodhound does chew, the destruction is on a scale most owners are completely unprepared for.",
+      "new": "Unmet trailing instinct and physical stamina turn into frustration and boredom, and that frustration comes out through destructive oral behavior. A Bloodhound's single-minded, work-for-hours drive doesn't simply switch off when they come indoors. Their exceptionally large, powerful jaws and loose, heavy musculature mean that when a Bloodhound does chew, the destruction is on a scale most owners are completely unprepared for."
+    },
+    {
+      "id": "1bcc416c-ff67-4bb4-8247-7f8abbdda346",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bloodhounds were bred for centuries to work independently across vast open terrain, following scent trails that could span miles — confinement is fundamentally at odds with every instinct this breed carries. Their remarkable nose means a crate is an overwhelming sensory experience, as they can detect and fixate on every smell emanating from beyond its walls, creating intense frustration. Additionally, Bloodhounds are pack-oriented working dogs that historically slept communally, making solitary confinement in a small space feel genuinely distressing rather than merely inconvenient.",
+      "new": "A crate is an overwhelming sensory experience for a Bloodhound, because that remarkable nose detects and fixates on every smell drifting in from beyond its walls, creating intense frustration. Confinement also cuts against every instinct of a dog made to range independently over miles of scent trail. Additionally, Bloodhounds are pack-oriented dogs that historically slept communally, so solitary confinement in a small space feels genuinely distressing rather than merely inconvenient."
+    },
+    {
+      "id": "1248e228-87c6-4cd4-a70a-711c92f0d743",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bloodhounds were bred for centuries to follow ground scent trails, and their nose-to-ground working style naturally leads them to excavate when a compelling scent disappears underground — following burrowing animals, buried roots, or subsurface water movement. Their extraordinary olfactory drive (estimated 300 times more powerful than a human's) means a faint underground scent is genuinely irresistible rather than simply misbehavior. As a scenthound with a long working history, Bloodhounds also have a strong self-employed mindset — they were bred to work independently and will self-task with digging when mentally understimulated.",
+      "new": "Bloodhounds excavate when a compelling scent disappears underground, whether from burrowing animals, buried roots, or subsurface water movement, because their nose-to-ground working style leads them straight down. Their extraordinary olfactory drive (estimated 300 times more powerful than a human's) makes a faint underground scent genuinely irresistible rather than simply misbehavior. A strong self-employed mindset adds to it, since scenthounds work independently and will self-task with digging when mentally understimulated."
+    },
+    {
+      "id": "8964c80c-f2fd-468a-8dd9-da17061eb5d0",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bloodhounds were selectively bred over centuries as scent-trailing hounds, not herding dogs, so true herding instinct and ankle nipping is genuinely uncommon in the breed. However, young Bloodhounds may exhibit clumsy, mouthy chase-and-contact behaviors rooted in their loose, exuberant play style and trailing drive — following moving objects with intense nose-down focus that can accidentally result in contact with feet and ankles. Their pack-oriented, slow-and-methodical breeding means any such behavior is more about overstimulated play or attention-seeking than any ingrained herding compulsion.",
+      "new": "True herding instinct and ankle nipping are genuinely uncommon in Bloodhounds, which are scent-trailing hounds rather than herders. Still, young Bloodhounds may show clumsy, mouthy chase-and-contact behavior rooted in a loose, exuberant play style and trailing drive, following moving objects with intense nose-down focus that can accidentally end in contact with feet and ankles. Their pack-oriented, slow-and-methodical makeup means any such behavior is more about overstimulated play or attention-seeking than any ingrained herding compulsion."
+    },
+    {
+      "id": "206bf603-ca0a-4d47-9cb4-ad854b6cd24e",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bloodhounds were bred for centuries to follow scent trails relentlessly for hours on end, which means their brains are wired for sustained, obsessive drive rather than calm, measured behavior. When that extraordinary nose locks onto a scent, every other input — including their owner's commands — essentially ceases to exist, producing what looks like wild, uncontrollable hyperactivity. Their working history demanded they self-motivate and push forward without direction, so deferring to a human for impulse control runs counter to generations of selective breeding.",
+      "new": "What looks like wild, uncontrollable hyperactivity in a Bloodhound is usually the nose taking over: once it locks onto a scent, every other input, including the owner's commands, essentially ceases to exist. Their brains are wired for sustained, obsessive drive rather than calm, measured behavior, a product of centuries of following trails for hours. Because they had to self-motivate and push forward without direction, deferring to a human for impulse control runs counter to generations of selective breeding."
+    },
+    {
+      "id": "0acc7a66-d607-4d5e-81b1-3448f968f0fb",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bloodhounds were bred for centuries to work in close physical contact with hunters and handlers, making them exceptionally people-oriented dogs who crave physical proximity and tactile connection. Their pack-working history means greeting behaviors are deeply ingrained, and a Bloodhound's natural impulse upon seeing a person they love — or any person at all — is to close the distance and make contact immediately. At 80–110 pounds with a barrel chest and enormous paws, what starts as an enthusiastic greeting quickly becomes a knockdown hazard.",
+      "new": "At 80–110 pounds with a barrel chest and enormous paws, a Bloodhound's enthusiastic greeting quickly becomes a knockdown hazard. Their natural impulse on seeing a person they love, or any person at all, is to close the distance and make contact immediately. They are exceptionally people-oriented dogs who crave physical proximity and tactile connection, and generations of working in close contact with handlers and packs left greeting behaviors deeply ingrained."
+    },
+    {
+      "id": "14326f71-27f8-4bf0-8f6e-4b676c0117c3",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bloodhounds were selectively bred for centuries to follow a scent trail with absolute single-minded determination, working ahead of hunters and tracking game over miles of rough terrain. This means the moment a Bloodhound's nose hits a scent, the breed's entire neurological wiring tells them to move forward and pursue it — the leash becomes an irrelevant obstacle rather than a signal to slow down. Their massive, muscular bodies (often 90–130 lbs) combined with a low center of gravity give them extraordinary pulling power that can easily overpower an unprepared owner.",
+      "new": "The moment a Bloodhound's nose hits a scent, the breed's entire neurological wiring says move forward and pursue it, so the leash becomes an irrelevant obstacle rather than a signal to slow down. That single-minded determination is what let them work ahead of hunters, tracking game over miles of rough terrain. Their massive, muscular bodies (often 90–130 lbs) combined with a low center of gravity give them extraordinary pulling power that can easily overpower an unprepared owner."
+    },
+    {
+      "id": "b5b014d6-3a6d-445c-b8ae-aa9329282df7",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bloodhounds were bred as pack hounds that worked in close physical contact with both humans and other dogs during long trailing hunts, making mouth-to-skin contact a normalized part of their social repertoire. Their droopy, loose lips and highly sensitive muzzle are anatomical tools of their trade, and puppies especially use mouthing to explore scent information the same way they use their noses. Additionally, Bloodhounds are emotionally demonstrative and physically affectionate dogs that naturally use their mouths to greet, play, and communicate excitement with the people they love.",
+      "new": "Emotionally demonstrative and physically affectionate, Bloodhounds naturally use their mouths to greet, play, and communicate excitement with the people they love. Their droopy, loose lips and highly sensitive muzzle are anatomical tools of their trade, and puppies especially use mouthing to explore scent information the same way they use their noses. As pack hounds that worked in close physical contact with humans and other dogs, mouth-to-skin contact became a normalized part of their social repertoire."
+    },
+    {
+      "id": "7a51e8a5-82d3-4fbd-b91d-d468fdcbe40d",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bloodhounds were bred for centuries to follow scent trails with singular, obsessive focus, which means the moment their nose locks onto an interesting smell outdoors — or indoors on a previous accident spot — their higher cognitive functions essentially go offline. This scent-driven tunnel vision makes it extremely difficult for them to interrupt a bathroom urge long enough to signal an owner or hold it while being redirected. Additionally, Bloodhounds mature slowly both physically and mentally, meaning full bladder control and the cognitive ability to connect cause and effect in potty training develops far later than in many other breeds.",
+      "new": "Once a Bloodhound's nose locks onto an interesting smell outdoors, or onto a previous accident spot indoors, their higher cognitive functions essentially go offline. This scent-driven tunnel vision makes it extremely difficult for them to interrupt a bathroom urge long enough to signal an owner or hold it while being redirected. Additionally, Bloodhounds mature slowly both physically and mentally, so full bladder control and the ability to connect cause and effect in potty training develop far later than in many other breeds."
+    },
+    {
+      "id": "4e3859d8-2e9d-40c7-872a-489df6f6b9ad",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bloodhounds were selectively bred for centuries to work independently on a scent trail, requiring intense environmental awareness and a strong instinct to investigate every stimulus they encounter. This hypersensitivity to smell and sound means their nervous systems are finely tuned to detect and react to changes in the environment, which can easily tip into reactive behavior when they feel overwhelmed or under-stimulated. Their size and dramatic vocalizations — including baying and howling — also amplify reactive episodes, making them feel more intense than they might be with a smaller breed.",
+      "new": "A Bloodhound's nervous system is finely tuned to detect and react to changes in the environment, thanks to a hypersensitivity to smell and sound, and that can easily tip into reactive behavior when they feel overwhelmed or under-stimulated. Trail work demanded intense environmental awareness and a strong instinct to investigate every stimulus. Their size and dramatic vocalizations, including baying and howling, also amplify reactive episodes, making them feel more intense than they might with a smaller breed."
+    },
+    {
+      "id": "1a671e88-0018-4d6d-9bb8-1ea09100862a",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bloodhounds were selectively bred for centuries to follow a scent trail independently, often far ahead of their handlers, with zero reliance on human direction once a track was engaged. Their olfactory system processes up to 300 million scent receptors, and when that nose locks onto a trail, the neurological drive to follow it overrides virtually every other input — including your voice. Unlike herding or working breeds bred to maintain handler awareness, the Bloodhound's entire genetic purpose was to disconnect from the human and pursue.",
+      "new": "When a Bloodhound's nose locks onto a trail, the neurological drive to follow it overrides virtually every other input, including your voice. Their olfactory system processes up to 300 million scent receptors, which is a lot of competition for your attention. Unlike herding or working breeds bred to maintain handler awareness, the Bloodhound's genetic purpose was to disconnect from the human and pursue, often far ahead of the handler with zero reliance on direction."
+    },
+    {
+      "id": "e2155f78-d2c0-4000-bdc6-0fae1e291f34",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bloodhounds were historically bred as solitary trailing dogs who worked independently for hours, developing a strong self-reliant nature that can translate into possessive behavior over high-value items. Their powerful scent drive means food, bones, and scented objects carry an extraordinarily heightened value to them compared to most breeds, making relinquishing those items feel particularly costly. Additionally, their deep pack hierarchy instincts — developed through centuries of working in hunting packs — mean they are constantly assessing their social standing and may guard resources as a way of asserting or protecting their perceived rank.",
+      "new": "Food, bones, and scented objects carry an extraordinarily heightened value for a Bloodhound compared to most breeds because of their powerful scent drive, making relinquishing those items feel particularly costly. A strong self-reliant nature, built from working independently for hours, can also translate into possessive behavior over high-value items. Additionally, deep pack hierarchy instincts mean they are constantly assessing their social standing and may guard resources as a way of asserting or protecting their perceived rank."
+    },
+    {
+      "id": "774ad832-51af-4e65-8a02-afe7b92c51fa",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bloodhounds were bred for centuries to work in packs alongside both other hounds and human handlers, making them deeply hardwired for constant companionship and social contact. Their entire working identity revolves around following a human-directed trail in partnership, meaning isolation feels fundamentally contrary to their biological purpose. Unlike more independent breeds, the Bloodhound's scent-driven, pack-oriented brain has very little framework for being alone — solitude registers as a failure state, not a neutral condition.",
+      "new": "Being alone registers as a failure state, not a neutral condition, for a Bloodhound, whose scent-driven, pack-oriented brain has very little framework for solitude. These dogs are hardwired for constant companionship and social contact, and they worked in packs alongside other hounds and human handlers. Their identity revolves around following a trail in partnership with a person, so isolation feels fundamentally contrary to their biological purpose, unlike more independent breeds."
+    }
+  ]
+}

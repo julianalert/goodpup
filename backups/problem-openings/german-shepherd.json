@@ -1,0 +1,113 @@
+{
+  "breed_slug": "german-shepherd",
+  "breed_name": "German Shepherd",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:17.853Z",
+  "sections": [
+    {
+      "id": "a234ba72-e600-49df-ac1d-e6c1db4a22c4",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "German Shepherds were developed as herding and protection dogs, selectively bred to assess threats, hold territory, and act decisively — traits that translate directly into reactive and aggressive responses toward unfamiliar dogs. Their working-dog heritage means they carry an unusually high level of environmental vigilance and a strong instinct to control the space around them, making neutral coexistence with strange dogs feel unnatural without deliberate conditioning. Unlike breeds bred for pack cooperation, GSDs were often worked as single-handler dogs, which reinforces a tight two-unit mentality (handler + dog) and deep suspicion of outside animals.",
+      "new": "Strange dogs tend to set off a reactive, sometimes aggressive response in a German Shepherd, because the breed carries an unusually high level of environmental vigilance and a strong instinct to control the space around it. Selective breeding for assessing threats, holding territory, and acting decisively makes neutral coexistence with unfamiliar dogs feel unnatural without deliberate conditioning. GSDs were also often worked as single-handler dogs, which reinforces a tight two-unit mentality (handler + dog) and a deep suspicion of outside animals, unlike breeds built for pack cooperation."
+    },
+    {
+      "id": "5f75224f-2a08-4261-84b6-06abcd491297",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "German Shepherds were developed as herding and protection dogs in 19th-century Germany, selectively bred to be highly alert and to vocalize warnings to their handlers about threats to the flock. This deep-rooted guardian instinct means they are neurologically wired to perceive and announce environmental changes that other breeds would simply ignore. Combined with their exceptional intelligence and sensitivity, they become compulsive monitors of their territory, treating every unfamiliar stimulus as a potential threat requiring escalation.",
+      "new": "Compulsive territory monitoring sits behind most of a German Shepherd's barking. Their guardian instinct is so deeply rooted that they are neurologically wired to perceive and announce environmental changes that other breeds would simply ignore, a trait shaped by selective breeding to be highly alert and to vocalize warnings about threats. Combined with exceptional intelligence and sensitivity, it leads them to treat every unfamiliar stimulus as a potential threat requiring escalation."
+    },
+    {
+      "id": "d3d70742-b42d-4268-bb21-fe0fd8ee656b",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "German Shepherds were bred for sustained, complex work — herding, guarding, and military operations — requiring a mind and body in near-constant engagement. When that high cognitive and physical demand goes unmet, the breed redirects its powerful oral and problem-solving drives into destructive chewing as a self-stimulation outlet. Their bite strength and persistent working style means they don't nibble casually; they methodically dismantle objects with the same focused intensity they'd apply to a herding task.",
+      "new": "When a German Shepherd's high cognitive and physical demands go unmet, destructive chewing becomes a self-stimulation outlet for powerful oral and problem-solving drives. This is a mind and body built for near-constant engagement, so idle hours get filled with whatever is within reach. Their bite strength and persistent working style mean they don't nibble casually; they methodically dismantle objects with the same focused intensity they'd bring to a herding task."
+    },
+    {
+      "id": "23838029-72d4-4b5d-b8d2-d81c73614b53",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "German Shepherds were bred for sustained, active work alongside humans — herding, protection, and patrol — which means prolonged confinement runs directly counter to their working-dog psychology. Their intense handler-bonding instinct, a trait selectively bred into the breed for centuries, makes isolation in a crate feel like abandonment rather than rest. Combined with high intelligence and situational awareness, a German Shepherd confined in a crate will quickly analyze and escalate protest behaviors far more strategically than most breeds.",
+      "new": "A crate runs directly counter to the psychology of a dog that needs sustained, active work alongside people, and German Shepherds often protest prolonged confinement. Their intense handler-bonding instinct, selectively strengthened over centuries, makes isolation in a crate feel like abandonment rather than rest. Add high intelligence and situational awareness, and a confined German Shepherd will quickly analyze the situation and escalate protest behaviors far more strategically than most breeds."
+    },
+    {
+      "id": "f17f3305-51d6-4e6c-a930-eca9a9d9c097",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "German Shepherds were bred as versatile working dogs with exceptionally high intelligence and an intense need for mental and physical stimulation — when those needs go unmet, digging becomes a self-rewarding outlet for pent-up energy and frustration. Their herding and tracking heritage also means they are highly scent-driven, making them prone to investigating interesting smells underground, especially near fence lines and garden beds. Additionally, GSDs are notorious for developing anxiety-based behaviors, and digging is one of the most common displacement behaviors seen in the breed when they are under-stimulated or left alone for long periods.",
+      "new": "Pent-up energy and frustration find a self-rewarding outlet in digging when a German Shepherd's exceptionally high intelligence and intense need for mental and physical stimulation go unmet. Scent drives the habit too: their tracking background makes them highly scent-driven, so interesting smells underground, especially near fence lines and garden beds, invite investigation. Additionally, GSDs are notorious for developing anxiety-based behaviors, and digging is one of the most common displacement behaviors seen in the breed when they are under-stimulated or left alone for long periods."
+    },
+    {
+      "id": "73573796-e445-4742-98a4-9d451099817a",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "German Shepherds were selectively bred for decades as herding and tending dogs in Germany, specifically tasked with controlling livestock movement through stalking, nipping, and circling — behaviors that are deeply hardwired into their genetics. Unlike border collies who herd with eye and pressure, GSDs were bred to use physical contact including heel nips to redirect livestock, making ankle nipping a natural expression of their working instinct rather than aggression. When this powerful herding drive has no appropriate outlet, it redirects onto the nearest moving target — usually children, joggers, or the feet of family members walking through the house.",
+      "new": "Ankle nipping in a German Shepherd is a natural expression of working instinct rather than aggression. Stalking, nipping, and circling are deeply hardwired in their genetics, and unlike border collies who herd with eye and pressure, GSDs use physical contact, including heel nips, to redirect movement. When that powerful herding drive has no appropriate outlet, it redirects onto the nearest moving target, usually children, joggers, or the feet of family members walking through the house."
+    },
+    {
+      "id": "af0f0926-c1ea-46ec-8964-92978e3bb9a0",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "German Shepherds were selectively bred for demanding herding and military/police work requiring sustained physical output, rapid decision-making, and intense environmental vigilance — drives that don't simply turn off when the workday ends. Without a structured outlet matching that biological demand, this energy manifests as frantic, unfocused behavior that owners misread as disobedience. Additionally, their high working drive creates a hair-trigger arousal threshold, meaning they escalate from calm to overstimulated far faster than lower-drive breeds.",
+      "new": "Frantic, unfocused behavior that owners misread as disobedience is what a German Shepherd's energy looks like without a structured outlet matching its biological demand. The drives for sustained physical output, rapid decision-making, and intense environmental vigilance don't simply turn off when the workday ends. Additionally, their high working drive creates a hair-trigger arousal threshold, meaning they escalate from calm to overstimulated far faster than lower-drive breeds."
+    },
+    {
+      "id": "ce8af794-28c5-4201-b40d-c0683534c2cf",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "German Shepherds were bred as herding and protection dogs that worked in close physical coordination with their handlers, making intense physical engagement with humans deeply wired into their genetics. Their strong social bonding drive means they use their body as a primary communication tool, and jumping is a direct extension of this need to make face-level contact with their person. Combined with their high arousal threshold and working-dog energy levels, a German Shepherd that has learned jumping gets a response will repeat it with remarkable persistence and intensity.",
+      "new": "Face-level contact is what a jumping German Shepherd is after. Their strong social bonding drive makes the body a primary communication tool, and intense physical engagement with people is deeply wired into their genetics from generations of close coordination with handlers. Combined with a high arousal threshold and working-dog energy levels, a German Shepherd that has learned jumping gets a response will repeat it with remarkable persistence and intensity."
+    },
+    {
+      "id": "78af6c5a-d59b-43f5-be17-d43b0b953776",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "German Shepherds are high-drive working dogs with strong forward momentum instincts. Unlike retrievers who pull from curiosity, GSDs often pull from alertness and handler-directed drive — they want to get to the next thing fast.",
+      "new": "Strong forward momentum instincts drive a German Shepherd's pulling on leash. Unlike retrievers who pull from curiosity, GSDs often pull from alertness and handler-directed drive, and they want to get to the next thing fast."
+    },
+    {
+      "id": "d4c20e51-8742-488b-affc-717dadca8b89",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "German Shepherds were developed as herding and protection dogs, meaning their working lineage hardwired them to use their mouths as both a control tool and a communication mechanism. Their high prey drive causes them to react to fast movement — especially running children or flailing hands — by instinctively chasing and nipping, mimicking the heel-nip motion used to move livestock. Additionally, GSDs are an intensely social and communicative breed that, without proper bite inhibition training, default to mouth-based interaction as a primary way of engaging with their handlers.",
+      "new": "Mouth-based interaction comes by default to a German Shepherd, whose working lineage hardwired it to use the mouth as both a control tool and a communication mechanism. High prey drive adds fuel: fast movement, especially running children or flailing hands, triggers instinctive chasing and nipping that mimics the heel-nip motion used to move livestock. Additionally, GSDs are an intensely social and communicative breed that, without proper bite inhibition training, default to mouthing as a primary way of engaging with their handlers."
+    },
+    {
+      "id": "782ee984-fa0a-4745-ab79-1fde74c04aab",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "German Shepherds were bred as working herding and protection dogs that spent long hours outdoors patrolling and moving across large territories, meaning bladder and bowel control in confined indoor spaces is a learned behavior that runs counter to their instincts. Their high intelligence is a double-edged sword — they learn quickly when training is consistent, but they are also highly sensitive to stress, handler anxiety, and environmental changes, all of which can trigger regression. Additionally, GSDs are a large, deep-chested breed with correspondingly larger bladders that develop on a slower physical maturation curve, meaning puppies may struggle with physical control longer than smaller breeds.",
+      "new": "Indoor bladder and bowel control is a learned behavior for a German Shepherd, and it runs counter to instincts built for long hours outdoors moving across large territories. High intelligence is a double-edged sword here: they learn quickly when training is consistent, but they are also highly sensitive to stress, handler anxiety, and environmental changes, all of which can trigger regression. Additionally, GSDs are a large, deep-chested breed with correspondingly larger bladders that develop on a slower physical maturation curve, meaning puppies may struggle with physical control longer than smaller breeds."
+    },
+    {
+      "id": "7abf94cd-0ec8-4962-8ce1-1d4f7d8b2336",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "German Shepherds were selectively bred for decades as protective working dogs — herding, guarding, and police work all required them to notice, assess, and respond to environmental threats faster than other breeds. This hyper-vigilant nervous system means they register stimuli at a distance that most breeds simply ignore. Combined with a strong territorial drive and deep loyalty to their handler, they are biologically primed to treat unfamiliar dogs, strangers, and unpredictable movement as potential threats requiring an immediate response.",
+      "new": "A hyper-vigilant nervous system means a German Shepherd registers stimuli at a distance that most breeds simply ignore. Generations of protective work required noticing, assessing, and responding to threats faster than other breeds, and that sensitivity stayed. Combined with a strong territorial drive and deep loyalty to their handler, they are biologically primed to treat unfamiliar dogs, strangers, and unpredictable movement as potential threats requiring an immediate response."
+    },
+    {
+      "id": "fefbb7b1-a371-4417-9b14-8a9133af13f5",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "German Shepherds were bred as herding and protection dogs that required independent problem-solving on the job — they were selected to make decisions away from their handler, not simply defer to them. This working independence, combined with an exceptionally powerful prey drive and environmental sensitivity, means that once a high-value stimulus (a fleeing animal, a perceived threat, or an intriguing scent) captures their attention, the recall command is easily overridden by instinct. Unlike breeds bred purely for close handler cooperation, a GSD's genetic programming essentially rewards self-directed action, making a reliable recall a trained behavior that must actively compete with centuries of selective pressure.",
+      "new": "Once a high-value stimulus (a fleeing animal, a perceived threat, or an intriguing scent) captures a German Shepherd's attention, the recall command is easily overridden by instinct. Working independence is part of the cause, since these dogs were selected to make decisions away from their handler rather than simply defer to them, and it combines with an exceptionally powerful prey drive and environmental sensitivity. Unlike breeds bred purely for close handler cooperation, a GSD's genetic programming essentially rewards self-directed action, so a reliable recall is a trained behavior that must actively compete with centuries of selective pressure."
+    },
+    {
+      "id": "149c5698-b010-4b0d-84bd-780046d1788a",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "German Shepherds were bred as herding and protection dogs with a strong sense of territorial ownership and resource awareness — traits deliberately selected to help them patrol, protect livestock, and guard property. This hardwired possessiveness transfers naturally to food, toys, and resting spaces in a domestic environment. Combined with their high intelligence and exceptional ability to read human body language, German Shepherds can learn very quickly which guarding behaviors cause humans to back off, reinforcing the problem faster than in many other breeds.",
+      "new": "Possessiveness over food, toys, and resting spaces comes easily to a German Shepherd, since a strong sense of territorial ownership and resource awareness was deliberately selected for to help them patrol, protect livestock, and guard property. That hardwired possessiveness transfers naturally to the domestic environment. Combined with high intelligence and an exceptional ability to read human body language, German Shepherds can learn very quickly which guarding behaviors cause humans to back off, reinforcing the problem faster than in many other breeds."
+    },
+    {
+      "id": "b61305ce-4aea-424e-8db4-b3c3c53f48ec",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "German Shepherds were selectively bred for centuries to work in constant partnership with a single handler, maintaining close physical proximity and reading human cues throughout an entire workday. This deep bonding instinct, combined with their high intelligence, means they actively monitor their owner's location and routine — making absence feel like a genuine disruption to their core function. Unlike breeds developed for independent work, a German Shepherd's entire behavioral drive is oriented around a working partnership, so isolation triggers profound psychological distress rather than mild restlessness.",
+      "new": "Absence feels like a genuine disruption to a German Shepherd's core function, because the breed's deep bonding instinct and high intelligence have them actively monitoring their owner's location and routine. That comes from centuries of selective breeding for constant partnership with a single handler, maintaining close physical proximity and reading human cues throughout the day. Unlike breeds developed for independent work, a German Shepherd's entire behavioral drive is oriented around a working partnership, so isolation triggers profound psychological distress rather than mild restlessness."
+    }
+  ]
+}

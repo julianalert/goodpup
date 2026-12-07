@@ -1,0 +1,113 @@
+{
+  "breed_slug": "peruvian-inca-orchid",
+  "breed_name": "Peruvian Inca Orchid",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:27:30.894Z",
+  "sections": [
+    {
+      "id": "245d5a76-f35f-4d3c-9295-aaf168490213",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound with thousands of years of selective breeding for coursing and independent hunting, giving them a hardwired prey drive and territorial instinct that easily converts to dog-directed aggression when aroused. As a breed that historically worked in small, tight packs of their own kind, PIOs often develop strong in-group loyalty but treat unfamiliar dogs as intruders or competitors rather than neutral social companions. Their hairless or near-hairless skin also makes them hypersensitive to tactile stimulation, meaning even minor physical contact during greetings can escalate quickly into conflict.",
+      "new": "Arousal around other dogs can tip a Peruvian Inca Orchid from alert to aggressive in a hurry, because a hardwired prey drive and territorial instinct convert easily into dog-directed aggression. Those traits come from a sighthound's coursing and independent-hunting background. PIOs often develop strong in-group loyalty, a legacy of working in small, tight packs of their own kind, but they treat unfamiliar dogs as intruders or competitors rather than neutral social companions. Their hairless or near-hairless skin also makes them hypersensitive to tactile stimulation, so even minor physical contact during greetings can escalate quickly into conflict."
+    },
+    {
+      "id": "b2bd8048-f529-40f5-8de0-24f1119c2ad2",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound and companion breed that historically served as a watchdog and alert sentinel in Peruvian households, making alarm barking deeply hardwired into their DNA. Their exceptionally sensitive nature — heightened by their hairless skin, which makes them acutely aware of environmental stimuli like temperature changes, movement, and sound — means they register and react to triggers that most breeds would ignore entirely. Additionally, their strong pack-bonding instincts mean they are prone to anxiety-driven vocalizations when separated from their people or when they perceive their household as unsettled.",
+      "new": "Alarm barking comes almost automatically to a PIO, whose watchdog instinct as an alert sentinel in Peruvian households is deeply hardwired. Their exceptionally sensitive nature, heightened by hairless skin that makes them acutely aware of environmental stimuli like temperature changes, movement, and sound, means they register and react to triggers that most breeds would ignore entirely. Additionally, their strong pack-bonding instincts make them prone to anxiety-driven vocalizations when they are separated from their people or when they perceive their household as unsettled."
+    },
+    {
+      "id": "1eca7d86-dc29-4a34-97ab-4f30000a5c23",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for speed and coursing, with a lean, muscular build and an exceptionally high prey drive that demands constant mental and physical outlet. When their intense exercise and stimulation needs go unmet, this energy redirects into destructive chewing as a self-soothing mechanism. Additionally, as a hairless or partially hairless breed, PIOs are sensitive to temperature fluctuations and confinement stress, which triggers anxiety-driven chewing far more readily than in coated breeds.",
+      "new": "Unmet exercise and stimulation needs send a PIO's energy straight into destructive chewing as a self-soothing mechanism, since a lean, muscular sighthound body and an exceptionally high prey drive demand constant mental and physical outlet. Additionally, as a hairless or partially hairless breed, PIOs are sensitive to temperature fluctuations and confinement stress, which triggers anxiety-driven chewing far more readily than in coated breeds."
+    },
+    {
+      "id": "aa6c0caa-52a8-424a-89c6-3af03374fdc2",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "The Peruvian Inca Orchid is one of the world's oldest breeds, developed as a companion and coursing dog in ancient Peru where they lived closely bonded to humans and rarely experienced confinement or isolation. Their sighthound heritage combined with centuries of sleeping alongside people in homes and temples means their nervous system is genuinely not wired for solitary enclosure — this is not stubbornness but a deep ancestral discomfort with separation and restriction. Additionally, their hairless or near-hairless skin makes them physically sensitive to crate surfaces and temperature regulation, adding a genuine physical discomfort layer on top of the psychological one.",
+      "new": "Crate resistance in a PIO is not stubbornness but a deep ancestral discomfort with separation and restriction, because their nervous system is genuinely not wired for solitary enclosure. Centuries of sleeping alongside people in homes and temples, as a sighthound companion that rarely experienced confinement or isolation, shaped that wiring. Additionally, their hairless or near-hairless skin makes them physically sensitive to crate surfaces and temperature regulation, adding a genuine physical discomfort layer on top of the psychological one."
+    },
+    {
+      "id": "049e2121-d16c-46f8-a73b-3b1b5fecf9e0",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for thousands of years in Peru's coastal deserts, where ancestral dogs would dig into cool earth to escape intense heat and seek shelter — a deeply ingrained survival behavior. Their lean, hairless or coated bodies make them highly sensitive to temperature extremes, driving them to instinctively excavate cool resting spots even in domestic settings. As a sighthound with notable prey drive, they will also dig furiously at scent trails from small animals, combining thermal regulation instincts with hunting motivation.",
+      "new": "Cool earth is what a PIO is usually digging for, since seeking it out is a deeply ingrained survival behavior. Their lean, hairless or coated bodies make them highly sensitive to temperature extremes, which drives them to instinctively excavate cool resting spots even in domestic settings. As a sighthound with notable prey drive, they will also dig furiously at scent trails from small animals, so thermal regulation instincts and hunting motivation end up working together."
+    },
+    {
+      "id": "42da3b91-1334-4c9d-943a-e16a5c6bf8ef",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Peruvian Inca Orchid is a sighthound with ancient coursing ancestry, bred to chase and pursue fast-moving prey using visual motion triggers rather than herding instinct. While they are not true herding dogs, their prey drive and motion sensitivity can manifest as nipping at moving feet and ankles, particularly in young or under-stimulated dogs. This behavior stems from their deeply ingrained chase reflex — moving legs simply trigger the same visual stimulus that activates pursuit behavior in the field.",
+      "new": "A strong chase reflex, rather than any herding instinct, is what makes a PIO nip at moving feet and ankles. They are not true herding dogs, but their prey drive and sensitivity to motion, which rely on visual triggers for fast-moving targets, can show up this way, particularly in young or under-stimulated dogs. This behavior stems from a deeply ingrained pursuit reflex: moving legs simply trigger the same visual stimulus that activates chasing in the field."
+    },
+    {
+      "id": "d8d4f328-6ee7-4408-ad54-b4f8c046a9b4",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound developed over thousands of years in Peru for coursing prey at high speeds, requiring explosive bursts of energy and lightning-fast reactive decision-making — traits that translate directly into impulsive, frenetic behavior in domestic settings. Unlike many modern breeds selectively calmed through generations of pet breeding, the PIO retains a raw, primitive drive that fires up rapidly and is difficult to interrupt once triggered. Their thin skin and lack of insulating coat also means they are highly sensitive to environmental stimuli, making them prone to overstimulation that compounds hyperactive responses.",
+      "new": "Impulsive, frenetic behavior is how a PIO's explosive energy and lightning-fast reactive decision-making show up in a domestic setting. Unlike many modern breeds calmed through generations of pet breeding, the PIO keeps a raw, primitive drive that fires up rapidly and is difficult to interrupt once triggered. Their thin skin and lack of insulating coat also make them highly sensitive to environmental stimuli, so they are prone to overstimulation that compounds hyperactive responses and makes settling down even harder."
+    },
+    {
+      "id": "19cef2e8-4575-4a29-8584-bd1f5b65e30a",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for close companionship with humans, often sleeping in beds and sharing living quarters with Peruvian nobility — physical closeness and tactile contact with people is deeply embedded in their DNA. Their sensitive, affectionate temperament drives them to seek immediate face-level greeting with people they love, making jumping a default social behavior rather than mere excitement. Unlike many breeds, this jumping is less about dominance or uncontrolled energy and more about genuine emotional bonding and the breed's historic expectation of constant human physical connection.",
+      "new": "Physical closeness with people is deeply embedded in a PIO, so jumping up is simply their way of seeking an immediate face-level greeting with the people they love. Their sensitive, affectionate temperament makes jumping a default social behavior rather than mere excitement. Unlike many breeds, this jumping is less about dominance or uncontrolled energy and more about genuine emotional bonding and an expectation of constant tactile contact and human physical connection."
+    },
+    {
+      "id": "e4510fb3-7efe-4c75-8ec4-61f1ec170281",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for coursing prey across the open deserts and coastal plains of Peru, hardwiring them to lock onto movement and accelerate toward it instinctively. Their lean, aerodynamic build and explosive forward drive make loose-leash walking feel fundamentally unnatural to them — forward momentum is in their DNA. Additionally, their acute sensory awareness means they are perpetually scanning the environment for stimuli, creating constant tension between what their nose and eyes detect and where the leash allows them to go.",
+      "new": "Locking onto movement and accelerating toward it comes instinctively to a PIO, a sighthound's coursing reflex that turns the leash into a constant obstacle. Their lean, aerodynamic build and explosive forward drive make loose-leash walking feel fundamentally unnatural, because forward momentum is in their DNA. Additionally, their acute sensory awareness means they are perpetually scanning the environment for stimuli, creating constant tension between what their nose and eyes detect and where the leash allows them to go."
+    },
+    {
+      "id": "0d570581-d898-442d-99a4-e9f4fec52d48",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound and coursing breed with a prey-driven, sensitive nervous system that translates easily into reactive mouthing when overstimulated or understimulated. Their skin-to-skin sensitivity — amplified by their hairless or partially hairless coat — makes tactile feedback from mouthing feel particularly rewarding and communicative to them. Historically bred to work alongside humans in Peruvian households and hunt small game, they retained a quick-bite, quick-release predatory style that surfaces readily during play and excitement.",
+      "new": "Overstimulation or understimulation can quickly turn into reactive mouthing in a PIO, because a prey-driven, sensitive nervous system reacts fast. Their skin-to-skin sensitivity, amplified by a hairless or partially hairless coat, makes tactile feedback from mouthing feel particularly rewarding and communicative to them. A sighthound's quick-bite, quick-release predatory style also surfaces readily during play and excitement, which is when most of the mouthing happens."
+    },
+    {
+      "id": "f910c5f0-27e1-4c96-bf43-e751998b44c7",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound with a highly sensitive nervous system, making them easily startled or stressed — and stress is one of the primary triggers for potty accidents in this breed. Historically kept as warm-bodied companions in Incan households, they have a low tolerance for cold, rain, and uncomfortable surfaces, which causes them to resist going outside when conditions aren't ideal. Their sighthound independence also means they are less naturally motivated to please owners in the way retrievers or herding breeds are, making consistent reinforcement more critical and harder to establish.",
+      "new": "Stress is one of the primary triggers for potty accidents in a PIO, whose highly sensitive nervous system makes them easily startled or stressed. They also have a low tolerance for cold, rain, and uncomfortable surfaces, much like a warm-bodied companion, which causes them to resist going outside when conditions aren't ideal. Their sighthound independence means they are less naturally motivated to please owners in the way retrievers or herding breeds are, making consistent reinforcement more critical and harder to establish."
+    },
+    {
+      "id": "de639bf6-f55a-4f91-bc9a-b43635377730",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for thousands of years in Peru, selected for acute sensory awareness and the ability to detect and react swiftly to movement and environmental changes. Their hairless or minimally coated skin means they lack the sensory buffering other breeds have, making them hypersensitive to touch, sound, and visual stimuli in ways that directly fuel reactive responses. As a rare breed with limited socialization exposure during puppyhood, they often lack the early neutral experiences with strangers, dogs, and urban environments that help moderate reactive thresholds.",
+      "new": "Hypersensitivity to touch, sound, and visual stimuli directly fuels reactive responses in a PIO, whose hairless or minimally coated skin lacks the sensory buffering other breeds have. A sighthound's acute sensory awareness and swift reaction to movement and environmental changes add to it. Because the breed is rare, puppies often get limited socialization exposure, so they frequently lack the early neutral experiences with strangers, dogs, and urban environments that help moderate reactive thresholds."
+    },
+    {
+      "id": "21b88a8d-bd67-4641-abfb-c0b83a14d0ae",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for coursing prey across open Peruvian terrain, meaning their entire genetic makeup is wired to chase moving targets independently — without human direction. Once a visual stimulus triggers their prey drive, higher-order obedience commands are effectively bypassed by deep instinct. Unlike biddable herding breeds, PIOs were never selectively bred to check back with or defer to a human handler during pursuit.",
+      "new": "Visual triggers override a PIO's obedience almost instantly: a moving target sets off the prey drive, and higher-order obedience commands are effectively bypassed by deep instinct. Their genetic makeup is wired to chase moving targets independently, without human direction. Unlike biddable herding breeds, a PIO has no built-in habit of checking back with or deferring to a human handler during pursuit."
+    },
+    {
+      "id": "64d0b8cf-7d44-4c3f-a9df-b589989caa3c",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "The Peruvian Inca Orchid is an ancient sighthound bred for coursing and survival in the harsh Peruvian coastal desert, where resources were scarce and competition among dogs was real — this hardwired a strong sense of ownership over food, space, and objects. As a primitive breed with minimal selective breeding for human compliance, PIOs retain a self-reliant, independent temperament that makes them more likely to manage their own resources rather than defer to human authority. Their thin-skinned, physically sensitive bodies also make them acutely aware of their environment, and perceived threats to valued resources can trigger a defensive response more quickly than in domesticated working breeds.",
+      "new": "Ownership over food, space, and objects comes naturally to a PIO, a hardwired trait that shows up as a strong sense of what belongs to them. As a primitive breed with minimal selection for human compliance, PIOs keep a self-reliant, independent temperament that makes them more likely to manage their own resources rather than defer to human authority. Their thin-skinned, physically sensitive bodies also make them acutely aware of their environment, and perceived threats to valued resources can trigger a defensive response more quickly than in domesticated working breeds."
+    },
+    {
+      "id": "16418e5b-e7c3-4464-8970-dc6e5f325ed2",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "The Peruvian Inca Orchid is one of the world's oldest breeds, historically kept as an intimate companion and even bed warmer by Incan nobility, creating thousands of years of selective pressure toward extreme human attachment. Unlike working breeds that developed independence on the job, PIOs were bred exclusively for close human contact and have virtually no instinct for solitary activity. Their hairless or sparse-coated bodies also make them physically more sensitive to environmental stressors, which amplifies emotional distress responses when separated from their bonded person.",
+      "new": "Extreme human attachment sits at the center of the PIO's separation anxiety, since these dogs have virtually no instinct for solitary activity. Unlike working breeds that developed independence on the job, PIOs are built for close human contact, even to the point of serving as an intimate companion and bed warmer. Their hairless or sparse-coated bodies also make them physically more sensitive to environmental stressors, which amplifies emotional distress responses when they are separated from their bonded person."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "staffordshire-bull-terrier",
+  "breed_name": "Staffordshire Bull Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:19:51.883Z",
+  "sections": [
+    {
+      "id": "300dceb2-b6eb-44b2-9e55-b3d092792bca",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Staffordshire Bull Terriers were selectively bred for dog-on-dog combat in 19th century England, meaning generations of deliberate selective pressure hardwired dog-directedness and low bite inhibition toward other dogs into the breed's genetics. Unlike fear-based aggression seen in other breeds, Staffies typically display confident, predatory dog aggression — they move toward threats rather than away, making escalation faster and more dangerous. This is compounded by their exceptionally high pain tolerance and tenacity, two traits specifically cultivated so dogs would not disengage in a fight.",
+      "new": "Confident, predatory dog aggression is what Staffies typically show, and they move toward threats rather than away, which makes escalation faster and more dangerous than the fear-based aggression seen in other breeds. Generations of deliberate selection for dog-on-dog combat hardwired dog-directedness and low bite inhibition toward other dogs into their genetics. Add an exceptionally high pain tolerance and tenacity, two traits specifically cultivated so dogs would not disengage in a fight, and the picture is complete."
+    },
+    {
+      "id": "b036e32e-8426-41c4-ab08-fe9106cd62fb",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Staffordshire Bull Terriers were originally bred for bull-baiting and later dog fighting, which selected for a highly alert, reactive dog that needed to be vocal and assertive in high-pressure situations. Their intense people-focused nature means they bark heavily when separated from their owners or when they perceive a threat to their family, as guarding those they love is deeply wired into them. Combined with their bull-and-terrier heritage — which gave them explosive reactivity and a low frustration threshold — Staffies can escalate from silence to full-volume barking very rapidly when triggered.",
+      "new": "Full-volume barking can arrive in a Staffy with almost no warning, going from silence to a roar the moment something triggers them. Part of the cause is their intense people focus: they bark heavily when separated from their owners or when they sense a threat to their family, because guarding those they love is deeply wired into them. Their bull-and-terrier makeup adds explosive reactivity and a low frustration threshold, and that selection for an alert, assertive, vocal dog does the rest."
+    },
+    {
+      "id": "b45faa0e-328a-49a8-a276-6f6404cc382c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Staffordshire Bull Terriers were selectively bred for bull-baiting and later dog fighting, which required immense jaw strength, tenacity, and an ability to grip and hold for extended periods — instincts that translate directly into powerful, sustained chewing. They are also a high-energy, brachycephalic breed with a strong need for physical and mental stimulation, meaning boredom or under-exercise rapidly channels into destructive outlet behaviours. Their muscular jaws can destroy items that would frustrate other breeds in minutes, making the consequences of this problem significantly more severe than average.",
+      "new": "Jaw strength is the heart of a Staffy's chewing problem: they can grip and hold for extended periods, and that tenacity translates directly into powerful, sustained chewing, a trait bred in from their bull-baiting and fighting past. They are also a high-energy, brachycephalic breed with a strong need for physical and mental stimulation, so boredom or under-exercise rapidly turns into destructive outlets. Those muscular jaws can wreck items that would frustrate other breeds in minutes, so the consequences are significantly more severe than average."
+    },
+    {
+      "id": "6f4a1fbb-3cf8-4b20-95ee-45a26180f156",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Staffordshire Bull Terriers were bred as tenacious pit-fighting dogs with an exceptionally high pain threshold and an intense drive to push through discomfort — traits that make confinement feel like a direct challenge to their hardwired persistence. Their deep human attachment, selectively bred to keep them bonded and biddable to their handler in the pit, means separation from their person triggers genuine emotional distress rather than simple boredom. Combined with a powerful, muscular build and jaws capable of serious damage, a distressed Staffy in a crate they reject can cause significant destruction and self-injury before an owner even realises the severity of the problem.",
+      "new": "A crate feels like a direct challenge to a Staffy's hardwired persistence, because they have an exceptionally high pain threshold and an intense drive to push through discomfort. Their deep human attachment, which was selectively bred to keep them bonded and biddable to their handler, means separation from their person triggers genuine emotional distress rather than simple boredom. With a powerful, muscular build and jaws capable of serious damage, a distressed Staffy in a crate they reject can cause significant destruction and self-injury before an owner even realizes how serious the problem is."
+    },
+    {
+      "id": "d87ca793-85da-48a9-bbb9-2a8959399b6e",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Staffordshire Bull Terriers were bred to work closely with humans in bull-baiting and later ratting, which required explosive bursts of physical energy and a tenacious, never-quit attitude. That same muscular drive and high frustration tolerance means when a Staffy fixates on digging, they commit to it with remarkable persistence and physical power. Their terrier heritage also hardwired an instinct to bolt, chase, and tunnel after prey beneath the ground — a drive that doesn't switch off just because they live in a suburban garden.",
+      "new": "Once a Staffy fixates on digging, they commit with remarkable persistence and physical power. That comes from a muscular drive for explosive bursts of effort, a tenacious never-quit attitude, and high frustration tolerance. Their terrier instinct to bolt, chase, and tunnel after prey beneath the ground adds to it, and that drive doesn't switch off just because they live in a suburban garden."
+    },
+    {
+      "id": "3c3865bc-33c4-45af-8e5f-4c848145aa31",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Staffordshire Bull Terriers were bred for bull-baiting and later dog combat, which selected for intense prey drive, high physical arousal, and a strong instinct to grip and hang on — behaviours that can redirect toward moving feet and ankles in the absence of an appropriate outlet. Unlike true herding breeds, Staffies don't nip to move livestock; instead, their nipping is driven by predatory chase instinct and excitement rather than any instinct to control movement. Their naturally high energy, robust jaw strength, and terrier tenacity mean that once this behaviour pattern starts, it can escalate quickly and feel particularly forceful compared to other breeds.",
+      "new": "Moving feet and ankles can pull a Staffy into a grip-and-hang-on response, especially without an appropriate outlet, but it isn't herding. Unlike true herding breeds, Staffies don't nip to move livestock; their nipping is driven by predatory chase instinct, intense prey drive, and high physical arousal rather than any urge to control movement. Their naturally high energy, robust jaw strength, and terrier tenacity mean that once the pattern starts, it can escalate quickly and feel particularly forceful compared to other breeds."
+    },
+    {
+      "id": "9ae6d26b-93b8-4348-bbed-ab9bfb8a05df",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Staffordshire Bull Terriers were bred for the bull-baiting and dog-fighting pits, where explosive bursts of energy, relentless tenacity, and a hair-trigger reactivity to excitement were survival traits. This selective history hard-wired a nervous system that escalates arousal rapidly and struggles to self-regulate once threshold is crossed. Unlike herding or hunting breeds with natural off-switches tied to task completion, Staffies were bred to sustain peak intensity — meaning the 'off button' is genuinely underdeveloped at a neurological level.",
+      "new": "The 'off button' in a Staffy is genuinely underdeveloped at a neurological level. Their nervous system escalates arousal rapidly and struggles to self-regulate once threshold is crossed, with explosive bursts of energy, relentless tenacity, and a hair-trigger reactivity to excitement built in from their pit-dog past. Unlike herding or hunting breeds with natural off-switches tied to task completion, Staffies were bred to sustain peak intensity."
+    },
+    {
+      "id": "4a4f9161-e8da-488a-9b0c-5326a6f09f5a",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Staffordshire Bull Terriers were bred to be intensely human-focused working dogs, and centuries of close partnership with people has produced a breed that is almost physically compelled to seek face-to-face contact. Their powerful, muscular build amplifies what starts as enthusiastic greeting behaviour into a full-body impact that can knock adults off their feet. This breed's exceptionally high emotional intensity means their arousal spikes rapidly around people they love, making impulse control around greetings a genuine challenge rather than simple disobedience.",
+      "new": "Almost physically compelled to seek face-to-face contact, a Staffy greets people by going up. That pull comes from a breed that is intensely human-focused after centuries of close partnership with people. Their powerful, muscular build amplifies enthusiastic greeting behavior into a full-body impact that can knock adults off their feet. Their exceptionally high emotional intensity makes arousal spike rapidly around people they love, so impulse control during greetings is a genuine challenge rather than simple disobedience."
+    },
+    {
+      "id": "b30bcfc3-e3be-40fd-96b5-909559762181",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Staffordshire Bull Terriers were bred in 19th-century England for bull-baiting and later pit fighting, selecting for explosive forward drive, physical tenacity, and an exceptionally high pain tolerance — all traits that make them naturally inclined to power through leash pressure rather than yield to it. Their muscular, low-slung build gives them tremendous leverage against a standard collar or leash, meaning even a medium-sized Staffy can easily drag an adult off their feet. Combined with their terrier heritage, which hardwired intense environmental curiosity and target fixation, every walk becomes a high-stakes mission they are physically and mentally built to pursue at full force.",
+      "new": "Even a medium-sized Staffy can easily drag an adult off their feet, because their muscular, low-slung build gives them tremendous leverage against a standard collar or leash. They are also naturally inclined to power through leash pressure rather than yield to it, thanks to explosive forward drive, physical tenacity, and an exceptionally high pain tolerance. Their terrier side adds intense environmental curiosity and target fixation, so every walk becomes a high-stakes mission they are physically and mentally built to pursue at full force."
+    },
+    {
+      "id": "bde20e37-c682-4f40-b194-208acefe30df",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Staffordshire Bull Terriers were bred for bull-baiting and later dog fighting, which selected heavily for mouth strength, grip persistence, and high arousal thresholds — traits that translate directly into intense mouthing behaviours in domestic settings. They also have an exceptionally strong play drive and interact with the world largely through their mouths, making nipping a default communication tool rather than an aggressive act. Their high pain tolerance means they genuinely struggle to gauge how hard they are biting, as they receive less physical feedback from their own actions than softer-mouthed breeds.",
+      "new": "Staffies interact with the world largely through their mouths, which makes nipping a default communication tool rather than an aggressive act. They also have an exceptionally strong play drive. Heavy selection for mouth strength, grip persistence, and high arousal thresholds turns into intense mouthing in domestic settings. Their high pain tolerance means they genuinely struggle to gauge how hard they are biting, since they receive less physical feedback from their own actions than softer-mouthed breeds."
+    },
+    {
+      "id": "8eb8f25c-54ff-4e49-8343-52558fcc5992",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Staffordshire Bull Terriers were bred as tenacious pit fighters and later as working-class companions, which gave them a stubborn, self-sufficient streak that makes them resistant to deferring to human-set rules — including where to eliminate. Their high arousal threshold and intense focus on stimulating activities means they can become so absorbed in play or exploration that bodily signals barely register until it's too late. Combined with a muscular, compact build that stores energy efficiently, Staffies can hold on for surprising stretches and then suddenly have no warning time at all.",
+      "new": "Accidents come easily to a Staffy because their high arousal threshold and intense focus on stimulating activities let them become so absorbed in play or exploration that bodily signals barely register until it's too late. They also have a stubborn, self-sufficient streak that makes them resistant to deferring to human-set rules, including where to eliminate. Add a muscular, compact build that stores energy efficiently, and Staffies can hold on for surprising stretches and then suddenly have no warning time at all."
+    },
+    {
+      "id": "f4e06c47-9c3a-4878-a8a7-a5052edf1237",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Staffordshire Bull Terriers were selectively bred for dog-on-dog combat in 19th century England, meaning generations of genetic hardwiring predispose many individuals to heightened arousal and reactivity toward other dogs in particular. Their bull-and-terrier heritage combines the tenacity and grip-drive of bull-baiting breeds with the intensity and gameness of working terriers, producing a dog that can escalate from alert to reactive extremely rapidly. Staffies also have an exceptionally high pain threshold and strong physical resilience, which means they do not self-inhibit or back down from perceived confrontations the way softer breeds might.",
+      "new": "Many Staffies escalate from alert to reactive extremely rapidly, especially around other dogs. Generations of genetic hardwiring predispose them to heightened arousal there, and their bull-and-terrier mix combines the tenacity and grip-drive of bull-baiting breeds with the intensity and gameness of working terriers. An exceptionally high pain threshold and strong physical resilience also mean they do not self-inhibit or back down from perceived confrontations the way softer breeds might."
+    },
+    {
+      "id": "7ac2a989-514f-4f9c-a605-e9de5f9b0272",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Staffordshire Bull Terriers were purpose-bred for bull-baiting and later dog fighting, which required a dog that would commit fully to a task and ignore all distractions — including their handler's commands. Their selective breeding prioritised intense focus, high pain tolerance, and the ability to work independently of human direction once engaged, meaning once a Staffy locks onto a stimulus like another dog, a squirrel, or a scent trail, the recall signal simply stops registering. Unlike herding or gun dog breeds that were developed to work in constant communication with a human, the Staffy's working heritage rewarded self-directed persistence, which directly conflicts with the instant response a reliable recall demands.",
+      "new": "Once a Staffy locks onto a stimulus like another dog, a squirrel, or a scent trail, the recall signal simply stops registering. They commit fully to a task and ignore all distractions, including a handler's commands, with intense focus, high pain tolerance, and the ability to work independently of human direction once engaged. Unlike herding or gun dog breeds, which work in constant communication with a human, the Staffy's working heritage rewarded self-directed persistence, which directly conflicts with the instant response a reliable recall demands."
+    },
+    {
+      "id": "00a92bcf-7e4a-46b0-bf6a-e8053cb8896b",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Staffordshire Bull Terriers were selectively bred for tenacity, gameness, and a fierce 'never give up' mentality in the bull-baiting and dog-fighting pits — traits that translate directly into intense possessiveness over valued items. Their muscular, driven nature means that once they have fixated on a resource, they apply the same stubborn, high-threshold determination to keeping it as their ancestors did in the pit. Combine this with their naturally high food and toy drive, and you have a breed that treats prized possessions as worth defending at all costs.",
+      "new": "Prized possessions look worth defending at all costs to a Staffy, who combines a naturally high food and toy drive with intense possessiveness over valued items. Their tenacity, gameness, and fierce 'never give up' mentality translate directly into that possessiveness. Their muscular, driven nature means that once they have fixated on a resource, they apply stubborn, high-threshold determination to keeping it, just as their ancestors did in the pit."
+    },
+    {
+      "id": "dfa42054-674f-4b6a-98a2-c9b2be017023",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Staffordshire Bull Terriers were bred to work in close physical and emotional partnership with their handlers in the fighting pit, making intense human bonding a deeply hardwired trait. Unlike herding or hunting breeds that could work at a distance, Staffies were selected over generations to be utterly focused on and reliant upon their person. This extreme people-orientation, combined with their explosive emotional sensitivity, means time alone can feel genuinely distressing rather than simply boring.",
+      "new": "Time alone can feel genuinely distressing rather than simply boring to a Staffy, whose extreme people-orientation combines with explosive emotional sensitivity. Intense human bonding is a deeply hardwired trait, from partnership with handlers in the fighting pit. Unlike herding or hunting breeds that could work at a distance, Staffies were selected over generations to be utterly focused on and reliant upon their person."
+    }
+  ]
+}

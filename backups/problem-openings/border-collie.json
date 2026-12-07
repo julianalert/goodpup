@@ -1,0 +1,113 @@
+{
+  "breed_slug": "border-collie",
+  "breed_name": "Border Collie",
+  "model": "claude-opus-5-5",
+  "created_at": "2026-12-07T12:16:00.493Z",
+  "sections": [
+    {
+      "id": "e83c2a7a-9e61-46d5-ae47-69e093a5bb58",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Border Collies were selectively bred for centuries to control livestock through intense stalking, eye contact, and controlled pressure — instincts that translate directly into conflict when directed at other dogs. Their hypersensitivity to movement means erratic or fast-moving dogs trigger an almost involuntary predatory or controlling response that can escalate into aggression. Unlike breeds selected for dog-to-dog social play, Border Collies were bred to work alone or in small teams, making large-group dog interactions feel biologically unnatural and stressful.",
+      "new": "Hypersensitivity to movement is often the spark: erratic or fast-moving dogs can trigger an almost involuntary predatory or controlling response in a Border Collie that can escalate into aggression. The intense stalking, eye contact, and controlled pressure these dogs use on livestock translate directly into conflict when they're directed at another dog. Unlike breeds selected for dog-to-dog social play, Border Collies were bred to work alone or in small teams, which makes large-group dog interactions feel biologically unnatural and stressful."
+    },
+    {
+      "id": "cf46db0a-bcbc-4a0c-94bf-2636116676be",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Border Collies were bred for centuries to work long days on open hillsides, using a complex combination of eye, stalk, and bark to move and control livestock — barking was literally a functional tool built into their working repertoire. Their extraordinary environmental awareness and sensitivity, traits that made them elite herding dogs, means they register and react to stimuli that other breeds would simply ignore. When a Border Collie lacks a legitimate job to channel these instincts, that same vocal drive gets redirected at cars, bicycles, wildlife, strangers, shadows, and even moving patches of light.",
+      "new": "Cars, bicycles, wildlife, strangers, shadows, even moving patches of light: an underemployed Border Collie will bark at all of them. Their extraordinary environmental awareness and sensitivity mean they register and react to stimuli that other breeds would simply ignore. Barking is also a genuine working tool for this breed; together with eye and stalk, it's part of the complex combination these dogs used to move and control livestock through long days on open hillsides. When a Border Collie lacks a legitimate job to channel those instincts, that built-in vocal drive gets redirected at whatever around it happens to move."
+    },
+    {
+      "id": "a931308d-4c9a-48ee-a8c2-aea9a75805ea",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Border Collies were bred to work 8–12 hours a day herding livestock, requiring an extraordinary level of mental and physical output that most pet environments simply cannot match. When that intense working drive has nowhere to go, the brain enters a state of frustration and anxiety that manifests physically — chewing becomes a self-soothing outlet and a way to discharge pent-up neural energy. Unlike breeds that can idle comfortably, a Border Collie's nervous system is essentially wired to be 'on,' and an unstimulated one will create its own job, which frequently involves dismantling your furniture.",
+      "new": "Destructive chewing in a Border Collie is often a symptom of a working drive with nowhere to go. This breed needs an extraordinary level of mental and physical output that most pet environments simply cannot match, and when that intensity goes unspent, the brain slips into a state of frustration and anxiety that shows up physically. Chewing becomes a self-soothing outlet and a way to discharge pent-up neural energy. Unlike breeds that can idle comfortably, a Border Collie's nervous system is essentially wired to be 'on,' and an unstimulated one will create its own job, which frequently involves dismantling your furniture."
+    },
+    {
+      "id": "e980e6bf-45cc-4a3c-affc-001a29422fe6",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Border Collies were bred for centuries to work vast open hillsides alongside shepherds from dawn to dusk, making confinement fundamentally at odds with their genetic wiring. Their intense herding drive requires near-constant visual scanning of their environment, and a crate eliminates that ability entirely, triggering anxiety rather than calm. Additionally, their exceptional intelligence means they quickly learn that vocalizing or scratching produces a response from owners, accidentally reinforcing the very protest behaviors that make crate training so difficult.",
+      "new": "Confinement cuts against nearly everything a Border Collie is wired to do. Their intense herding drive keeps them scanning their surroundings almost constantly, and a crate takes that ability away entirely, which tends to trigger anxiety rather than calm. Their exceptional intelligence complicates things further: they quickly learn that vocalizing or scratching gets a response from their owners, and that response accidentally reinforces the very protest behaviors that make crate training so difficult."
+    },
+    {
+      "id": "0c84c022-f28b-4569-91d3-620b46f8dc66",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Border Collies were selectively bred for centuries to work livestock all day across vast Scottish and English hillsides, giving them an almost inexhaustible physical and mental energy reserve that demands an outlet. When that herding drive has nowhere to go, the brain redirects it into self-stimulating behaviors like digging, which provides sensory input, physical release, and a sense of accomplishment. Unlike breeds that dig primarily for prey or comfort, Border Collies often dig compulsively and systematically — treating the yard the same way they'd treat a field that needs 'working.'",
+      "new": "Compulsive, systematic digging is common in Border Collies, who often treat the yard the same way they'd treat a field that needs 'working.' That sets them apart from breeds that dig primarily for prey or comfort. A Border Collie carries an almost inexhaustible reserve of physical and mental energy that demands an outlet, and when its herding drive has nowhere to go, the brain redirects it into self-stimulating behaviors. Digging fits the bill neatly, offering sensory input, physical release, and a sense of accomplishment all at once."
+    },
+    {
+      "id": "e4df9937-d5bd-4bec-8190-e84b085e3309",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Border Collies were selectively bred for centuries to control the movement of livestock by stalking, staring, and nipping at heels — behaviors so deeply hardwired they emerge without any training or encouragement. Unlike sporting or working breeds motivated by retrieve or protection, the Border Collie's entire genetic purpose is to manipulate moving objects, making children, joggers, and fast-moving feet irresistible targets. This isn't disobedience; it's a dog doing exactly what 200 years of selective breeding designed it to do.",
+      "new": "Stalking, staring, and nipping at heels show up in Border Collies without any training or encouragement at all, because these behaviors are so deeply hardwired. Where sporting or working breeds are motivated by retrieve or protection, the Border Collie's entire genetic purpose is to manipulate moving objects, which makes children, joggers, and fast-moving feet irresistible targets. This isn't disobedience; it's a dog doing exactly what 200 years of selective breeding designed it to do."
+    },
+    {
+      "id": "83626a41-8ca5-4485-b57e-0d09493496f6",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Border Collies were selectively bred over centuries to work 12+ hour days herding livestock, requiring an almost inexhaustible drive to move, chase, and respond to stimuli without stopping. Their brains are hardwired to constantly scan the environment for anything that moves — a trait called 'eye,' which in a domestic setting translates directly into frantic, unfocused energy and an inability to disengage from stimulation. Unlike many working breeds, Border Collies were bred not just for physical endurance but for intense mental arousal, meaning they reach and sustain extremely high neurological excitement levels that most other breeds never approach.",
+      "new": "Frantic, unfocused energy and an inability to disengage from stimulation are classic Border Collie traits in a home setting. The breed has an almost inexhaustible drive to move, chase, and respond to stimuli without stopping, and its brain is hardwired to constantly scan the environment for anything that moves, a trait called 'eye' that feeds directly into that frenzy. Unlike many working breeds, Border Collies combine physical endurance with a capacity for intense mental arousal, meaning they reach and sustain extremely high neurological excitement levels that most other breeds never approach."
+    },
+    {
+      "id": "a121b5a1-7c46-4a27-b478-b2e6e76a713f",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Border Collies were bred for centuries to work in intense, close collaboration with shepherds, making human attention and eye contact a deeply rewarding biological drive rather than just a social nicety. Their herding instinct also means they naturally orient toward and move into the space of moving targets — including approaching humans — as an ingrained predatory motor pattern. Combined with an exceptionally high energy output and an almost obsessive need to engage their working brain, a Border Collie that hasn't been given a proper job will redirect that intensity directly onto people.",
+      "new": "Jumping up is often how a Border Collie's hunger for human engagement spills over. For this breed, human attention and eye contact are a deeply rewarding biological drive rather than just a social nicety. Their herding instinct adds to it: they naturally orient toward and move into the space of moving targets, approaching humans included, as an ingrained predatory motor pattern. Add an exceptionally high energy output and an almost obsessive need to engage their working brain, and a Border Collie that hasn't been given a proper job will redirect all that intensity directly onto people."
+    },
+    {
+      "id": "5935c6cd-36fe-4b54-8da6-ba3b4cc72812",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Border Collies were selectively bred for centuries to work vast Scottish and Welsh hillsides, covering up to 50 miles per day at a relentless, self-directed pace — a leash is fundamentally at odds with their genetic blueprint. Their herding drive also means they are constantly scanning the environment for movement, animals, or 'work,' which creates a powerful forward-pulling urgency that feels almost compulsive to the dog. Unlike breeds bred to work close to a handler, Border Collies were designed to range far ahead and make independent decisions, making leash pressure feel unnatural and frustrating to them.",
+      "new": "On leash, a Border Collie tends to pull with a forward urgency that feels almost compulsive to the dog. Their herding drive keeps them constantly scanning the environment for movement, animals, or 'work,' and that constant search is what creates the pull. They also favor a relentless, self-directed pace over long distances, so a leash is fundamentally at odds with how they want to move. Unlike breeds inclined to work close to a handler, Border Collies are built to range far ahead and make independent decisions, which makes leash pressure feel unnatural and frustrating."
+    },
+    {
+      "id": "0763d3ba-fb1f-4b43-9baf-46718cf93223",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Border Collies were selectively bred for centuries to control livestock movement through intense eye, stalk, and grip behaviors — nipping at heels is literally hardwired into their herding motor pattern. Unlike many breeds where mouthing is purely puppy play, in Border Collies it often persists as a functional, self-reinforcing herding impulse triggered by movement, especially running children or fast-moving feet. The breed's exceptionally high arousal threshold and obsessive focus mean that once the herding sequence activates, even mild nipping can escalate quickly and is much harder to interrupt than in non-herding breeds.",
+      "new": "In Border Collies, nipping and mouthing often outlast puppyhood, persisting as a functional, self-reinforcing herding impulse rather than the pure puppy play it is in many breeds. Movement is the trigger, especially running children or fast-moving feet, because nipping at heels is hardwired into the herding motor pattern alongside intense eye, stalk, and grip. The breed's exceptionally high arousal threshold and obsessive focus add to the problem: once that herding sequence activates, even mild nipping can escalate quickly, and it is much harder to interrupt than in non-herding breeds."
+    },
+    {
+      "id": "9234a01b-743f-4014-8bba-b90c4519e915",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Border Collies were bred for intense, all-day work on Scottish and English farms, which means their minds are constantly scanning for stimulation rather than settling into domestic routines. This hyperfocus on the environment — a trait that makes them elite herders — means puppies can become so mentally activated by household activity that they simply override early bladder signals. Additionally, their sensitivity to handler cues cuts both ways: inconsistent human behavior during the training period confuses them far more quickly than it would a less perceptive breed.",
+      "new": "Border Collie puppies can get so mentally activated by household activity that they simply override early bladder signals. Their minds are constantly scanning for stimulation rather than settling into domestic routines, and that hyperfocus on the environment, the same trait that makes them elite herders, leaves little room for noticing what their own bodies are telling them. Their sensitivity to handler cues cuts both ways, too: inconsistent human behavior during the training period confuses them far more quickly than it would a less perceptive breed."
+    },
+    {
+      "id": "77707a96-c58c-442a-9ac0-f93f8a73f61b",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Border Collies were selectively bred for centuries to be hyper-aware of livestock movement, predicting and reacting to the slightest shift in their environment — a survival-critical trait on the farm that becomes a liability on a leash. Their intense herding eye and stalking instinct cause them to lock onto moving targets (dogs, joggers, cyclists, cars) and enter a predatory arousal state that is deeply neurological, not simply a bad habit. Combined with an exceptionally sensitive nervous system, they process environmental stimuli at a threshold far lower than most breeds, meaning they reach their reactivity tipping point much faster.",
+      "new": "Reactivity in a Border Collie usually starts with a lock-on: the dog fixes on a moving target, such as another dog, a jogger, a cyclist, or a car, and slips into a predatory arousal state that is deeply neurological, not simply a bad habit. That intense herding eye and stalking instinct come with a hyper-awareness of movement, the knack for predicting and reacting to the slightest shift around them that is an asset with livestock but a liability on a leash. Their exceptionally sensitive nervous system processes environmental stimuli at a far lower threshold than most breeds, so they hit their reactivity tipping point much faster."
+    },
+    {
+      "id": "fa2af41a-0b3b-4ef9-9a6b-043ef21518f9",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Border Collies were selectively bred for centuries to work independently across vast Scottish and Welsh hillsides, making autonomous decisions about stock movement without constant handler direction. This deep-wired independence means that once a Border Collie has locked onto a stimulus — a squirrel, a jogger, another dog — their herding instinct hijacks the brain and the recall cue simply stops registering. Their extraordinary environmental sensitivity and obsessive prey and herding drives create a dog that can become functionally deaf to their owner the moment something more compelling enters their field of vision.",
+      "new": "Once a Border Collie locks onto a stimulus, whether a squirrel, a jogger, or another dog, the recall cue can simply stop registering. Part of the reason is a deep-wired independence: this is a dog inclined to make autonomous decisions about movement without constant direction from a handler. In those moments, the herding instinct hijacks the brain. Add extraordinary environmental sensitivity and obsessive prey and herding drives, and you have a dog that can become functionally deaf to its owner the moment something more compelling enters its field of vision."
+    },
+    {
+      "id": "767a7982-364e-48b0-a453-03545b464bc5",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Border Collies were selectively bred for intense focus, obsessive task ownership, and the drive to control resources within their environment — herding stock is fundamentally about controlling movement and possession of space. This same neurological intensity that makes them elite working dogs can transfer directly onto high-value objects like toys, food bowls, or fetch items, which the dog mentally 'owns' as part of its job. Their exceptionally sensitive threat-detection and hyper-awareness of social dynamics means they notice and react to perceived resource competition faster and more intensely than most breeds.",
+      "new": "Toys, food bowls, and fetch items can become possessions a Border Collie mentally 'owns' and guards as part of its job. The breed's intense focus, obsessive task ownership, and drive to control resources in its environment are central to herding, which is fundamentally about controlling movement and possession of space. That neurological intensity, which makes them elite working dogs, can transfer directly onto high-value objects. Their exceptionally sensitive threat detection and hyper-awareness of social dynamics also mean they notice and react to perceived resource competition faster and more intensely than most breeds."
+    },
+    {
+      "id": "b5e1039d-c1ff-4e77-80ba-f34e774fdac5",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Border Collies were selectively bred for centuries to work in constant, intimate partnership with a single shepherd, reading their handler's every micro-expression and movement across vast hillsides. This hyper-attunement to human presence is literally hardwired into their genetics — solitude is the opposite of everything their nervous system was designed for. Combined with one of the highest working drives of any breed, an idle Border Collie left alone has a brain that never stops running, rapidly escalating mild discomfort into full-blown panic.",
+      "new": "Left alone, an idle Border Collie can slide from mild discomfort into full-blown panic fast. These dogs are hyper-attuned to human presence, reading a handler's every micro-expression and movement, and that attunement is hardwired into their genetics; solitude is the opposite of everything their nervous system is built for. Pair that with one of the highest working drives of any breed, and you get a brain that never stops running while its person is gone, which is what escalates that discomfort so quickly."
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "breed_slug": "saint-bernard",
+  "breed_name": "Saint Bernard",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:29:17.873Z",
+  "sections": [
+    {
+      "id": "0e6e633c-e539-44df-a555-2041a552bd96",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Saint Bernards were bred as working mountain dogs in the Swiss Alps, where they operated semi-independently in small packs during rescue work, developing a strong sense of personal space and resource ownership among their own kind. Their sheer size means that even low-level dominance posturing or same-sex rivalry — common in large guardian-type breeds — carries enormous physical consequences that owners often underestimate until it escalates. Males in particular can develop pronounced dog-selective aggression as they mature, rooted in the breed's historical need to establish clear hierarchy within working teams.",
+      "new": "Size turns a Saint Bernard's squabble with another dog into something serious, because even low-level dominance posturing or same-sex rivalry, common in large guardian-type breeds, carries enormous physical consequences that owners often underestimate until it escalates. Males in particular can develop pronounced dog-selective aggression as they mature. Part of the cause is a strong sense of personal space and resource ownership among their own kind, and a working-team need to establish clear hierarchy that the breed still carries."
+    },
+    {
+      "id": "d94fd2dd-33b2-4f61-90a6-e0151dc35e13",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Saint Bernards were bred for centuries as Swiss Alpine rescue and watchdog animals, giving them a deeply ingrained instinct to alert their human companions to strangers, threats, or unusual activity in their territory. Their guardian heritage means they take perceived threats seriously and feel a genuine working obligation to sound the alarm. Unlike some vocal breeds, their bark serves a purposeful alert function rooted in their breed role, not anxiety or excitement alone.",
+      "new": "When a Saint Bernard barks, it is usually reporting something: a stranger at the gate, a threat, or any unusual activity in the territory. Their guardian instinct is deeply ingrained, so they take perceived threats seriously and feel a genuine obligation to sound the alarm. Unlike some vocal breeds, the bark serves a purposeful alert function, not anxiety or excitement alone, which is why it can feel so persistent to owners."
+    },
+    {
+      "id": "bcbf9b51-5e95-4344-b629-b89ebe90610c",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Saint Bernards were bred as working rescue dogs in the Swiss Alps, requiring immense physical endurance and an active, problem-solving mind — when that energy and mental drive has no outlet, it redirects into destructive outlets like chewing. Their massive jaw strength, originally suited for navigating dense snowdrifts and carrying heavy loads, means that when they do chew inappropriately, the destruction is on a scale most breeds simply cannot match. Additionally, Saint Bernards are deeply social, pack-oriented dogs who historically worked alongside humans and other dogs, making isolation and boredom a significant trigger for anxiety-driven chewing.",
+      "new": "Unspent energy and an unengaged, problem-solving mind are what push a Saint Bernard toward destructive chewing, since a dog with that much endurance and mental drive will redirect it into whatever is within reach. Massive jaw strength means the damage is on a scale most breeds simply cannot match. Saint Bernards are also deeply social, pack-oriented dogs, so isolation and boredom are significant triggers for anxiety-driven chewing, a habit that grows from their long history of working alongside humans and other dogs."
+    },
+    {
+      "id": "46d739ba-03b8-4eb7-b034-0be9ee9ac116",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Saint Bernards were bred for centuries as working rescue dogs in Alpine hospices, living communally with monks and other dogs in open mountain environments — confinement runs entirely counter to their historical lifestyle. Their deep pack-bonding instincts mean isolation in a crate triggers genuine distress rather than simple stubbornness, as they were selectively bred to remain close to humans and fellow dogs at all times. Additionally, their sheer size makes finding an appropriately large crate a logistical challenge, and an undersized crate amplifies anxiety and physical discomfort significantly.",
+      "new": "Pack-bonding instincts run so deep in Saint Bernards that a closed crate triggers genuine distress rather than simple stubbornness. They were selectively bred to stay close to humans and fellow dogs at all times, and confinement runs entirely counter to that communal, open-space lifestyle. Size adds a practical problem, since finding an appropriately large crate is a logistical challenge, and an undersized one amplifies anxiety and physical discomfort significantly."
+    },
+    {
+      "id": "0f678f34-3557-41b1-9e17-87f180b16be6",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Saint Bernards were bred for alpine rescue work in Switzerland, spending generations navigating deep snow and frozen terrain — behaviors that translate into a natural inclination to paw, scrape, and excavate surfaces. Their large, powerful paws were built for exactly this kind of physical manipulation of the ground beneath them. Additionally, Saint Bernards are prone to overheating due to their thick double coats, and digging to reach cool earth is a deeply instinctive thermoregulation strategy for the breed.",
+      "new": "Paws built for scraping and excavating are the starting point for a Saint Bernard's digging, because large, powerful feet suit exactly this kind of physical manipulation of the ground. That gives them a natural inclination to paw, scrape, and excavate surfaces, a leftover from generations spent in deep snow and frozen terrain. Heat adds to it: Saint Bernards are prone to overheating under thick double coats, and digging to reach cool earth is a deeply instinctive thermoregulation strategy."
+    },
+    {
+      "id": "1a8b58ab-3f25-498d-a439-bb04f6301866",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Saint Bernards were bred as Alpine rescue and draft dogs, not herders, so true herding instinct is essentially absent from their genetic makeup. However, as giant-breed puppies with playful, boisterous temperaments, they may engage in clumsy ankle nipping during excited play — a behavior rooted in puppy mouthiness rather than any herding drive. Their sheer size means even casual nipping during play phases can send an adult stumbling, making what would be a minor issue in a small dog a genuine safety concern.",
+      "new": "Clumsy ankle nipping in a Saint Bernard puppy is just puppy mouthiness, not herding, since true herding instinct is essentially absent from the breed's genetic makeup. Giant-breed puppies with playful, boisterous temperaments may nip at ankles during excited play. Their sheer size is what makes it matter: even casual nipping during play phases can send an adult stumbling, turning what would be a minor issue in a small dog into a genuine safety concern."
+    },
+    {
+      "id": "cacd4308-1a35-47bf-89a2-39f53703f51c",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Saint Bernards were bred as Alpine rescue dogs, requiring bursts of explosive energy to locate and dig out avalanche victims — that working drive doesn't simply disappear in a family home. During puppyhood and adolescence, this rescue instinct manifests as impulsive charging, jumping, and difficulty settling, because the breed is hardwired to act first and think later in high-arousal situations. Additionally, their giant size means even mild impulsive behavior — a sudden lunge toward a stranger or a bounding greeting — carries significant physical consequences that smaller breeds' impulsivity simply wouldn't.",
+      "new": "Impulsive charging, jumping, and trouble settling show up in Saint Bernards through puppyhood and adolescence, because the breed is hardwired to act first and think later in high-arousal situations. Their rescue-dog drive for explosive bursts of energy doesn't simply disappear in a family home. Giant size makes it harder to live with, since even mild impulsive behavior, such as a sudden lunge toward a stranger or a bounding greeting, carries significant physical consequences that smaller breeds' impulsivity simply wouldn't."
+    },
+    {
+      "id": "365a0c96-2684-43bb-abd8-e0bc9af3857f",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Saint Bernards were bred as rescue dogs in the Swiss Alps, selected heavily for affectionate, people-oriented temperaments that made them eager to make physical contact with distressed travelers. Their deep bonding instinct means they actively seek full-body closeness with humans, and jumping is a natural expression of that enthusiastic greeting drive. At 120–180+ pounds, what was an endearing puppy behavior quickly becomes a dangerous and hard-to-reverse habit in adulthood.",
+      "new": "Saint Bernards jump because they want full-body closeness with people, and jumping is a natural expression of an enthusiastic greeting drive. Their deep bonding instinct and affectionate, people-oriented temperament, selected heavily in rescue work, make them eager for physical contact. At 120-180+ pounds, what was an endearing puppy behavior quickly becomes a dangerous and hard-to-reverse habit in adulthood."
+    },
+    {
+      "id": "f440ef56-8f43-4201-a153-9cc2fea41652",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Saint Bernards were bred for centuries to traverse the treacherous Alpine passes of the Swiss Alps, covering ground independently and with purpose to locate avalanche victims. This heritage hardwired them with a forward-driving, self-directed movement style that does not naturally synchronize with human walking pace. Combined with their massive draft-dog body mass — often exceeding 150 pounds — even mild forward pressure becomes an irresistible physical force that most owners simply cannot counteract.",
+      "new": "Sheer mass is the biggest part of a Saint Bernard's leash pulling: at often more than 150 pounds of draft-dog body, even mild forward pressure becomes an irresistible physical force that most owners simply cannot counteract. Their movement style is forward-driving and self-directed, and it does not naturally synchronize with human walking pace. That comes from centuries of covering ground independently and with purpose to locate avalanche victims on treacherous Alpine passes."
+    },
+    {
+      "id": "b90a8714-5c83-442c-b8af-684cfbac12e0",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Saint Bernards were bred as Alpine rescue dogs, using their mouths to locate and nudge buried avalanche victims — mouth contact with humans is literally hardwired into their working heritage. As a drafting and pack breed, they also engaged in significant social mouthing and play-wrestling with other large dogs, which translates directly into mouthing humans during play. The sheer jaw size of a Saint Bernard puppy means what feels like playful nipping to the dog can cause significant bruising or injury to people long before the puppy even reaches adolescence.",
+      "new": "Mouth contact with humans comes built into Saint Bernards, since their rescue work involved using their mouths to locate and nudge buried avalanche victims. They are also a pack breed that engages in significant social mouthing and play-wrestling with other large dogs, which translates directly into mouthing humans during play. Jaw size is the real hazard: what feels like playful nipping to the puppy can cause significant bruising or injury to people long before adolescence."
+    },
+    {
+      "id": "8bc55635-0bc4-49e9-8ad8-10ad1831d404",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Saint Bernards were bred as working dogs in the Swiss Alps, spending long periods outdoors in harsh conditions where eliminating anywhere in the vast mountain environment was completely acceptable. Their massive size means their bladder and bowel capacity is large, but their awareness of urgency signals is slow to develop — they often don't recognize they need to go until the moment is already critical. Additionally, Saint Bernards are famously slow to mature both physically and cognitively, meaning the neurological connections that govern bladder control and learned behavior take significantly longer to solidify than in smaller or more mentally precocious breeds.",
+      "new": "A big body with slow-developing awareness is the heart of Saint Bernard potty training trouble. Bladder and bowel capacity are large, but recognition of urgency signals comes late, so they often don't realize they need to go until the moment is already critical. The breed is also famously slow to mature physically and cognitively, meaning the neurological connections for bladder control and learned behavior take significantly longer to solidify than in smaller or more mentally precocious breeds. Their working past in vast, harsh mountain terrain, where eliminating anywhere was acceptable, doesn't help."
+    },
+    {
+      "id": "b7fbaa26-acd0-43d9-90c1-83f2bd8fbd34",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Saint Bernards were bred as rescue dogs in the Swiss Alps, working in isolated, low-stimulation environments with minimal exposure to strangers, urban chaos, or unfamiliar animals — making them naturally suspicious of novelty when undersocialized. Despite their gentle reputation, they carry a strong territorial protective instinct developed to guard Alpine hospice grounds and alert monks to danger. Their sheer size amplifies reactive behavior dramatically, as even a single lunge or bark from a 150+ pound dog creates cascading fear and tension on leash that reinforces the reactive loop.",
+      "new": "Fear and tension on leash get amplified dramatically in a Saint Bernard, because even a single lunge or bark from a 150+ pound dog creates cascading stress that reinforces the reactive loop. Undersocialized dogs are naturally suspicious of novelty, a hangover from isolated, low-stimulation rescue work with minimal exposure to strangers, urban chaos, or unfamiliar animals. Despite their gentle reputation, they also carry a strong territorial protective instinct, developed to guard hospice grounds and alert monks to danger."
+    },
+    {
+      "id": "e96e5360-1476-4527-a3df-e3318df63e33",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Saint Bernards were bred for centuries as independent alpine rescue workers, making life-or-death decisions on their own without handler direction — a trait that hardwired them to trust their own judgment over commands. Their incredible scenting ability means a compelling smell or distraction can completely override human input, as their working heritage rewarded following their nose rather than deferring to a person. Combined with their sheer physical mass, a Saint Bernard who decides not to return simply cannot be forced, making reliable recall a matter of relationship and motivation rather than control.",
+      "new": "Trusting their own judgment over commands is the root of a Saint Bernard's recall problems, a trait that comes from making life-or-death decisions without handler direction. An incredible scenting ability means a compelling smell or distraction can completely override human input, since their work rewarded following the nose rather than deferring to a person. Add their sheer physical mass, and a Saint Bernard who decides not to return simply cannot be forced, making reliable recall a matter of relationship and motivation rather than control."
+    },
+    {
+      "id": "40c58ddb-8893-4d5c-b2f8-7bfe615ec979",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Saint Bernards were bred as working dogs in the harsh, isolated conditions of the Swiss Alps, where self-sufficiency and independent decision-making were survival traits — not flaws. Their history as rescue and draft dogs meant they needed to manage resources in an environment of scarcity, reinforcing a deeply ingrained sense of ownership over food and valued items. Additionally, their sheer physical size means that even low-level guarding behavior carries significant intimidation and safety risk, making the problem feel more severe than it might in a smaller breed.",
+      "new": "Size makes guarding worse in a Saint Bernard, since even low-level guarding carries significant intimidation and safety risk, making the problem feel more severe than it might in a smaller breed. Underneath is a deeply ingrained sense of ownership over food and valued items. As rescue and draft dogs working in harsh, isolated conditions, they had to manage resources in an environment of scarcity, and self-sufficiency and independent decision-making were survival traits, not flaws."
+    },
+    {
+      "id": "1b6e0fa4-2a18-4836-a1b6-e30b57c59ec6",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Saint Bernards were bred for centuries in the Swiss Alps as rescue dogs working in tight-knit teams alongside monks at the Great St. Bernard Hospice — their entire working identity was built around constant human companionship and cooperative pack dynamics. This deep genetic wiring toward human bonding means solitude is fundamentally at odds with what the breed was designed to do. Their massive size also amplifies the physical destruction and vocal distress they can cause when that bond is severed, making the problem harder to ignore than in smaller breeds.",
+      "new": "Solitude is fundamentally at odds with what a Saint Bernard was designed to do, because genetic wiring toward human bonding and cooperative pack dynamics built their entire working identity around constant human companionship. Their size also amplifies the physical destruction and vocal distress they can cause when that bond is severed, making the problem harder to ignore than in smaller breeds. Their tight-knit team life alongside monks at the Great St. Bernard Hospice explains where this need comes from."
+    }
+  ]
+}

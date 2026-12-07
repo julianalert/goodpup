@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bull-terrier",
+  "breed_name": "Bull Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:36.079Z",
+  "sections": [
+    {
+      "id": "d708ebe5-ce73-4d1d-8933-231776a0fe96",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bull Terriers were purpose-bred for dog fighting in 19th century England, selectively developed to be tenacious, pain-tolerant, and relentlessly driven once engaged with another dog. Unlike many breeds where aggression is fear-based, Bull Terrier dog aggression is often confident and predatory, rooted in deep genetic programming that makes them seek out and fixate on other dogs as targets. Their exceptionally high pain threshold means normal bite-inhibition feedback that would stop most dogs mid-conflict simply does not register for them, making altercations far more dangerous and difficult to interrupt.",
+      "new": "Dog aggression in a Bull Terrier is often confident and predatory rather than fear-based, and it is rooted in deep genetic programming that makes them seek out and fixate on other dogs as targets. Their exceptionally high pain threshold means the normal bite-inhibition feedback that would stop most dogs mid-conflict simply does not register, so altercations are far more dangerous and difficult to interrupt. That tenacity and relentless drive once engaged is a trait of the pit-fighting lines the breed came from."
+    },
+    {
+      "id": "12fc4e70-4057-47eb-bd90-afe5e8cb1828",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bull Terriers were bred in 19th-century England as fighting and vermin-hunting dogs, giving them an intense, tenacious temperament that makes them highly reactive to environmental stimuli. Their strong prey drive and acute sensitivity to movement and sound means they escalate arousal quickly and bark with purpose rather than casually. Unlike herding breeds that bark to communicate, Bull Terriers bark as an expression of frustration, excitement, or demand — a behavioral echo of their pit-bred stubbornness.",
+      "new": "Bull Terrier barking is rarely casual: it is an expression of frustration, excitement, or demand, and it tends to carry purpose. A strong prey drive and acute sensitivity to movement and sound mean arousal escalates quickly in this breed, which makes them highly reactive to what happens around them. Unlike herding breeds that bark to communicate, they bark to push for what they want, an echo of their intense, tenacious, stubborn temperament."
+    },
+    {
+      "id": "f8eb68c4-3f2a-4d9a-a8c5-4fbbe44fbad9",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bull Terriers were originally bred for bull-baiting and later pit fighting, producing a dog with an extraordinarily powerful jaw, immense physical tenacity, and a compulsive need to grip, shake, and destroy objects. Unlike retrievers who carry things gently, Bull Terriers have a deeply ingrained 'bite and hold' instinct that makes chewing feel hardwired rather than habitual. Combined with their notoriously high energy and low boredom threshold, an under-stimulated Bull Terrier will redirect that powerful jaw onto whatever is available.",
+      "new": "An extraordinarily powerful jaw and a compulsive need to grip, shake, and destroy objects make chewing in a Bull Terrier feel hardwired rather than habitual. Unlike retrievers who carry things gently, they have a deeply ingrained 'bite and hold' instinct. Add notoriously high energy and a low boredom threshold, and an under-stimulated Bull Terrier will redirect that powerful jaw onto whatever is available, with immense physical tenacity behind every bite."
+    },
+    {
+      "id": "cc678edb-c83f-4a57-b37c-cd4ba3e9d2ac",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bull Terriers were selectively bred for tenacity and an extremely high pain and frustration tolerance, meaning they can sustain protest behaviors — screaming, throwing themselves at crate walls, and scratching — far longer than most breeds without giving up. Originally bred for bull-baiting and later as fighting dogs, they developed an intense need for physical engagement and human contact that makes confinement feel genuinely distressing to them. Their notorious stubborn streak and independent thinking also means they are far less inclined to accept crate isolation as 'just how it is' compared to more biddable breeds.",
+      "new": "Screaming, throwing themselves at crate walls, and scratching can go on far longer in a Bull Terrier than in most breeds, because their pain and frustration tolerance is extremely high and they simply do not give up. They also have an intense need for physical engagement and human contact, so confinement feels genuinely distressing to them. Their notorious stubborn streak and independent thinking make them far less inclined to accept crate isolation as 'just how it is' than more biddable breeds."
+    },
+    {
+      "id": "109f3f71-cb82-4bfe-bf82-d2a609b792e0",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bull Terriers were developed from a cross of Bulldogs and various terriers, inheriting the terrier's deep-rooted instinct to dig out burrowing prey like rats and badgers. This earth-dog heritage means digging is hardwired into their behavioral repertoire, not simply a bad habit. Combined with their explosive energy levels and obsessive, tenacious personality, Bull Terriers can develop compulsive digging routines that are self-reinforcing and difficult to interrupt.",
+      "new": "Digging is hardwired into the Bull Terrier's behavioral repertoire, not simply a bad habit, thanks to the terrier's deep-rooted instinct to dig out burrowing prey like rats and badgers. Pair that earth-dog instinct with explosive energy and an obsessive, tenacious personality, and Bull Terriers can develop compulsive digging routines that are self-reinforcing and difficult to interrupt."
+    },
+    {
+      "id": "e32a4ce5-19d0-44db-b604-6893daa6bb07",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bull Terriers were developed from crosses between Bulldogs and various terriers, breeding in a tenacious, mouthy, and intensely physical play style that translates directly into grabbing and chasing moving targets. Unlike true herding breeds, their nipping is not instinctive livestock control but rather a redirected predatory-play drive combined with the terrier's hard-wired 'grab and hold' bite tendency. Their exceptionally high pain tolerance and stubbornness mean they are far less deterred by normal correction signals — like a yelp or sharp 'no' — than most other breeds.",
+      "new": "Grabbing and chasing moving targets comes naturally to a Bull Terrier, but it is not instinctive livestock control. It is a redirected predatory-play drive combined with the terrier's hard-wired 'grab and hold' bite tendency, expressed through a tenacious, mouthy, intensely physical play style. Their exceptionally high pain tolerance and stubbornness also mean they are far less deterred by normal correction signals, like a yelp or sharp 'no,' than most other breeds."
+    },
+    {
+      "id": "65567073-95ab-4eaa-94eb-f48f16917170",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bull Terriers were originally bred for the pit, requiring explosive bursts of intense focus, fearlessness, and relentless drive — traits that translate directly into overstimulation and impulsive behavior in a domestic setting. Their terrier heritage compounds this with an independent, tenacious streak that makes them resistant to deference and quick to act before thinking. Unlike working breeds bred to take direction, Bull Terriers were selected to self-initiate action, making impulse control fundamentally at odds with their genetic wiring.",
+      "new": "In a home setting, the Bull Terrier's explosive bursts of intense focus, fearlessness, and relentless drive turn into overstimulation and impulsive behavior. An independent, tenacious terrier streak makes them resistant to deference and quick to act before thinking. Unlike working breeds that take direction, Bull Terriers were selected to self-initiate action, which leaves impulse control fundamentally at odds with their genetic wiring."
+    },
+    {
+      "id": "da00d3fe-b17d-40f1-a240-47e11adfa59e",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bull Terriers were originally bred as pit-fighting and ratting dogs, but their role evolved heavily toward being close human companions, creating a breed with an almost obsessive attachment to people and an explosive, full-body way of expressing affection. Their muscular, low-slung build combined with a surprisingly powerful rear end means a jumping Bull Terrier isn't just annoying — it's genuinely physically dangerous, capable of knocking over adults. Unlike many breeds, Bull Terriers engage in jumping with intense, arousal-driven enthusiasm rooted in their high prey drive and natural tendency to use their body as a physical tool.",
+      "new": "A jumping Bull Terrier isn't just annoying; it's genuinely physically dangerous, because a muscular, low-slung build and a surprisingly powerful rear end can knock over adults. The jumping comes from an almost obsessive attachment to people and an explosive, full-body way of expressing affection. Unlike many breeds, Bull Terriers jump with intense, arousal-driven enthusiasm rooted in a high prey drive and a natural tendency to use their body as a physical tool, with close companionship long a part of what they were made for."
+    },
+    {
+      "id": "7455400c-2191-4692-815c-31c457763618",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bull Terriers were bred from bull-baiting and terrier stock, giving them extraordinary physical strength, a low center of gravity, and an almost supernatural ability to ignore pain or discomfort — including leash pressure. Their terrier ancestry hardwired an intense, forward-focused prey drive and environmental curiosity that compels them to charge toward stimuli rather than defer to a handler. Unlike many breeds that respond quickly to collar pressure as a social signal, Bull Terriers were selectively bred to push through physical resistance, making leash tension functionally meaningless to them.",
+      "new": "Leash tension is functionally meaningless to a Bull Terrier, who has extraordinary physical strength, a low center of gravity, and an almost supernatural ability to ignore pain or discomfort, including leash pressure. Unlike many breeds that respond quickly to collar pressure as a social signal, they push through physical resistance. An intense, forward-focused prey drive and environmental curiosity also compel them to charge toward stimuli rather than defer to a handler, traits that come from their terrier ancestry."
+    },
+    {
+      "id": "4c3e9c60-ff8d-43ca-a96c-e96644d52c91",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bull Terriers were developed from bulldogs and terriers specifically for pit fighting and ratting, breeding in an extremely high bite threshold combined with tenacious jaw engagement and relentless follow-through. Their egg-shaped skull houses uniquely powerful jaw muscles, and the breed's deep-rooted terrier prey drive means mouth contact with moving targets — including hands and ankles — feels instinctively rewarding rather than inhibited. Unlike many breeds that naturally soften mouth pressure through play, Bull Terriers were selectively bred to maintain grip, making bite inhibition a learned skill that must be deliberately taught rather than assumed.",
+      "new": "Mouth contact with moving targets, including hands and ankles, feels instinctively rewarding rather than inhibited to a Bull Terrier, thanks to a deep-rooted terrier prey drive. An extremely high bite threshold, tenacious jaw engagement, and an egg-shaped skull housing uniquely powerful jaw muscles add to the problem. Unlike many breeds that naturally soften mouth pressure through play, Bull Terriers keep their grip, so bite inhibition is a learned skill that must be deliberately taught rather than assumed."
+    },
+    {
+      "id": "6dd272aa-a57a-42cc-a204-c11831bca9cd",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bull Terriers were bred for tenacity and independence in the fighting pit, traits that make them remarkably resistant to human-directed cues they find inconvenient — including the idea that elimination has a 'correct' location. Their muscular, compact bodies give owners few visible warning signals before they squat, and their stubborn, self-directed temperament means they may understand the rule perfectly and simply choose to ignore it when distracted or bored. Additionally, Bull Terriers are highly sensation-seeking dogs who can become so absorbed in environmental stimulation during outdoor time that they forget to eliminate, then relieve themselves the moment they return indoors.",
+      "new": "Few visible warning signals come before a Bull Terrier squats, since their muscular, compact bodies give owners little to watch for. Their stubborn, self-directed temperament means they may understand the rule perfectly and simply choose to ignore it when distracted or bored, and their tenacity and independence make them remarkably resistant to human-directed cues they find inconvenient, including the idea that elimination has a 'correct' location. Bull Terriers are also highly sensation-seeking and can become so absorbed in outdoor stimulation that they forget to eliminate, then relieve themselves the moment they return indoors."
+    },
+    {
+      "id": "ab81bef1-346b-4f90-8f1d-955c6a2df594",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bull Terriers were originally developed from Bulldogs and terriers for dog fighting and bull-baiting, selectively bred for gameness — the willingness to engage and not back down from conflict. This heritage left them with an unusually high arousal threshold that, once crossed, is extremely difficult to interrupt, and a hardwired tendency to fixate on perceived threats or stimuli. Unlike many breeds where reactivity is rooted in fear, Bull Terrier reactivity frequently stems from frustration, predatory arousal, or social overexcitement, making it a distinctly offensive rather than defensive presentation.",
+      "new": "Bull Terrier reactivity frequently stems from frustration, predatory arousal, or social overexcitement rather than fear, which makes it a distinctly offensive rather than defensive presentation. They have an unusually high arousal threshold that, once crossed, is extremely difficult to interrupt, plus a hardwired tendency to fixate on perceived threats or stimuli. Gameness, the willingness to engage and not back down from conflict, was deliberately bred into them."
+    },
+    {
+      "id": "97f90a76-4402-43c5-9ccc-c429bd87ec98",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bull Terriers were originally bred as pit-fighting and ratting dogs, selecting for a breed that acts independently and with explosive decisiveness — not one that looks to a human for direction mid-task. Their terrier heritage hardwires them to fixate on targets (dogs, squirrels, scents) with a tunnel-vision intensity that simply overrides verbal cues once triggered. Unlike herding or gun dog breeds bred for handler cooperation, Bull Terriers were specifically developed to operate without human input in high-arousal situations.",
+      "new": "Once triggered by a target such as a dog, squirrel, or scent, a Bull Terrier fixates with a tunnel-vision intensity that simply overrides verbal cues. The terrier in them is hardwired for that kind of focus. They act independently and with explosive decisiveness rather than looking to a human for direction mid-task, and unlike herding or gun dog breeds bred for handler cooperation, they were developed to operate without human input in high-arousal situations."
+    },
+    {
+      "id": "dca8f544-f07e-4a7f-a6ab-2985e9f02c9d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bull Terriers were developed in 19th century England by crossing Bulldogs with terriers specifically to produce a tenacious, hard-driving dog that would grip and hold without releasing — a quality that translates directly into an intense, possessive relationship with valued objects. Their terrier heritage instilled a fierce, independent \"I found it, it's mine\" mentality that is deeply hardwired, not learned. Combined with their remarkably high pain tolerance and stubborn, bull-headed persistence, a Bull Terrier that has decided something belongs to them can be extraordinarily difficult to redirect.",
+      "new": "A Bull Terrier that has decided something belongs to them can be extraordinarily difficult to redirect, because a fierce, independent 'I found it, it's mine' mentality is deeply hardwired, not learned. The grip-and-hold tenacity of the breed translates directly into an intense, possessive relationship with valued objects. Add a remarkably high pain tolerance and stubborn, bull-headed persistence, and letting go is simply not in their repertoire."
+    },
+    {
+      "id": "7a37a1d4-cfc7-4c00-b8d0-838062f7c401",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bull Terriers were selectively bred in 19th-century England as loyal, human-focused companions after dogfighting was banned, which gradually redirected their intense drive toward bonding exclusively with their people. Unlike many working breeds with independent problem-solving instincts, Bull Terriers are 'people dogs' at their core — they thrive on close physical contact and human interaction to a degree that borders on obsession. This extreme human attachment, combined with their naturally high arousal threshold and impulsive temperament, means being left alone doesn't just bore them — it destabilizes them entirely.",
+      "new": "Being left alone doesn't just bore a Bull Terrier; it destabilizes them entirely. They are 'people dogs' at their core, thriving on close physical contact and human interaction to a degree that borders on obsession, unlike many working breeds with independent problem-solving instincts. That extreme attachment, combined with a naturally high arousal threshold and impulsive temperament, makes solitude hard to bear, and it was reinforced when the breed was redirected toward bonding exclusively with its people as a loyal companion."
+    }
+  ]
+}

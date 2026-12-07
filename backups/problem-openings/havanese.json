@@ -1,0 +1,113 @@
+{
+  "breed_slug": "havanese",
+  "breed_name": "Havanese",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:59.630Z",
+  "sections": [
+    {
+      "id": "f2317de9-8b79-4816-8a57-3c665b118f04",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, spending centuries in close human households with little need to develop strong canine social bonds outside their family unit. This insular breeding history means some Havanese develop a tight 'bubble' around their owners and can perceive unfamiliar dogs as intrusive threats rather than neutral social partners. Additionally, their small size combined with a surprisingly bold and spirited temperament can produce an outsized reactive response when they feel cornered or overwhelmed by larger dogs.",
+      "new": "Some Havanese build a tight 'bubble' around their owners and can perceive unfamiliar dogs as intrusive threats rather than neutral social partners. Little exposure to canine social bonds outside the family unit tends to deepen that wariness. Add a small body and a surprisingly bold, spirited temperament, and a Havanese who feels cornered or overwhelmed by larger dogs can show an outsized reactive response."
+    },
+    {
+      "id": "21296412-7c4c-4c33-8fdc-8df9106fa165",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, spending centuries living in close proximity to humans and functioning as social alarm systems within wealthy households — barking to alert owners was genuinely rewarded behavior. Their strong people-orientation means they are acutely sensitive to environmental changes, strangers, and separation from their family, triggering alert and anxiety-based barking more readily than many other toy breeds. Unlike terriers or herding dogs, their barking is driven primarily by social bonding instincts rather than prey drive, making it deeply tied to their emotional state.",
+      "new": "Acute sensitivity to environmental changes, strangers, and separation from the family sets off alert and anxiety-based barking in Havanese more readily than in many other toy breeds. That strong people-orientation is the engine, and barking to alert owners was rewarded for generations as a companion's social alarm. Unlike terriers or herding dogs, their barking comes primarily from social bonding instincts rather than prey drive, so it is deeply tied to their emotional state."
+    },
+    {
+      "id": "3d45d1de-ce84-4f30-aa39-f9a2634694c6",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, meaning their entire genetic purpose revolves around constant human presence and engagement — without it, boredom and separation anxiety set in quickly and chewing becomes a self-soothing outlet. Despite their small size, Havanese have a surprisingly active, curious mind that demands stimulation, and an under-occupied Havanese will redirect that energy onto furniture, shoes, and baseboards. Their low-shedding, silky coat also means owners often underestimate how much physical and mental exercise this breed genuinely requires.",
+      "new": "Without constant human presence and engagement, a Havanese gets bored and anxious quickly, and chewing becomes a self-soothing outlet. Despite their small size, they have an active, curious mind that demands stimulation, and an under-occupied dog will redirect that energy onto furniture, shoes, and baseboards. Owners often underestimate how much physical and mental exercise this breed needs, partly because of the low-shedding, silky coat."
+    },
+    {
+      "id": "67921cba-57e5-4144-908d-6b63c25d4c96",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Havanese were bred for centuries as lap companions to Cuban aristocracy, literally living in close physical contact with their owners at nearly all times — solitude is genuinely foreign to their genetic wiring. Unlike working breeds that spent time independently in kennels or fields, the Havanese has no historical context for being alone in a confined space. This deep-seated need for human proximity means a closed crate can trigger genuine distress rather than the mild protest seen in more independent breeds.",
+      "new": "A closed crate can trigger genuine distress in a Havanese rather than the mild protest seen in more independent breeds. Solitude is foreign to their wiring, and the deep need for human proximity makes confinement away from the family feel wrong. Unlike working breeds that spent time independently in kennels or fields, this dog has no background for being alone in a confined space."
+    },
+    {
+      "id": "caf18caf-dcac-4103-87bf-5530279bfb96",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, meaning their primary drive is human connection rather than earth work — but their terrier-adjacent toy breed genetics give them a playful, exploratory curiosity that can easily manifest as digging when bored or understimulated. Unlike working breeds, Havanese dig almost exclusively out of entertainment or anxiety rather than prey drive, making the behavior highly responsive to environmental enrichment. Their low-to-the-ground build and lively, mischievous temperament means they treat soil and garden beds as interactive play surfaces when their social needs aren't fully met.",
+      "new": "Boredom or anxiety is behind nearly all Havanese digging, which is why the behavior responds so well to environmental enrichment. Their primary drive is human connection rather than earth work, but a playful, exploratory curiosity, with some terrier-adjacent toy breed genetics, can easily turn into digging when they're understimulated. Their low-to-the-ground build and lively, mischievous temperament lead them to treat soil and garden beds as interactive play surfaces when their social needs aren't fully met."
+    },
+    {
+      "id": "07adfacc-a06b-48c4-8430-1994f261e0c3",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, not as herding dogs, so true herding instinct is largely absent from their genetic makeup. However, their lively, playful temperament and high sensitivity to movement — traits that made them excellent entertainers and lapdogs — can translate into chasing and nipping at fast-moving feet, particularly in puppies exploring their environment. This behavior in Havanese is almost always rooted in play drive and attention-seeking rather than any genuine herding impulse.",
+      "new": "Chasing and nipping at fast-moving feet in a Havanese comes from play drive and attention-seeking, not any genuine herding impulse, since true herding instinct is largely absent. A lively, playful temperament and high sensitivity to movement, traits that made them excellent entertainers and lapdogs, make flying ankles hard to resist. It shows up most in puppies exploring their environment."
+    },
+    {
+      "id": "0ec3982d-7cad-4114-9831-054429767f6e",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Havanese were bred in Cuba as companion dogs for aristocratic families, selected specifically to be entertaining, alert, and constantly engaged with their people — which translates directly into a dog that seeks stimulation relentlessly and struggles to self-regulate when bored or overstimulated. Their bichon-type lineage also carries a naturally exuberant, bouncy temperament that was never bred out because it was considered charming in a lap entertainer. Unlike working breeds that have an 'off switch' tied to task completion, Havanese arousal cycles are driven almost entirely by social cues, meaning a laughing or excited owner can ramp them up in seconds.",
+      "new": "A dog that seeks stimulation relentlessly and struggles to self-regulate when bored or overstimulated is what you get from a Havanese selected to be entertaining, alert, and constantly engaged with people. Their bichon-type lineage adds a naturally exuberant, bouncy temperament that was never bred out because it was considered charming in a lap entertainer. Unlike working breeds with an 'off switch' tied to task completion, Havanese arousal cycles are driven almost entirely by social cues, so a laughing or excited owner can ramp them up in seconds."
+    },
+    {
+      "id": "5edc7750-1088-480c-8f6c-666ff91ed001",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Havanese were bred for centuries as lap companions to Cuban aristocracy, selected specifically for their ability to solicit human attention and affection. Their entire genetic purpose revolves around human connection, making greeting behaviors like jumping an intensely hardwired impulse rather than a casual habit. Unlike working breeds that can redirect energy into tasks, the Havanese's primary 'job' is charming people — and jumping is simply them doing exactly what their lineage optimized them to do.",
+      "new": "Greeting behaviors like jumping are an intensely hardwired impulse in a Havanese rather than a casual habit. Their entire genetic purpose revolves around human connection, and they were selected for the ability to solicit attention and affection. Unlike working breeds that can redirect energy into tasks, their primary 'job' is charming people, and jumping is simply them doing exactly what their lineage optimized them to do."
+    },
+    {
+      "id": "5e40bbfd-ed55-4857-9a65-027d4ef5b2cb",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Havanese were bred as companion dogs to Cuban aristocracy, designed to stay close to their owners and be highly socially engaged — but this same trait makes them intensely curious about every person, dog, and smell in their environment. Their small size often leads owners to underestimate the pulling behavior, allowing it to become habitual before it's addressed. Additionally, Havanese have a lively, energetic temperament that can surge forward on leash as an expression of enthusiasm rather than dominance or prey drive.",
+      "new": "Intense curiosity about every person, dog, and smell is what drives a Havanese forward on walks, the flip side of being so socially engaged and wanting to stay close to people. Their small size leads owners to underestimate the pulling, so it becomes habitual before it's addressed. A lively, energetic temperament also makes them surge ahead out of enthusiasm rather than dominance or prey drive."
+    },
+    {
+      "id": "6a1faf2a-fa10-4a3a-beab-e0cc81c53c70",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, selectively developed to be highly interactive, playful, and socially engaged with humans — this close-contact orientation means their default mode of interaction is physical, including mouthing. Their circus performance history also reinforced animated, mouthy play behaviors that were rewarded rather than redirected for generations. Additionally, Havanese retain strong neoteny (puppy-like traits into adulthood), meaning playful mouthing can persist well beyond the typical puppy window if not addressed early.",
+      "new": "Physical interaction, mouthing included, is the Havanese's default mode because they're so highly interactive, playful, and socially engaged with humans. Their circus performance history also reinforced animated, mouthy play that was rewarded rather than redirected for generations. They also retain strong neoteny (puppy-like traits into adulthood), so playful mouthing can persist well beyond the typical puppy window if not addressed early."
+    },
+    {
+      "id": "9c9a124e-300e-4a97-87c8-238c38c3c325",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Havanese were bred for centuries as lap companions in Cuban aristocratic households, meaning they were historically kept indoors and tolerated eliminating in small, confined spaces — a habit deeply embedded in the breed's domestic history. Their tiny bladders and fast metabolisms mean they physically cannot hold urine as long as larger breeds, creating a physiological disadvantage before training even begins. Additionally, Havanese are highly sensitive dogs who bond intensely with their owners, making them prone to anxiety-based accidents when routines shift or when left alone.",
+      "new": "Tiny bladders and fast metabolisms mean a Havanese physically cannot hold urine as long as larger breeds, a disadvantage before training even begins. Centuries indoors as lap companions, tolerating elimination in small, confined spaces, are a habit embedded in the breed's domestic history. They're also highly sensitive dogs who bond intensely with their owners, which makes them prone to anxiety-based accidents when routines shift or when left alone."
+    },
+    {
+      "id": "5ad004dc-9e92-4235-94f9-97d40d6fc0e8",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Havanese were bred as companion and alert dogs for Cuban aristocracy, making them highly attuned to their owner's emotional state and sensitive to environmental changes — a combination that can easily tip into over-arousal at stimuli. Their strong social bonding drive means they often perceive unknown dogs or strangers as potential threats to their tight-knit family unit, triggering alarm barking and lunging. Additionally, their small size means they are frequently over-handled, under-socialized at ground level, and accustomed to being carried past triggers, which prevents them from ever developing confident coping skills.",
+      "new": "A Havanese is highly attuned to its owner's emotional state and sensitive to environmental changes, a combination that can easily tip into over-arousal at stimuli, a trait that comes from their companion and alert-dog roots. Their strong social bonding drive means they often see unknown dogs or strangers as threats to the tight-knit family unit, triggering alarm barking and lunging. Their small size also means they are frequently over-handled, under-socialized at ground level, and carried past triggers, which prevents them from ever developing confident coping skills."
+    },
+    {
+      "id": "37a8b8bb-80d8-4250-bee3-515e0e707bd9",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, meaning their entire purpose was to stay close to their people — but this social dependency can paradoxically backfire when the dog becomes more interested in greeting strangers, other dogs, or novel stimuli than returning to their owner. Their highly sociable and curious temperament means the environment itself becomes enormously rewarding, easily outcompeting the owner's recall cue. Unlike working breeds bred to defer to handler direction, Havanese were never selected for distance responsiveness or off-leash compliance.",
+      "new": "The environment itself becomes enormously rewarding to a sociable, curious Havanese, easily outcompeting the owner's recall cue. Their social dependency can paradoxically backfire, because a dog who loves people may be more interested in greeting strangers, other dogs, or novel stimuli than in returning to you. Unlike working breeds bred to defer to handler direction, Havanese were never selected for distance responsiveness or off-leash compliance."
+    },
+    {
+      "id": "97fda77d-d8ce-464a-a8c2-e12e440abb92",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Havanese were bred as companion dogs for Cuban aristocracy, meaning they were historically kept in close quarters with their owners and often treated as prized possessions themselves — a dynamic that can foster a strong sense of personal ownership over objects and spaces. Their deeply bonded, velcro-dog temperament means they form intense attachments not just to people but to high-value items associated with comfort and security. While they lack the guarding instincts of working breeds, their sensitivity and social awareness make them quick to learn that certain resources are worth protecting when household dynamics feel inconsistent or unpredictable.",
+      "new": "A strong sense of personal ownership over objects and spaces can develop in a Havanese, a dog historically kept in close quarters and often treated as a prized possession itself. Their deeply bonded, velcro-dog temperament means they form intense attachments not just to people but to high-value items associated with comfort and security. While they lack the guarding instincts of working breeds, their sensitivity and social awareness make them quick to learn that certain resources are worth protecting when household dynamics feel inconsistent or unpredictable."
+    },
+    {
+      "id": "f2fdf799-f012-4f4d-aabf-afe0d97deaed",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Havanese were bred for centuries as companion dogs to Cuban aristocracy, living in close physical proximity to their owners virtually around the clock — their entire genetic purpose is human attachment. Unlike working breeds that have independent tasks to occupy their minds, the Havanese brain is literally wired to orient toward and monitor people, making solitude feel profoundly unnatural to them. This velcro-dog tendency means even brief absences can trigger a stress response that working breeds might not experience until separations are much longer.",
+      "new": "Solitude feels profoundly unnatural to a Havanese, whose brain is literally wired to orient toward and monitor people. Human attachment is their entire genetic purpose, and unlike working breeds with independent tasks to occupy their minds, they have nothing else to anchor them. This velcro-dog tendency means even brief absences can trigger a stress response that working breeds might not experience until separations are much longer."
+    }
+  ]
+}

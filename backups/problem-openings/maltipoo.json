@@ -1,0 +1,113 @@
+{
+  "breed_slug": "maltipoo",
+  "breed_name": "Maltipoo",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:54.414Z",
+  "sections": [
+    {
+      "id": "a1f9b81a-117c-4862-9029-3a1a57a546ac",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Maltipoos inherit the Maltese's tendency toward wariness and alarm reactivity, combined with the Poodle's sharp intelligence and sensitivity to environmental stimuli — a combination that can produce a dog who quickly learns that offensive displays keep other dogs at a distance. Their small size means they frequently experience being rushed, loomed over, or overwhelmed by larger dogs, which accelerates the development of defensive aggression as a coping strategy. Because both parent breeds were historically kept in close human company rather than canine packs, Maltipoos often lack the social fluency needed to communicate comfortably with unfamiliar dogs.",
+      "new": "A Maltipoo that snaps, lunges, or snarls at other dogs has usually learned that offensive displays keep them away. The Maltese side brings wariness and alarm reactivity, and the Poodle side adds sharp intelligence and sensitivity to environmental stimuli, so these dogs pick up quickly on what works. Their small size means they are frequently rushed, loomed over, or overwhelmed by larger dogs, which speeds up the development of defensive aggression as a coping strategy. Because both parent breeds spent their history in close human company rather than canine packs, Maltipoos often lack the social fluency to communicate comfortably with unfamiliar dogs."
+    },
+    {
+      "id": "54e33de3-fcd1-4026-a4e5-e508a71fd921",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Maltipoos inherit vocal tendencies from both parent breeds — Maltese were historically bred as companion watchdogs for Sicilian nobility and are hardwired to alert on any environmental change, while Poodles are highly sensitive, intelligent dogs that vocalize to communicate frustration, boredom, or excitement. This double-dose of alert and communication-driven barking means Maltipoos are not just reactive, they are mentally wired to flag stimuli and expect a response. Their small size also amplifies perceived threat sensitivity, meaning ordinary triggers like mailmen or passing cars register as high-alert events.",
+      "new": "Ordinary triggers like mailmen or passing cars register as high-alert events for a Maltipoo, because a small dog is more sensitive to perceived threats. Both parent breeds feed the habit: the Maltese is a companion watchdog hardwired to alert on any environmental change, while Poodles are highly sensitive, intelligent dogs that vocalize to communicate frustration, boredom, or excitement. That double dose of alert and communication-driven barking means Maltipoos are not just reactive, they are mentally wired to flag stimuli and expect a response."
+    },
+    {
+      "id": "960146a5-2530-4c4e-9b12-c1e29f0c00a9",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Maltipoos inherit the Poodle's exceptionally high intelligence and need for mental stimulation, meaning an under-stimulated Maltipoo will redirect that cognitive energy into destructive outlets like chewing. The Maltese lineage contributes a strong human-bonding drive, making these dogs especially prone to separation anxiety — one of the primary triggers for destructive chewing episodes. Unlike working breeds that chew from prey drive, Maltipoos chew almost exclusively from boredom, anxiety, or insufficient enrichment rather than instinct.",
+      "new": "An under-stimulated Maltipoo redirects its mental energy into destructive outlets like chewing, and that comes from the Poodle's exceptionally high intelligence and need for mental stimulation. A strong human-bonding drive from the Maltese side also makes these dogs especially prone to separation anxiety, one of the primary triggers for destructive chewing episodes. Unlike working breeds that chew from prey drive, Maltipoos chew almost exclusively from boredom, anxiety, or insufficient enrichment rather than instinct."
+    },
+    {
+      "id": "2bd66e20-d2d5-4f3f-9db6-f0109327f423",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Maltipoos inherit strong human-attachment drives from both parent breeds — the Maltese was historically bred as a companion lap dog for nobility, while the Poodle was bred for close working partnership with humans, making both lines deeply wired for constant human proximity. This combination produces a dog that experiences crate confinement not as neutral rest, but as genuine social deprivation, often triggering anxiety responses faster and more intensely than working or independent breeds. Their small size also means owners frequently skip crate training entirely and allow free roaming, which means many Maltipoos reach adulthood having never developed any tolerance for solitude.",
+      "new": "To a Maltipoo, a closed crate feels like genuine social deprivation rather than neutral rest, and anxiety often kicks in faster and more intensely than in working or independent breeds. Both parent lines are deeply wired for constant human proximity: the Maltese as a lap companion, the Poodle as a close working partner. Small size adds to the trouble, since owners frequently skip crate training entirely and allow free roaming, so many Maltipoos reach adulthood having never developed any tolerance for solitude."
+    },
+    {
+      "id": "8eec3962-4a88-4a58-801f-641fa1c99ec6",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Maltipoos inherit digging tendencies primarily from their Poodle lineage, as Poodles were originally bred as water retrievers who used their paws actively to navigate terrain and retrieve game. The Maltese side contributes a terrier-adjacent boldness and curiosity that, when combined with the Poodle's high intelligence and low boredom threshold, produces a dog that turns the yard into a problem-solving outlet. Unlike purpose-bred diggers such as terriers, Maltipoo digging is most often anxiety- or boredom-driven rather than instinctually compulsive, making it highly responsive to environmental changes.",
+      "new": "Boredom or anxiety is behind most Maltipoo digging, which is why the yard often becomes a problem-solving outlet. The habit comes mainly from the Poodle side, a water retriever's lineage of using its paws actively to navigate terrain and retrieve game. The Maltese side adds a terrier-adjacent boldness and curiosity, which combines with the Poodle's high intelligence and low boredom threshold. Unlike purpose-bred diggers such as terriers, Maltipoos rarely dig from compulsive instinct, so the behavior is highly responsive to environmental changes."
+    },
+    {
+      "id": "b5861fc0-766f-4153-a10d-18523df21280",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Maltipoos inherit their Poodle parent's high intelligence and working-dog energy, which can manifest as a need to 'do a job' when that energy isn't properly channeled — and nipping at moving feet becomes a self-rewarding outlet. The Maltese side contributes a surprisingly feisty, alert temperament that was historically bred to be a bold companion, meaning these small dogs are not as purely docile as their fluffy appearance suggests. While neither parent breed is a true herding dog, the Poodle's history as an active retrieving and performance breed means Maltipoos can develop motion-triggered nipping behavior when under-stimulated or over-aroused.",
+      "new": "Nipping at moving feet becomes a self-rewarding outlet for a Maltipoo whose energy isn't properly channeled, because the Poodle side's high intelligence and working-dog energy creates a need to 'do a job.' The Maltese side contributes a surprisingly feisty, alert, bold temperament, so these small dogs are not as purely docile as their fluffy appearance suggests. Neither parent breed is a true herding dog, but the Poodle's background as an active retrieving and performance breed means Maltipoos can develop motion-triggered nipping when under-stimulated or over-aroused."
+    },
+    {
+      "id": "b1444eb1-0f23-4db9-a514-710913f28d31",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Maltipoos inherit competing drives from two very different parent breeds — the Maltese's alert, people-focused temperament and the Poodle's high-octane working intelligence that was bred to retrieve and problem-solve under pressure. Poodles, particularly Miniature and Toy varieties, carry a significant energy load and a brain that demands constant stimulation, and that cognitive restlessness passes strongly into the Maltipoo mix. The result is a small dog with a surprisingly large mental engine, prone to spinning out into zoomies, demand barking, and impulsive jumping when that engine isn't properly channeled.",
+      "new": "Zoomies, demand barking, and impulsive jumping show up when a small dog with a surprisingly large mental engine isn't given a way to channel it. Two very different parent breeds create competing drives: the Maltese's alert, people-focused temperament and the Poodle's high-octane working intelligence, suited to retrieving and problem-solving under pressure. Poodles, particularly Miniature and Toy varieties, carry a significant energy load and a brain that demands constant stimulation, and that cognitive restlessness passes strongly into the Maltipoo mix."
+    },
+    {
+      "id": "b9fdee3b-d40d-43a5-8229-86b2e4008650",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Maltipoos inherit the Maltese's centuries-long role as a devoted lap companion bred specifically to seek human affection and physical closeness, making proximity to faces and bodies a deeply wired instinct. The Poodle side compounds this with high social intelligence and an eagerness to interact that can quickly translate into exuberant greeting behavior. Because their small size means jumping rarely causes immediate consequences for owners, the behavior gets reinforced far longer than it would in a larger breed.",
+      "new": "Getting close to faces and bodies is a deeply wired instinct in a Maltipoo, thanks to the Maltese's long role as a devoted lap companion that seeks human affection and physical closeness. The Poodle side compounds this with high social intelligence and an eagerness to interact that quickly translates into exuberant greeting behavior. Because small size means jumping rarely causes immediate consequences for owners, the behavior gets reinforced far longer than it would in a larger breed."
+    },
+    {
+      "id": "9f20a08a-a1e5-42d9-bef6-4613f3c86b57",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Maltipoos inherit curiosity and alertness from both the Maltese and Poodle lines — the Poodle especially was bred as an active working retriever with high environmental engagement, meaning the dog is wired to investigate every scent and movement in its path. The Maltese side contributes a companion-driven boldness that, despite the small frame, produces a dog with outsized confidence about where it wants to go. This combination creates a small dog that pulls with surprising persistence, driven more by sensory enthusiasm than physical strength.",
+      "new": "Sensory enthusiasm, more than physical strength, is what makes a Maltipoo pull with such surprising persistence. Curiosity and alertness come from both lines, and the Poodle especially, an active working retriever with high environmental engagement, leaves the dog wired to investigate every scent and movement in its path. The Maltese side contributes a companion-driven boldness that, despite the small frame, produces outsized confidence about where the dog wants to go."
+    },
+    {
+      "id": "fb2eb56f-9da6-4772-a047-496030ec7fd5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Maltipoos inherit playful, mouthy tendencies from the Poodle side, which was bred as an active retrieving breed that used its mouth constantly during work. The Maltese contribution adds a terrier-adjacent feistiness and a low frustration tolerance, meaning Maltipoos can escalate to nipping quickly when overstimulated or ignored. As a companion-focused hybrid, they are also highly attuned to human reactions, which means any attention — even negative — received after a nip reinforces the behavior rapidly.",
+      "new": "Quick escalation to nipping is common in an overstimulated or ignored Maltipoo, because the Maltese contribution adds a terrier-adjacent feistiness and a low frustration tolerance. The mouthy, playful streak comes from the Poodle side, whose retrieving background meant using its mouth constantly during work. As a companion-focused hybrid, the Maltipoo is also highly attuned to human reactions, so any attention, even negative, received after a nip reinforces the behavior rapidly."
+    },
+    {
+      "id": "07770e07-fd11-4c94-8299-17cd63f42d37",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Maltipoos inherit the Maltese's notoriously small bladder capacity and the Poodle's heightened sensitivity to environment and routine changes, making consistent potty habits genuinely harder to establish than in larger or more stoic breeds. The Maltese lineage was bred as a pampered lap companion for centuries, which means they were historically tolerated indoors with minimal consequence — a behavioral legacy that reduces their innate drive to seek an outdoor elimination spot. Additionally, their small size means accidents are physically easier to hide under furniture or in corners, which delays owner detection and interrupts the feedback loop needed for reliable training.",
+      "new": "Consistent potty habits are genuinely harder to establish in a Maltipoo than in larger or more stoic breeds, partly because of the Maltese's notoriously small bladder capacity and partly because the Poodle's heightened sensitivity to environment makes routine changes disruptive. A pampered lap-dog legacy means the Maltese line was historically tolerated indoors with minimal consequence, which reduces the innate drive to seek an outdoor elimination spot. Small size makes accidents physically easier to hide under furniture or in corners, which delays owner detection and interrupts the feedback loop needed for reliable training."
+    },
+    {
+      "id": "4ad78d79-46c6-4166-ae25-d2c19cb3ec6b",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Maltipoos inherit the Maltese's history as a companion lap dog bred to be hyper-attuned to their owner's emotional state, combined with the Poodle's high intelligence and sensitivity to environmental stimuli — a pairing that produces a dog who notices everything and has strong feelings about it. The Poodle lineage also contributes a working-dog vigilance that was never designed for urban environments packed with strangers, dogs, and unpredictable noise. This blend creates a small dog with a disproportionately large arousal response, often triggering explosive barking, lunging, or spinning toward triggers that larger, more stoic breeds would simply ignore.",
+      "new": "A Maltipoo notices everything and has strong feelings about it, so a disproportionately large arousal response often triggers explosive barking, lunging, or spinning toward things that larger, more stoic breeds would simply ignore. The Maltese side is hyper-attuned to its owner's emotional state, and the Poodle side adds high intelligence and sensitivity to environmental stimuli. The Poodle lineage also brings a working-dog vigilance that was never designed for urban environments packed with strangers, dogs, and unpredictable noise."
+    },
+    {
+      "id": "6ee04340-acee-4ca7-921e-850c00f92d4c",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Maltipoos inherit a potent mix of Maltese companion-dog loyalty and Poodle intelligence, which creates a dog that is highly engaged with its environment and capable of independently problem-solving — meaning it will weigh whether coming back to you is worth interrupting something more interesting. The Poodle side in particular was bred for independent fieldwork and scent-driven focus, so when a Maltipoo locks onto a smell, a squirrel, or another dog, their recall reliability can collapse entirely. Unlike a working retriever bred to return, neither the Maltese nor the Poodle ancestry hardwired a strong 'return to handler' instinct.",
+      "new": "When a Maltipoo locks onto a smell, a squirrel, or another dog, recall reliability can collapse entirely. Maltese companion-dog loyalty and Poodle intelligence produce a dog that is highly engaged with its environment and capable of problem-solving independently, so it weighs whether coming back is worth interrupting something more interesting. The Poodle side in particular brings a scent-driven focus suited to independent fieldwork. Unlike a working retriever bred to return, neither the Maltese nor the Poodle ancestry hardwired a strong 'return to handler' instinct."
+    },
+    {
+      "id": "1b7e983a-c083-4dc5-a562-1727883db63f",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Maltipoos inherit traits from both the Maltese, a companion breed historically prized as a precious lapdog by nobility, and the Poodle, a highly intelligent working breed with strong object-possession instincts from retrieving. This combination creates a dog that forms intense emotional attachments to both people and possessions, and whose Poodle-side intelligence allows them to quickly learn that guarding behavior 'works' to keep resources secure. Additionally, their small size means they are frequently handled, moved, or have items taken from them by well-meaning owners, which can accelerate the development of guarding as a self-protective response.",
+      "new": "A Maltipoo forms intense emotional attachments to both people and possessions, and its Poodle-side intelligence lets it learn quickly that guarding 'works' to keep resources secure. The Poodle brings strong object-possession instincts from retrieving, while the Maltese adds the precious-lapdog attachment to people. Small size makes things worse, since well-meaning owners frequently handle and move these dogs or take items from them, which can accelerate the development of guarding as a self-protective response."
+    },
+    {
+      "id": "aac87f5b-9c43-464b-8591-2a0589d717ab",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Maltipoos inherit intense human-attachment drives from both parent breeds — Maltese were specifically bred for centuries as lap companions to royalty, existing solely to be with their person, while Poodles are highly sensitive, emotionally attuned working dogs that read human emotion and bond deeply. This double dose of velcro-dog genetics means the Maltipoo has virtually no independent behavioral baseline to fall back on when left alone. Their small size also means they were rarely given the space or expectation to self-regulate, reinforcing the idea that constant proximity to humans is their natural state.",
+      "new": "With virtually no independent behavioral baseline to fall back on, a Maltipoo left alone has little to steady it. Velcro-dog genetics arrive from both sides: the Maltese, long kept as a lap companion that existed solely to be with its person, and the Poodle, a highly sensitive, emotionally attuned dog that reads human emotion and bonds deeply. Small size adds to the problem, since these dogs were rarely given the space or expectation to self-regulate, which reinforces the idea that constant proximity to humans is their natural state."
+    }
+  ]
+}

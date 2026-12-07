@@ -1,0 +1,113 @@
+{
+  "breed_slug": "greyhound",
+  "breed_name": "Greyhound",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:16:57.637Z",
+  "sections": [
+    {
+      "id": "6b645caa-439d-43b7-9ffa-4e4ec6ec3967",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Greyhounds were selectively bred for thousands of years to chase and catch prey at high speed, and small, fast-moving dogs can trigger this deeply ingrained prey drive almost involuntarily. Many Greyhounds — particularly ex-racing dogs — were raised in kennel environments with minimal socialization to dogs outside their racing pack, meaning unfamiliar dogs of different sizes and body language feel threatening or like quarry. Unlike true aggression rooted in fear or dominance, Greyhound dog-on-dog reactivity is frequently a predatory response, which makes it biologically compelling and harder to override with standard obedience.",
+      "new": "A small, fast-moving dog can set off a Greyhound's prey drive almost involuntarily, and what looks like aggression is often a chase response. Many Greyhounds, particularly ex-racing dogs, were raised in kennels with minimal socialization to dogs outside their racing pack, so unfamiliar dogs of different sizes and body language feel threatening or like quarry. Unlike true aggression rooted in fear or dominance, Greyhound dog-on-dog reactivity is frequently predatory, which makes it biologically compelling and harder to override with standard obedience. Selective breeding for high-speed pursuit left that drive deeply ingrained."
+    },
+    {
+      "id": "84dd41d9-d6db-46f2-a4f4-c3d5c1ac7171",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Greyhounds were selectively bred for thousands of years to hunt by sight and chase in near-silence, communicating minimally during the hunt to avoid alerting prey. Unlike herding or guarding breeds, excessive vocalization was actively undesirable in their working role, making chronic barking genuinely atypical for the breed. When barking does occur, it is almost always rooted in a specific trigger — anxiety from kennel-to-home transition in ex-racers, sighting prey animals, or social excitement — rather than a generalized habit.",
+      "new": "Chronic barking is genuinely atypical in Greyhounds, which are naturally quiet dogs. A sight hunter's near-silent style, with minimal communication so prey isn't alerted, left excessive vocalization with no place in the breed's job, unlike herding or guarding breeds. When barking does occur, it is almost always rooted in a specific trigger rather than a generalized habit: anxiety from the kennel-to-home transition in ex-racers, sighting prey animals, or social excitement."
+    },
+    {
+      "id": "016171d4-bdeb-48de-a123-bdac38997514",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Greyhounds were bred for centuries as coursing and racing dogs, spending most of their working lives in kennels or crates with little environmental enrichment, which means they have almost no learned history of appropriate solo behavior in a home setting. When retired racing Greyhounds transition to domestic life, the sudden freedom combined with unfamiliar objects, textures, and sounds triggers anxiety-driven oral exploration. Their deep-chested, lean physique also means they carry more nervous energy than their calm reputation suggests, and an under-stimulated Greyhound will redirect that tension through their jaw.",
+      "new": "Anxiety-driven oral exploration is what usually sits behind a Greyhound's chewing, especially in retired racers. Coming from kennels or crates with little enrichment, they have almost no learned history of appropriate solo behavior at home, and the sudden freedom plus unfamiliar objects, textures, and sounds sets off the chewing. Their deep-chested, lean physique also carries more nervous energy than their calm reputation suggests, and an under-stimulated Greyhound will redirect that tension through the jaw."
+    },
+    {
+      "id": "8d345d36-a271-4dde-aa89-760db6d960a8",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Greyhounds spent their working lives in kennel environments but were never conditioned to small, enclosed spaces — rather, they were kept in open runs and released for racing, meaning confinement without an exit option is genuinely novel and stressful for them. As a sighthound bred for explosive speed, Greyhounds have a deeply ingrained instinct to flee perceived threats, and a locked crate can trigger a panic response that mimics a prey animal trapped with no escape route. The majority of pet Greyhounds are ex-racers who spent formative years in communal kennel housing, meaning solitary confinement compounds both the spatial and social stress simultaneously.",
+      "new": "Confinement without an exit option is genuinely novel and stressful for a Greyhound, because racing kennels kept them in open runs and released them to race rather than conditioning them to small, enclosed spaces. As a sighthound built for explosive speed, a Greyhound has a deeply ingrained instinct to flee perceived threats, and a locked crate can trigger a panic response that mimics a prey animal trapped with no escape route. Most pet Greyhounds are ex-racers who spent formative years in communal kennel housing, so solitary confinement compounds both the spatial and social stress simultaneously."
+    },
+    {
+      "id": "0458383c-b658-4b4b-91cb-53946da701ef",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Greyhounds were bred for centuries to course prey across open terrain, and many retain a strong instinct to create a cool, body-shaped resting hollow — a behavior deeply rooted in their sighthound ancestors who would scrape out shallow dens in the earth for thermoregulation. Their notably thin skin, extremely low body fat, and minimal insulating coat make them acutely sensitive to surface temperature, meaning they dig not out of boredom or prey drive but in a genuine attempt to reach cooler or warmer ground. Additionally, retired racing Greyhounds may dig along fence lines driven by residual prey-chasing urges triggered by movement glimpsed through or beyond the fence.",
+      "new": "Thin skin, extremely low body fat, and a minimal insulating coat make Greyhounds acutely sensitive to surface temperature, so they dig not out of boredom or prey drive but in a genuine attempt to reach cooler or warmer ground. Many also retain a strong instinct to create a cool, body-shaped resting hollow, a behavior rooted in sighthound ancestors who scraped out shallow dens in the earth for thermoregulation. Retired racing Greyhounds may additionally dig along fence lines, driven by residual prey-chasing urges triggered by movement glimpsed through or beyond the fence."
+    },
+    {
+      "id": "0119ab42-812f-44bc-9e92-56ec0b7f643f",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Greyhounds are sighthounds bred exclusively for straight-line pursuit of fast-moving prey using explosive speed, not the sustained circling and nipping patterns that define herding behavior. However, ex-racing Greyhounds who were never socialized to moving humans in home environments can occasionally redirect their chase drive toward ankles and feet, triggering a prey-response to erratic, fast-moving targets rather than true herding instinct. This is fundamentally a misfire of their deeply ingrained pursuit drive, not a dominance or herding behavior, which makes it distinctly different from breeds like Border Collies who nip to control movement.",
+      "new": "Ankle nipping in a Greyhound is not herding, since straight-line pursuit of fast-moving prey is nothing like the sustained circling and nipping that define herding behavior. Still, ex-racing Greyhounds who were never socialized to moving humans in home environments can occasionally redirect their chase drive toward ankles and feet, responding as prey-chasers to erratic, fast-moving targets. It is fundamentally a misfire of their deeply ingrained pursuit drive, not a dominance or herding behavior, which makes it distinctly different from breeds like Border Collies who nip to control movement."
+    },
+    {
+      "id": "4766e297-1aa8-4580-bfac-98316d855433",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Greyhounds were selectively bred for thousands of years to explode into full-speed pursuit the instant they spotted prey, requiring zero deliberate thought before launching into action — impulsivity is literally hardwired into their hunting style. Unlike other sighthounds that stalk and stalk, Greyhounds are coursing dogs built for one thing: immediate, explosive reaction to visual movement. What looks like 'hyperactivity' is almost always a dog that has gone from kennel life or track life to a home environment with no framework for managing that coiled, reactive energy.",
+      "new": "Impulsivity is literally hardwired into the Greyhound, a coursing dog built for immediate, explosive reaction to visual movement and requiring zero deliberate thought before launching into action. Unlike other sighthounds that stalk and stalk, Greyhounds go from standing to full speed in an instant. What looks like 'hyperactivity' is almost always a dog that has gone from kennel life or track life to a home environment with no framework for managing that coiled, reactive energy."
+    },
+    {
+      "id": "6484bf0f-b769-4020-bbb8-1cf46c188f86",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Greyhounds were bred for centuries as sight hounds working in close partnership with humans, and many have spent significant time in racing kennels where human contact was a rare and highly exciting event. When a greyhound finally greets a person, that pent-up social excitement can overflow into jumping, particularly in ex-racers who were not socialized as household pets during their formative months. Their lean, tall build makes this behavior especially problematic, as even a gentle jump from a 70-pound greyhound can knock over children or elderly individuals.",
+      "new": "Pent-up social excitement is what usually sends a Greyhound up on people. Many have spent significant time in racing kennels where human contact was a rare and highly exciting event, so when a greyhound finally greets a person, that excitement can overflow into jumping, particularly in ex-racers who were not socialized as household pets during their formative months. Their lean, tall build makes this especially problematic, as even a gentle jump from a 70-pound greyhound can knock over children or elderly individuals, and their close partnership with humans as sight hounds only adds to the enthusiasm."
+    },
+    {
+      "id": "c7efc22f-6f9c-496f-bb5c-6d3b4accce2d",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Greyhounds were bred for centuries to chase prey at speeds up to 45 mph, hardwiring them with an explosive prey drive and a body built to surge forward the moment movement catches their eye. Unlike herding or working breeds that learned to defer to human direction, sighthounds operated largely independently in the field — locking onto a target and committing with zero hesitation. This self-directed, forward-momentum instinct translates directly to leash pulling, especially when a squirrel, cyclist, or even a blowing leaf triggers that ancient chase response.",
+      "new": "A body built to surge forward the moment movement catches the eye is what drives a Greyhound's pulling on leash, backed by an explosive prey drive and the ability to run up to 45 mph. Sighthounds operated largely independently in the field, locking onto a target and committing with zero hesitation, unlike herding or working breeds that learned to defer to human direction. That self-directed, forward-momentum instinct translates directly to leash pulling, especially when a squirrel, cyclist, or even a blowing leaf triggers the ancient chase response."
+    },
+    {
+      "id": "49a0e117-5f4d-47d1-aadf-9826cec779a1",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Greyhounds were bred exclusively for sight-based pursuit and coursing, not for any close-contact work with humans, which means mouthing and nipping are not deeply ingrained in their genetic drives the way they are in herding or terrier breeds. However, ex-racing Greyhounds in particular were often kenneled with limited handling as puppies, meaning they may mouth or nip out of social inexperience rather than predatory instinct. Their long, sensitive muzzles and fine-boned jaws also mean they may use their mouths exploratorily when discovering tactile social bonding for the first time.",
+      "new": "Mouthing and nipping are not deeply ingrained in Greyhounds the way they are in herding or terrier breeds, since sight-based pursuit and coursing involved no close-contact work with humans. When it does happen, ex-racing Greyhounds in particular were often kenneled with limited handling as puppies, so they may mouth or nip out of social inexperience rather than predatory instinct. Their long, sensitive muzzles and fine-boned jaws also mean they may use their mouths exploratorily when discovering tactile social bonding for the first time."
+    },
+    {
+      "id": "391818fc-7511-4628-8df9-f6294dde5851",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Most Greyhounds entering homes come directly from racing kennels where they lived in crates and were released on a strict schedule to eliminate on specific surfaces — typically sand or dirt tracks — meaning they have almost no concept of house manners or the distinction between indoors and outdoors. Their racing background also means they were never taught to signal or ask to go out, so new owners receive zero warning before an accident occurs. Additionally, Greyhounds have an unusually low body fat percentage and thin skin, making them reluctant to go outside in cold or wet weather, which creates inconsistent elimination habits early in the training process.",
+      "new": "Almost no concept of house manners is the starting point for most Greyhounds entering homes, since they come directly from racing kennels where they lived in crates and were released on a strict schedule to eliminate on specific surfaces, typically sand or dirt tracks. They were also never taught to signal or ask to go out, so new owners receive zero warning before an accident occurs. Additionally, Greyhounds have an unusually low body fat percentage and thin skin, making them reluctant to go outside in cold or wet weather, which creates inconsistent elimination habits early in the training process."
+    },
+    {
+      "id": "0d3dac0d-7f9f-4b9c-8bf6-98f64ce24cc6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Greyhounds were selectively bred for thousands of years to chase and catch prey based almost entirely on visual movement cues, giving them one of the strongest sight-driven prey responses of any breed. This hardwired visual sensitivity means fast-moving or erratic stimuli — cyclists, joggers, squirrels, or small dogs — can trigger an explosive reactive response that bypasses rational thought almost instantly. Most racing and ex-racing Greyhounds also spent the majority of their early lives in kennel environments with minimal exposure to the chaotic sights and sounds of everyday suburban life, leaving significant socialization gaps that compound this instinct-driven reactivity.",
+      "new": "One of the strongest sight-driven prey responses of any breed is behind a Greyhound's reactivity. This hardwired visual sensitivity means fast-moving or erratic stimuli, such as cyclists, joggers, squirrels, or small dogs, can trigger an explosive reaction that bypasses rational thought almost instantly. Most racing and ex-racing Greyhounds also spent the majority of their early lives in kennels with minimal exposure to the chaotic sights and sounds of everyday suburban life, leaving significant socialization gaps that compound this instinct-driven reactivity."
+    },
+    {
+      "id": "bf2529bc-b6df-410a-9382-4d928826635b",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Greyhounds were selectively bred for thousands of years to chase prey at speeds up to 45 mph using independent sight-based decision-making, specifically without waiting for human instruction mid-pursuit. When a Greyhound locks onto a moving target — a squirrel, a rabbit, a blowing leaf — their prey drive activates a neurological 'chase mode' that functionally overrides learned obedience commands. Unlike herding or companion breeds, Greyhounds were never bred to check back with a handler; their entire working purpose was to leave the human behind and act alone.",
+      "new": "Once a Greyhound locks onto a moving target, whether a squirrel, a rabbit, or a blowing leaf, prey drive activates a neurological 'chase mode' that functionally overrides learned obedience commands. Sight-based decision-making that doesn't wait for human instruction mid-pursuit is built into the breed, which was selected to chase prey at speeds up to 45 mph. Unlike herding or companion breeds, Greyhounds were never bred to check back with a handler; their entire working purpose was to leave the human behind and act alone."
+    },
+    {
+      "id": "79d37379-34bc-42ce-af04-8401286583ef",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Greyhounds have a deep history as racing dogs where resources — food, resting spots, and toys — were often competed for in kennel environments housing many dogs. Retired racing greyhounds in particular may never have experienced true ownership of objects or consistent access to food without competition, making possession feel precious and worth defending. Their prey drive also intensifies the value they assign to certain objects, especially those that trigger the chase-and-catch instinct.",
+      "new": "Possession can feel precious and worth defending to a Greyhound, particularly a retired racer who may never have experienced true ownership of objects or consistent access to food without competition. Kennels housing many dogs meant food, resting spots, and toys were often competed for. Prey drive also intensifies the value these dogs assign to certain objects, especially those that trigger the chase-and-catch instinct."
+    },
+    {
+      "id": "53715492-8df5-4cb8-a07c-ccf0ea16f243",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Greyhounds — particularly ex-racing dogs — spend their entire early lives in highly structured kennel environments surrounded by other dogs, handlers, and constant companionship, making solitude a completely foreign experience. Their coursing heritage also wired them to work and live in social groups, and the abrupt transition from track life to a quiet household can trigger profound distress. Unlike many breeds that develop anxiety gradually, Greyhounds often hit a 'decompression wall' weeks after adoption when the novelty fades and the silence sets in.",
+      "new": "Solitude is a completely foreign experience for a Greyhound, particularly an ex-racer who spent the entire early life in a highly structured kennel surrounded by other dogs, handlers, and constant companionship. A coursing heritage of living and working in social groups adds to this, and the abrupt move from track life to a quiet household can trigger profound distress. Unlike many breeds that develop anxiety gradually, Greyhounds often hit a 'decompression wall' weeks after adoption when the novelty fades and the silence sets in."
+    }
+  ]
+}

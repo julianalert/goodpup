@@ -1,0 +1,113 @@
+{
+  "breed_slug": "lagotto-romagnolo",
+  "breed_name": "Lagotto Romagnolo",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:34.665Z",
+  "sections": [
+    {
+      "id": "9273cf84-009f-4ce8-8b75-ced048b1a95b",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "The Lagotto Romagnolo was bred for centuries as an independent working dog in the marshy lowlands and truffle fields of Italy, developing a strong self-reliant character that can translate into selective or assertive behavior with unfamiliar dogs. Unlike pack-oriented retrievers, Lagotti were not bred to work alongside large groups of dogs, making them naturally more discriminating about canine company. Their terrier-like tenacity and high prey sensitivity — traits that made them exceptional truffle hunters — can cause minor social tensions to escalate quickly rather than self-resolve.",
+      "new": "Selective or assertive behavior with unfamiliar dogs is how a Lagotto's strong, self-reliant character tends to show up. Unlike pack-oriented retrievers, Lagotti were not bred to work alongside large groups of dogs, which makes them naturally more discriminating about canine company. Their terrier-like tenacity and high prey sensitivity, traits that made them exceptional truffle hunters, can cause minor social tensions to escalate quickly rather than self-resolve."
+    },
+    {
+      "id": "4654f2f0-2f64-48aa-9ca2-2fe879183dcf",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Lagotto Romagnolo was bred for centuries as a working truffle dog and waterfowl retriever in the marshlands of Italy, roles that required the dog to alert hunters with vocalizations when game or truffles were detected. This deep-rooted alerting instinct means the Lagotto is hardwired to use barking as a communication and working tool. Combined with their exceptional nose and high environmental awareness, they bark readily at novel scents, sounds, and stimuli that other breeds might ignore entirely.",
+      "new": "Lagotti bark readily at novel scents, sounds, and stimuli that other breeds might ignore entirely. An exceptional nose and high environmental awareness set the stage, and a deep-rooted alerting instinct does the rest: this dog is hardwired to use barking as a communication and working tool, the way a truffle dog once signaled its hunter when something was found."
+    },
+    {
+      "id": "61e334f9-0c04-47c6-aa8f-f7167269f230",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Lagotto Romagnolos were selectively bred for centuries as truffle-hunting dogs, developing an obsessive oral drive to dig, sniff, and mouth objects as part of their working instinct. Their powerful jaws and relentless foraging instinct mean they naturally interact with the world through their mouths — chewing is not misbehavior to them, it is deeply ingrained working behavior seeking an outlet. When their truffle-hunting drive goes unfulfilled, this breed redirects that intense rooting and mouthing energy onto furniture legs, baseboards, and any textured object that satisfies their need to 'excavate.'",
+      "new": "A relentless foraging instinct and powerful jaws lead the Lagotto to interact with the world through its mouth, and to them chewing is not misbehavior but deeply ingrained working behavior seeking an outlet. The obsessive oral drive to dig, sniff, and mouth objects comes from truffle hunting. When that drive goes unfulfilled, the dog redirects its intense rooting and mouthing energy onto furniture legs, baseboards, and any textured object that satisfies the need to 'excavate.'"
+    },
+    {
+      "id": "8cb2191a-8e93-41f2-97ce-dfaf2e07f347",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Lagotto Romagnolos were bred for centuries as working water retrievers and truffle hunters, roles that required constant partnership with a human handler in open terrain — confinement is fundamentally at odds with their working DNA. They are highly sensitive, people-bonded dogs with a strong nose-driven need to explore their environment, making a closed crate feel like sensory and social deprivation rather than a safe den. Additionally, their above-average intelligence means they quickly learn that vocalizing or scratching produces an owner response, accidentally reinforcing protest behaviors from the very first sessions.",
+      "new": "To a Lagotto, a closed crate can feel like sensory and social deprivation rather than a safe den. These are highly sensitive, people-bonded dogs with a strong nose-driven need to explore, and confinement is fundamentally at odds with their working DNA, which was built on constant partnership with a handler in open terrain. Their above-average intelligence adds another problem: they quickly learn that vocalizing or scratching produces an owner response, which accidentally reinforces protest behaviors from the very first sessions."
+    },
+    {
+      "id": "536960eb-94b2-404f-a34f-fb7ad1b12412",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "The Lagotto Romagnolo was selectively bred for centuries as a truffle-hunting dog in the Romagna region of Italy, making digging and rooting through soil a deeply hardwired instinct rather than a learned behavior. Their entire working purpose depended on detecting scents underground and excavating to retrieve them, so this drive is neurologically inseparable from their core identity. Unlike breeds where digging is boredom-driven, the Lagotto digs because their nose tells them something rewarding is below the surface — a compulsion that is exceptionally difficult to fully suppress.",
+      "new": "Lagotti dig because the nose says something rewarding lies below the surface, not out of boredom, and that makes the habit exceptionally difficult to fully suppress. Digging and rooting through soil is a deeply hardwired instinct rather than a learned behavior. Detecting scents underground and excavating them was the heart of the truffle-hunting job, so the drive is neurologically inseparable from the dog's core identity."
+    },
+    {
+      "id": "e0e7db51-612c-4a15-9698-d64a946492bd",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "The Lagotto Romagnolo was bred for centuries as a working retriever in the marshlands of Romagna, Italy, and later refined as a truffle-hunting dog — not a herding breed. However, their high arousal threshold, strong prey drive, and sensitivity to movement can trigger opportunistic nipping at ankles, particularly in puppies whose working instincts are understimulated. Unlike true herding breeds, this behavior in Lagotti is almost always rooted in frustrated nose-work and retrieval drives rather than any genuine herding impulse, making it an outlet problem rather than a breed-hardwired behavior.",
+      "new": "Opportunistic nipping at ankles in a Lagotto, particularly in puppies whose working instincts are understimulated, comes from a high arousal threshold, strong prey drive, and sensitivity to movement. This is not a herding breed. The behavior is almost always rooted in frustrated nose-work and retrieval drives rather than any genuine herding impulse, which makes it an outlet problem rather than a breed-hardwired behavior."
+    },
+    {
+      "id": "599ed7ff-8256-4bc6-ae69-9a9000fccdec",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "The Lagotto Romagnolo was bred for centuries as a working truffle dog, requiring sustained enthusiasm, relentless nose-driven searching, and the ability to self-initiate action across long foraging sessions — a drive that doesn't switch off when the workday ends. This breed carries a uniquely high arousal ceiling tied to scent stimulation; any interesting smell, rustling, or novel object can instantly spike their excitement into frantic, unfocused behavior. Without an active outlet that engages their nose and problem-solving brain simultaneously, this pent-up working energy manifests as bouncing, mouthing, spinning, and a near-complete inability to settle on cue.",
+      "new": "A near-complete inability to settle on cue, plus bouncing, mouthing, and spinning, is what pent-up working energy looks like in a Lagotto. The breed carries a uniquely high arousal ceiling tied to scent stimulation, so any interesting smell, rustling, or novel object can instantly spike excitement into frantic, unfocused behavior. Truffle work demanded sustained enthusiasm, relentless nose-driven searching, and self-initiated action across long foraging sessions, a drive that doesn't switch off when the workday ends. Without an outlet that engages the nose and problem-solving brain together, the energy has nowhere to go."
+    },
+    {
+      "id": "90bf6831-a154-4203-8f6d-53aa43005937",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Lagotto Romagnolos were bred as working water retrievers and later as truffle-hunting dogs, both roles requiring intense partnership and physical closeness with their human handlers. This deep-rooted drive for human connection means Lagottos are highly people-focused and express their enthusiasm through physical contact, including jumping. Their truffle-hunting background also selected for dogs who self-initiate interaction and celebration when they've made a 'find,' which translates into exuberant greeting behavior at home.",
+      "new": "Lagottos are highly people-focused and express their enthusiasm through physical contact, including jumping. That drive for human connection runs deep, since the breed's working roles demanded intense partnership and closeness with a handler. Truffle hunting also selected for dogs who self-initiate interaction and celebration when they've made a 'find,' which translates into exuberant greeting behavior at home."
+    },
+    {
+      "id": "80fb0560-cd91-420d-883a-a10316e5d144",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Lagotto Romagnolos were bred for centuries as truffle-hunting dogs in the Italian countryside, a job that required them to independently follow their nose across vast terrain with minimal handler direction. This deeply ingrained nose-forward drive means their brain is wired to pursue scent trails urgently and autonomously, making a taut leash feel entirely natural to them. Unlike herding or working dogs bred to stay in close proximity to humans, the Lagotto's working style rewarded forward momentum and self-directed movement, not leash compliance.",
+      "new": "A taut leash feels entirely natural to a Lagotto, whose brain is wired to pursue scent trails urgently and autonomously. That nose-forward drive was built for independently following a scent across vast terrain with minimal handler direction. Unlike herding or working dogs bred to stay close to humans, the Lagotto's working style rewarded forward momentum and self-directed movement, not leash compliance."
+    },
+    {
+      "id": "a680a23f-fce7-4ef9-af6c-0f5dfdeb3411",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "The Lagotto Romagnolo was bred for centuries as a working retriever and truffle-hunting dog, giving them highly active mouths and a strong instinct to use their jaws as tools for grabbing, carrying, and exploring. Their retrieving heritage means oral stimulation is deeply rewarding to them neurologically — mouthing and nipping isn't random play, it's a hardwired behavior loop tied to their working identity. Additionally, their high intelligence and sensitivity mean they escalate mouthing quickly when under-stimulated or when they discover that teeth on skin reliably generates a reaction from humans.",
+      "new": "Highly active mouths and a strong instinct to use the jaws for grabbing, carrying, and exploring make Lagotti prone to nipping. Oral stimulation is deeply rewarding to them neurologically, so this isn't random play but a hardwired behavior loop tied to a retriever's working identity. Their high intelligence and sensitivity also mean they escalate quickly when under-stimulated, or when they discover that teeth on skin reliably generates a reaction from humans."
+    },
+    {
+      "id": "f640bb02-fb19-4935-b80a-cf353cee10c4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Lagotto Romagnolos were bred as working water retrievers and later truffle hunters, spending long hours outdoors in varied terrain and eliminating freely throughout the workday — indoor confinement rules feel entirely foreign to their instincts. Their highly sensitive nose means they are acutely aware of residual scent marks indoors and will return to those spots repeatedly, making cleanup errors especially costly. Additionally, their independent, problem-solving nature means they will make their own decisions about elimination if a consistent routine hasn't made the rules crystal clear to them.",
+      "new": "Residual scent marks indoors are a big part of the Lagotto's potty problem: the highly sensitive nose picks them up, and the dog returns to those spots repeatedly, which makes cleanup errors especially costly. Indoor rules also feel foreign to a dog whose working life meant long hours outdoors and eliminating freely throughout the day. Add an independent, problem-solving nature, and the Lagotto will make its own decisions about elimination if a consistent routine hasn't made the rules crystal clear."
+    },
+    {
+      "id": "b6291ab3-7d8f-4f01-ae30-e67c5e0ad2de",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Lagotti were bred for centuries as working water retrievers and later as truffle-hunting dogs, developing a highly alert, scent-focused temperament that makes them acutely sensitive to environmental stimuli. Their truffle-hunting heritage specifically selected for dogs that work independently, trust their own judgment, and respond intensely to anything novel or unexpected in the environment. This same vigilance and sensory sensitivity that makes them exceptional hunters translates directly into over-threshold reactions toward unfamiliar dogs, people, or sudden movements during walks.",
+      "new": "Over-threshold reactions toward unfamiliar dogs, people, or sudden movements during walks are the form reactivity takes in Lagotti. The cause is a highly alert, scent-focused temperament that leaves them acutely sensitive to environmental stimuli. The same vigilance and sensory sensitivity that makes them exceptional hunters, along with a tendency to work independently, trust their own judgment, and respond intensely to anything novel or unexpected, translates directly into these reactions."
+    },
+    {
+      "id": "1cd906c0-e737-4369-a688-e82eaffebd7a",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "The Lagotto Romagnolo was selectively bred for centuries as an independent truffle hunter, a job that required working at a distance from the handler and making autonomous decisions underground without human direction. This deep-rooted self-reliance means that when a Lagotto's nose locks onto an interesting scent, the brain essentially disconnects from the handler — recall becomes background noise compared to the urgent, rewarding pull of a smell. Unlike retrievers bred to constantly check in with humans, the Lagotto was explicitly bred to ignore distractions and persist alone until the job was done.",
+      "new": "The moment a Lagotto's nose locks onto an interesting scent, the brain essentially disconnects from the handler, and recall becomes background noise compared to the urgent, rewarding pull of a smell. This deep-rooted self-reliance comes from truffle work, which meant operating at a distance and making autonomous decisions underground without human direction. Unlike retrievers bred to constantly check in with humans, the Lagotto was explicitly bred to ignore distractions and persist alone until the job was done."
+    },
+    {
+      "id": "2f100973-e5aa-468f-b600-b65e6528cf44",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Lagotti were bred for centuries as truffle hunters, a job where the dog locates an extremely high-value, scarce resource hidden underground — and their genetic reward circuitry is tightly wired around possession and discovery of that prize. This deep 'finders keepers' instinct means Lagotti can generalize resource ownership to food, toys, and even specific resting spots with unusual intensity. Their independent working style, developed to operate at a distance from the handler without constant direction, also means they are less naturally deferential to human intervention around valued items.",
+      "new": "Lagotti can generalize ownership to food, toys, and even specific resting spots with unusual intensity. A deep 'finders keepers' instinct drives it: the truffle dog locates an extremely high-value, scarce resource, and its genetic reward circuitry is tightly wired around possession and discovery of that prize. An independent working style, developed to operate at a distance from the handler without constant direction, also leaves them less naturally deferential to human intervention around valued items."
+    },
+    {
+      "id": "6ab5f080-a06b-47c1-a369-b7d699c32918",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Lagotti were bred for centuries as truffle-hunting dogs working in close partnership with a single handler, making them intensely bonded to their primary person by deep genetic design. Unlike many working breeds that operate independently, the Lagotto's entire working history revolves around reading and following one human partner through dense terrain — solitude is essentially counter to their DNA. This partnership-focused drive, combined with their high emotional sensitivity and intelligence, means they register the absence of their person as a significant disruption to their core behavioral state.",
+      "new": "Lagotti register the absence of their person as a significant disruption to their core behavioral state. They are intensely bonded to their primary person by deep genetic design, and solitude is essentially counter to their DNA. Unlike many working breeds that operate independently, the Lagotto's working life revolved around reading and following one human partner through dense terrain, and that partnership-focused drive, combined with high emotional sensitivity and intelligence, makes being alone hard."
+    }
+  ]
+}

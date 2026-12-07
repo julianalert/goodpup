@@ -1,0 +1,113 @@
+{
+  "breed_slug": "belgian-malinois",
+  "breed_name": "Belgian Malinois",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:23:42.158Z",
+  "sections": [
+    {
+      "id": "9f7a0031-450a-473a-bf97-be14278514a5",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Belgian Malinois were selectively bred for centuries as high-drive herding and protection dogs, hardwired to control movement, establish dominance over perceived competitors, and respond to threat with explosive reactivity. Their prey drive is exceptionally high, meaning other dogs — particularly those that move erratically, make direct eye contact, or display confident body language — can easily trigger a chase-to-fight response. Unlike many breeds where dog aggression is rooted in fear, Malinois aggression is frequently predatory or status-driven, making it more intentional, faster-escalating, and harder to interrupt once threshold is crossed.",
+      "new": "Chase-to-fight responses are what other dogs tend to set off in a Malinois, particularly dogs that move erratically, make direct eye contact, or display confident body language. Their prey drive is exceptionally high, and they are hardwired to control movement, establish dominance over perceived competitors, and answer threat with explosive reactivity. Unlike many breeds where dog aggression is rooted in fear, Malinois aggression is frequently predatory or status-driven, making it more intentional, faster-escalating, and harder to interrupt once threshold is crossed."
+    },
+    {
+      "id": "53a5cc9e-4f3d-48e9-9054-6426c5322373",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Belgian Malinois were selectively bred for generations as herding and protection dogs that needed to alert handlers to threats, intruders, and movement — vocalization was a functional, rewarded behavior built into their working DNA. Their extreme environmental sensitivity and vigilance drives mean they process and react to stimuli that most breeds filter out entirely. Combined with one of the highest arousal thresholds in the working dog world, a Malinois that is under-stimulated or under-employed will redirect that alert energy into compulsive barking.",
+      "new": "Compulsive barking is what an under-stimulated or under-employed Malinois turns to when alert energy has no job to do. Vocalizing at threats, intruders, and movement is a functional, rewarded behavior built into their working DNA, and their extreme environmental sensitivity and vigilance drives mean they process and react to stimuli that most breeds filter out entirely. Add one of the highest arousal thresholds in the working dog world, and all that alert energy gets redirected into barking."
+    },
+    {
+      "id": "1a4c21f2-476e-4e4b-b6a1-f9652af1c753",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Belgian Malinois were bred for sustained, high-intensity herding and later police and military work, giving them a working drive that demands near-constant physical and mental output. When that output has nowhere to go, the excess energy and frustration manifest as destructive chewing — not out of mischief, but out of genuine psychological pressure. Unlike many breeds, a Malinois with unmet drive needs doesn't simply settle down; they escalate, and household destruction is often the first visible symptom.",
+      "new": "Household destruction is often the first visible sign that a Malinois's drive needs aren't being met. This dog has a working drive that demands near-constant physical and mental output, and when that output has nowhere to go, the excess energy and frustration come out as destructive chewing, not out of mischief but out of genuine psychological pressure. Unlike many breeds, a Malinois doesn't simply settle down; they escalate."
+    },
+    {
+      "id": "9c29c139-057f-45a8-b105-9b8275ba27e4",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Belgian Malinois were bred for centuries as high-intensity working dogs, selected specifically for near-constant physical and mental engagement alongside their handler — confinement is fundamentally at odds with everything in their genetic makeup. Their exceptionally high prey drive and arousal threshold mean that being locked in a stationary box without an outlet triggers a stress response far more acute than in companion breeds. Unlike many dogs that will eventually settle, a Malinois in an under-exercised or under-stimulated state treats the crate as a frustration amplifier, not a refuge.",
+      "new": "Frustration, not rest, is what a Malinois often finds in a crate. Near-constant physical and mental engagement alongside their handler is what these dogs are selected for, so confinement is fundamentally at odds with their genetic makeup. Their exceptionally high prey drive and arousal threshold mean that being locked in a stationary box without an outlet triggers a stress response far more acute than in companion breeds. Unlike many dogs that will eventually settle, a Malinois in an under-exercised or under-stimulated state treats the crate as a frustration amplifier, not a refuge."
+    },
+    {
+      "id": "2e0d8938-a67d-4a86-a1d7-6f61ba822c8b",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Belgian Malinois were developed as high-drive herding and protection dogs requiring near-constant mental and physical engagement, meaning any unoccupied energy rapidly converts into destructive outlet behaviors — digging chief among them. Their working dog lineage also includes scent-tracking work, which means they are hypersensitive to underground smells from insects, rodents, and roots that most breeds simply ignore. Unlike many dogs that dig casually, a Malinois digs with the same obsessive intensity they bring to Schutzhund or bite work, making the behavior self-reinforcing and difficult to extinguish once established.",
+      "new": "Obsessive intensity is what sets Malinois digging apart from casual yard holes: they dig with the same drive they bring to Schutzhund or bite work, which makes the behavior self-reinforcing and difficult to extinguish once established. Any unoccupied energy rapidly converts into destructive outlet behaviors, digging chief among them. Their scent-tracking lineage also leaves them hypersensitive to underground smells from insects, rodents, and roots that most breeds simply ignore."
+    },
+    {
+      "id": "0d9d7004-20c8-4b57-aed1-de49594e24af",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Belgian Malinois were developed as elite herding dogs in Belgium, selectively bred for generations to control livestock through intense eye-stalking, rushing, and nipping at heels to move animals. Unlike many herding breeds, the Malinois was also crossed into police and military work, which amplified their prey drive and reactivity to movement to an extraordinary degree. This means their herding instinct is not a mild behavioral quirk — it is a deeply hardwired, high-arousal drive that activates explosively in response to running children, joggers, cyclists, and even swinging feet.",
+      "new": "Explosive reactions to running children, joggers, cyclists, and even swinging feet are how the Malinois's herding instinct shows up at home. It is not a mild behavioral quirk but a deeply hardwired, high-arousal drive built on intense eye-stalking, rushing, and nipping at heels to move animals. Unlike many herding breeds, the Malinois was also crossed into police and military work, which amplified their prey drive and reactivity to movement to an extraordinary degree."
+    },
+    {
+      "id": "4ccb98fc-ce21-48e7-8b63-3ed833fd27cc",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Belgian Malinois were purpose-bred for generations as high-intensity herding and protection dogs, selecting specifically for relentless drive, extreme reactivity to movement, and the ability to work for hours without fatigue. Unlike companion breeds where these traits were softened over time, the Malinois retains a working dog's neurological wiring that essentially runs at a higher RPM than nearly any other breed. Their prey drive, hunt drive, and defense drive are so deeply embedded that impulse control does not develop naturally — it must be systematically built from the ground up.",
+      "new": "Neurological wiring that essentially runs at a higher RPM than nearly any other breed is what drives the Malinois's hyperactivity. Unlike companion breeds where these traits were softened over time, the Malinois keeps a working dog's wiring, with relentless drive, extreme reactivity to movement, and the ability to work for hours without fatigue. Their prey drive, hunt drive, and defense drive are so deeply embedded that impulse control does not develop naturally; it must be systematically built from the ground up."
+    },
+    {
+      "id": "237f3fcf-7ced-415d-baaa-a9d9d9e7dcc7",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Belgian Malinois were bred as high-drive herding and protection dogs, wiring them with an intense need for physical contact and engagement as part of working alongside humans. Their prey and social drives are exceptionally strong, meaning greeting a person triggers the same explosive, full-body energy they bring to bite work or a chase. Unlike lower-drive breeds, a Malinois jumping is rarely casual — it is an expression of arousal that can reach near-frantic intensity within seconds.",
+      "new": "Greeting a person sets off the same explosive, full-body energy a Malinois brings to bite work or a chase, which is why the jumping is rarely casual. Their prey and social drives are exceptionally strong, and they have an intense need for physical contact and engagement as part of working alongside humans. Unlike lower-drive breeds, a jumping Malinois is showing an expression of arousal that can reach near-frantic intensity within seconds."
+    },
+    {
+      "id": "1348c88f-059b-4ace-aa40-919ba6dc6a21",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Belgian Malinois were bred as high-drive herding and protection dogs that spent entire work days moving, patrolling, and responding to stimuli at intense speed — their default mode is forward motion with urgency. Unlike low-energy breeds, the Malinois has a deeply ingrained prey drive and environmental alertness that makes every walk feel like a mission, causing them to lock onto targets and surge ahead instinctively. Their exceptional scent sensitivity and visual acuity mean they are processing far more environmental information than most breeds, and their working-dog genetics compel them to act on it immediately.",
+      "new": "Every walk feels like a mission to a Malinois, whose default mode is forward motion with urgency, patrolling and responding to stimuli at intense speed. Unlike low-energy breeds, they have a deeply ingrained prey drive and environmental alertness that cause them to lock onto targets and surge ahead instinctively. Their exceptional scent sensitivity and visual acuity mean they are processing far more environmental information than most breeds, and their working-dog genetics compel them to act on it immediately."
+    },
+    {
+      "id": "502b7d7b-1e14-4eeb-8083-0fbd70da25c5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Belgian Malinois were selectively bred for generations as herding and protection dogs, meaning biting and gripping is literally hardwired into their genetic drive — it is not a behavior problem but a core function of who they are. Their predatory motor sequence is highly developed and easily triggered by fast movement, high-pitched sounds, and excitement, all of which are unavoidable in a typical household. Unlike retrievers whose bite inhibition was carefully bred down, the Malinois's mouthiness is tied to an intense prey drive and a bite-and-hold instinct that was intentionally preserved and amplified.",
+      "new": "Fast movement, high-pitched sounds, and excitement, all unavoidable in a typical household, easily trigger the Malinois's highly developed predatory motor sequence. Biting and gripping is literally hardwired into their genetic drive; it is not a behavior problem but a core function of who they are. Unlike retrievers whose bite inhibition was carefully bred down, the Malinois's mouthiness is tied to an intense prey drive and a bite-and-hold instinct that was intentionally preserved and amplified."
+    },
+    {
+      "id": "9a08ac5e-3e60-4d72-901a-af358bd1654a",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Belgian Malinois were bred for intense, sustained working roles requiring exceptional focus and drive, which means they learn potty routines quickly once properly structured — but their extreme energy and arousal levels can override trained behavior when understimulated or overstimulated. Their high cortisol and adrenaline output during excitement or anxiety can trigger urgent, uncontrolled elimination indoors, particularly in young or under-exercised dogs. Additionally, their hypersensitivity to environmental changes means disruptions to routine — new homes, new schedules — can cause regression far more dramatically than in calmer breeds.",
+      "new": "Excitement or anxiety can send a Malinois's cortisol and adrenaline surging, which can trigger urgent, uncontrolled elimination indoors, particularly in young or under-exercised dogs. Their exceptional focus and drive mean they learn potty routines quickly once properly structured, but extreme energy and arousal levels can override trained behavior when they are understimulated or overstimulated. Additionally, their hypersensitivity to environmental changes means disruptions to routine, like new homes or new schedules, can cause regression far more dramatically than in calmer breeds."
+    },
+    {
+      "id": "cc6e421e-caff-4497-b4d4-fdb5809e67d6",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Belgian Malinois were selectively bred for generations as high-drive herding and protection dogs, producing a nervous system that is hyper-tuned to detect, assess, and respond to environmental stimuli at lightning speed. Their deep-rooted prey drive, territorial instincts, and handler-bonding intensity mean neutral stimuli — other dogs, strangers, bikes, or sudden movement — are far more likely to trigger an arousal response that tips into reactivity. Unlike many breeds where reactivity is fear-based, Malinois reactivity often stems from frustration, overstimulation, or predatory arousal, making it both more explosive and more difficult to interrupt.",
+      "new": "Neutral stimuli such as other dogs, strangers, bikes, or sudden movement are far more likely to tip a Malinois into reactivity, because their nervous system is hyper-tuned to detect, assess, and respond to the environment at lightning speed. Their deep-rooted prey drive, territorial instincts, and handler-bonding intensity push arousal over the edge. Unlike many breeds where reactivity is fear-based, Malinois reactivity often stems from frustration, overstimulation, or predatory arousal, making it both more explosive and more difficult to interrupt."
+    },
+    {
+      "id": "692999df-1cef-4a03-82fc-9eb29558f8fa",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Belgian Malinois were selectively bred for generations as high-drive herding and protection dogs who make rapid, independent decisions in the field — a trait that directly competes with reliable recall. When a Malinois locks onto a scent, a moving target, or a perceived threat, centuries of working dog genetics override owner commands with startling speed. Unlike retrievers bred to orbit their handler, Malinois are bred to range out, assess situations independently, and act decisively without waiting for instruction.",
+      "new": "Rapid, independent decision-making competes directly with reliable recall in a Malinois. When one locks onto a scent, a moving target, or a perceived threat, centuries of working dog genetics override owner commands with startling speed. Unlike retrievers bred to orbit their handler, Malinois are built to range out, assess situations independently, and act decisively without waiting for instruction."
+    },
+    {
+      "id": "1c4cf4e4-7cf9-4a52-a2fd-371628b09075",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Belgian Malinois were bred as intense working dogs with exceptionally high drive, strong prey instincts, and a deeply ingrained sense of ownership over objects used in their work — particularly toys and rewards used in bite work and drive-building exercises. Their high arousal threshold and lightning-fast reactivity mean that resource guarding can escalate to a bite in milliseconds, far faster than most other breeds. The same possessive intensity that makes them elite protection and detection dogs translates directly into fierce ownership over food, toys, and high-value items in a domestic environment.",
+      "new": "Bites over food, toys, and other high-value items can come in milliseconds with a Malinois, because their high arousal threshold and lightning-fast reactivity make escalation far faster than in most breeds. Behind it sit exceptionally high drive, strong prey instincts, and a deeply ingrained sense of ownership over the toys and rewards used in bite work and drive-building exercises. The same possessive intensity that makes them elite protection and detection dogs translates directly into fierce ownership in a domestic environment."
+    },
+    {
+      "id": "122d961a-4d13-4a5a-8e2f-3ada93ad925c",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Belgian Malinois were selectively bred for centuries to work in constant, tight partnership with a single handler — in police, military, and herding roles, their entire purpose was to function as an extension of one human. This extreme handler-focus means the Malinois brain is literally wired to treat proximity to their person as a core survival need, not a preference. Unlike more independent breeds, a Malinois left alone isn't just bored — their working-dog nervous system interprets isolation as a catastrophic failure of their operational reality.",
+      "new": "Proximity to their person is a core survival need, not a preference, for a Malinois, whose brain is literally wired for extreme handler-focus. In police, military, and herding roles, their entire purpose was to function as an extension of one human in constant, tight partnership. Unlike more independent breeds, a Malinois left alone isn't just bored; their working-dog nervous system interprets isolation as a catastrophic failure of their operational reality."
+    }
+  ]
+}

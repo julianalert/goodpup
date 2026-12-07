@@ -1,0 +1,113 @@
+{
+  "breed_slug": "blue-heeler",
+  "breed_name": "Blue Heeler",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:24:40.903Z",
+  "sections": [
+    {
+      "id": "d3bbf29a-f681-4b27-a926-9b35a5c099a1",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Blue Heelers were selectively bred for over a century to control and dominate cattle through eye contact, stalking, and forceful physical contact — instincts that translate directly into confrontational interactions with other dogs. Their dingo heritage contributes a territorial, resource-competitive mindset that differs fundamentally from social breed types, making neutral coexistence with unknown dogs feel unnatural to them. Additionally, their high prey drive and intense sensitivity to movement means a dog that runs, bounces, or plays erratically can instantly trigger a controlling or predatory response.",
+      "new": "Confrontational encounters with other dogs come naturally to a Blue Heeler, whose eye contact, stalking, and forceful physical contact are control instincts that carry straight over into how they meet other dogs. Their territorial, resource-competitive mindset differs fundamentally from that of social breed types, which makes neutral coexistence with unknown dogs feel unnatural to them. Their high prey drive and intense sensitivity to movement add to the problem, because a dog that runs, bounces, or plays erratically can instantly trigger a controlling or predatory response."
+    },
+    {
+      "id": "3e73d03e-0b97-472a-97d4-8676c3541fb0",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Blue Heelers were selectively bred over generations to control cattle through a combination of nipping, stalking, and vocalization — barking was a functional working tool, not a nuisance behavior. Their genetics hardwire them to alert, communicate, and attempt to control movement in their environment, which translates directly into alarm barking, demand barking, and reactive barking in a household setting. Without a job that channels this drive, the Heeler's brain will manufacture one, and barking becomes their default way of managing a world full of 'uncontrolled' stimuli.",
+      "new": "Alarm barking, demand barking, and reactive barking all come easily to a Blue Heeler, because these dogs are genetically hardwired to alert, communicate, and try to control movement in their environment. Barking is a functional working tool for them, sitting alongside nipping and stalking, and not a nuisance behavior in their own minds. Without a job that channels this drive, the Heeler's brain will manufacture one, and barking becomes their default way of managing a household world full of 'uncontrolled' stimuli."
+    },
+    {
+      "id": "ff1e81fa-0bbb-44c7-a1ad-d45f8098e0e2",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Blue Heelers were selectively bred for endurance herding across vast Australian cattle stations, requiring a dog capable of sustained physical and mental output for hours on end. When that genetically hardwired need for intense daily stimulation goes unmet, destructive chewing becomes a self-soothing outlet for the neurological arousal that has nowhere else to go. Their strong jaw strength, developed to nip the heels of stubborn cattle, means they are physically capable of destroying items far faster and more completely than most other breeds.",
+      "new": "Self-soothing is the job chewing does for a Blue Heeler whose genetically hardwired need for intense daily stimulation goes unmet, because the neurological arousal has nowhere else to go. This is a dog with the endurance for sustained physical and mental output for hours on end, so an ordinary day at home leaves a lot unspent. Their strong jaw strength, built for nipping at stubborn heels, means they are physically capable of destroying items far faster and more completely than most other breeds."
+    },
+    {
+      "id": "aaf56d7e-2e30-4aef-9425-5299f0638558",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Blue Heelers were bred for endless hours of open-range cattle work in the Australian outback, making confinement feel fundamentally at odds with their genetic wiring. Their intense work drive and high vigilance mean they experience crate enclosure as a threat to their 'job,' not a rest space, triggering anxiety and protest behaviors. Unlike companion breeds, Heelers are hardwired to be constantly scanning, moving, and problem-solving, so stillness in a small space creates genuine psychological stress.",
+      "new": "Stillness in a small space creates genuine psychological stress for a Blue Heeler, a dog hardwired to scan, move, and problem-solve constantly, unlike companion breeds. Their intense work drive and high vigilance mean a crate registers as a threat to their 'job' rather than a place to rest, which triggers anxiety and protest behaviors. Their wiring favors endless hours of movement, so confinement feels fundamentally at odds with who they are."
+    },
+    {
+      "id": "8b432b50-86c0-4b84-9158-ec87a680a881",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Blue Heelers were developed in the Australian outback to work cattle across vast, rugged terrain for 10-12 hours a day, giving them an exceptionally high physical and mental energy threshold that most suburban environments cannot satisfy. When that herding and working drive has no outlet, digging becomes a self-reinforcing displacement behavior — it provides physical exertion, mental stimulation, and sensory reward all in one. Their dingo heritage also contributes a strong den-digging instinct that surfaces more readily than in many other working breeds.",
+      "new": "Without an outlet for their herding and working drive, Blue Heelers turn digging into a self-reinforcing displacement behavior that delivers physical exertion, mental stimulation, and sensory reward all at once. Their physical and mental energy threshold is exceptionally high, built for 10-12 hours of work a day, and most suburban environments cannot satisfy it. A den-digging instinct inherited from the dingo side also surfaces more readily than in many other working breeds."
+    },
+    {
+      "id": "acb64033-4725-49a7-9f57-aa5d2843db19",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Blue Heelers were selectively bred for over a century in Australia to control stubborn cattle by nipping at their heels — this behavior is literally hardwired into their genetic code, not a learned bad habit. The breed's working drive is extraordinarily high, and in a domestic setting, moving targets like children, joggers, and human ankles naturally trigger the same heel-nipping instinct that would move a 1,200-pound steer. Unlike many breeds where herding is a mild preference, in Blue Heelers it is a compulsive, deeply satisfying behavior that releases neurochemical rewards the dog is biologically programmed to seek.",
+      "new": "Heel-nipping in a Blue Heeler is literally hardwired into the genetic code, not a learned bad habit, because the breed was selected for over a century to move stubborn cattle by nipping their heels. Their working drive is extraordinarily high, and in a domestic setting moving targets like children, joggers, and human ankles naturally trigger the same instinct that would move a 1,200-pound steer. Unlike many breeds where herding is a mild preference, in Blue Heelers it is compulsive and deeply satisfying, releasing neurochemical rewards the dog is biologically programmed to seek."
+    },
+    {
+      "id": "13c9f4b0-21b3-4861-a84b-932ffdc7644d",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Blue Heelers were selectively bred over generations to work cattle for 8-12 hours daily, requiring explosive bursts of speed, relentless stamina, and an almost compulsive drive to move and control livestock. Their nervous system is essentially wired for constant high-intensity stimulation, meaning a dog kept in a typical household environment is chronically under-stimulated at a neurological level. Unlike sporting breeds that can switch off between tasks, Heelers carry a persistent 'on' state rooted in their droving heritage that makes impulse control feel fundamentally unnatural to them.",
+      "new": "Constant high-intensity stimulation is what a Blue Heeler's nervous system is wired for, so a dog kept in a typical household is chronically under-stimulated at a neurological level. Explosive speed, relentless stamina for 8-12 hours of work a day, and an almost compulsive drive to move and control everything around them all come standard. Unlike sporting breeds that can switch off between tasks, Heelers carry a persistent 'on' state, and that makes restraint feel fundamentally unnatural to them."
+    },
+    {
+      "id": "9c513933-69a6-4268-9a8d-63822125dbe9",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Blue Heelers were bred to control livestock through persistent physical contact, including nipping heels and body-checking cattle — jumping up is an extension of this same high-contact, assertive working style directed at humans. Their intense bonding with a single handler means they express excitement and demand attention through vigorous physical engagement, and they have the athletic build and stamina to do it repeatedly without tiring. Unlike softer breeds that may back off when corrected, Heelers have been selectively bred for tenacity and pressure-resistance, making them less deterred by mild corrections.",
+      "new": "Vigorous physical engagement is how a Blue Heeler expresses excitement and demands attention, because these dogs bond intensely with a single handler. They have the athletic build and stamina to do it repeatedly without tiring. The jumping is an extension of the same high-contact, assertive style that shows up in their herding drive, now directed at humans. Unlike softer breeds that may back off when corrected, Heelers are tenacious and pressure-resistant, which makes them less deterred by mild corrections."
+    },
+    {
+      "id": "8ed3ae11-fd0c-4163-a5e8-cf17540eefb8",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Blue Heelers were bred for centuries to work cattle across vast Australian terrain, covering enormous distances at high speed with explosive, sustained drive. Their genetic programming tells them to move constantly, cover ground quickly, and stay ahead of the herd — a leash feels like a direct contradiction to every instinct they were built around. Unlike breeds that tire mentally or physically from a walk, Heelers treat leash walks as a frustratingly slow version of the work they were born to do, creating relentless forward pressure.",
+      "new": "Relentless forward pressure is what a Blue Heeler brings to the end of a leash, a product of explosive, sustained drive and the ability to cover enormous distances at high speed. Their genetic programming tells them to move constantly, cover ground quickly, and stay ahead of the herd, so a leash feels like a direct contradiction of their instincts. Unlike breeds that tire mentally or physically from a walk, Heelers treat leash walks as a frustratingly slow version of the work they were born to do."
+    },
+    {
+      "id": "2a513406-5cd7-4ff9-a3e5-dbde73e6d0f6",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Blue Heelers were selectively bred for over a century to control cattle by nipping at their heels — this is not a bad habit but a deeply hardwired genetic drive. Unlike breeds that were bred away from biting, the nipping reflex in Heelers is directly tied to their herding instinct, which activates when anything moves quickly, including children, joggers, and other pets. Their bite pressure and persistence are unusually high for a herding breed because cattle require a firmer correction than sheep.",
+      "new": "Quick movement from children, joggers, or other pets sets off a Blue Heeler's nipping reflex, which is tied directly to their herding instinct. It is not a bad habit but a deeply hardwired genetic drive, and unlike breeds that were bred away from biting, Heelers never lost it. Their bite pressure and persistence are unusually high for a herding breed because cattle require a firmer correction than sheep."
+    },
+    {
+      "id": "ca74953e-a09a-4dc3-816c-51a27bc14b29",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Blue Heelers were bred to work cattle across vast Australian outback terrain, meaning they are wired for high physical output and constant movement — not for sitting still and learning indoor boundaries. Their herding instinct also means they are intensely focused on motion and stimulation, making it difficult for young dogs to pause long enough to recognize and communicate elimination signals. Additionally, their independent, stubborn working-dog temperament means they don't naturally defer to owner-set rules unless a clear, consistent authority structure has been firmly established.",
+      "new": "Motion and stimulation hold a young Blue Heeler's attention so completely that pausing long enough to recognize and communicate elimination signals is difficult. These dogs are wired for high physical output and constant movement, not for sitting still and learning indoor boundaries. Their independent, stubborn working-dog temperament adds another layer, since they don't naturally defer to owner-set rules unless a clear, consistent authority structure has been firmly established."
+    },
+    {
+      "id": "ee54da13-71d4-417a-96d7-933e3e639041",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Blue Heelers were selectively bred for over a century to work cattle by nipping heels, staring down livestock, and making quick, decisive threat assessments — skills that translate directly into reactive behavior toward unfamiliar dogs, cyclists, joggers, and fast-moving objects. Their heritage includes Dingo ancestry, which contributes a hardwired wariness of strangers and a strong predatory chase drive that activates rapidly and is difficult to interrupt once triggered. Unlike breeds bred to work alongside many humans and animals, Heelers were designed to work in isolated outback conditions with minimal social exposure, making broad socialization fundamentally at odds with their genetic blueprint.",
+      "new": "Quick, decisive threat assessment drives Blue Heeler reactivity toward unfamiliar dogs, cyclists, joggers, and fast-moving objects, an extension of the heel-nipping, staring, and judging instincts that run through the breed. They also carry a hardwired wariness of strangers and a strong predatory chase drive that activates rapidly and is difficult to interrupt once triggered. Unlike breeds suited to working alongside many humans and animals, Heelers are built for isolated work with minimal social exposure, so broad socialization is fundamentally at odds with their genetic blueprint."
+    },
+    {
+      "id": "6d2d72e8-e827-4439-86fd-6525fe9b3561",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Blue Heelers were selectively bred for generations to work independently at long distances from their handler, making autonomous decision-making a deeply hardwired trait. When a Heeler locks onto a moving target — a bike, a rabbit, a running child — the herding drive activates a near-trance-like state of focus that overrides learned obedience cues. Unlike breeds bred to work closely with a handler, Heelers were specifically selected to solve problems on their own, meaning 'check in with the human' was never part of their genetic job description.",
+      "new": "Locking onto a moving target, whether a bike, a rabbit, or a running child, sends a Heeler into a near-trance-like state of focus as their herding drive overrides learned obedience cues. Autonomous decision-making is a deeply hardwired trait in these dogs, which are built to work independently at long distances from a handler. Unlike breeds made to work closely with a person, Heelers solve problems on their own, so 'check in with the human' was never part of their genetic job description."
+    },
+    {
+      "id": "a9c103a8-dfd7-4518-9617-050694a334b8",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Blue Heelers were bred over generations to independently control cattle across vast Australian outbacks, making autonomous decision-making and ownership of their working space deeply hardwired traits. Their heritage as droving dogs meant that protecting what was 'theirs' — territory, livestock, tools — was not just tolerated but functionally necessary for the job. This self-reliant, possessive mindset translates directly into modern homes as intense guarding of food, toys, and resting spots, particularly from people or animals they perceive as competing for resources.",
+      "new": "Intense guarding of food, toys, and resting spots is common in Blue Heelers, particularly against people or animals they perceive as competing for resources. Autonomous decision-making and a sense of ownership over their own space are deeply hardwired traits in this breed. Protecting what is 'theirs' was never just tolerated in a droving dog but functionally necessary, and that self-reliant, possessive mindset translates directly into the modern home."
+    },
+    {
+      "id": "9e525584-d1fb-401e-92f6-977bbfeabe4a",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Blue Heelers were selectively bred over generations to work in constant partnership with a single drover, moving cattle across the vast Australian outback as an inseparable working unit. This hardwired bonding instinct means they form intensely deep attachments to their primary person and literally do not have an evolutionary framework for being left idle and alone. Unlike independent breeds, the Heeler's entire neurological reward system is built around proximity to their working partner and constant physical and mental engagement.",
+      "new": "Deep attachment to their primary person is the root of a Blue Heeler's trouble with being alone, since this hardwired bonding instinct produces intensely close ties. These dogs are built to function as an inseparable unit with one person, and they literally do not have an evolutionary framework for being left idle and alone. Unlike independent breeds, the Heeler's entire neurological reward system is organized around proximity to their working partner and constant physical and mental engagement."
+    }
+  ]
+}

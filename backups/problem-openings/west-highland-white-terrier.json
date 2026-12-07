@@ -1,0 +1,113 @@
+{
+  "breed_slug": "west-highland-white-terrier",
+  "breed_name": "West Highland White Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:30:42.157Z",
+  "sections": [
+    {
+      "id": "177290e7-3ca5-492e-82f8-c7ebf6bf0eb7",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands specifically to hunt and kill vermin independently, which required a bold, tenacious temperament and a willingness to engage in conflict without backing down. This same hard-wired stubbornness and prey-driven confidence means Westies often view other dogs — especially those of the same sex — as rivals to be challenged rather than companions to be tolerated. Unlike sporting or herding breeds that developed cooperative working relationships with other animals, the Westie's solitary hunting heritage left little evolutionary pressure to inhibit inter-dog aggression.",
+      "new": "Other dogs, especially those of the same sex, tend to look like rivals to be challenged rather than companions to be tolerated in a Westie's eyes. Bold, prey-driven confidence and plain stubbornness mean this small dog rarely backs down once a standoff starts. Unlike sporting or herding breeds that developed cooperative working relationships with other animals, Westies were hunters who worked alone and vermin-focused, so there was little evolutionary pressure to inhibit inter-dog aggression."
+    },
+    {
+      "id": "8e29c65b-07a7-4d8d-88e5-fb897d11420b",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to hunt foxes, badgers, and vermin in rocky terrain, working independently and using their voice to signal prey location to hunters. This means barking is not a behavioral flaw in Westies — it is a deeply hardwired working instinct that served a critical function for centuries. Their terrier independence also means they self-reward through barking without needing handler approval, making the behavior highly self-reinforcing.",
+      "new": "Westies bark because the voice is a hardwired working instinct, not a behavioral flaw. It is the same instinct that once signaled prey location to hunters, and it served a critical function for centuries. Their terrier independence adds to it: they reward themselves through barking without needing any handler approval, which makes the behavior highly self-reinforcing."
+    },
+    {
+      "id": "8a786a35-402a-4d0a-a729-384176e886ad",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to hunt and kill vermin by pursuing prey into rocky dens and tunnels, which required intense jaw strength, persistence, and independent problem-solving. This digging-and-gripping heritage means their mouths are essentially working tools hardwired for grabbing, shaking, and destroying objects. Unlike retrievers bred for soft-mouthed carrying, Westies were selected specifically for destructive bite pressure and the tenacity to keep going long after a typical dog would stop.",
+      "new": "A Westie's mouth works like a tool built for grabbing, shaking, and destroying objects, so household items get treated accordingly. Intense jaw strength, persistence, and independent problem-solving are part of the terrier package, and the digging-and-gripping drive behind them never switches off. Unlike retrievers selected for soft-mouthed carrying, Westies carry a bite pressure and tenacity that keep going long after a typical dog would stop."
+    },
+    {
+      "id": "767b74ef-b85b-4e9e-8774-e60f3b834f7c",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Westies were bred in the Scottish Highlands to hunt foxes, badgers, and vermin independently, which means they have a deeply ingrained sense of self-reliance and a low tolerance for confinement that contradicts their working instincts. Unlike retrievers bred to work closely with a handler, Westies were selected for boldness and tenacity in tight underground dens — but on their own terms, not when forced. This independence combined with their notably high prey drive and alert temperament means they experience crating as a frustrating restriction rather than a neutral or safe space.",
+      "new": "A Westie tends to experience a crate as a frustrating restriction rather than a neutral or safe space. Self-reliance runs deep in this dog, and tolerance for confinement is low, which contradicts its working instincts. Add a notably high prey drive and an alert temperament, and being shut in feels like a demand to do something on someone else's terms. Unlike retrievers that work closely with a handler, Westies are bold and tenacious but only on their own terms, never when forced."
+    },
+    {
+      "id": "9a6eceb5-feb6-4c6e-a130-effef9877abd",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands specifically to hunt and bolt foxes, badgers, and vermin from underground dens — digging is literally the job they were engineered to perform. Their compact, powerful forepaws and strong wrists are anatomically designed for rapid earth displacement, making digging a deeply hardwired motor pattern rather than a casual habit. Unlike many breeds where digging is opportunistic, in Westies it is a primary predatory expression tied directly to their terrier prey drive.",
+      "new": "Digging is a deeply hardwired motor pattern in the Westie, not a casual habit. Compact, powerful forepaws and strong wrists are anatomically designed for rapid earth displacement, so the body practically asks for the job. Unlike many breeds where digging is opportunistic, in Westies it is a primary predatory expression tied directly to the terrier prey drive, and it is literally the work this dog was engineered to perform underground."
+    },
+    {
+      "id": "61d1946b-35be-44a2-a9c3-4e7c9885b21c",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands as tenacious earthdog hunters, specifically to pursue and dispatch vermin like rats and foxes with independent, reactive decision-making. While not true herding dogs, their high prey drive and instinct to chase, nip, and control fast-moving targets translates directly into ankle nipping when humans walk past or move quickly. The Westie's compact, low-to-the-ground build and lightning-fast reflexes make ankle-level movement almost irresistible to their hard-wired chasing instincts.",
+      "new": "Fast-moving ankles set off a chase, nip, and control response in a Westie when people walk past or move quickly. While not true herding dogs, they have a high prey drive and an instinct to grab fast-moving targets, and that translates directly into ankle nipping. A compact, low-to-the-ground build and lightning-fast reflexes make ankle-level movement almost irresistible to those hard-wired chasing instincts, a leftover of tenacious earthdog work with independent, reactive decision-making."
+    },
+    {
+      "id": "00c8477c-a3c6-449f-8078-6154ec64ebf7",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "West Highland White Terriers were purpose-bred in the Scottish Highlands to hunt and flush foxes, badgers, and vermin from rocky terrain — work that demanded relentless, self-directed intensity and lightning-fast decision-making without waiting for handler instruction. That hard-wired drive to act first and think later is baked into their DNA, making impulse control fundamentally at odds with their original job description. Unlike herding breeds that evolved to defer to a human, Westies were bred to work independently and persistently, which translates directly into a dog that doesn't naturally pause before launching into action.",
+      "new": "Acting first and thinking later is the Westie's default, and a dog like that doesn't naturally pause before launching into action. Relentless, self-directed intensity and lightning-fast decision-making are baked into the DNA, which puts impulse control fundamentally at odds with what the breed was purpose-built to do. Unlike herding breeds that evolved to defer to a human, Westies were bred to work independently and persistently, so they rarely wait for instruction."
+    },
+    {
+      "id": "b2169f82-da8e-43e0-b9cd-33726bbe0e13",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Westies were bred as tenacious Scottish vermin hunters who needed to work closely and communicate urgently with their handlers, developing a bold, persistent personality that translates directly into demanding human attention at eye level. Their compact, muscular build and surprisingly powerful hindquarters make jumping effortless and physically rewarding. Combined with their deeply bred confidence and low frustration tolerance, Westies rarely accept being ignored and will escalate jumping behavior until they get the response they want.",
+      "new": "Demanding attention at eye level comes naturally to a Westie, whose bold, persistent personality translates straight into leaping up. A compact, muscular build and surprisingly powerful hindquarters make jumping effortless and physically rewarding. Combined with deeply bred confidence and low frustration tolerance, Westies rarely accept being ignored and will escalate the jumping until they get the response they want. It traces back to Scottish vermin hunters that needed to communicate urgently with their handlers."
+    },
+    {
+      "id": "5ec02e7f-7460-4bad-a9e7-9f39be2c4896",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to independently hunt and pursue quarry — including foxes, badgers, and vermin — through rugged terrain without waiting for handler direction. This deeply ingrained self-directed hunting drive means Westies are hardwired to charge toward interesting scents, movements, and sounds rather than defer to the person holding the leash. Their bold, fearless temperament, which made them effective working terriers, translates directly into a dog that has little natural inclination to match a human's pace when the environment is full of stimulation.",
+      "new": "Charging toward interesting scents, movements, and sounds comes more naturally to a Westie than deferring to the person holding the leash. A self-directed hunting drive is deeply ingrained, so the dog is hardwired to pursue what catches its attention without waiting for direction. A bold, fearless temperament, the same one that made them effective working terriers, translates directly into a dog with little natural inclination to match a human's pace when the environment is full of stimulation."
+    },
+    {
+      "id": "c57568ad-5e98-4a3f-9b02-54e2ed6891f3",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands specifically to hunt and dispatch vermin like rats and foxes, which required a dog with a strong, confident bite and the tenacity to use it independently. This predatory mouth-work is deeply hardwired into the breed — their jaws were their primary tool for centuries. Combined with their sharp terrier intelligence and low frustration tolerance, Westies mouth and nip readily when overstimulated, under-exercised, or trying to control an interaction on their own terms.",
+      "new": "Westies mouth and nip readily when overstimulated, under-exercised, or trying to control an interaction on their own terms. Sharp terrier intelligence and low frustration tolerance feed that habit. Underneath it sits predatory mouth-work that is deeply hardwired into the breed, since a strong, confident bite and the tenacity to use it independently were what the job required, and jaws were their primary tool for centuries."
+    },
+    {
+      "id": "c42d6062-bb52-47cc-b4cb-595d7c9fd1b4",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to hunt fox, badger, and vermin independently — a history that hardwired them for autonomous decision-making and resistance to human-directed commands. This stubborn self-reliance means a Westie will eliminate where it chooses, when it chooses, unless the owner establishes an unusually consistent and compelling reason to do otherwise. Their small size also means owners frequently underestimate their wilfulness, treating them more like lap dogs than the tenacious working terriers they truly are.",
+      "new": "A Westie will eliminate where it chooses, when it chooses, unless the owner establishes an unusually consistent and compelling reason to do otherwise. Stubborn self-reliance, with autonomous decision-making and resistance to human-directed commands hardwired in, is the root of it. Small size makes things worse, because owners frequently underestimate the wilfulness and treat them more like lap dogs than the tenacious working terriers they truly are."
+    },
+    {
+      "id": "2478ec7b-a67b-4e08-9866-0efd6b64edf4",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands specifically to hunt foxes, badgers, and vermin in rocky terrain, requiring them to work independently and make quick, assertive decisions without handler input. This deeply ingrained prey drive and self-reliant nature means Westies are hardwired to fixate intensely on moving targets — other dogs, squirrels, cyclists, or anything that triggers their hunting instinct. Their bold, fearless temperament, which made them invaluable underground hunters, also means they rarely back down from a perceived threat, escalating reactive responses rather than retreating.",
+      "new": "Moving targets such as other dogs, squirrels, cyclists, or anything that triggers the hunting instinct draw an intense fixation from a Westie. That deeply ingrained prey drive and self-reliant nature are hardwired, and they come with quick, assertive decision-making that doesn't wait for handler input. A bold, fearless temperament, which made them invaluable underground hunters, also means they rarely back down from a perceived threat, escalating reactive responses rather than retreating."
+    },
+    {
+      "id": "89f0cae1-2c4a-4052-bfde-9654b9355190",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to hunt vermin independently, making autonomous decision-making deeply hardwired into their DNA. When a Westie catches a scent or spots movement, centuries of selective breeding override any learned recall cue — their brain is essentially wired to self-reward through the chase rather than defer to a human. Unlike retrieving breeds developed to work in partnership with handlers, Westies were specifically selected to work away from their owner and trust their own instincts over human direction.",
+      "new": "Once a Westie catches a scent or spots movement, a learned recall cue loses to centuries of selective breeding, because the brain is essentially wired to self-reward through the chase rather than defer to a human. Autonomous decision-making runs deeply hardwired in this dog. Unlike retrieving breeds developed to work in partnership with handlers, Westies were selected to work away from their owner and to trust their own instincts over human direction."
+    },
+    {
+      "id": "7de446e0-6c22-4e5d-9cd6-a06de45f1885",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "West Highland White Terriers were bred in the Scottish Highlands to hunt and independently dispatch rats, foxes, and other vermin — work that required them to claim and hold prey without human interference. This deep-seated instinct to 'own' and defend what they've acquired translates directly into resource guarding behavior around food, toys, and high-value chews. Westies also have a pronounced independent streak and high tenacity bred into them, meaning they are predisposed to hold their ground rather than defer to human authority when challenged.",
+      "new": "Food, toys, and high-value chews get treated as things a Westie owns and will defend. The instinct to claim and hold what they've acquired is deep-seated, a trait of dogs that dispatched vermin without human interference. A pronounced independent streak and high tenacity add to it, so Westies are predisposed to hold their ground rather than defer to human authority when challenged."
+    },
+    {
+      "id": "fe3bd91a-31b1-4a16-ba45-5dbe8cf93982",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Westies were bred in the Scottish Highlands to hunt independently in rocky terrain, but always as part of a tight-knit pack working alongside their human handler — a dual nature that makes them both self-sufficient and deeply bonded to their people. This pack-oriented history means they are wired to expect constant companionship, and isolation feels genuinely unnatural to them at a biological level. Their terrier tenacity, which made them exceptional hunters, also means they experience and express distress with the same intensity and persistence they would apply to pursuing prey.",
+      "new": "Isolation feels genuinely unnatural to a Westie at a biological level, because the breed is wired to expect constant companionship. That makes for a dog that is both self-sufficient and deeply bonded to its people, a dual nature from hunting independently yet always alongside a human handler as part of a tight-knit pack. Terrier tenacity matters too: they experience and express distress with the same intensity and persistence they would apply to pursuing prey."
+    }
+  ]
+}

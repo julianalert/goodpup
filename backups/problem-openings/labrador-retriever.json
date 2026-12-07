@@ -1,0 +1,113 @@
+{
+  "breed_slug": "labrador-retriever",
+  "breed_name": "Labrador Retriever",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:17:35.866Z",
+  "sections": [
+    {
+      "id": "4ee27135-c0b3-4ed0-811f-65db47bec985",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Labrador Retrievers were bred as cooperative working dogs alongside humans and other dogs in fishing and hunting contexts, which typically makes them socially tolerant — but this same history means they carry strong arousal and frustration drives that can tip into reactive aggression when excitement goes unregulated. Labs bred heavily for field work or high-drive hunt lines often have especially intense forward pressure and prey drive that can be misread as aggression, particularly on leash where natural greeting behaviors are disrupted. Additionally, the breed's exuberant, bouncy social style can provoke defensive responses from other dogs, leading to repeated conflict experiences that condition a Labs to preemptively go on offense.",
+      "new": "Strong arousal and frustration drives can tip a Lab into reactive aggression when excitement goes unregulated, even though the breed is typically socially tolerant of other dogs. Field-bred or high-drive hunt lines often have especially intense forward pressure and prey drive that can be misread as aggression, particularly on leash where natural greeting behaviors are disrupted. The breed's exuberant, bouncy social style adds to the problem, because it can provoke defensive responses from other dogs, and repeated conflicts like that condition a Lab to preemptively go on offense. Their cooperative working background with people and other dogs is the reason most stay tolerant."
+    },
+    {
+      "id": "bc15de5f-dbf1-405a-87af-3671e3b10e5f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Labradors were bred as working retrievers who needed to communicate actively with hunters and fishing crews, making vocalization a deeply ingrained trait. Their intense social bonding and people-oriented drives mean they bark heavily when separated, bored, or seeking attention — all states a Lab reaches quickly without adequate stimulation. Unlike guardian breeds that bark from suspicion, Labs typically bark from excitement, frustration, or an overwhelming need for interaction.",
+      "new": "Heavy barking in a Lab comes from excitement, frustration, or an overwhelming need for interaction, not from suspicion the way it does in guardian breeds. Intense social bonding and people-oriented drives mean a Lab barks when separated, bored, or seeking attention, and all of those states arrive quickly without adequate stimulation. Vocalizing is a deeply ingrained trait in a retriever that had to communicate actively with hunters and fishing crews."
+    },
+    {
+      "id": "0a04b444-4777-4201-ba07-1ca74c75490f",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Labrador Retrievers were selectively bred for centuries to carry game birds in their mouths with a 'soft mouth,' meaning their entire oral drive is exceptionally strong and deeply wired into their genetics. This retrieving instinct means their mouth is essentially their primary tool for interacting with the world, making chewing a default coping mechanism rather than a learned bad habit. Labs also carry a genetic mutation in the POMC gene that affects satiety and impulse control, leaving them in a near-constant state of oral and physical restlessness when understimulated.",
+      "new": "The mouth is a Lab's primary tool for interacting with the world, so chewing is a default coping mechanism rather than a learned bad habit. That oral drive is exceptionally strong and deeply wired into their genetics, a product of the 'soft mouth' for carrying game birds that the breed was selectively bred for over centuries. Labs also carry a genetic mutation in the POMC gene that affects satiety and impulse control, leaving them in a near-constant state of oral and physical restlessness when understimulated."
+    },
+    {
+      "id": "03cc2714-2424-44d3-b2e6-617e311684cc",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Labrador Retrievers were bred as working dock dogs and hunting companions that spent long hours in close physical contact with their handlers, making prolonged solitary confinement feel deeply unnatural to them. Their exceptionally strong social bonding instinct — the same trait that makes them elite service and therapy dogs — means isolation in a crate triggers genuine emotional distress rather than simple stubbornness. Additionally, Labs are high-energy, orally fixated dogs bred to retrieve all day, so the physical restriction of a crate directly conflicts with their hardwired need for activity and stimulation.",
+      "new": "Isolation in a crate triggers genuine emotional distress in a Lab rather than simple stubbornness, because the breed's exceptionally strong social bonding instinct, the same trait that makes them elite service and therapy dogs, doesn't switch off at the crate door. Prolonged solitary confinement feels deeply unnatural to a dog that spent long hours in close physical contact with its handler. Labs are also high-energy, orally fixated dogs bred to retrieve all day, so the physical restriction of a crate directly conflicts with their hardwired need for activity and stimulation."
+    },
+    {
+      "id": "ef271406-7f52-4eda-ad06-40ca97eb5560",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Labrador Retrievers were bred as working gun dogs with exceptionally high energy output and a strong need for physical and mental stimulation — when that energy has nowhere to go, digging becomes a self-rewarding outlet. Their retrieving heritage also means they are naturally scent-driven and curious, making underground smells, burrowing animals, and cool soil irresistible targets. Additionally, Labs are notorious for maintaining puppy-like energy well into adulthood, extending the window during which digging becomes a habitual coping mechanism for boredom or under-stimulation.",
+      "new": "When a Lab's exceptionally high energy output and need for physical and mental stimulation have nowhere to go, digging becomes a self-rewarding outlet. Scent-driven curiosity makes underground smells, burrowing animals, and cool soil irresistible targets, a natural result of the retrieving heritage. Labs are also notorious for keeping puppy-like energy well into adulthood, which extends the window during which digging becomes a habitual coping mechanism for boredom or under-stimulation."
+    },
+    {
+      "id": "c2a06e32-f633-448f-951d-bf88a7440023",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Labrador Retrievers were bred as working gun dogs with high energy, strong mouths, and an intense drive to chase and carry moving objects — not to herd livestock. However, their retrieval instinct means fast-moving targets like running feet or ankles can trigger an irresistible chase-and-grab response rooted in that same prey-motion sensitivity. Unlike true herding breeds, Labs lack the instinctive 'eye and balance' of herding, so their version of this behavior tends to look more like boisterous play-chasing than deliberate livestock control.",
+      "new": "Running feet and ankles can trigger an irresistible chase-and-grab response in a Lab, rooted in the retrieval instinct and a sensitivity to prey motion. It isn't herding. This is a gun dog with high energy, a strong mouth, and an intense drive to chase and carry moving objects, not to control livestock. Labs lack the instinctive 'eye and balance' of true herding breeds, so their version of the behavior tends to look more like boisterous play-chasing than deliberate livestock control."
+    },
+    {
+      "id": "20aee6e2-1c06-4810-a3ea-95022ea6990c",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Labrador Retrievers were bred as working gun dogs designed to sprint, swim, and retrieve repeatedly across long hunting days — their bodies and brains are literally wired for sustained high-output activity. This working heritage means Labs carry an exceptionally high arousal ceiling and a strong genetic drive to engage with anything that moves, which translates directly to bouncing, mouthing, and inability to settle in domestic environments. Compounding this, Labs were selectively bred for an eager-to-please, low-frustration temperament that makes them highly reactive to human excitement and attention, meaning they escalate quickly when their energy isn't channeled with intention.",
+      "new": "Bouncing, mouthing, and an inability to settle at home come from an exceptionally high arousal ceiling and a strong genetic drive to engage with anything that moves. A Lab's body and brain are literally wired for sustained high-output activity, since gun dogs sprint, swim, and retrieve repeatedly across long hunting days. Compounding this, the eager-to-please, low-frustration temperament the breed was selected for makes Labs highly reactive to human excitement and attention, so they escalate quickly when their energy isn't channeled with intention."
+    },
+    {
+      "id": "ebb86a6e-6da8-4e9d-bf59-9b6eaee57770",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Labrador Retrievers were bred as working companions alongside fishermen and hunters, selected for centuries to be intensely people-oriented and physically enthusiastic in their greetings. Their breeding prioritized a dog that actively sought human contact and approval, making exuberant body-to-body interaction feel deeply rewarding and natural to them. Combined with their muscular, high-energy build and a mouth-and-paws-first interaction style rooted in retrieving instincts, Labs express excitement through their whole body in ways that smaller or more reserved breeds simply do not.",
+      "new": "Exuberant body-to-body greetings feel deeply rewarding and natural to a Lab, which was selected for centuries to seek human contact and approval. Add a muscular, high-energy build and a mouth-and-paws-first interaction style rooted in retrieving instincts, and Labs express excitement through their whole body in ways that smaller or more reserved breeds simply do not. Being intensely people-oriented, they launch upward as the quickest way to reach the people they love."
+    },
+    {
+      "id": "2d0e3a49-29b3-445c-9a61-3dcbe33fad45",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Labradors combine a retriever's environmental drive with a physical build that makes them one of the strongest pullers by weight. Their food obsession means treat-based leash training works well — but only once impulse control is established first.",
+      "new": "One of the strongest pullers by weight, the Lab pairs a physical build with a retriever's environmental drive. A food obsession means treat-based leash training works well, but only once impulse control is established first."
+    },
+    {
+      "id": "77302ed3-32b5-47c3-bdc8-717658cb9ec5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Labrador Retrievers were selectively bred for centuries to use their mouths with extreme precision — carrying waterfowl without damaging it requires a highly sensitive, constantly engaged mouth. This 'soft mouth' instinct means Labs are genetically wired to explore, carry, and interact with the world through oral contact far more than most other breeds. Combined with their high social drive and exuberant, puppy-like energy that often persists well into adulthood, mouthing becomes their default greeting and play behavior.",
+      "new": "Mouthing becomes a Lab's default greeting and play behavior, thanks to a 'soft mouth' instinct that makes the breed genetically wired to explore, carry, and interact with the world through oral contact far more than most other breeds. Carrying waterfowl without damaging it takes a highly sensitive, constantly engaged mouth, and the breed was selectively bred for that precision for centuries. A high social drive and exuberant, puppy-like energy that often persists well into adulthood add to it."
+    },
+    {
+      "id": "496ecc42-dbe7-4243-8de0-3c798e1ac011",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Labrador Retrievers were bred as working gun dogs with high stamina and a strong drive to please, which actually works in their favor — but their notorious food obsession and excitability mean they get easily distracted mid-elimination, especially outdoors where scents are overwhelming. Labs also mature more slowly than many breeds, meaning bladder control and impulse regulation develop later, often extending the potty training window well past what owners expect.",
+      "new": "Distraction is the main hurdle in potty training a Lab: a notorious food obsession and excitability mean they are easily pulled off task mid-elimination, especially outdoors where scents are overwhelming. A strong drive to please actually works in their favor. Labs also mature more slowly than many breeds, so bladder control and impulse regulation develop later, often extending the potty training window well past what owners expect."
+    },
+    {
+      "id": "6d395327-de48-4e45-9559-16345da1053b",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Labrador Retrievers were bred as working retrievers requiring high environmental awareness and intense focus on stimuli — skills that, without proper outlet and socialization, can manifest as over-arousal toward triggers like other dogs, bikes, or joggers. Their powerful prey drive and exuberant social energy means their threshold for excitement is naturally low, and frustration-based reactivity is especially common when on leash because they're built to move toward things, not stand still. Labs also mature slowly, spending an extended adolescent period where impulse control lags significantly behind their raw physical and emotional intensity.",
+      "new": "Over-arousal toward triggers like other dogs, bikes, or joggers is common in Labs that lack proper outlet and socialization, since they have high environmental awareness and intense focus on stimuli, skills a retriever needs. A powerful prey drive and exuberant social energy keep their threshold for excitement naturally low, and frustration-based reactivity is especially common on leash because they're built to move toward things, not stand still. Labs also mature slowly, spending an extended adolescent period where impulse control lags significantly behind their raw physical and emotional intensity."
+    },
+    {
+      "id": "3992576b-b783-49a9-b20e-f0b852a4fccf",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Labrador Retrievers were selectively bred as working gun dogs to range away from their handler, follow their nose, and make independent decisions in the field — behaviors that are hardwired and deeply rewarding to the dog. Their exceptionally powerful scenting ability and social curiosity mean the environment almost always offers a more immediately compelling reward than the owner's recall cue. Unlike herding breeds oriented toward their handler, Labs are built to move outward and explore, making a reliable recall a direct ask against their genetic grain.",
+      "new": "The environment almost always offers a Lab a more immediately compelling reward than the owner's recall cue, because of an exceptionally powerful nose and social curiosity. Ranging away from the handler, following the scent, and making independent decisions are hardwired and deeply rewarding behaviors for a gun dog. Unlike herding breeds oriented toward their handler, Labs are built to move outward and explore, making a reliable recall a direct ask against their genetic grain."
+    },
+    {
+      "id": "3ecb025a-1394-4e09-a2dd-fefd65a2e72d",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Labrador Retrievers were bred to retrieve game and hold objects in their mouths without releasing them — a soft but possessive grip is literally hardwired into their genetics. This deep-seated 'hold and possess' instinct means Labs naturally assign high value to objects in their mouth or food in their bowl, triggering guarding behaviors that feel entirely natural to the dog. Compounding this, Labs are famously food-motivated and have a genetic predisposition toward food obsession, linked in part to a well-documented variant in the POMC gene that impairs their ability to feel satiated.",
+      "new": "A Lab naturally assigns high value to objects in its mouth or food in its bowl, which triggers guarding behaviors that feel entirely natural to the dog. A soft but possessive grip is literally hardwired into their genetics, since retrieving game means holding objects in the mouth without releasing them. Compounding this, Labs are famously food-motivated and have a genetic predisposition toward food obsession, linked in part to a well-documented variant in the POMC gene that impairs their ability to feel satiated."
+    },
+    {
+      "id": "7c0d2c6f-4a05-469a-ad14-464df58c1b7c",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Labrador Retrievers were selectively bred for centuries to work in constant close partnership with fishermen and hunters, making sustained human cooperation hardwired into their psychology. Unlike independent breeds, Labs were never meant to function alone — their entire working history rewarded tight social bonding and attentiveness to their handler. This hyper-social genetic baseline means that isolation doesn't just feel uncomfortable to a Lab, it fundamentally conflicts with what their nervous system was built for.",
+      "new": "Isolation doesn't just feel uncomfortable to a Lab, it fundamentally conflicts with what their nervous system was built for. This hyper-social genetic baseline makes sustained human cooperation hardwired into their psychology. Unlike independent breeds, Labs were never meant to function alone, and decades of work with fishermen and hunters rewarded tight social bonding and attentiveness to the handler."
+    }
+  ]
+}

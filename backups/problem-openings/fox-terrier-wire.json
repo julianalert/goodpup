@@ -1,0 +1,113 @@
+{
+  "breed_slug": "fox-terrier-wire",
+  "breed_name": "Wire Fox Terrier",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:25:47.795Z",
+  "sections": [
+    {
+      "id": "a3d86a9b-718e-4f4c-88d7-8971a47aa834",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Wire Fox Terriers were purpose-bred to bolt foxes from underground dens, requiring them to work independently and engage fearlessly with animals of comparable or larger size — a drive that transfers directly onto strange dogs. Their terrier tenacity means they do not naturally back down from confrontation, and they carry a high prey-chase instinct that can escalate neutral dog encounters into aggressive ones within seconds. Generations of selective breeding for boldness, reactivity, and zero tolerance for retreat have left this breed hardwired for conflict in a way that is deeply genetic, not simply a training gap.",
+      "new": "Strange dogs tend to meet a stiff, unyielding reaction from a Wire Fox Terrier, because this breed does not naturally back down from confrontation. Their terrier tenacity pairs with a high prey-chase instinct, and together they can escalate a neutral dog encounter into an aggressive one within seconds. Fearless engagement with animals of comparable or larger size, an independent streak, boldness, reactivity, and zero tolerance for retreat have been reinforced for generations. That leaves this breed hardwired for conflict in a way that is deeply genetic, not simply a training gap."
+    },
+    {
+      "id": "1c53a9e9-3737-4b5e-9d23-187869146983",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Wire Fox Terriers were bred in 18th-century England to bolt foxes from their dens, a job that required them to bark persistently underground to signal their location to hunters above ground. This means barking is not a misbehavior for this breed — it is a deeply hardwired, self-rewarding vocalization tied directly to their core working drive. Combined with their high alertness and prey drive, they are neurologically primed to bark at any movement, sound, or animal that triggers their hunting instinct.",
+      "new": "Barking is not a misbehavior in a Wire Fox Terrier. It is a deeply hardwired, self-rewarding vocalization tied directly to their core working drive, which once meant barking persistently underground to signal their location to hunters above. Add high alertness and prey drive, and they are neurologically primed to bark at any movement, sound, or animal that triggers their hunting instinct."
+    },
+    {
+      "id": "f05c0eeb-4eb6-417a-943b-61236d1b9cca",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Wire Fox Terriers were bred in 18th-century England to bolt foxes from their dens, requiring explosive energy, tenacious jaw strength, and the drive to dig and tear through underground obstacles. This earth-dog heritage means their mouths are hardwired as primary tools for problem-solving, investigation, and stress relief. When under-stimulated, that same ferocious grip and shake instinct gets redirected onto furniture legs, baseboards, and anything else that provides satisfying resistance.",
+      "new": "Table legs, baseboards, and anything else that offers satisfying resistance are what a bored Wire Fox Terrier goes after. Their mouths are hardwired as primary tools for problem-solving, investigation, and stress relief, backed by explosive energy, tenacious jaw strength, and an earth dog's drive to tear through obstacles. When under-stimulated, that ferocious grip and shake instinct gets redirected onto the household."
+    },
+    {
+      "id": "7eaa416a-d13d-44fc-b20c-26b27a397727",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Wire Fox Terriers were bred to bolt foxes from underground dens, meaning confinement triggers a deeply hardwired panic response — being enclosed is literally the opposite of their working instinct to escape tight spaces and pursue quarry. Their exceptional intelligence and independence, bred into them for solo decision-making in the field, means they actively problem-solve ways to escape or protest the crate rather than accepting it passively. Combined with a high-energy, high-arousal temperament, a Wire Fox Terrier left understimulated in a crate has both the motivation and the cleverness to make confinement a prolonged battle of wills.",
+      "new": "A closed crate sets off a deeply hardwired panic response in many Wire Fox Terriers, since being enclosed is the opposite of their instinct to escape tight spaces and pursue quarry. Their exceptional intelligence and independence, which suited solo decision-making in the field, mean they actively problem-solve ways to escape or protest rather than accepting the crate passively. Combined with a high-energy, high-arousal temperament, a Wire Fox Terrier left understimulated in a crate has both the motivation and the cleverness to make confinement a prolonged battle of wills."
+    },
+    {
+      "id": "542269d8-de65-41a0-8e61-178502b09676",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Wire Fox Terriers were purpose-bred in 18th century England to bolt foxes from their underground dens, which required an intense, instinctive drive to dig into the earth and pursue quarry below ground. This digging behavior is not a bad habit — it is a deeply hardwired genetic imperative refined over centuries of selective breeding. The breed's high prey drive, boundless energy, and independent problem-solving nature mean that any interesting scent at ground level will trigger an almost compulsive excavation response.",
+      "new": "Any interesting scent at ground level can set off an almost compulsive excavation response in a Wire Fox Terrier. This is not a bad habit but a deeply hardwired genetic imperative, an intense instinctive drive to dig into the earth and pursue quarry below ground, refined over centuries of selective breeding. Their high prey drive, boundless energy, and independent problem-solving nature feed it further."
+    },
+    {
+      "id": "35c2f8c8-1112-413e-9787-a4d457bea2b0",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Wire Fox Terriers were bred to bolt foxes from their dens and work in close coordination with mounted hunts, giving them explosive reactivity to fast, erratic movement — the same trigger that drives ankle nipping. Unlike true herding breeds, their nipping comes from predatory chase drive rather than livestock control instinct, making it more impulsive and harder to interrupt mid-sequence. Their high pain threshold and tenacious terrier temperament mean they are unlikely to back off simply because the behavior is unwelcome.",
+      "new": "Fast, erratic movement sets off explosive reactivity in a Wire Fox Terrier, and that same trigger drives the ankle nipping. Unlike true herding breeds, their nipping comes from predatory chase drive rather than livestock control instinct, which makes it more impulsive and harder to interrupt mid-sequence. A high pain threshold and tenacious terrier temperament mean they are unlikely to back off simply because the behavior is unwelcome."
+    },
+    {
+      "id": "c568b697-5f01-4074-9107-ded1f9fe8c98",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Wire Fox Terriers were selectively bred for centuries to bolt foxes from underground dens, a job that demanded explosive, independent action with zero hesitation — impulse control was literally bred out of them. Their working heritage hardwired a hair-trigger reactivity and a near-constant state of arousal readiness, meaning their nervous systems are primed to act first and never think twice. Unlike herding or retriever breeds that were bred to take direction, Wire Fox Terriers were bred to make split-second decisions entirely on their own, making deference to human cues feel deeply unnatural.",
+      "new": "Impulse control is the missing piece in a typical Wire Fox Terrier, whose nervous system is primed to act first and never think twice. A hair-trigger reactivity and a near-constant readiness for arousal come with the breed, shaped by a working job that demanded explosive, independent action with zero hesitation. Unlike herding or retriever breeds that were bred to take direction, Wire Fox Terriers were bred to make split-second decisions entirely on their own, so deferring to human cues feels deeply unnatural."
+    },
+    {
+      "id": "b1076679-4f78-4e52-b8e2-af218adbc109",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Wire Fox Terriers were bred to be bold, tenacious hunting dogs that worked in close partnership with mounted hunters, requiring explosive bursts of energy and assertive physical engagement to bolt foxes from dens. Their intensely social nature combined with a hair-trigger excitement response means greeting humans with full-body enthusiasm — including launching themselves upward — is deeply wired into their temperament. Unlike many breeds, Wire Fox Terriers have an unusually high opinion of themselves and a persistent, terrier-bred stubbornness that makes them resistant to correction once a rewarding behavior pattern is established.",
+      "new": "Launching upward is how a Wire Fox Terrier delivers a greeting, because an intensely social nature meets a hair-trigger excitement response and full-body enthusiasm is deeply wired into their temperament. Explosive bursts of energy and assertive physical engagement come standard with this bold, tenacious breed. Unlike many breeds, they also have an unusually high opinion of themselves and a persistent, terrier-bred stubbornness, so they resist correction once a rewarding behavior pattern is established."
+    },
+    {
+      "id": "34e8e0e9-d660-49cd-b671-6ea0ef5c7d0d",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Wire Fox Terriers were bred to bolt after foxes into underground dens, requiring explosive forward drive and an almost fanatical commitment to pursuing quarry regardless of terrain or obstacles. This hard-wired 'chase and pursue' instinct translates directly to the leash, where every walk becomes a hunt and every scent trail is a fox worth pursuing at full speed. Their low ground-sensitivity to discomfort — a trait selected specifically so they could push through brambles and tight tunnels without hesitation — means leash pressure alone rarely registers as a meaningful deterrent.",
+      "new": "On a leash, a Wire Fox Terrier turns every walk into a hunt and every scent trail into a fox worth pursuing at full speed. That hard-wired chase and pursue instinct comes with explosive forward drive and an almost fanatical commitment to quarry regardless of terrain or obstacles. Their low ground-sensitivity to discomfort, a trait selected so they could push through brambles and tight tunnels without hesitation, means leash pressure alone rarely registers as a meaningful deterrent."
+    },
+    {
+      "id": "cfc25326-a512-41b9-ac72-df360df76bd2",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Wire Fox Terriers were selectively bred for centuries to bolt foxes from their dens, which required intense jaw engagement, independent decision-making, and a hair-trigger prey response. Their mouths were quite literally their primary working tool, making nipping and mouthing deeply ingrained in their genetic identity rather than a learned bad habit. Combined with an exceptionally high arousal threshold and a terrier's characteristic tenacity, they don't simply mouth experimentally like other breeds — they commit with speed and pressure.",
+      "new": "A Wire Fox Terrier's mouth is quite literally its primary working tool, which makes nipping and mouthing deeply ingrained in the breed's genetic identity rather than a learned bad habit. Intense jaw engagement, independent decision-making, and a hair-trigger prey response all play into it. Combined with an exceptionally high arousal threshold and a terrier's characteristic tenacity, they don't simply mouth experimentally like other breeds. They commit with speed and pressure."
+    },
+    {
+      "id": "1ec3709c-8257-4d9e-af3a-896c2906715f",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Wire Fox Terriers were bred to bolt foxes from underground dens, which required intense independence and self-directed decision-making — traits that translate directly into a dog that sees little reason to defer to human-established rules like designated potty spots. Their terrier tenacity means once they've established their own elimination habits, those habits are extremely resistant to change. Additionally, their high arousal threshold and perpetual 'on' mental state makes it difficult for them to pause, signal, and wait — they act first and think about consequences never.",
+      "new": "Little reason to defer to human-established rules like designated potty spots is how a Wire Fox Terrier sees it, thanks to intense independence and self-directed decision-making. Their terrier tenacity means once they've established their own elimination habits, those habits are extremely resistant to change. Additionally, their high arousal threshold and perpetual 'on' mental state make it difficult for them to pause, signal, and wait. They act first and think about consequences never."
+    },
+    {
+      "id": "1d49102b-06b5-4ff9-b88a-42a0091f403c",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Wire Fox Terriers were purpose-bred to bolt foxes from dens, requiring explosive boldness, lightning-fast reactivity to movement, and the confidence to challenge animals far larger than themselves. Their high prey drive combined with an ancestral 'act first, think second' wiring means novel stimuli — other dogs, cyclists, squirrels, or even blowing leaves — trigger an immediate, intense arousal response. Unlike herding breeds that have an 'off switch,' the terrier's predatory motor pattern was selectively bred to run to full completion, making threshold management genuinely difficult.",
+      "new": "Novel stimuli such as other dogs, cyclists, squirrels, or even blowing leaves trigger an immediate, intense arousal response in a Wire Fox Terrier. A high prey drive combines with an 'act first, think second' wiring, along with explosive boldness, lightning-fast reactivity to movement, and the confidence to challenge animals far larger than themselves. Unlike herding breeds that have an 'off switch,' the terrier's predatory motor pattern was selectively bred to run to full completion, making threshold management genuinely difficult."
+    },
+    {
+      "id": "a9508c10-f324-4b83-b63b-aa85146abd9b",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Wire Fox Terriers were purpose-bred to bolt foxes from dens and pursue quarry independently through dense terrain, which means acting without handler direction was literally the job. Their prey drive is explosive and their nose and eyes can lock onto a target — squirrel, rabbit, blowing leaf — and trigger a full chase response that overrides any trained cue in milliseconds. Unlike herding or retriever breeds that look back to the handler for guidance, the Wire Fox Terrier's working history rewarded autonomous decision-making, making 'come' feel biologically irrelevant when something interesting exists.",
+      "new": "Coming when called feels biologically irrelevant to a Wire Fox Terrier when something interesting is nearby. Their prey drive is explosive, and their nose and eyes can lock onto a target such as a squirrel, rabbit, or blowing leaf and trigger a full chase response that overrides any trained cue in milliseconds. Unlike herding or retriever breeds that look back to the handler for guidance, the Wire Fox Terrier's working history of pursuing quarry through dense terrain rewarded autonomous decision-making, since acting without handler direction was literally the job."
+    },
+    {
+      "id": "218d02ad-179b-4672-98ad-4c1e66e4b154",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Wire Fox Terriers were selectively bred to bolt foxes from dens and work independently underground, often competing with other dogs for tight spaces and prey — a context where surrendering a resource meant losing the hunt entirely. This heritage hardwired a fierce 'possession is everything' mentality that transfers directly onto food bowls, toys, and high-value chews. Their characteristically bold, tenacious temperament means they do not defer easily to pressure, making guarding behaviors more intense and persistent than in many other terrier breeds.",
+      "new": "Food bowls, toys, and high-value chews all attract a fierce 'possession is everything' mentality in a Wire Fox Terrier. That mindset traces to independent work underground, often competing with other dogs for tight spaces and prey, where surrendering a resource meant losing the hunt entirely. Their characteristically bold, tenacious temperament means they do not defer easily to pressure, making guarding behaviors more intense and persistent than in many other terrier breeds."
+    },
+    {
+      "id": "d91a9040-bd56-4c44-baf0-c16b43ca1789",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Wire Fox Terriers were bred to work in close partnership with huntsmen, requiring constant communication and proximity to their human handlers in the field — solitude was never part of their working design. Their intensely alert, high-drive temperament means they are acutely tuned to their owner's movements and routines, making departures feel like an abrupt disruption of their 'pack hunt.' Unlike more independent terrier breeds, the Wire Fox Terrier's history of tight human-dog teamwork creates a dog that is emotionally invested in human presence in a way that translates readily into distress when alone.",
+      "new": "Distress when left alone comes readily to a Wire Fox Terrier, a dog emotionally invested in human presence in a way that translates into real upset in an empty house. Their intensely alert, high-drive temperament leaves them acutely tuned to their owner's movements and routines, so departures feel like an abrupt disruption of their 'pack hunt.' Unlike more independent terrier breeds, they come from a history of tight human-dog teamwork, with constant communication and proximity to handlers, and solitude was never part of the design."
+    }
+  ]
+}

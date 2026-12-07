@@ -1,0 +1,113 @@
+{
+  "breed_slug": "german-shorthaired-pointer",
+  "breed_name": "German Shorthaired Pointer",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:26:01.152Z",
+  "sections": [
+    {
+      "id": "819454d1-5e8d-4d4c-8564-f2fdc3a9adb7",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "German Shorthaired Pointers were developed as versatile hunting dogs expected to work independently and decisively in the field, which bred in a strong prey drive and a self-confident temperament that can translate into assertive, reactive behavior toward unfamiliar dogs. Their high arousal threshold means they escalate quickly from alert to reactive, particularly with dogs that show erratic or subordinate body language that triggers their predatory instinct. Additionally, males especially carry strong same-sex competitive drives rooted in the breed's history as a bold, dominant working partner rather than a pack-oriented animal.",
+      "new": "Assertive, reactive behavior toward unfamiliar dogs comes from a strong prey drive paired with a self-confident temperament, and a GSP that has decided another dog is a problem rarely hesitates to say so. Their high arousal threshold means they escalate quickly from alert to reactive, particularly with dogs that show erratic or subordinate body language that triggers their predatory instinct. Males especially carry strong same-sex competitive drives, which fit a bold, dominant, independent field partner far better than a pack-oriented animal."
+    },
+    {
+      "id": "6703a78a-3944-4c68-9e93-e910f6417522",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "German Shorthaired Pointers were selectively bred for centuries as versatile hunting dogs that used vocalization to communicate with hunters across open fields — alerting to game, signaling location, and expressing drive. This deeply wired communication instinct means barking is not a behavioral glitch but a core part of how the breed expresses arousal, frustration, and excitement. GSPs are also intensely high-drive dogs with exceptional stamina, and when their physical and mental needs go unmet, barking becomes their primary outlet for built-up energy.",
+      "new": "Barking is not a behavioral glitch in a GSP but a core part of how the dog expresses arousal, frustration, and excitement. That voice is a deeply wired communication instinct, the same one that once alerted hunters to game, signaled location, and expressed drive across open fields. GSPs are also intensely high-drive dogs with exceptional stamina, and when their physical and mental needs go unmet, barking becomes their primary outlet for built-up energy."
+    },
+    {
+      "id": "e1cfea77-51f8-4411-bbf6-4b78b0feede0",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "German Shorthaired Pointers were bred for long, high-intensity days in the field as versatile hunting dogs, giving them a motor that simply does not idle well in a domestic setting. When their enormous physical and mental exercise requirements go unmet, that pent-up energy has to go somewhere — and chewing provides both physical outlet and neurological stimulation. Their strong prey drive and oral fixation, traits essential for retrieving game, also make them naturally inclined to mouth and manipulate objects with intensity.",
+      "new": "A motor that simply does not idle well in a domestic setting is what drives most GSP destruction. When their enormous physical and mental exercise requirements go unmet, that pent-up energy has to go somewhere, and chewing provides both physical outlet and neurological stimulation. Their strong prey drive and oral fixation, traits that make a good retriever, also leave them naturally inclined to mouth and manipulate objects with intensity."
+    },
+    {
+      "id": "f20c63b1-853b-4b2f-a883-c41c861cc0ba",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "German Shorthaired Pointers were bred for long days of active hunting in open fields, requiring near-constant physical and mental engagement alongside their handler — confinement is the polar opposite of everything their genetics demand. Their deeply wired need for human partnership means isolation in a crate triggers genuine distress, not mere stubbornness, as being separated from 'the hunt team' feels biologically wrong to them. Additionally, GSPs carry extremely high arousal thresholds and stamina built for endurance fieldwork, meaning an under-exercised GSP enters the crate already over-threshold, making calm acceptance nearly impossible.",
+      "new": "Calm acceptance of a crate is nearly impossible for an under-exercised GSP, because the dog walks in already over-threshold. GSPs carry extremely high arousal thresholds and endurance stamina, and they need near-constant physical and mental engagement with a person, so confinement is the polar opposite of what their genetics demand. Their deeply wired need for human partnership means isolation in a crate triggers genuine distress, not mere stubbornness, since being separated from 'the hunt team' feels biologically wrong to them."
+    },
+    {
+      "id": "bff284ca-8d26-4612-9f85-9bcc7c7442eb",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "German Shorthaired Pointers were developed as versatile hunting dogs bred to work for hours across varied terrain, with strong instincts to flush, retrieve, and investigate scent trails — including underground ones. Their powerful prey drive means they will enthusiastically excavate after burrowing animals like moles, voles, or chipmunks the moment they detect subsurface scent. Compounding this, GSPs are an exceptionally high-energy breed that requires significant daily physical and mental output, and digging becomes a primary outlet when that need goes unmet.",
+      "new": "Enthusiastic excavation is what happens the moment a GSP detects a subsurface scent. Their powerful prey drive sends them after burrowing animals like moles, voles, or chipmunks, and their instincts to flush, retrieve, and investigate scent trails include underground ones. Compounding this, GSPs are an exceptionally high-energy breed that requires significant daily physical and mental output, and digging becomes a primary outlet when that need goes unmet."
+    },
+    {
+      "id": "dcab8c6b-0e19-470d-8746-158430a37c61",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "German Shorthaired Pointers were bred as versatile hunting dogs with intense prey drive, boundless energy, and a strong instinct to track and control moving targets — not to herd livestock. However, when their high-octane energy goes unmet, that prey-drive-fueled fixation on movement can redirect toward fast-moving feet and ankles, particularly in children or joggers. Unlike true herding breeds, the GSP's nipping is less about controlling a group and more about triggering and chasing a 'flushed' target, making it feel more frantic and predatory in nature.",
+      "new": "Fast-moving feet and ankles, particularly those of children or joggers, can pull a GSP into a frantic chase even though the breed has no livestock-herding job. Intense prey drive, boundless energy, and a strong instinct to track and control moving targets are the cause, and when that high-octane energy goes unmet, the fixation on movement redirects toward feet. Unlike true herding breeds, the GSP's nipping is less about controlling a group and more about triggering and chasing a 'flushed' target, which makes it feel more frantic and predatory in nature."
+    },
+    {
+      "id": "1276c8a2-6300-40f5-92a3-5b0de1b62730",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "German Shorthaired Pointers were selectively bred for endurance hunting across multiple terrain types, requiring a dog that could sustain intense physical and mental output for hours without fatigue. This genetic wiring means their baseline arousal threshold is dramatically higher than most breeds — what looks like hyperactivity is often an under-stimulated hunting machine running its factory-installed software. The breed's dual role as both pointing and retrieving dog also hardwired a hair-trigger responsiveness to environmental stimuli, making impulse control feel fundamentally unnatural to their nervous system.",
+      "new": "A baseline arousal threshold dramatically higher than most breeds is what makes a GSP look hyperactive. Often it is an under-stimulated hunting machine running its factory-installed software, wired for sustained intense physical and mental output for hours without fatigue. The breed's dual role as both pointing and retrieving dog also hardwired a hair-trigger responsiveness to environmental stimuli, which makes impulse control feel fundamentally unnatural to their nervous system."
+    },
+    {
+      "id": "e9e55dac-e957-4d5f-81e3-43d069be5c59",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "German Shorthaired Pointers were selectively bred for centuries to work in close, enthusiastic partnership with hunters, requiring constant physical proximity and high-energy engagement with their human handlers. This intense people-orientation, combined with a prey drive that produces explosive bursts of physical energy, translates directly into launching themselves at people as a greeting behavior. GSPs also have an exceptionally high arousal threshold that makes them difficult to settle once excitement builds, meaning the jumping impulse arrives fast and strong.",
+      "new": "Launching themselves at people is how GSPs greet, and it comes from an intense people-orientation combined with a prey drive that produces explosive bursts of physical energy. Close, enthusiastic partnership with their handlers, with constant physical proximity, is part of what the breed was built for. GSPs also have an exceptionally high arousal threshold that makes them difficult to settle once excitement builds, so the jumping impulse arrives fast and strong."
+    },
+    {
+      "id": "9c9ace35-68b2-4750-b32c-48e011fc3a21",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "German Shorthaired Pointers were bred for centuries to range far ahead of hunters across open terrain, covering vast ground at a relentless, driven pace — the leash is fundamentally at odds with their genetic wiring. Their powerful prey drive and acute scenting ability mean every walk is an overwhelming flood of olfactory information pulling them toward targets their nose has already locked onto. Unlike slower-paced breeds, GSPs operate at high forward velocity by default, and a human walking pace feels physically unnatural and frustrating to a dog built to quarter fields all day.",
+      "new": "A human walking pace feels physically unnatural and frustrating to a GSP, a dog built to quarter fields all day. Unlike slower-paced breeds, GSPs operate at high forward velocity by default, and the leash is fundamentally at odds with a genetic wiring made for ranging far ahead at a relentless, driven pace. Their powerful prey drive and acute scenting ability turn each outing into an overwhelming flood of olfactory information, pulling them toward targets their nose has already locked onto."
+    },
+    {
+      "id": "ced7b9c6-3958-4241-8b0c-6b5f0332f8c5",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "German Shorthaired Pointers were selectively bred over centuries to use their mouths with precision — retrieving game, flushing birds, and working closely with hunters in highly physical ways. This oral drive is deeply hardwired, meaning mouthing and nipping are not misbehavior but a direct expression of their working genetics. Compounding this, GSPs are extraordinarily high-energy dogs with intense arousal thresholds, and when they become overstimulated — which happens fast — their mouth is often the first outlet they reach for.",
+      "new": "Mouthing and nipping are not misbehavior in a GSP but a direct expression of an oral drive that is deeply hardwired. The breed's working genetics call for using the mouth with precision, whether retrieving game or flushing birds, in highly physical ways. Compounding this, GSPs are extraordinarily high-energy dogs with intense arousal thresholds, and when they become overstimulated, which happens fast, their mouth is often the first outlet they reach for."
+    },
+    {
+      "id": "d67341d8-1fdd-4afa-b74e-56b09d363256",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "German Shorthaired Pointers were bred as high-endurance hunting dogs expected to work vast terrain for hours, which means they have exceptionally active metabolisms and bladders that cycle faster than most breeds. Their strong prey and scent drives mean a squirrel, bird, or interesting smell can completely override any trained bathroom routine mid-session. Additionally, GSPs are intensely stimulation-seeking dogs — when under-exercised or mentally under-stimulated, anxiety and restlessness often manifest as indoor accidents even in dogs that appeared previously house-trained.",
+      "new": "Exceptionally active metabolisms and bladders that cycle faster than most breeds make GSPs hard to housetrain. Their strong prey and scent drives mean a squirrel, bird, or interesting smell can completely override any trained bathroom routine mid-session. Additionally, GSPs are intensely stimulation-seeking dogs, and when under-exercised or mentally under-stimulated, anxiety and restlessness often show up as indoor accidents even in dogs that appeared previously house-trained."
+    },
+    {
+      "id": "b81f1fc7-511f-4eba-bba6-0112162730f2",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "German Shorthaired Pointers were selectively bred for centuries to be intensely alert, environmentally scanning hunters who notice and react to every stimulus in their environment — that hyper-vigilance is a feature in the field and a liability on a leash. Their prey drive and pointing instinct mean moving objects like joggers, cyclists, squirrels, and other dogs trigger an almost involuntary arousal spike that quickly crosses into reactive behavior. Unlike breeds bred for more passive work, GSPs are wired to make rapid, decisive decisions about their environment, which makes impulse control genuinely difficult for the breed.",
+      "new": "Joggers, cyclists, squirrels, and other dogs trigger an almost involuntary arousal spike in a GSP that quickly crosses into reactive behavior. Prey drive and pointing instinct are behind it, along with an intensely alert, environment-scanning nature that notices and reacts to every stimulus. That hyper-vigilance is a feature in the field and a liability on a leash. Unlike breeds meant for more passive work, GSPs are wired to make rapid, decisive decisions about their environment, which makes impulse control genuinely difficult for the breed."
+    },
+    {
+      "id": "8ac56ff1-643f-47f9-9d76-8da63889b9bc",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "German Shorthaired Pointers were selectively bred for centuries to range far and wide ahead of hunters, making independent decision-making in the field a core genetic trait — not a flaw. When a scent trail, bird, or moving animal activates their prey drive, their brain essentially overrides all learned commands in favor of the hunt. Unlike herding breeds that look back to their handler for direction, GSPs were explicitly bred to work at distance with minimal human input.",
+      "new": "A scent trail, bird, or moving animal can switch a GSP's brain over to the hunt, essentially overriding every learned command. Independent decision-making is a core genetic trait here, not a flaw, because the breed ranged far and wide ahead of hunters. Unlike herding breeds that look back to their handler for direction, GSPs were explicitly bred to work at distance with minimal human input."
+    },
+    {
+      "id": "2b62fcb6-86fd-43cc-ab09-97df044a6a50",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "German Shorthaired Pointers were bred as versatile hunting dogs expected to work independently in the field, locating, pointing, and retrieving game — a history that hardwired a strong sense of ownership over what they find and bring back. This 'possession drive' is deeply tied to their retrieving instinct, meaning high-value items like toys, chews, or even found objects can trigger the same biological reward system activated during a successful hunt. Unlike breeds selectively bred to hand off game to a handler, GSPs were developed to work with more autonomy, which can translate to a dog that doesn't naturally defer to humans over prized possessions.",
+      "new": "A 'possession drive' tied to the retrieving instinct is what makes a GSP hold on to prized items. High-value things like toys, chews, or even found objects can trigger the same biological reward system activated during a successful hunt, and the breed carries a strong sense of ownership over what it finds and brings back. Unlike breeds selectively bred to hand off game to a handler, GSPs were developed to work with more autonomy, which can translate to a dog that doesn't naturally defer to humans over prized possessions."
+    },
+    {
+      "id": "1803500b-eb69-4431-8beb-077c5a1efa6c",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "German Shorthaired Pointers were selectively bred for centuries to work in close partnership with a human hunter, reading their handler's movements and staying in constant communication throughout a full day of fieldwork. This tight human-bonding drive means they are fundamentally wired to be near their person, and isolation triggers genuine psychological distress rather than mere boredom. Unlike independent working breeds, GSPs were never meant to problem-solve alone — their entire genetic purpose assumes a cooperative human partner is always present.",
+      "new": "Being near their person is what GSPs are fundamentally wired for, and isolation triggers genuine psychological distress rather than mere boredom. This tight human-bonding drive grew from close partnership with a hunter, reading the handler's movements and staying in constant communication through a full day of fieldwork. Unlike independent working breeds, GSPs were never meant to problem-solve alone, since their entire genetic purpose assumes a cooperative human partner is always present."
+    }
+  ]
+}

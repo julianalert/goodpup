@@ -1,0 +1,113 @@
+{
+  "breed_slug": "bernese-mountain-dog",
+  "breed_name": "Bernese Mountain Dog",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:14:03.398Z",
+  "sections": [
+    {
+      "id": "de095d7c-6064-4c50-9a8b-843ddde24296",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs expected to guard territory, haul carts, and work independently alongside their family — not in coordinated packs with strange dogs. This heritage instilled a strong sense of spatial ownership and wariness toward unfamiliar animals that can manifest as dog-directed reactivity or selective aggression. Additionally, their large, imposing size means that normal canine communication signals from smaller dogs can feel threatening to a Berner, triggering a disproportionate defensive response.",
+      "new": "A Berner's wariness toward unfamiliar dogs can show up as dog-directed reactivity or selective aggression, and it usually comes from a strong sense of spatial ownership. These dogs were expected to guard territory and work independently alongside their family, not in coordinated packs with strange dogs. Their large, imposing size adds to it, because normal canine communication signals from smaller dogs can feel threatening to a Berner and trigger a disproportionate defensive response."
+    },
+    {
+      "id": "56351868-d344-4943-9cc5-ffe89215ccbd",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs responsible for alerting farmers to strangers, predators, and unusual activity around the property — barking was a core function of the job. Their deep, booming bark was an asset in mountainous terrain where sound needed to carry distance, and centuries of selective reinforcement have made alert barking deeply instinctive. Unlike herding breeds that bark to control movement, Berners bark to communicate and sound the alarm, meaning triggers tend to be environmental and social rather than task-driven.",
+      "new": "That deep, booming bark comes built in, and it is deeply instinctive for a Berner to sound the alarm at strangers, unusual activity, or anything out of place around the property. Alert barking was a core part of the farm-guardian job, and the bark carried well across mountainous terrain, so centuries of selective reinforcement have made it automatic. Unlike herding breeds that bark to control movement, Berners bark to communicate and warn, meaning triggers tend to be environmental and social rather than task-driven."
+    },
+    {
+      "id": "5ca16c3a-c1fd-4186-9384-a60e9232b955",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Bernese Mountain Dogs were bred as versatile Swiss farm dogs expected to haul carts, drive cattle, and work long physical days in the Alps — their bodies and minds are wired for sustained effort and purposeful activity. When that outlet is absent, their large, powerful jaws and high need for physical stimulation redirect onto furniture, baseboards, and belongings. Additionally, Berners are unusually prone to separation anxiety for a working breed, and stress-driven chewing is one of their most common anxiety outlets when left alone.",
+      "new": "Large, powerful jaws combined with a high need for physical stimulation turn furniture, baseboards, and belongings into targets when a Berner has no outlet for effort. Their bodies and minds are wired for sustained effort and purposeful activity, the legacy of long physical days hauling carts and driving cattle. Stress plays a part too: Berners are unusually prone to separation anxiety for a working breed, and chewing is one of their most common anxiety outlets when left alone."
+    },
+    {
+      "id": "782df12c-7741-4464-864e-80a41d9fe277",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Bernese Mountain Dogs were bred for centuries as farm dogs in the Swiss Alps, working closely alongside humans and sleeping in barns with their families rather than in isolation — confinement feels fundamentally unnatural to them. Their deep emotional bond with their people, often described as 'Velcro dog' attachment, means being separated even by a crate door triggers genuine distress rather than simple stubbornness. Additionally, Berners are a large, sensitive breed with low stress tolerance for novel experiences, making the enclosed space of a crate feel threatening rather than safe.",
+      "new": "Being separated even by a crate door triggers genuine distress in a Berner rather than simple stubbornness, thanks to a deep emotional bond with their people that is often described as 'Velcro dog' attachment. Confinement feels fundamentally unnatural to a dog that worked closely alongside humans and slept in barns with the family rather than in isolation. Berners are also a large, sensitive breed with low stress tolerance for novel experiences, so the enclosed space of a crate can feel threatening rather than safe."
+    },
+    {
+      "id": "5c77815f-587d-4800-b1fd-30ac218bee8f",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs who spent centuries working outdoors in the Alps, pulling carts, driving cattle, and spending long hours in fields — environments that naturally involved earth-moving and physical labor. When their need for purposeful physical activity goes unmet, digging becomes a self-directed outlet for that same working-dog energy. Additionally, Berners are particularly heat-sensitive due to their thick double coats, and digging cool depressions in soil is an instinctive thermoregulation behavior this breed relies on more heavily than many others.",
+      "new": "Heat is a big driver of digging in Berners, whose thick double coats make them particularly heat-sensitive. Scooping out cool depressions in soil is an instinctive thermoregulation behavior this breed relies on more heavily than many others. Boredom plays a part too: when their need for purposeful physical activity goes unmet, digging becomes a self-directed outlet for the same working-dog energy that once went into long hours of outdoor labor."
+    },
+    {
+      "id": "362fcc7c-cf15-4fb3-95bf-c96e5b530588",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Bernese Mountain Dogs were developed as versatile Swiss farm dogs used for drafting, guarding, and occasionally moving livestock in the Alpine regions — meaning low-level herding instincts are embedded in their working heritage. Unlike purpose-bred herding breeds, Berners express this drive inconsistently and often only during high-arousal moments such as running children or fast-moving adults, making it feel sudden and unpredictable to owners. Their large size and enthusiasm make even casual ankle nipping physically jarring, despite the dog having no aggressive intent whatsoever.",
+      "new": "Ankle nipping in a Berner tends to appear suddenly, often only during high-arousal moments such as running children or fast-moving adults, which makes it feel unpredictable to owners. Low-level herding instincts do sit in their working background, but unlike purpose-bred herding breeds, Berners express the drive inconsistently. Their large size and enthusiasm make even casual nipping physically jarring, despite the dog having no aggressive intent whatsoever."
+    },
+    {
+      "id": "9f557fc8-372f-40fb-b678-bf8d24e07a12",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Bernese Mountain Dogs were bred as versatile Swiss farm dogs — drafting, droving, and guarding — roles that required sustained physical output and responsiveness to changing conditions throughout the workday. This working heritage means Berners carry a genuine need for meaningful daily exertion, and without it, that energy rebounds as indoor chaos, jumping, and difficulty settling. Paradoxically, their deep people-orientation amplifies the problem: when overstimulated by family activity, they struggle to disengage and self-regulate because staying tuned in to their people is literally hardwired into them.",
+      "new": "Indoor chaos, jumping, and difficulty settling are how a Berner's energy rebounds when it lacks meaningful daily exertion, a genuine need in a breed built for sustained physical output and responsiveness to changing conditions through the workday. Paradoxically, their deep people-orientation amplifies the problem: when overstimulated by family activity, they struggle to disengage and self-regulate because staying tuned in to their people is literally hardwired into them."
+    },
+    {
+      "id": "209c26b9-ff12-473a-aa1f-6032ffac63cd",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs with an exceptionally close working bond with humans, making intense physical greeting behavior deeply ingrained in their temperament. Their draft and droving history selected for dogs that actively sought human contact and approval, which translates into exuberant, full-body greetings in domestic settings. Combined with their slow emotional maturity — Berners are notorious for retaining puppy-like behavior well into their third year — this jumping impulse persists far longer than in most other large breeds.",
+      "new": "Exuberant, full-body greetings are how a Berner shows an exceptionally close bond with humans, so intense physical greeting is deeply ingrained in their temperament. Dogs selected for drafting and droving actively sought human contact and approval, and that translates into jumping in domestic settings. Add slow emotional maturity, since Berners are notorious for retaining puppy-like behavior well into their third year, and the jumping impulse persists far longer than in most other large breeds."
+    },
+    {
+      "id": "a52b6ae5-2348-477e-ae94-dcebc29818b7",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm draft dogs, historically tasked with pulling heavy carts over long distances through alpine terrain — forward momentum is literally wired into their working DNA. Their sheer size and strength (often 80–115 lbs) means even casual pulling generates enormous force, and their low center of gravity gives them exceptional leverage against restraint. Unlike herding breeds that look to a handler for direction, Berners were bred to work somewhat independently, making them less naturally attuned to following human pace cues on leash.",
+      "new": "Sheer size and strength, often 80 to 115 pounds, mean even casual pulling by a Berner generates enormous force, and a low center of gravity gives exceptional leverage against restraint. Forward momentum is literally wired into a dog descended from cart-pullers. Unlike herding breeds that look to a handler for direction, Berners were bred to work somewhat independently, which leaves them less naturally attuned to following human pace cues on leash."
+    },
+    {
+      "id": "1e6ee8d8-137f-45b2-a106-ead1be5deaed",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Bernese Mountain Dogs were developed as versatile Swiss farm dogs used for drafting, droving cattle, and general farm work — all tasks requiring a dog comfortable using its mouth and body to control livestock and manipulate equipment. This working heritage means mouthing and oral engagement is deeply wired into their behavioral repertoire, especially during the puppy phase when they are actively exploring their role. Berners are also a slow-maturing giant breed, meaning the puppy brain — complete with its mouthing impulses — lingers significantly longer than in smaller breeds.",
+      "new": "The puppy brain, complete with its mouthing impulses, lingers significantly longer in a Berner than in smaller breeds, because this is a slow-maturing giant breed. Mouthing and oral engagement are also deeply wired into their behavioral repertoire, especially during the puppy phase when they are actively exploring their role. That comes from a working background that required a dog comfortable using its mouth and body to control livestock and manipulate equipment."
+    },
+    {
+      "id": "ef38f129-72af-4fac-91e1-eb3a67bcfe68",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Bernese Mountain Dogs were bred as outdoor farm dogs in the Swiss Alps, spending most of their time in barns, fields, and pastures where eliminating anywhere was perfectly acceptable — they have no historical instinct to keep a den clean the way some other breeds do. Their slow physical and cognitive maturation means bladder control and the mental connection between 'go outside' and 'reward' develops significantly later than in many other breeds. Additionally, their large body size means their bladder volume is deceptively large, which can mask accidents and make owners overestimate how much control a young Berner actually has.",
+      "new": "Bladder control, and the mental connection between 'go outside' and 'reward,' develops significantly later in Berners than in many other breeds because of their slow physical and cognitive maturation. Their large body size makes bladder volume deceptively large, which can mask accidents and lead owners to overestimate how much control a young Berner actually has. On top of that, as outdoor barn, field, and pasture dogs, they have no historical instinct to keep a den clean the way some other breeds do."
+    },
+    {
+      "id": "20b0e2ec-4d52-45a0-8e1c-bb7de61e42e5",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm guardians and draft workers, giving them a deeply ingrained alertness to strangers and unfamiliar animals entering their territory. Unlike herding breeds that redirect that arousal into movement, Berners tend to anchor and posture, which escalates quickly into reactive barking and lunging when on leash. Their sensitivity and emotional depth — traits that make them excellent family dogs — also means they form strong associations with scary experiences and can generalize fear across entire categories of triggers.",
+      "new": "Reactive barking and lunging on leash escalate quickly in a Berner because, unlike herding breeds that redirect arousal into movement, Berners tend to anchor and posture. Underneath is a deeply ingrained alertness to strangers and unfamiliar animals entering their territory. Their sensitivity and emotional depth, traits that make them excellent family dogs, also mean they form strong associations with scary experiences and can generalize fear across entire categories of triggers."
+    },
+    {
+      "id": "b6cb00d1-6f20-46b2-8dfb-7c6b2d09bf24",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs expected to work independently across large alpine terrain, making autonomous decision-making deeply hardwired into the breed. Unlike herding dogs bred to constantly check in with a handler, Berners were selected to assess situations and act on their own judgment — which means 'come' competes directly with centuries of self-directed instinct. Their strong environmental curiosity combined with a deliberate, unhurried temperament means they process the recall cue on their own timeline, not yours.",
+      "new": "'Come' competes directly with self-directed instinct in a Berner, since autonomous decision-making is deeply hardwired into the breed. Unlike herding dogs bred to constantly check in with a handler, Berners were selected to assess situations and act on their own judgment across large alpine terrain. Strong environmental curiosity combined with a deliberate, unhurried temperament means they process the recall cue on their own timeline, not yours."
+    },
+    {
+      "id": "75cc4a72-6ab4-4847-aeda-ccfb7d11b2cc",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Bernese Mountain Dogs were bred as Swiss farm dogs responsible for guarding property, livestock, and farm equipment — resource protection is literally woven into their working heritage. Their strong loyalty to family and territory means they can develop a possessive mindset around high-value items like food, toys, or resting spots, particularly when they perceive a threat to 'their' resources. Additionally, their independent working-dog nature means they are wired to make decisions without human direction, which can reinforce guarding behavior if left unaddressed.",
+      "new": "A possessive mindset around high-value items like food, toys, or resting spots can develop in a Berner, particularly when the dog perceives a threat to 'their' resources, because strong loyalty to family and territory runs deep. Resource protection is literally woven into a guarding heritage. Their independent working-dog nature also means they are wired to make decisions without human direction, which can reinforce guarding behavior if left unaddressed."
+    },
+    {
+      "id": "358aa05f-d112-441e-a59b-6be4a30bedbe",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Bernese Mountain Dogs were bred for centuries as close-working farm companions in the Swiss Alps, functioning as draft animals, herders, and watchdogs who worked in constant proximity to their human family — not as independent workers. This deep genetic hardwiring for human partnership means their entire emotional regulation system is built around the presence of people, making solitude feel genuinely threatening rather than merely uncomfortable. Combined with their notably sensitive temperament, Berners often form intense single-person attachments that amplify distress when that anchor figure disappears.",
+      "new": "Solitude feels genuinely threatening to a Berner rather than merely uncomfortable, because their entire emotional regulation system is built around the presence of people. That deep genetic hardwiring for human partnership comes from close-working companions who labored in constant proximity to their family, not as independent workers. Combined with a notably sensitive temperament, Berners often form intense single-person attachments that amplify distress when that anchor figure disappears."
+    }
+  ]
+}

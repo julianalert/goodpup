@@ -1,0 +1,113 @@
+{
+  "breed_slug": "tibetan-mastiff",
+  "breed_name": "Tibetan Mastiff",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:19:57.487Z",
+  "sections": [
+    {
+      "id": "75fc8ad3-a804-4cf2-a4e3-e42faa6aeddb",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Tibetan Mastiffs were bred for thousands of years as independent livestock and property guardians in the Himalayas, where territorial aggression toward perceived threats — including strange dogs — was a survival and working trait, not a flaw. Unlike pack-oriented breeds, they were typically kept alone or in small numbers, never developing the social flexibility needed to tolerate unfamiliar dogs. Their deeply ingrained sentry instinct means they assess strange dogs as potential threats to their territory or family by default, and their size and confidence means they have never needed to back down.",
+      "new": "Strange dogs get sized up as threats the moment they appear, and a Tibetan Mastiff rarely feels any need to be polite about it. Territorial aggression toward perceived threats, including unfamiliar dogs, is a sentry instinct that runs deep in this breed and is not a flaw. Because they were typically kept alone or in small numbers, they never developed the social flexibility needed to tolerate dogs they don't know. They assess strange dogs as potential threats to their territory or family by default, and their size and confidence mean they have never needed to back down."
+    },
+    {
+      "id": "d3a587f3-3a9e-441a-86ed-bb657f229bfe",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "Tibetan Mastiffs were bred for thousands of years to guard Himalayan monasteries and nomadic camps through the night, with barking being their primary and most valued tool — a dog that didn't bark was a useless guard dog. This nocturnal alert-barking instinct is so deeply hardwired that the breed essentially considers barking at night a job requirement, not a misbehavior. Their independent, self-directed nature means they make their own decisions about what constitutes a threat, which in a suburban environment translates to barking at virtually everything.",
+      "new": "Night barking is what a Tibetan Mastiff considers a job requirement, not a misbehavior. This alert-barking instinct is so deeply hardwired that the dog treats it as its primary and most valued tool, since a guard that didn't bark was useless. Add an independent, self-directed nature, and the dog makes its own decisions about what counts as a threat, which in a suburban environment translates to barking at virtually everything."
+    },
+    {
+      "id": "2ace3d84-63ff-4275-b781-93c016389f09",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Tibetan Mastiffs were bred for thousands of years to independently guard Himalayan monasteries and livestock through long, isolated nights with minimal human direction — a lifestyle that built extraordinary self-sufficiency and jaw strength but very little need to defer to human rules about objects. When confined indoors or left unstimulated, they redirect that ancient guardian drive into patrolling, possessing, and dismantling items in their environment. Their sheer physical power — combined with a breed-deep resistance to being told what to do — means destructive chewing episodes cause damage far beyond what most breeds are capable of.",
+      "new": "Damage far beyond what most breeds can manage is the hallmark of chewing in a Tibetan Mastiff. Sheer physical power, combined with a breed-deep resistance to being told what to do, makes each episode costly. Confined indoors or left unstimulated, they redirect their guardian drive into patrolling, possessing, and dismantling items in their environment. That drive grew out of long, isolated nights with minimal human direction, which built extraordinary self-sufficiency and jaw strength but very little need to defer to human rules about objects."
+    },
+    {
+      "id": "0f5297a8-4312-46e3-8c2d-bfd6e791d961",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Tibetan Mastiffs were bred for thousands of years to roam freely across vast Himalayan terrain, patrolling monasteries and livestock camps without human direction — confinement is fundamentally at odds with every instinct in their DNA. Unlike herding or retrieving breeds that were developed to work in close cooperation with humans, the Tibetan Mastiff was specifically selected for independent decision-making and self-sufficiency, making them highly resistant to imposed boundaries. Their deep-seated guardian instinct also means being enclosed can trigger a threat-response rather than a calm resting state, escalating anxiety rather than creating security.",
+      "new": "Confinement runs against every instinct in a Tibetan Mastiff's DNA, which is why a crate so often meets resistance. This breed was selected for independent decision-making and self-sufficiency rather than close cooperation with humans, as herding or retrieving breeds were, so imposed boundaries rarely sit well. Their deep-seated guardian instinct also means being enclosed can trigger a threat-response rather than a calm resting state, escalating anxiety rather than creating security."
+    },
+    {
+      "id": "fb6c7445-29cf-4a13-9cec-f6740207ddfe",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Tibetan Mastiffs were developed over thousands of years to guard livestock and monasteries across the harsh Himalayan plateau, where they lived largely self-directed lives with minimal human micromanagement. This deeply independent heritage means they make their own decisions about territory management, including excavating cool resting spots or creating escape routes under fence lines they've identified as threats. Their powerful, heavily-boned forelimbs were built for endurance work in rugged terrain, making their digging capability far more destructive than most breeds.",
+      "new": "Tibetan Mastiffs dig with a purpose, and the purpose is usually their own. They make independent decisions about territory management, including excavating cool resting spots or creating escape routes under fence lines they've identified as threats, a self-directed streak that comes from a life with minimal human micromanagement. Their powerful, heavily-boned forelimbs add to the problem, since they were built for endurance work in rugged terrain and make this dog's digging far more destructive than most breeds'."
+    },
+    {
+      "id": "3f844f82-b562-4f52-b605-876f9964ff5c",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Tibetan Mastiffs were bred for millennia as livestock guardians in the Himalayas, not herding dogs, so true herding instinct is largely absent from the breed. However, ankle nipping in Tibetan Mastiffs typically stems from their deep-rooted predatory drift, territorial guarding instincts, and a strong impulse to control movement — behaviors that can superficially mimic herding when directed at humans. Puppies and adolescents especially may nip at moving legs as an extension of their guardian-breed assertiveness and boundary-testing rather than any genuine herding drive.",
+      "new": "Despite how it looks, ankle nipping in a Tibetan Mastiff is not true herding, a drive that is largely absent from the breed because they were livestock guardians. It typically stems from deep-rooted predatory drift, territorial guarding instincts, and a strong impulse to control movement, behaviors that can superficially mimic herding when directed at humans. Puppies and adolescents especially may nip at moving legs as an extension of their guardian-breed assertiveness and boundary-testing rather than any genuine herding drive."
+    },
+    {
+      "id": "ceaa00de-70ea-42ea-80c1-0b3480247642",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Tibetan Mastiffs were bred for centuries as independent, nocturnal livestock guardians in the Himalayas, a role that required explosive bursts of energy to confront predators followed by long periods of self-directed patrol — not sustained, owner-directed calm. This feast-or-famine energy pattern, combined with a deeply ingrained instinct to make autonomous decisions, means impulse control does not come naturally to the breed. Adolescent and young adult Tibetan Mastiffs in particular can channel their guardian arousal and territorial drives into chaotic, reactive behavior when they lack an appropriate outlet or clear structure.",
+      "new": "Impulse control does not come naturally to a Tibetan Mastiff, and the reason is a feast-or-famine energy pattern. Explosive bursts to confront predators followed by long stretches of self-directed patrol were never about sustained, owner-directed calm, and a deeply ingrained instinct to make autonomous decisions compounds it. Adolescent and young adult Tibetan Mastiffs in particular can channel their guardian arousal and territorial drives into chaotic, reactive behavior when they lack an appropriate outlet or clear structure."
+    },
+    {
+      "id": "8081367e-4fbb-4087-bb0a-fbb5817967c2",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Tibetan Mastiffs were bred for centuries as independent guardian dogs protecting livestock and monasteries in the Himalayas, developing a strong sense of social hierarchy and self-determined behavior rather than people-pleasing compliance. When they greet or assert themselves, they do so on their own terms — and a dog that can weigh 150+ pounds has developed no ancestral reason to restrain that physical presence around humans. Their deeply territorial and protective instincts also mean they express dominance or excitement through physical contact, and without clear pack structure, jumping becomes a default social assertion.",
+      "new": "A dog that can weigh 150+ pounds has no ancestral reason to restrain its physical presence around humans, and that is the root of jumping in this breed. When Tibetan Mastiffs greet or assert themselves, they do so on their own terms, with a strong sense of social hierarchy and self-determined behavior rather than people-pleasing compliance. Their deeply territorial and protective instincts also mean they express dominance or excitement through physical contact, and without clear pack structure, jumping becomes a default social assertion."
+    },
+    {
+      "id": "97566baa-a523-4605-8ee7-9d4fc1cc8cd0",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Tibetan Mastiffs were bred for millennia to independently patrol vast Himalayan territories and make autonomous decisions without human direction — a leash is fundamentally at odds with this hardwired self-governance. Their working history required them to cover ground on their own terms, so being physically tethered to a human and expected to defer to that human's pace triggers deep instinctual resistance. Combined with a massive, powerful build that can easily exceed 120 pounds, their inclination to move at their own chosen speed becomes an immediate physical problem for any handler.",
+      "new": "A leash is fundamentally at odds with the hardwired self-governance of a Tibetan Mastiff. Being physically tethered to a human and expected to defer to that human's pace triggers deep instinctual resistance, since their working history required them to cover ground on their own terms. Combined with a massive, powerful build that can easily exceed 120 pounds, their inclination to move at their own chosen speed becomes an immediate physical problem for any handler."
+    },
+    {
+      "id": "c087e613-08aa-4261-b55c-3b622b92700e",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Tibetan Mastiffs were bred for thousands of years as independent guardian dogs in the Himalayas, where using their mouth to deter perceived threats was a survival and working behavior — not a mistake. Unlike herding or sporting breeds, their mouthing often carries genuine pressure and intent rooted in territorial instinct rather than playful exploration. Puppies inherit this predisposition and frequently test boundaries with their mouths as an early expression of the guardian confidence that defines the breed.",
+      "new": "Mouthing from a Tibetan Mastiff often carries genuine pressure and intent, rooted in territorial instinct rather than playful exploration, unlike the mouthing of herding or sporting breeds. Using the mouth to deter perceived threats was a survival and working behavior for guardian dogs of this type, not a mistake. Puppies inherit this predisposition and frequently test boundaries with their mouths as an early expression of the guardian confidence that defines the breed."
+    },
+    {
+      "id": "a68b4e3c-82c3-4eb8-a90d-a0c8c4e05fca",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Tibetan Mastiffs were bred for thousands of years as independent, nocturnal flock guardians in the Himalayan highlands, making decisions entirely on their own without human direction — a trait that translates directly into resistance to schedules and human-imposed routines. Their ancient working role required them to roam vast territories freely, so the concept of a designated elimination spot feels fundamentally unnatural to their instincts. Unlike herding or sporting breeds wired for handler responsiveness, Tibetan Mastiffs are hardwired to assess whether a human request is worth complying with, which makes consistent potty behavior contingent on the dog's own judgment rather than owner command.",
+      "new": "Consistent potty behavior depends on the dog's own judgment rather than owner command in a Tibetan Mastiff. Unlike herding or sporting breeds wired for handler responsiveness, they are hardwired to assess whether a human request is worth complying with, which shows up as resistance to schedules and human-imposed routines. A designated elimination spot also feels fundamentally unnatural to their instincts, since their ancient working role as nocturnal flock guardians had them roaming vast territories freely and deciding everything on their own."
+    },
+    {
+      "id": "78aac696-d68c-45bc-9797-bbef05702f86",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Tibetan Mastiffs were bred for thousands of years to independently guard livestock and monasteries in remote Himalayan terrain, making autonomous threat assessment a deeply hardwired instinct — not a learned behavior. Their job was to identify and react decisively to strangers, predators, and anything unfamiliar without waiting for human direction, which means reactivity isn't a flaw but a core breed function. Unlike herding or sporting breeds that look to humans for cues, Tibetan Mastiffs are genetically programmed to trust their own judgment over their owner's, making threshold management and redirection exceptionally difficult.",
+      "new": "Reactivity in a Tibetan Mastiff isn't a flaw but a core breed function. Identifying and reacting decisively to strangers, predators, and anything unfamiliar without waiting for human direction made autonomous threat assessment a deeply hardwired instinct, not a learned behavior. Unlike herding or sporting breeds that look to humans for cues, they are genetically programmed to trust their own judgment over their owner's, making threshold management and redirection exceptionally difficult."
+    },
+    {
+      "id": "5fe7cc5c-7867-4bf3-8a39-4152b287b3fa",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "Tibetan Mastiffs were bred for thousands of years to independently guard livestock and monasteries across the Himalayas — often working entirely without human direction through the night. This deep-rooted autonomous decision-making means they are neurologically wired to assess situations and act on their own judgment rather than defer to a handler's command. Unlike herding or sporting breeds selectively bred to look to humans for instruction, the Tibetan Mastiff's entire working purpose was to function without being told what to do.",
+      "new": "Neurologically, a Tibetan Mastiff is wired to assess situations and act on its own judgment rather than defer to a handler's command. This deep-rooted autonomous decision-making comes from a guardian's life of working entirely without human direction through the night. Unlike herding or sporting breeds selectively bred to look to humans for instruction, the Tibetan Mastiff's entire working purpose was to function without being told what to do."
+    },
+    {
+      "id": "0c1bbd8b-8590-45ca-9a5b-de6a0c3f3417",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Tibetan Mastiffs were selectively bred for thousands of years to independently guard livestock, monasteries, and property in the Himalayas — often without human direction or oversight. This deep genetic programming means they instinctively claim and defend territory, food, and possessions as a core survival function, not a behavioral quirk. Unlike herding or sporting breeds that look to humans for guidance, Tibetan Mastiffs were specifically developed to make autonomous decisions about what is 'theirs' and to repel threats accordingly.",
+      "new": "Instinctively claiming and defending territory, food, and possessions is a core survival function for Tibetan Mastiffs, not a behavioral quirk. This deep genetic programming comes from guardian work done without human direction or oversight. Unlike herding or sporting breeds that look to humans for guidance, they were specifically developed to make autonomous decisions about what is 'theirs' and to repel threats accordingly."
+    },
+    {
+      "id": "283a9f0f-4d3f-4335-892c-dafddddf39a1",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Tibetan Mastiffs were bred for thousands of years as independent, nocturnal guardian dogs in the Himalayas, patrolling monasteries and villages with minimal human direction — making them fundamentally self-reliant rather than human-dependent. However, when removed from their natural working context and kept as companion animals, they can form intensely bonded attachments to a single person or property, and any disruption to that bond triggers a deep territorial and protective alarm response. Their ancient livestock-guardian instincts interpret the absence of their 'flock' as a genuine threat, not a routine departure, which makes their anxiety particularly resistant to standard desensitization protocols.",
+      "new": "Tibetan Mastiffs can form intensely bonded attachments to a single person or property, and any disruption to that bond triggers a deep territorial and protective alarm response. That is the catch with a breed that is fundamentally self-reliant rather than human-dependent: once kept as companion animals, removed from their natural working context, their livestock-guardian instincts interpret the absence of their 'flock' as a genuine threat, not a routine departure. This makes their anxiety particularly resistant to standard desensitization protocols."
+    }
+  ]
+}

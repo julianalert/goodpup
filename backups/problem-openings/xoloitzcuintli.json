@@ -1,0 +1,113 @@
+{
+  "breed_slug": "xoloitzcuintli",
+  "breed_name": "Xoloitzcuintli",
+  "model": "claude-sonnet-5-5",
+  "created_at": "2026-12-07T13:20:26.383Z",
+  "sections": [
+    {
+      "id": "a618cd9d-01a2-4235-afe3-4033d41e0bf4",
+      "problem_slug": "aggression-dogs",
+      "problem_name": "Aggression Toward Dogs",
+      "old": "Xoloitzcuintlis are one of the oldest and most primitive dog breeds in existence, retaining strong ancestral instincts that include territorial vigilance and suspicion toward unfamiliar animals. Historically kept as guardians and companions in Mesoamerican households, they were selectively bred for alertness and loyalty to their family unit rather than sociability with outsiders. This primitive wiring means they lack the generations of selective breeding for dog-friendliness found in more modern breeds, making dog-directed reactivity and aggression a natural default response to perceived threats.",
+      "new": "Territorial vigilance and suspicion toward unfamiliar animals are built into the Xolo's temperament, and they show up as stiff, wary, or hostile behavior around dogs they don't know. Xolos retain strong ancestral instincts, and their alertness and loyalty point toward the family unit rather than toward sociability with outsiders. This primitive wiring means they lack the generations of selective breeding for dog-friendliness found in more modern breeds, so dog-directed reactivity and aggression become a natural default response to perceived threats."
+    },
+    {
+      "id": "f93a613a-564e-44d2-a266-c93197a65b9f",
+      "problem_slug": "barking",
+      "problem_name": "Excessive Barking",
+      "old": "The Xoloitzcuintli served for thousands of years as both a sacred companion and a watchdog in Mesoamerican households, making alert barking deeply embedded in their behavioral heritage. Their acute sensitivity to environmental stimuli — sounds, strangers, and changes in routine — reflects a dog bred to be highly attuned to the human household it guarded. Unlike many primitive breeds, Xolos form extraordinarily tight bonds with their family unit, which means perceived threats to that unit trigger an outsized vocal response.",
+      "new": "Alert barking runs deep in the Xolo, whose acute sensitivity to sounds, strangers, and changes in routine keeps the dog tuned to everything around the household. That watchdog heritage, held over thousands of years, reflects a dog attuned to the home it guarded. Unlike many primitive breeds, Xolos form extraordinarily tight bonds with their family unit, which means perceived threats to that unit trigger an outsized vocal response."
+    },
+    {
+      "id": "877ad191-ea53-423b-b237-9589438e24be",
+      "problem_slug": "chewing",
+      "problem_name": "Destructive Chewing",
+      "old": "Xoloitzcuintlis are an ancient primitive breed with strong prey drive and a deeply wired need for mental and physical stimulation that modern domestic life often fails to satisfy. As a breed that survived for thousands of years through resourcefulness and self-reliance, Xolos are prone to self-directed problem-solving behaviors — including chewing — when understimulated or anxious. Their well-documented sensitivity to separation and emotional attachment to their primary person means destructive chewing frequently surfaces as an anxiety response rather than simple boredom.",
+      "new": "Destructive chewing in a Xolo frequently surfaces as an anxiety response rather than simple boredom, because of the breed's well-documented sensitivity to separation and its emotional attachment to a primary person. Add a strong prey drive and a deeply wired need for mental and physical stimulation that modern domestic life often fails to satisfy, and the picture gets clearer. Xolos are resourceful, self-reliant problem-solvers, so when they're understimulated or anxious, chewing becomes a self-directed way of coping."
+    },
+    {
+      "id": "ff801e4d-8eb5-45cb-8e23-856db158b9bf",
+      "problem_slug": "crate-training",
+      "problem_name": "Crate Training",
+      "old": "Xoloitzcuintlis are an ancient primitive breed that spent thousands of years as close human companions and semi-feral village dogs, never bred for confinement tolerance or kennel work. Their deep-seated need for physical human contact — rooted in their historical role as living hot-water bottles and spiritual companions — makes isolation in a crate feel profoundly unnatural to them. Additionally, Xolos carry strong primitive instincts that make enclosed, restrictive spaces feel threatening rather than den-like, unlike purpose-bred working or sporting breeds.",
+      "new": "Isolation in a crate feels profoundly unnatural to a Xolo, which has a deep-seated need for physical human contact. That need traces to the breed's role as living hot-water bottles and spiritual companions, and Xolos were never bred for confinement tolerance or kennel work. Strong primitive instincts also make enclosed, restrictive spaces feel threatening rather than den-like, unlike the purpose-bred working or sporting breeds."
+    },
+    {
+      "id": "60924990-2dea-4976-96a1-4b8a94255a47",
+      "problem_slug": "digging",
+      "problem_name": "Digging",
+      "old": "Xoloitzcuintlis are one of the world's oldest primitive breeds, domesticated in Mesoamerica for over 3,000 years with minimal selective breeding away from their natural instincts. As hairless dogs who lack the insulating coat of other breeds, Xolos have an ancient, hardwired behavior of digging shallow depressions in soil or sand to regulate body temperature — cooling off against the earth in heat or burrowing into warm ground when cold. This thermoregulatory digging is compounded by the breed's alert, curious, and sometimes anxious temperament, which can escalate digging as an outlet when mental stimulation or companionship is insufficient.",
+      "new": "A hairless coat is the starting point for most Xolo digging. Without the insulation other dogs have, Xolos carry a hardwired habit of scooping shallow depressions in soil or sand to regulate body temperature, cooling off against the earth in heat or burrowing into warm ground when cold. That thermoregulatory digging is compounded by an alert, curious, and sometimes anxious temperament, and it can escalate as an outlet when mental stimulation or companionship is insufficient. Minimal selective breeding away from natural instincts keeps the behavior strong."
+    },
+    {
+      "id": "3dc0ee04-3f3b-46f1-b05d-8a95ac528493",
+      "problem_slug": "herding-nipping",
+      "problem_name": "Herding & Ankle Nipping",
+      "old": "Xoloitzcuintlis are one of the world's oldest primitive breeds, developed in Mesoamerica as companions, hunters, and watchdogs — not herding dogs — so ankle nipping in Xolos typically stems from prey drive, alertness reactivity, and an ancient instinct to chase moving targets rather than any true herding impulse. Their highly sensitive, velcro-dog nature means they become intensely focused on their owner's movements, and fast footsteps can trigger a chase-and-grab reflex rooted in small-game hunting ancestry. Unlike true herding breeds, Xolo nipping is less about controlling movement and more about predatory engagement with fast-moving stimuli.",
+      "new": "Fast footsteps can set off a chase-and-grab reflex in a Xolo, but this isn't herding. Ankle nipping in the breed stems from prey drive, alertness reactivity, and an ancient instinct to chase moving targets, rooted in small-game hunting ancestry rather than any true herding impulse. Their highly sensitive, velcro-dog nature also makes them intensely focused on their owner's movements. Unlike true herding breeds, Xolo nipping is less about controlling movement and more about predatory engagement with fast-moving stimuli."
+    },
+    {
+      "id": "85e232a0-c147-4089-bdef-b6d7173f7475",
+      "problem_slug": "hyperactivity",
+      "problem_name": "Hyperactivity & Impulse Control",
+      "old": "Xoloitzcuintlis were bred for thousands of years as alert companions and ceremonial dogs in Mesoamerica, selecting for a dog that is highly attuned to human presence and environmental stimuli — a sensitivity that easily translates into reactive, overstimulated behavior. Unlike purpose-bred working dogs with a clear job to channel their energy, Xolos have a primitive, unfiltered drive that lacks a natural off-switch, making impulse regulation genuinely difficult for the breed. Their ancient, minimally domesticated genetic profile means they retain a raw edge that modern companion breeds have had selectively softened.",
+      "new": "A sensitivity to human presence and environmental stimuli easily translates into reactive, overstimulated behavior in the Xolo. Unlike purpose-bred working dogs with a clear job to channel their energy, Xolos have a primitive, unfiltered drive that lacks a natural off-switch, making impulse regulation genuinely difficult for the breed. Their ancient, minimally domesticated genetic profile means they keep a raw edge that modern companion breeds have had selectively softened, and it's a trait alertness has long favored."
+    },
+    {
+      "id": "8c8bcab2-95a3-449d-b32b-e42ded4f3478",
+      "problem_slug": "jumping",
+      "problem_name": "Jumping on People",
+      "old": "Xoloitzcuintlis are among the oldest domesticated breeds in the world, selectively bred for thousands of years as intimate human companions and even ceremonial healers, creating an extraordinarily deep emotional bond with their people. This intense human-attachment drive means Xolos crave physical closeness and greet their bonded humans with full-body enthusiasm, often launching upward to make face-to-face contact. Their lean, athletic build and surprisingly powerful hindquarters make jumping effortless, and without early structure, this deeply ingrained greeting ritual becomes a persistent habit.",
+      "new": "Full-body enthusiasm at the door is how a Xolo greets the people it loves, often launching upward to make face-to-face contact. The intense human-attachment drive behind it comes from thousands of years as intimate companions, which created an extraordinarily deep emotional bond and a craving for physical closeness. Their lean, athletic build and surprisingly powerful hindquarters make jumping effortless, and without early structure, this deeply ingrained greeting ritual becomes a persistent habit."
+    },
+    {
+      "id": "6ed00097-1645-4fcd-93fd-3d81e4e038c0",
+      "problem_slug": "leash-pulling",
+      "problem_name": "Leash Pulling",
+      "old": "Xoloitzcuintlis are one of the world's oldest primitive breeds, retaining strong independent, exploratory instincts from thousands of years as both a companion and a free-roaming dog in Mesoamerican cultures. Their keen alertness and sensory sensitivity — particularly their heightened awareness of environmental stimuli — drives them to investigate and move toward points of interest with surprising determination. Unlike many modern breeds selectively bred for handler focus, Xolos were never bred to defer to human direction during movement, making leash compliance feel unnatural to them without deliberate conditioning.",
+      "new": "On a walk, a Xolo's keen alertness and sensory sensitivity pull it toward points of interest with surprising determination, especially given its heightened awareness of environmental stimuli. Those independent, exploratory instincts come from a long life as a companion and free-roaming dog. Unlike many modern breeds selectively bred for handler focus, Xolos were never bred to defer to human direction during movement, so leash compliance feels unnatural to them without deliberate conditioning."
+    },
+    {
+      "id": "29fa9449-d121-4e92-a104-f1f425567ed3",
+      "problem_slug": "nipping-mouthing",
+      "problem_name": "Nipping & Mouthing",
+      "old": "Xoloitzcuintlis are one of the oldest and most primitive dog breeds, retaining strong ancestral instincts including mouth-based communication and tactile exploration that modern breeds have had selectively reduced over centuries. As a breed developed for companionship and warmth in ancient Mesoamerican cultures, Xolos form intensely close bonds with their people and frequently use nipping as a form of affectionate social contact — a behavior rooted in their pack-oriented, high-touch history. Their sensitivity and alert nature also means they resort to mouthing when overstimulated or when they feel their subtle warning signals have been ignored.",
+      "new": "Many Xolos nip as a form of affectionate social contact, because they form intensely close bonds with their people and carry a pack-oriented, high-touch heritage from companionship and warmth in ancient households. Strong ancestral instincts, including mouth-based communication and tactile exploration, have not been selectively reduced the way they have in modern breeds. Their sensitivity and alert nature also mean they resort to mouthing when overstimulated or when they feel their subtle warning signals have been ignored."
+    },
+    {
+      "id": "dcc6cdb9-9cea-459c-aac6-a2418b922353",
+      "problem_slug": "potty-training",
+      "problem_name": "Potty Training",
+      "old": "Xoloitzcuintlis are an ancient, primitive breed with thousands of years of largely self-sufficient living, meaning they were never selectively bred to defer to human household rules the way modern companion breeds were. Their primitive instincts make them slower to connect human displeasure with elimination location, as they are wired to make independent decisions rather than seek approval. Additionally, hairless Xolos are extremely temperature-sensitive and will resist going outside in cold, wet, or uncomfortable weather conditions, breaking established potty routines.",
+      "new": "Cold, wet, or otherwise uncomfortable weather can derail a Xolo's potty routine, since hairless Xolos are extremely temperature-sensitive and will resist going outside. Primitive instincts add to the trouble: they make Xolos slower to connect human displeasure with elimination location, as they are wired to make independent decisions rather than seek approval. After thousands of years of largely self-sufficient living, they were never selectively bred to defer to human household rules the way modern companion breeds were."
+    },
+    {
+      "id": "a87ff82d-7e01-4bc4-800f-92e302e3ca99",
+      "problem_slug": "reactivity",
+      "problem_name": "Reactivity",
+      "old": "Xoloitzcuintlis are one of the world's oldest primitive breeds, selectively shaped over millennia as alert watchdogs and companions to ancient Mesoamerican peoples — a history that hardwired them to scan their environment intensely and react loudly to perceived threats. Their lack of a dense coat means they receive heightened tactile and sensory input from their surroundings, which can amplify arousal responses to unfamiliar stimuli. Additionally, Xolos form extraordinarily tight bonds with their family unit, making the appearance of strangers or unknown dogs feel like a genuine territorial intrusion worth vocalizing about.",
+      "new": "Loud reactions to perceived threats come naturally to the Xolo, which scans its environment intensely, a trait shaped by its watchdog heritage. Their lack of a dense coat means they receive heightened tactile and sensory input from their surroundings, which can amplify arousal responses to unfamiliar stimuli. Additionally, Xolos form extraordinarily tight bonds with their family unit, making the appearance of strangers or unknown dogs feel like a genuine territorial intrusion worth vocalizing about."
+    },
+    {
+      "id": "357146d6-db89-4867-8b51-f101b8176cd0",
+      "problem_slug": "recall",
+      "problem_name": "Recall Failures",
+      "old": "The Xoloitzcuintli is one of the world's oldest primitive breeds, developed over thousands of years in Mesoamerica with minimal selective pressure for human-directed obedience — they survived by making independent decisions, not awaiting commands. Their ancient, unmodified genetic makeup means they retain a strong self-reliant streak and are acutely attuned to environmental stimuli like distant sounds, scents, and movement, all of which can override any trained response in a heartbeat. Unlike herding or retriever breeds bred to maintain handler focus, Xolos were never purpose-bred to return to a human on cue, making recall a learned behavior that competes directly against thousands of years of autonomous instinct.",
+      "new": "Distant sounds, scents, and movement can override any trained response in a Xolo in a heartbeat, because the breed is acutely attuned to environmental stimuli and has a strong self-reliant streak. Xolos survived by making independent decisions, not awaiting commands, and there was minimal selective pressure for human-directed obedience. Unlike herding or retriever breeds bred to maintain handler focus, they were never purpose-bred to return to a human on cue, so recall is a learned behavior competing directly against an ancient, unmodified instinct for autonomy."
+    },
+    {
+      "id": "fbbd2d7a-d2e0-433f-b45a-4e7437732034",
+      "problem_slug": "resource-guarding",
+      "problem_name": "Resource Guarding",
+      "old": "Xoloitzcuintlis are one of the world's oldest primitive breeds, having survived for thousands of years with minimal selective breeding intervention, which preserved strong self-reliant survival instincts including food and resource possession. As a breed that historically lived on the margins of human settlements rather than in close domestic dependency, Xolos retain a more feral baseline drive to secure and protect resources than many modern companion breeds. Their high intelligence combined with an independent, watchful temperament means they are quick to recognize patterns and will actively strategize to maintain control over valued items.",
+      "new": "Possessiveness over food and other valued items comes with a strong self-reliant survival streak in the Xolo, and that baseline is more feral than in many modern companion breeds. Minimal selective breeding intervention preserved it, along with a drive to secure and protect resources, partly because the breed lived on the margins of human settlements rather than in close domestic dependency. Their high intelligence and independent, watchful temperament also mean they are quick to recognize patterns and will actively strategize to maintain control over valued items."
+    },
+    {
+      "id": "e378e282-dc06-4efc-a4fb-62c62152cd24",
+      "problem_slug": "separation-anxiety",
+      "problem_name": "Separation Anxiety",
+      "old": "Xoloitzcuintlis were bred for thousands of years as intimate human companions, serving as bed warmers, spiritual guides, and constant household presences in ancient Mesoamerican cultures — they were virtually never separated from their people. This deep co-evolutionary bond means the Xolo's nervous system is genuinely wired to expect near-constant human proximity, making solitude feel physiologically distressing rather than merely unpleasant. Unlike working breeds that developed independence on the job, the Xolo's entire breeding purpose was attachment.",
+      "new": "Solitude feels physiologically distressing rather than merely unpleasant to a Xolo, whose nervous system is genuinely wired to expect near-constant human proximity. That deep co-evolutionary bond developed over thousands of years as bed warmers, spiritual guides, and constant household presences who were virtually never separated from their people. Unlike working breeds that developed independence on the job, the Xolo's entire purpose was attachment."
+    }
+  ]
+}
