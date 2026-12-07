@@ -7,7 +7,8 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "generate:breed-problems": "tsx --env-file .env.local scripts/generate-breed-problems.ts"
+    "generate:breed-problems": "tsx --env-file .env.local scripts/generate-breed-problems.ts",
+    "generate:breed-images": "tsx --env-file .env.local scripts/generate-breed-images.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.100.1",
