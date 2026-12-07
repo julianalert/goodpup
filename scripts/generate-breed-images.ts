@@ -2,6 +2,10 @@
  * Generates one photo per breed with the OpenAI Images API and saves it to
  * public/images/breeds/<slug>.webp. Breeds that already have a photo are skipped.
  *
+ * Each photo also gets a 1200×630 JPEG at public/images/breeds/og/<slug>.jpg, the
+ * image of link previews (og:image). Any photo missing one gets it on every run,
+ * without calling the API.
+ *
  * At the end it rewrites lib/breed-images.json (the slugs that have a photo).
  * The /dogs cards and the breed page hero read that list, so a breed without
  * a photo keeps the plain look instead of showing a broken image.
@@ -26,6 +30,7 @@ import { createClient } from '@supabase/supabase-js'
 // ── Config ────────────────────────────────────────────────────────────────
 
 const OUT_DIR = path.join(process.cwd(), 'public/images/breeds')
+const SHARE_DIR = path.join(OUT_DIR, 'og')
 const MANIFEST = path.join(process.cwd(), 'lib/breed-images.json')
 const SIZE = '1536x1024' // landscape 3:2 — fits the cards as is, and the hero once cropped
 const CONCURRENCY = 3
@@ -118,12 +123,39 @@ async function generateImage(prompt: string): Promise<Buffer> {
   }
 }
 
-async function writeManifest() {
+/**
+ * The link-preview version of a photo: 1200×630 (the og:image ratio), cut from the
+ * top so the head stays in (the photos put it in the upper half), as a JPEG.
+ */
+async function writeShareImage(slug: string) {
+  await mkdir(SHARE_DIR, { recursive: true })
+  await sharp(path.join(OUT_DIR, `${slug}.webp`))
+    .resize(1200, 630, { fit: 'cover', position: 'top' })
+    .jpeg({ quality: 82, mozjpeg: true })
+    .toFile(path.join(SHARE_DIR, `${slug}.jpg`))
+}
+
+async function photoSlugs(): Promise<string[]> {
   const files = (await exists(OUT_DIR)) ? await readdir(OUT_DIR) : []
-  const slugs = files
+  return files
     .filter((f) => f.endsWith('.webp'))
     .map((f) => f.replace(/\.webp$/, ''))
     .sort()
+}
+
+/** Adds the share image of any photo that lacks one, then rewrites the manifest. */
+async function finish() {
+  const slugs = await photoSlugs()
+
+  let made = 0
+  for (const slug of slugs) {
+    if (!(await exists(path.join(SHARE_DIR, `${slug}.jpg`)))) {
+      await writeShareImage(slug)
+      made++
+    }
+  }
+  if (made) console.log(`\n${made} share images made in public/images/breeds/og/`)
+
   await writeFile(MANIFEST, JSON.stringify(slugs, null, 2) + '\n')
   console.log(`\nlib/breed-images.json: ${slugs.length} breeds with a photo`)
 }
@@ -155,7 +187,7 @@ async function main() {
   todo = todo.slice(0, LIMIT)
 
   console.log(`${breeds.length} breeds, ${todo.length} to generate (model ${MODEL}, ${QUALITY}, ${SIZE})`)
-  if (todo.length === 0) return writeManifest()
+  if (todo.length === 0) return finish()
 
   if (DRY_RUN) {
     for (const b of todo) console.log(`  · ${b.name}`)
@@ -186,6 +218,7 @@ async function main() {
           .resize({ width: 1536, withoutEnlargement: true })
           .webp({ quality: 80 })
           .toFile(path.join(OUT_DIR, `${b.slug}.webp`))
+        await writeShareImage(b.slug) // also replaces it when --force redoes a photo
         done++
         console.log(`  ✓ ${b.name} (${Math.round((Date.now() - started) / 1000)}s) [${done}/${todo.length}]`)
       } catch (err) {
@@ -196,7 +229,7 @@ async function main() {
   }
 
   await Promise.all(Array.from({ length: Math.min(CONCURRENCY, todo.length) }, worker))
-  await writeManifest()
+  await finish()
 
   if (failed.length) {
     console.log(`\n${failed.length} failed: ${failed.join(', ')} — run the script again to retry them.`)

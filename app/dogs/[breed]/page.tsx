@@ -3,7 +3,12 @@ import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
 import { getBreedBySlug, getAllBreedSlugs, getSimilarBreeds } from '@/lib/supabase-dogs'
-import { breedImageSrc } from '@/lib/breed-images'
+import {
+  breedImageSrc,
+  breedShareImageSrc,
+  BREED_IMAGE_WIDTH,
+  BREED_IMAGE_HEIGHT,
+} from '@/lib/breed-images'
 import { sanitizeMetaText, sanitizeMetaTitle } from '@/lib/metadata'
 import { JsonLd } from '@/app/_components/JsonLd'
 import { SITE_URL } from '@/lib/site'
@@ -28,11 +33,24 @@ export async function generateMetadata({
   const description =
     sanitizeMetaText(breed.meta_description) ??
     `Training guide for the ${breed.name}: temperament, behavior problems, daily life and what actually works for this breed.`
+  // A page's openGraph/twitter replace the site-wide ones instead of merging with
+  // them, so the preview image has to be set here, or the link shows none at all.
+  const shareImage = breedShareImageSrc(slug)
+  const image = shareImage
+    ? { url: shareImage, width: 1200, height: 630, alt: `An adult ${breed.name}` }
+    : { url: '/opengraph-image.png', width: 1200, height: 630, alt: 'PawCraft — Personalized Dog Training Plans' }
   return {
     title,
     description,
-    openGraph: { title, description, url: `/dogs/${slug}`, type: 'article' },
-    twitter: { title, description },
+    openGraph: {
+      title,
+      description,
+      url: `/dogs/${slug}`,
+      siteName: 'PawCraft',
+      type: 'article',
+      images: [image],
+    },
+    twitter: { card: 'summary_large_image', title, description, images: [image.url] },
     alternates: { canonical: `/dogs/${slug}` },
   }
 }
@@ -203,6 +221,22 @@ export default async function BreedPage({
       { '@type': 'ListItem', position: 2, name: 'Dog Training Guides by Breed', item: `${SITE_URL}/dogs` },
       { '@type': 'ListItem', position: 3, name: `${breed.name} Training Guide`, item: `${SITE_URL}/dogs/${slug}` },
     ],
+  }
+
+  // Tells search engines which photo is this page's main image (Google Images).
+  const webPageSchema = photo && {
+    '@context': 'https://schema.org',
+    '@type': 'WebPage',
+    '@id': `${SITE_URL}/dogs/${slug}`,
+    url: `${SITE_URL}/dogs/${slug}`,
+    name: `${breed.name} Training Guide`,
+    primaryImageOfPage: {
+      '@type': 'ImageObject',
+      url: `${SITE_URL}${photo}`,
+      width: BREED_IMAGE_WIDTH,
+      height: BREED_IMAGE_HEIGHT,
+      caption: `An adult ${breed.name}`,
+    },
   }
 
   const overview = (
@@ -376,6 +410,7 @@ export default async function BreedPage({
   return (
     <div className="dogs-container">
       <JsonLd data={breadcrumbSchema} />
+      {webPageSchema && <JsonLd data={webPageSchema} />}
       <div className="breadcrumb">
         <Link href="/">Home</Link>
         <span>›</span>

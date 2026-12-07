@@ -1,5 +1,6 @@
 import type { MetadataRoute } from 'next'
 import { getAllBreedSlugs } from '@/lib/supabase-dogs'
+import { breedImageSrc } from '@/lib/breed-images'
 import { SITE_URL } from '@/lib/site'
 import { TOOLS } from '@/lib/tools'
 
@@ -63,12 +64,17 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   // One page per breed: training, problems and daily life are tabs inside it. The 15
   // behavior problems are sections of /dogs, so they have no URL of their own either.
-  const breedRoutes: MetadataRoute.Sitemap = breedSlugs.map((slug) => ({
-    url: `${BASE_URL}/dogs/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.8,
-  }))
+  const breedRoutes: MetadataRoute.Sitemap = breedSlugs.map((slug) => {
+    const photo = breedImageSrc(slug)
+    return {
+      url: `${BASE_URL}/dogs/${slug}`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.8,
+      // Image sitemap entry: helps Google Images find the breed photo.
+      ...(photo && { images: [`${BASE_URL}${photo}`] }),
+    }
+  })
 
   // The /tools hub and every free tool under it (the three original calculators are above).
   const toolRoutes: MetadataRoute.Sitemap = [

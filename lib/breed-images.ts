@@ -9,3 +9,13 @@ const withPhoto = new Set<string>(slugs)
 export function breedImageSrc(slug: string): string | null {
   return withPhoto.has(slug) ? `/images/breeds/${slug}.webp` : null
 }
+
+// Size of the photos above, for structured data.
+export const BREED_IMAGE_WIDTH = 1536
+export const BREED_IMAGE_HEIGHT = 1024
+
+// The same photo as a 1200×630 JPEG for link previews (og:image, twitter:image):
+// JPEG because some previewers (LinkedIn among them) don't read WebP.
+export function breedShareImageSrc(slug: string): string | null {
+  return withPhoto.has(slug) ? `/images/breeds/og/${slug}.jpg` : null
+}
