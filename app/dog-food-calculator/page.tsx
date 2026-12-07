@@ -375,6 +375,7 @@ export default function DogFoodCalculatorPage() {
               <Image src="/icon.png" alt="PawCraft" width={32} height={32} className={s.footerIcon} />
             </div>
             <p className={s.footerTagline}>Free tools and personalised dog training plans</p>
+            <Link href="/blog" className={s.footerDogsLink}>Dog training blog →</Link>
             <Link href="/dogs" className={s.footerDogsLink}>Browse all breed training guides →</Link>
             <div className={s.footerSocial}>
               <a href="https://www.instagram.com/trypawcraft/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">

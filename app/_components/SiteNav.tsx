@@ -50,6 +50,7 @@ export default function SiteNav({ ctaHref, ctaLabel }: Props) {
       {/* Desktop */}
       <div className={s.links}>
         <Link href="/dogs" className={s.link}>Dogs</Link>
+        <Link href="/blog" className={s.link}>Blog</Link>
         <NavToolsDropdown />
       </div>
       <Link href={ctaHref} className={s.cta}>{ctaLabel}</Link>
@@ -71,6 +72,7 @@ export default function SiteNav({ ctaHref, ctaLabel }: Props) {
       {open && <div className={s.backdrop} onClick={close} aria-hidden="true" />}
       <div id="site-nav-mobile" className={s.mobileMenu} hidden={!open}>
         <Link href="/dogs" className={s.mobileLink} onClick={close}>Dogs</Link>
+        <Link href="/blog" className={s.mobileLink} onClick={close}>Blog</Link>
         <p className={s.mobileHeading}>Tools</p>
         {TOOLS.map(tool => (
           <Link key={tool.href} href={tool.href} className={s.mobileLink} onClick={close}>
