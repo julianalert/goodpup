@@ -36,6 +36,9 @@ import { FaqItem, AnimateOnScroll } from './_components/HomeComponents'
 import SiteNav from './_components/SiteNav'
 import { LIST_PRICE_LABEL, PRICE_LABEL } from '@/lib/pricing'
 import { SITE_EMAIL } from '@/lib/site'
+import { getAllPosts } from '@/lib/blog'
+import { breedImageSrc } from '@/lib/breed-images'
+import { TOOLS, getTool } from '@/lib/tools'
 import s from './page.module.css'
 
 import ownerPhoto from '@/public/images/dog-size-calculator.png'
@@ -44,6 +47,22 @@ import beaglePhoto from '@/public/images/dog-bmi-calculator.png'
 import walkPhoto from '@/public/images/dog-size-calculator-2.png'
 import calmPhoto from '@/public/images/dog-bmi.png'
 import SiteFooter from './_components/SiteFooter'
+
+// The resources section: a few popular entries per library, each linking to its page.
+const RESOURCE_BREEDS = [
+  { slug: 'labrador-retriever', name: 'Labrador Retriever' },
+  { slug: 'german-shepherd', name: 'German Shepherd' },
+  { slug: 'french-bulldog', name: 'French Bulldog' },
+  { slug: 'border-collie', name: 'Border Collie' },
+]
+const RESOURCE_TOOLS = [
+  '/tools/dog-chocolate-toxicity-calculator',
+  '/dog-food-calculator',
+  '/tools/dog-symptom-checker',
+  '/tools/dog-age-calculator',
+  '/tools/toxic-foods-for-dogs',
+  '/dog-size-calculator',
+].map(getTool)
 
 export const metadata: Metadata = {
   title: "PawCraft — Your Dog's Personalized 30-Day Training Plan",
@@ -130,6 +149,8 @@ const WISHES = [
 ]
 
 export default function LandingPage() {
+  const latestPosts = getAllPosts().slice(0, 3)
+
   return (
     <>
       <script
@@ -733,6 +754,75 @@ export default function LandingPage() {
                 <FaqItem key={item.question} question={item.question} answer={item.answer} />
               ))}
             </div>
+          </div>
+        </div>
+      </section>
+
+      {/* RESOURCES */}
+      <section className={s.sectionWhite} aria-labelledby="resources-title">
+        <div className={s.wrap}>
+          <div className={s.sectionHeadCenter}>
+            <span className={s.sectionLabel}>Free resources</span>
+            <h2 id="resources-title" className={s.h2}>More help for your dog, <em>for free.</em></h2>
+            <p className={s.lead}>Breed guides, practical tools and training articles, open to every owner. No sign-up, no payment.</p>
+          </div>
+
+          <div className={s.resourcesGrid}>
+            <AnimateOnScroll className={s.resourceCard}>
+              <Link href="/dogs" className={s.resourceVisual} tabIndex={-1} aria-hidden="true">
+                <div className={s.resourceBreeds}>
+                  {RESOURCE_BREEDS.map((b) => (
+                    <span key={b.slug}>
+                      <Image src={breedImageSrc(b.slug) ?? ''} alt="" fill sizes="(max-width: 960px) 45vw, 170px" />
+                    </span>
+                  ))}
+                </div>
+              </Link>
+              <h3><Link href="/dogs">Breed training guides</Link></h3>
+              <p>How each breed thinks, the problems it is prone to and how to train it, breed by breed.</p>
+              <ul className={s.resourceLinks}>
+                {RESOURCE_BREEDS.slice(0, 3).map((b) => (
+                  <li key={b.slug}><Link href={`/dogs/${b.slug}`}>{b.name}</Link></li>
+                ))}
+              </ul>
+              <Link href="/dogs" className={s.resourceCta}>Browse all breeds <PiArrowRightBold aria-hidden="true" /></Link>
+            </AnimateOnScroll>
+
+            <AnimateOnScroll className={s.resourceCard} delay={100}>
+              <Link href="/tools" className={s.resourceVisual} tabIndex={-1} aria-hidden="true">
+                <div className={s.resourceTools}>
+                  {RESOURCE_TOOLS.map((t) => (
+                    <span key={t.href}>{t.emoji}</span>
+                  ))}
+                </div>
+              </Link>
+              <h3><Link href="/tools">Free dog tools</Link></h3>
+              <p>{TOOLS.length} calculators and checkers for feeding, health, size and emergencies, like the dog that just ate chocolate.</p>
+              <ul className={s.resourceLinks}>
+                {RESOURCE_TOOLS.slice(0, 3).map((t) => (
+                  <li key={t.href}><Link href={t.href}>{t.name}</Link></li>
+                ))}
+              </ul>
+              <Link href="/tools" className={s.resourceCta}>See all {TOOLS.length} tools <PiArrowRightBold aria-hidden="true" /></Link>
+            </AnimateOnScroll>
+
+            <AnimateOnScroll className={s.resourceCard} delay={200}>
+              <Link href="/blog" className={s.resourceVisual} tabIndex={-1} aria-hidden="true">
+                {latestPosts[0] && (
+                  <div className={s.resourceBlog}>
+                    <Image src={latestPosts[0].hero.src} alt="" fill sizes="(max-width: 960px) 90vw, 360px" />
+                  </div>
+                )}
+              </Link>
+              <h3><Link href="/blog">Dog training blog</Link></h3>
+              <p>Step-by-step articles on the problems owners ask about most, from leash pulling to puppy biting.</p>
+              <ul className={s.resourceLinks}>
+                {latestPosts.map((post) => (
+                  <li key={post.slug}><Link href={`/blog/${post.slug}`}>{post.title}</Link></li>
+                ))}
+              </ul>
+              <Link href="/blog" className={s.resourceCta}>Read the blog <PiArrowRightBold aria-hidden="true" /></Link>
+            </AnimateOnScroll>
           </div>
         </div>
       </section>

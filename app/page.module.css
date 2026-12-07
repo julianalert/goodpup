@@ -837,6 +837,60 @@
 .finalMicro span { display: inline-flex; align-items: center; gap: 6px; }
 .finalMicro svg { color: #A9DCC0; font-size: 15px; }
 
+/* ── RESOURCES ──────────────────────────────────────────────────────────── */
+.resourcesGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+.resourceCard {
+  display: flex; flex-direction: column;
+  background: var(--cream); border: 1px solid var(--border);
+  border-radius: 26px; padding: 18px 18px 26px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+.resourceCard:hover { border-color: rgba(26,107,74,0.3); box-shadow: 0 18px 36px -26px rgba(26,107,74,0.5); }
+.resourceVisual {
+  display: block; position: relative; height: 188px; overflow: hidden;
+  background: white; border: 1px solid var(--border); border-radius: 18px;
+  margin-bottom: 22px;
+}
+.resourceBreeds {
+  display: grid; grid-template-columns: 1fr 1fr; grid-template-rows: 1fr 1fr;
+  gap: 6px; height: 100%; padding: 6px;
+}
+.resourceBreeds span { position: relative; border-radius: 12px; overflow: hidden; background: var(--cream-dark); }
+.resourceBreeds img { object-fit: cover; }
+.resourceTools {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+  height: 100%; padding: 16px;
+}
+.resourceTools span {
+  display: grid; place-items: center;
+  font-size: 30px; line-height: 1;
+  background: var(--green-pale); border: 1px solid rgba(26,107,74,0.1); border-radius: 14px;
+}
+.resourceBlog { position: absolute; inset: 0; }
+.resourceBlog img { object-fit: cover; }
+.resourceCard h3 { font-size: 18px; font-weight: 500; line-height: 1.3; margin: 0 8px 8px; }
+.resourceCard h3 a { color: var(--ink); text-decoration: none; }
+.resourceCard h3 a:hover { color: var(--green); }
+.resourceCard p { font-size: 14px; color: var(--ink-mid); line-height: 1.6; margin: 0 8px 16px; }
+.resourceLinks {
+  list-style: none; display: flex; flex-direction: column;
+  margin: 0 8px 20px; border-top: 1px solid var(--border);
+}
+.resourceLinks li { border-bottom: 1px solid var(--border); }
+.resourceLinks a {
+  display: block; padding: 10px 0;
+  font-size: 14px; line-height: 1.4; color: var(--ink); text-decoration: none;
+  transition: color 0.15s;
+}
+.resourceLinks a:hover { color: var(--green); }
+.resourceCta {
+  margin: auto 8px 0; align-self: flex-start;
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 15px; font-weight: 500; color: var(--green); text-decoration: none;
+}
+.resourceCta svg { transition: transform 0.2s; }
+.resourceCta:hover svg { transform: translateX(3px); }
+
 
 /* ── RESPONSIVE ─────────────────────────────────────────────────────────── */
 @media (max-width: 1020px) {
@@ -872,6 +926,8 @@
   .planMockCol { position: relative; top: 0; max-width: 560px; width: 100%; margin: 0 auto; }
 
   .testimonialsGrid { grid-template-columns: 1fr; max-width: 560px; margin: 0 auto; }
+
+  .resourcesGrid { grid-template-columns: 1fr; max-width: 520px; margin: 0 auto; }
 
   .pricingGrid { grid-template-columns: 1fr; gap: 56px; }
   .pricingCardWrap { max-width: 480px; width: 100%; margin: 0 auto; }
