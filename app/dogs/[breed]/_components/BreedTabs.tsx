@@ -13,9 +13,12 @@ export interface BreedTabPanel {
 export default function BreedTabs({
   panels,
   sidebar,
+  after,
 }: {
   panels: BreedTabPanel[]
   sidebar: ReactNode
+  /** Shown under whichever panel is open (the breed FAQ), next to the sidebar. */
+  after?: ReactNode
 }) {
   const [active, setActive] = useState(panels[0]?.id)
   const contentRef = useRef<HTMLDivElement>(null)
@@ -106,6 +109,7 @@ export default function BreedTabs({
                 {panel.content}
               </section>
             ))}
+            {after}
           </div>
           {sidebar}
         </div>

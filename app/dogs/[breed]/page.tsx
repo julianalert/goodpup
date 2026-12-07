@@ -2,7 +2,8 @@ import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
 import { notFound } from 'next/navigation'
-import { getBreedBySlug, getAllBreedSlugs, getSimilarBreeds } from '@/lib/supabase-dogs'
+import { getBreedBySlug, getAllBreedSlugs, getSimilarBreeds, getBreedScorePool } from '@/lib/supabase-dogs'
+import { buildBreedFaq, breedFaqSchema, type BreedFaqItem } from '@/lib/breed-faq'
 import {
   breedImageSrc,
   breedShareImageSrc,
@@ -191,6 +192,42 @@ function ProblemSection({ bp, breedName }: { bp: ProblemWithInfo; breedName: str
   )
 }
 
+// Under every tab, so it is on screen whichever tab is open. The same text goes into
+// the FAQPage structured data.
+function BreedFaq({ breedName, items }: { breedName: string; items: BreedFaqItem[] }) {
+  return (
+    <section id="faq" className="breed-faq" aria-labelledby="faq-heading">
+      <h2 id="faq-heading" className="panel-h2">
+        Common questions about the <em>{breedName}</em>
+      </h2>
+      <p className="panel-lead">
+        Short answers from our 0 to 100 ratings for the breed, the same ones as at the top of this guide.
+      </p>
+      <div className="breed-faq-list">
+        {items.map((item) => (
+          <details key={item.question} className="breed-faq-item">
+            <summary>
+              <h3>{item.question}</h3>
+              <span className="breed-faq-icon" aria-hidden="true">+</span>
+            </summary>
+            <div className="breed-faq-answer">
+              <p>{item.answer}</p>
+              <p className="breed-faq-tip">
+                <strong>Tip:</strong> {item.tip}
+              </p>
+              {item.link && (
+                <a href={item.link.href} className="bp-more">
+                  {item.link.label} →
+                </a>
+              )}
+            </div>
+          </details>
+        ))}
+      </div>
+    </section>
+  )
+}
+
 export default async function BreedPage({
   params,
 }: {
@@ -200,7 +237,10 @@ export default async function BreedPage({
   const breed = await getBreedBySlug(slug)
   if (!breed) notFound()
 
-  const similarBreeds = await getSimilarBreeds(slug, breed.group_name)
+  const [similarBreeds, scorePool] = await Promise.all([
+    getSimilarBreeds(slug, breed.group_name),
+    getBreedScorePool(),
+  ])
   const photo = breedImageSrc(slug)
 
   const problems: ProblemWithInfo[] = ((breed.breed_problems ?? []) as BreedProblem[])
@@ -212,6 +252,12 @@ export default async function BreedPage({
     )
   const veryCommon = problems.filter((bp) => bp.frequency === 'very-common')
   const hardest = [...problems].sort((a, b) => (b.difficulty ?? 0) - (a.difficulty ?? 0))[0]
+
+  const faq = buildBreedFaq(
+    breed,
+    scorePool,
+    Object.fromEntries(problems.map((bp) => [bp.problem.slug, bp.frequency]))
+  )
 
   const breadcrumbSchema = {
     '@context': 'https://schema.org',
@@ -411,6 +457,7 @@ export default async function BreedPage({
     <div className="dogs-container">
       <JsonLd data={breadcrumbSchema} />
       {webPageSchema && <JsonLd data={webPageSchema} />}
+      {faq.length > 0 && <JsonLd data={breedFaqSchema(faq)} />}
       <div className="breadcrumb">
         <Link href="/">Home</Link>
         <span>›</span>
@@ -467,6 +514,7 @@ export default async function BreedPage({
           { id: 'daily-life', label: 'Daily Life', content: dailyLife },
         ]}
         sidebar={sidebar}
+        after={faq.length > 0 ? <BreedFaq breedName={breed.name} items={faq} /> : null}
       />
     </div>
   )

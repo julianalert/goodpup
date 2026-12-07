@@ -62,6 +62,18 @@ export async function getAllBreedProblemStats() {
   return rows
 }
 
+/** Every breed's trainability and beginner ratings, so the breed FAQ can say where one breed stands. */
+export async function getBreedScorePool() {
+  const supabase = createServerClient()
+  const { data } = await supabase.from('breeds').select('score_trainability, score_beginner_friendly')
+  const rows = data ?? []
+  const numbers = (values: Array<number | null>) => values.filter((v): v is number => typeof v === 'number')
+  return {
+    trainability: numbers(rows.map((r) => r.score_trainability)),
+    beginnerFriendly: numbers(rows.map((r) => r.score_beginner_friendly)),
+  }
+}
+
 export async function getAllBreedSlugs() {
   const supabase = createServerClient()
   const { data } = await supabase.from('breeds').select('slug')
