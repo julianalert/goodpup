@@ -32,6 +32,27 @@ faq:
     a: "For most puppies it is between 8 and 16 weeks old. They have needle-sharp baby teeth, a lot of energy and very little self-control, and they are still learning how hard is too hard. Many owners find weeks 10 to 14 the most difficult. With consistent training, biting should be clearly less intense by 4 to 5 months."
   - q: "Will my puppy grow out of biting on its own?"
     a: "Partly. Teething ends by about 7 months, and maturity brings more self-control. But a puppy who has learned that biting starts a fun game, or gets attention, can keep mouthing well into adolescence. Puppies grow out of biting faster when they are taught what to do instead: chew the toy, settle on a mat, and play games that keep teeth away from skin."
+sources:
+  - title: "Teeth, Teething and Chewing in Puppies"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/teeth-teething-and-chewing-in-puppies"
+    note: "Baby teeth start to fall out and adult teeth start to come in at around 12 weeks"
+  - title: "Dental Development of Dogs"
+    publisher: "Merck Veterinary Manual"
+    url: "https://www.merckvetmanual.com/dog-owners/digestive-disorders-of-dogs/dental-development-of-dogs"
+    note: "All 42 permanent teeth are in by 7 months, the end of teething"
+  - title: "How to Stop Puppy Mouthing and Teach Better Bite Habits"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/puppy-mouthing-expert-tips/"
+    note: "Most puppies become much less mouthy between 4 and 6 months; overtired puppies are mouthier"
+  - title: "How to Make Sure Your Puppy Gets Enough Sleep"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+    note: "Puppies usually sleep 18 to 20 hours a day"
+  - title: "Mouthing, Nipping and Biting in Puppies"
+    publisher: "ASPCA"
+    url: "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+    note: "Puppies learn bite inhibition in play; hitting a puppy for mouthing can make it bite harder"
 ---
 
 Most puppies stop biting people by 6 to 7 months old, once their adult teeth are fully in. The worst of it usually comes between 8 and 16 weeks, and with consistent handling it should be clearly softer by 4 to 5 months. Chewing on objects often continues longer, into the first year.
@@ -44,14 +65,14 @@ Puppy biting is not aggression, and it is not your puppy trying to be the boss. 
 
 - **Exploring.** Puppies do not have hands. Their mouth is how they find out what something is.
 - **Playing.** Puppies play by wrestling and biting. With their littermates, a bite that is too hard gets a yelp and the game stops, which is how they start to learn bite inhibition (how gently to use their mouth).
-- **Teething.** From about 3 months, adult teeth push out the baby teeth. Sore gums make chewing feel good.
+- **Teething.** [According to VCA Animal Hospitals](https://vcahospitals.com/know-your-pet/teeth-teething-and-chewing-in-puppies), adult teeth start to push out the baby teeth at around 12 weeks. Sore gums make chewing feel good.
 - **Being overtired or overexcited.** Like toddlers, tired puppies have less self-control. Many "biting problems" are really sleep problems.
 
 Most puppies leave their litter at about 8 weeks, right in the middle of learning bite inhibition. Now you are their littermate, and your job is to finish that lesson.
 
 ## When do puppies stop biting? The timeline by age
 
-Every puppy is different, and breed matters. Retrievers like the [Labrador Retriever](/dogs/labrador-retriever) are famously mouthy, and herding breeds like the [Australian Shepherd](/dogs/australian-shepherd) can keep nipping at moving feet well past puppyhood. Use this as a guide, not a deadline.
+Every puppy is different, and breed matters. Retrievers like the [Labrador Retriever](/dogs/labrador-retriever) are famously mouthy, and herding breeds like the [Australian Shepherd](/dogs/australian-shepherd) and [Border Collie](/dogs/border-collie) can keep nipping at moving feet well past puppyhood. The [American Kennel Club](https://www.akc.org/expert-advice/training/puppy-mouthing-expert-tips/) puts the big drop in mouthing at 4 to 6 months, as teething ends. Use this as a guide, not a deadline.
 
 | Age | What is typical | What to focus on |
 |-----|-----------------|------------------|
@@ -72,7 +93,7 @@ You cannot skip the biting phase, but you can make it shorter and much less pain
 
 ### 1. Protect your puppy's sleep
 
-An 8 to 12-week-old puppy needs 18 to 20 hours of sleep a day. That means a nap after every 45 to 60 minutes awake. If your puppy suddenly turns into a land shark, check the clock: they have probably been up too long. Put them in their crate or pen with a chew for a nap. Our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) shows how naps, meals and potty breaks fit together across the day.
+Puppies usually sleep 18 to 20 hours a day, [the AKC notes](https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/), and at 8 to 12 weeks that means a nap after every 45 to 60 minutes awake. If your puppy suddenly turns into a land shark, check the clock: they have probably been up too long. Put them in their crate or pen with a chew for a nap. Our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) shows how naps, meals and potty breaks fit together across the day, and the [dog sleep calculator](/tools/dog-sleep-calculator) shows how much sleep your puppy needs as they grow.
 
 ### 2. Make teeth on skin end the fun
 
@@ -92,6 +113,8 @@ Good chew options for teething puppies:
 - a wet washcloth, twisted and frozen (supervise)
 - soft chews sized for your puppy, approved by your vet
 
+Teething puppies swallow what they chew, so keep food and medicines out of reach; our [list of foods that are toxic to dogs](/tools/toxic-foods-for-dogs) shows which are dangerous.
+
 ### 4. Feed the brain, not just the body
 
 Bored puppies bite. Ten minutes of sniffing, a food puzzle or a short training game is often more tiring than a long walk. Try scattering part of a meal in the grass, or practicing "sit" and "touch" for a few kibbles at a time.
@@ -109,7 +132,7 @@ When the teeth are already on your hand or your trouser leg, keep it simple:
 1. **Go still.** Moving hands and running feet are the most exciting toys in the house. Freeze, and let your arms hang.
 2. **Say your marker calmly** ("oops") and take your hand away, or step behind a baby gate or door for 10 to 30 seconds.
 3. **Offer a better option.** Come back with a tug toy or a chew and reward your puppy for taking it.
-4. **Check the clock.** If they have been awake for more than an hour, the real fix is a nap: potty break, then crate or pen with a chew.
+4. **Check the clock.** If they have been awake for more than an hour, the real fix is a nap: potty break, then crate or pen with a chew. If they protest, see [what to do when a puppy cries in the crate](/blog/puppy-crying-in-crate-at-night).
 5. **Do not restart the same game.** If rough play caused the biting, switch to something calmer, like a sniffing game with a few kibbles scattered on the floor.
 
 If your puppy latches onto clothes and will not let go, stop moving and trade: hold a treat at their nose, and reward the moment they open their mouth. Pulling the fabric away turns it into a tug game.
@@ -120,7 +143,7 @@ For the full method step by step, with a 2-week plan and what to do about kids, 
 
 Some well-meant reactions make biting worse or keep it going for months:
 
-- **Yelling, tapping the nose, holding the mouth shut or pinning the puppy.** These can scare your puppy, damage your relationship and, in some puppies, turn play biting into defensive biting.
+- **Yelling, tapping the nose, holding the mouth shut or pinning the puppy.** These can scare your puppy, damage your relationship and, in some puppies, turn play biting into defensive biting. The [ASPCA warns](https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies) that hitting a puppy for mouthing can make it bite harder.
 - **Hands as toys.** Wrestling with your hands and pushing the puppy's face teaches them that hands are for biting.
 - **Inconsistency.** If one person laughs and plays rough while another stops the game, your puppy learns that biting sometimes works.
 - **Too much excitement, too little rest.** Long visits, busy weekends and skipped naps almost always lead to a bitey evening.

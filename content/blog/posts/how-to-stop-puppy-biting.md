@@ -30,11 +30,32 @@ faq:
   - q: "Why is my puppy biting everything?"
     a: "Puppies explore with their mouths, and from about 3 months teething makes their gums sore, so chewing feels good. Biting everything is also a common sign of boredom or tiredness. Give your puppy a menu of safe chews, including frozen ones, a few minutes of brain games several times a day, and plenty of naps. Put shoes, cables and other tempting things out of reach until the phase is over."
   - q: "Should I yelp when my puppy bites me?"
-    a: "It is old advice that works for some puppies and backfires with many others. A high-pitched yelp can sound like play, and plenty of puppies come back biting harder. A calm \"oops\" followed by a 10 to 30-second pause, then a toy, is more reliable because it takes the fun away instead of adding excitement. Whatever you choose, everyone in the house should respond the same way."
+    a: "You can try it. The ASPCA and the AKC both suggest a short, high-pitched yelp, and many puppies let go and soften their bite. For others, a yelp sounds like play and they come back biting harder. Give it a few tries: if your puppy gets more excited, switch to a calm \"oops\" followed by a 10 to 30-second pause, then a toy. Whatever you choose, everyone in the house should respond the same way."
   - q: "Is it OK to put my puppy in the crate when they bite?"
     a: "Yes, as a calm reset, not a punishment. If your puppy bites three times in a few minutes, they are usually overtired or overexcited. Lead them to the crate or pen with a treat, give them a chew, and let them rest. Many puppies fall asleep within minutes. Never march them there angrily or use the crate as a threat, or they will learn to dislike the place you need for naps."
   - q: "How long does it take to stop a puppy from biting?"
     a: "With consistent training, most owners see fewer and softer bites within two to three weeks. The biting phase itself usually fades by 6 to 7 months, once the adult teeth are in, although very excited moments can bring some mouthing back during adolescence. If biting gets harder rather than softer after 4 to 5 months, or breaks skin, talk to your vet and a reward-based professional."
+sources:
+  - title: "Position Statements and Handouts (for the public)"
+    publisher: "American Veterinary Society of Animal Behavior (AVSAB)"
+    url: "https://avsab.org/resources/position-statements/"
+    note: "The humane dog training position statement: reward-based methods for all training, including behavior problems"
+  - title: "Mouthing, Nipping and Biting in Puppies"
+    publisher: "ASPCA"
+    url: "https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies"
+    note: "Hitting a puppy for mouthing can make it bite harder; physical punishment can cause fear and real aggression"
+  - title: "How to Make Sure Your Puppy Gets Enough Sleep"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+    note: "Puppies usually sleep 18 to 20 hours a day"
+  - title: "How to Stop Puppy Mouthing and Teach Better Bite Habits"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/puppy-mouthing-expert-tips/"
+    note: "Overtired puppies are mouthier; most become much less mouthy between 4 and 6 months"
+  - title: "Teeth, Teething and Chewing in Puppies"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/teeth-teething-and-chewing-in-puppies"
+    note: "Teething starts at around 12 weeks; hard chews such as nylon, bones and antlers can break baby and adult teeth"
 ---
 
 To stop a puppy from biting, give the teeth something better to grab before they reach your skin, make teeth on skin end the game every time, and protect your puppy's sleep, because an overtired puppy bites hardest. Add a menu of safe chews and reward calm behavior, and most puppies bite far less within two to three weeks.
@@ -80,7 +101,7 @@ Three bites in a few minutes means your puppy is too tired or too wound up to le
 
 ### 3. Protect naps: an overtired puppy is a bitey puppy
 
-Puppies need 18 to 20 hours of sleep a day, and many will not put themselves to bed. At 8 to 12 weeks, most cope with only about an hour awake before their self-control runs out, and the longer they stay up, the harder they bite.
+Puppies usually sleep 18 to 20 hours a day, [according to the American Kennel Club](https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/), and many will not put themselves to bed. At 8 to 12 weeks, most cope with only about an hour awake before their self-control runs out, and the longer they stay up, the harder they bite. The [dog sleep calculator](/tools/dog-sleep-calculator) shows how much sleep your puppy needs at their age.
 
 Overtired looks like frantic biting that a toy does not stop, biting harder after your "oops", zoomies, and ignoring treats they usually love.
 
@@ -99,7 +120,7 @@ A puppy who is biting everything usually needs more chewing, not less. Offer a s
 
 ![A chew menu for a teething puppy: frozen chews, lick mats, rubber chews and toys](/blog/how-to-stop-puppy-biting/chew-menu.webp "Offer a mix: cold chews for sore gums, slow ones for settling, toys for play.")
 
-Two safety rules: if you cannot press your thumbnail into a chew, it is too hard for puppy teeth (skip antlers, hooves, hard nylon bones and cooked bones), and throw chews away once they are small enough to swallow. Keep four or five toys out, swap them every couple of days, and put shoes and cables out of reach.
+Two safety rules: if you cannot press your thumbnail into a chew, it is too hard for puppy teeth (skip antlers, hooves, hard nylon bones and cooked bones, which [VCA Animal Hospitals](https://vcahospitals.com/know-your-pet/teeth-teething-and-chewing-in-puppies) warns can break baby and adult teeth), and throw chews away once they are small enough to swallow. Keep four or five toys out, swap them every couple of days, and put shoes, cables, food and medicines out of reach. Our [list of foods that are toxic to dogs](/tools/toxic-foods-for-dogs) shows which ones are dangerous and how fast to act.
 
 ### 5. Teach a calm default
 
@@ -109,7 +130,7 @@ A default is what your puppy does when they are not sure what to do. Make it lyi
 - Once they linger, wait for them to lie down, then place treats between their front paws, one every few seconds.
 - Practice for 2 to 3 minutes, three times a day. Then use the mat while you cook or eat, with a chew.
 
-Between sessions, catch calm moments: when your puppy lies quietly near you, drop a piece of kibble between their paws without a word. Calm has to pay better than biting.
+Between sessions, catch calm moments: when your puppy lies quietly near you, drop a piece of kibble between their paws without a word. Calm has to pay better than biting. All those rewards add up, so use tiny pieces or part of the daily kibble; the [dog treat calculator](/tools/dog-treat-calculator) shows how many treats fit in your puppy's day.
 
 ### 6. Feed the brain every day
 
@@ -128,9 +149,9 @@ If you are wondering how to discipline a puppy for biting, you are probably tire
 What backfires, even when it seems to work in the moment:
 
 - **Yelling, tapping the nose or a sharp "no".** This frightens some puppies and excites others, and many come back biting harder.
-- **Holding the mouth shut, scruffing, pinning or "alpha rolls".** These teach your puppy that hands near their face are a threat. That is how play biting turns into defensive biting at the vet or with children.
+- **Holding the mouth shut, scruffing, pinning or "alpha rolls".** These teach your puppy that hands near their face are a threat. That is how play biting turns into defensive biting at the vet or with children, and the [ASPCA warns](https://www.aspca.org/pet-care/dog-care/common-dog-behavior-issues/mouthing-nipping-and-biting-puppies) that physical punishment can even cause real aggression.
 - **Spraying your puppy with water.** It startles without teaching anything, and can make your puppy wary of you.
-- **Yelping like a littermate.** This old advice calms some puppies but winds many more up.
+- **A yelp that winds your puppy up.** Yelping settles many puppies, but some hear it as play and bite harder. If yours does, switch to the calm "oops" and pause.
 - **Biting your puppy back.** It hurts, scares them and teaches nothing.
 
 The American Veterinary Society of Animal Behavior recommends reward-based methods for all dog training, including behavior problems, in its [position statement on humane dog training](https://avsab.org/resources/position-statements/).
@@ -143,7 +164,7 @@ Puppy biting hands is the most common complaint, because hands are what we play 
 
 ### Feet and ankles
 
-Moving feet look like prey, and herding breeds such as the [Australian Shepherd](/dogs/australian-shepherd), Border Collie and Corgi were bred to nip at moving heels. For ankle biters:
+Moving feet look like prey, and herding breeds such as the [Australian Shepherd](/dogs/australian-shepherd), [Border Collie](/dogs/border-collie) and [Pembroke Welsh Corgi](/dogs/welsh-corgi-pembroke) were bred to herd, so nipping at moving heels comes naturally to them. For ankle biters:
 
 1. Stop walking the moment teeth land, and stand still.
 2. Hold a treat at your leg and reward your puppy for walking beside you, a few steps at a time. It is also the first step toward [loose-leash walking](/blog/how-to-stop-dog-pulling-on-leash).

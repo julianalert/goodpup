@@ -32,9 +32,30 @@ faq:
     a: "About 18 to 20 hours in 24 hours. That means most of the day is naps, with awake windows of 45 to 60 minutes in between. Puppies do not always put themselves to sleep, so give them a quiet place (a crate or pen with a chew) after each awake window. An overtired puppy bites more, has more accidents and cries more at bedtime."
   - q: "Can I leave my 8-week-old puppy alone?"
     a: "Only for short periods. At 8 weeks, aim for no more than 1 to 2 hours alone during the day, in a crate or a safe pen, after a potty break and play. Start with a few minutes while you are home, so being alone becomes normal. For longer absences, ask a neighbor, friend or pet sitter to come for a potty break and some play."
+sources:
+  - title: "How to Make Sure Your Puppy Gets Enough Sleep"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/"
+    note: "Puppies usually sleep 18 to 20 hours a day, and an overtired puppy behaves worse"
+  - title: "Puppy Potty Training Timeline and Tips"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/"
+    note: "The month-plus-one rule for how long a puppy can hold it, and taking a puppy out as soon as they wake up and soon after meals"
+  - title: "Puppy - Recommendations for New Owners Part II - General Care"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/puppy---recommendations-for-new-owners-part-ii---general-care"
+    note: "Four measured meals a day from 5 to 12 weeks, potty trips every hour or two, and a crate that is not too large"
+  - title: "Feeding Schedule for Puppies"
+    publisher: "Merck Veterinary Manual"
+    url: "https://www.merckvetmanual.com/multimedia/table/feeding-schedule-for-puppies"
+    note: "Four meals a day from 6 to 12 weeks, then three a day from 3 to 6 months"
+  - title: "Position Statement on Puppy Socialization"
+    publisher: "American Veterinary Society of Animal Behavior"
+    url: "https://avsab.org/wp-content/uploads/2018/03/Puppy_Socialization_Position_Statement_Download_-_10-3-14.pdf"
+    note: "The first three months as the key window for socialization, and puppy classes from 7 to 8 weeks after a first set of vaccines and a first deworming"
 ---
 
-A good 8-week-old puppy schedule is mostly sleep. Your puppy needs 18 to 20 hours a day, so the day becomes a loop: wake up, go outside to potty, play and learn for a few minutes, potty again, then nap. Repeat that 8 to 10 times, add three or four meals and one or two night breaks, and you have the whole schedule.
+A good 8-week-old puppy schedule is mostly sleep. Your puppy needs [18 to 20 hours of sleep a day](https://www.akc.org/expert-advice/health/how-much-do-puppies-sleep/), so the day becomes a loop: wake up, go outside to potty, play and learn for a few minutes, potty again, then nap. Repeat that 8 to 10 times, add four small meals and one or two night breaks, and you have the whole schedule.
 
 Below you will find a sample day hour by hour, the rules behind it (so you can adapt it to your own life), a night routine, a version for people who work, and the first training games that fit into an 8-week-old's day.
 
@@ -69,7 +90,7 @@ This is a sample day for a puppy who wakes up around 6:30. Shift the times to fi
 | 12:00 pm | Wake up, potty, lunch, potty. |
 | 12:30 pm | Calm exploring: new sounds, floors, a short car sit, meeting a visitor. |
 | 1:15 pm | Potty, then nap. |
-| 3:00 pm | Wake up, potty, play, a crate game. |
+| 3:00 pm | Wake up, potty, a small afternoon meal, potty, play, a crate game. |
 | 4:00 pm | Potty, then nap. |
 | 5:30 pm | Wake up, potty, dinner, potty. |
 | 6:00 to 8:00 pm | Family time with calm play, chews and short naps. Watch for the evening zoomies. |
@@ -78,7 +99,7 @@ This is a sample day for a puppy who wakes up around 6:30. Shift the times to fi
 | 1:30 to 2:30 am | Night potty break (quiet and boring, straight back to bed). |
 | 4:30 to 5:00 am | Some puppies need a second break. |
 
-Most 8-week-old puppies eat three or four meals a day. How much to give depends on their breed, expected adult size and food: start with the amount on the food label or from your vet, and check it with our [dog food calculator](/dog-food-calculator). Curious how big your puppy will get? Try the [puppy size calculator](/dog-size-calculator).
+At this age, [VCA Animal Hospitals advises](https://vcahospitals.com/know-your-pet/puppy---recommendations-for-new-owners-part-ii---general-care) four measured meals a day, until about 12 weeks. How much to give depends on their breed, expected adult size and food: start with the amount on the food label or from your vet, and check it with our [dog food calculator](/dog-food-calculator). Curious how big your puppy will get? Try the [puppy size calculator](/dog-size-calculator).
 
 ## How often does an 8-week-old puppy need to pee?
 
@@ -90,7 +111,7 @@ More often than you think. Take your puppy out:
 - before they go into the crate and as soon as they come out
 - at least every 1 to 2 hours while awake, even if nothing has happened
 
-You may have heard the rule "a puppy can hold it for one hour per month of age, plus one". At 8 weeks (2 months), that gives about 3 hours. That is a resting number, useful for nights and for planning crate time, not for an awake, playing puppy.
+You may have heard the [month-plus-one rule](https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/): a puppy can hold it for one hour per month of age, plus one. At 8 weeks (2 months), that gives about 3 hours. That is a resting number, useful for nights and for planning crate time, not for an awake, playing puppy.
 
 > **Tip:** go to the same potty spot every time, on a leash, and stand still. Give your puppy 3 to 5 minutes. If nothing happens, bring them back inside to their crate or your lap for 10 minutes, then try again. That simple routine prevents most accidents.
 
@@ -100,7 +121,7 @@ When an accident happens, and it will, interrupt calmly, take your puppy out, an
 
 Nights are where most new owners lose sleep. A few choices make them much easier.
 
-**Put the crate right next to your bed.** At 8 weeks, your puppy has just left their mother and littermates. Being able to smell and hear you is often what stops the crying. You can move the crate to another room later, once nights are calm.
+**Put the crate right next to your bed.** At 8 weeks, your puppy has just left their mother and littermates. Being able to smell and hear you is often what stops the crying. You can move the crate to another room later, once nights are calm. Keep the crate small enough that your puppy cannot use one end as a toilet: the [crate size calculator](/tools/dog-crate-size-calculator) gives the right size.
 
 ![Night setup with the puppy's crate right beside the owner's bed and a short route to the door](/blog/8-week-old-puppy-schedule/night-setup.webp "Crate beside the bed, a short and boring route to the potty spot.")
 
@@ -134,7 +155,7 @@ Training at 8 weeks is short and playful: 2 to 5 minutes at a time, a few times 
 5. **Collar and leash.** Let them wear a light collar or harness during play. Attach the leash for a minute indoors and follow them around. You are laying the ground for [loose-leash walking](/blog/how-to-stop-dog-pulling-on-leash) later.
 6. **Gentle mouths.** When teeth touch skin, play stops for a few seconds. Our [puppy biting timeline](/blog/when-do-puppies-stop-biting) explains what to expect and when it gets better.
 
-**Socialization matters most right now.** The weeks between about 3 and 14 weeks are when puppies learn most easily what is safe and normal. Calmly introduce new people, sounds, surfaces, car rides and other friendly, vaccinated dogs. The American Veterinary Society of Animal Behavior recommends that puppies can start socialization classes as early as 7 to 8 weeks old, once they have had their first vaccines. Ask your vet what is safe where you live, and carry your puppy in places where unvaccinated dogs may have been.
+**Socialization matters most right now.** The first three months of life are when puppies learn most easily what is safe and normal. Calmly introduce new people, sounds, surfaces, car rides and other friendly, vaccinated dogs. The [American Veterinary Society of Animal Behavior](https://avsab.org/wp-content/uploads/2018/03/Puppy_Socialization_Position_Statement_Download_-_10-3-14.pdf) says puppies can start socialization classes as early as 7 to 8 weeks old, once they have had a first deworming and a first set of vaccines at least 7 days before the first class. Our [puppy vaccination schedule](/tools/puppy-vaccination-schedule) shows when each shot is due. Ask your vet what is safe where you live, and carry your puppy in places where unvaccinated dogs may have been.
 
 ## Common schedule mistakes
 
@@ -145,6 +166,6 @@ Training at 8 weeks is short and playful: 2 to 5 minutes at a time, a few times 
 
 ## How the schedule changes as your puppy grows
 
-By 10 weeks, awake windows stretch to about an hour, and many puppies need only one night break. By 12 weeks, potty breaks can space out to every 2 to 3 hours (our [puppy potty training schedule by age](/blog/puppy-potty-training-schedule) shows the intervals up to 6 months), meals go down to three a day, and training sessions can get a little longer. Around 4 months, most puppies sleep through the night.
+By 10 weeks, awake windows stretch to about an hour, and many puppies need only one night break. By 12 weeks, potty breaks can space out to every 2 to 3 hours (our [puppy potty training schedule by age](/blog/puppy-potty-training-schedule) shows the intervals up to 6 months), meals go down to three a day, and training sessions can get a little longer. Around 4 months, most puppies sleep through the night. To see how much sleep your dog needs at each age, try the [dog sleep calculator](/tools/dog-sleep-calculator).
 
 If you would like a daily routine built for your own puppy's age, breed and household, the [puppy quiz](/start/puppy-training) takes a couple of minutes and gives you a 30-day plan, with short daily sessions for potty training, crate time, biting and sleep.

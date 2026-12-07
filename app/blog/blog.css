@@ -74,7 +74,7 @@
 
 /* ── Article ─────────────────────────────────────────────────────────── */
 
-.blog-article { max-width: 1040px; }
+.blog-article { max-width: 1104px; }
 .blog-post-header, .blog-hero, .blog-body-wrap { max-width: 720px; margin-left: auto; margin-right: auto; }
 .blog-post-header { padding: 40px 0 28px; }
 .blog-post-header h1 {
@@ -179,6 +179,53 @@
 .blog-related h2 {
   font-family: var(--font-playfair), 'Playfair Display', serif;
   font-size: 28px; font-weight: 600; margin-bottom: 20px;
+}
+
+/* Sources */
+.blog-sources { margin-top: 3em; padding-top: 28px; border-top: 1px solid var(--border-med); }
+.blog-sources h2 {
+  font-family: var(--font-playfair), 'Playfair Display', serif;
+  font-size: 22px; font-weight: 600; margin-bottom: 6px; scroll-margin-top: 90px;
+}
+.blog-sources-intro { font-size: 14px; color: var(--ink-light); margin-bottom: 12px; }
+.blog-sources ol { list-style: decimal; padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+.blog-sources li { font-size: 14px; line-height: 1.55; color: var(--ink-mid); }
+.blog-sources li::marker { color: var(--ink-light); }
+.blog-sources a { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+.blog-sources a:hover { color: var(--ink); }
+
+/* Table of contents in a left column that stays in view (wide screens only; narrower
+   screens keep the inline list under the summary) */
+.blog-post-side { display: none; }
+.blog-side-toc {
+  position: sticky; top: 92px;
+  max-height: calc(100vh - 116px); overflow-y: auto;
+  padding: 44px 4px 24px 0;
+}
+.blog-side-toc-title {
+  font-size: 12px; font-weight: 600; letter-spacing: 0.1em; text-transform: uppercase;
+  color: var(--green); margin-bottom: 12px;
+}
+.blog-side-toc ol { list-style: none; padding: 0; margin: 0; border-left: 2px solid var(--border); }
+.blog-side-toc a {
+  display: block; margin-left: -2px; padding: 7px 0 7px 14px;
+  border-left: 2px solid transparent;
+  font-size: 14px; line-height: 1.4; color: var(--ink-light); text-decoration: none;
+  transition: color 0.15s, border-color 0.15s;
+}
+.blog-side-toc a:hover { color: var(--ink); }
+.blog-side-toc a.active { color: var(--green); border-left-color: var(--green); font-weight: 600; }
+
+@media (min-width: 1100px) {
+  .blog-post-layout {
+    display: grid; grid-template-columns: 232px minmax(0, 720px);
+    column-gap: 56px; justify-content: center; align-items: start;
+  }
+  .blog-post-side { display: block; align-self: stretch; }
+  .blog-post-main .blog-post-header,
+  .blog-post-main .blog-hero,
+  .blog-post-main .blog-body-wrap { margin-left: 0; margin-right: 0; }
+  .blog-toc { display: none; }
 }
 
 @media (max-width: 720px) {

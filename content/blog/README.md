@@ -37,14 +37,21 @@ summary:                    # "In short" box under the hero, 2 to 5 bullets
 faq:                        # 3 to 6, shown at the end and marked up for Google
   - q: "…?"
     a: "…"
+sources:                    # 3 to 6 official or expert pages, listed under the article
+  - title: "The page's own title"
+    publisher: "ASPCA"
+    url: "https://www.aspca.org/…"
+    note: "What the post takes from it"   # optional
 ---
 
 Body in Markdown. `##` sections, `###` steps, tables, `> ` callouts,
 images with `![alt](/blog/<slug>/stop-and-wait.webp "Caption")`.
 ```
 
-The page adds the table of contents (from the `##` headings), a call-to-action box
-before the third `##` and another at the end, the FAQ, and related posts.
+The page adds the table of contents (from the `##` headings; a column on the left on
+wide screens, a list under the summary on phones), a call-to-action box before the third
+`##` and another at the end, the FAQ, the sources and related posts. How to link and cite:
+STYLE-GUIDE.md, "Internal links" and "Sources".
 
 ## Commands
 

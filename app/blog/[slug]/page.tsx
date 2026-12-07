@@ -7,6 +7,7 @@ import { JsonLd } from '@/app/_components/JsonLd'
 import { SITE_URL } from '@/lib/site'
 import QuizCta from '../_components/QuizCta'
 import PostCard from '../_components/PostCard'
+import TocNav from '../_components/TocNav'
 import { formatDate } from '../_components/format'
 
 export const dynamicParams = false
@@ -48,6 +49,12 @@ export default async function BlogPostPage({ params }: { params: Params }) {
   const url = `${SITE_URL}/blog/${post.slug}`
   const related = getRelatedPosts(post)
   const catSlug = categorySlug(post.category)
+  // Sections of the article, then the FAQ and the sources, for both tables of contents
+  const toc = [
+    ...post.toc,
+    ...(post.faq.length > 0 ? [{ id: 'faq', text: 'Frequently asked questions' }] : []),
+    ...(post.sources.length > 0 ? [{ id: 'sources', text: 'Sources' }] : []),
+  ]
 
   const articleSchema = {
     '@context': 'https://schema.org',
@@ -59,6 +66,15 @@ export default async function BlogPostPage({ params }: { params: Params }) {
     dateModified: post.updated ?? post.date,
     articleSection: post.category,
     keywords: post.keyword,
+    citation:
+      post.sources.length > 0
+        ? post.sources.map((s) => ({
+            '@type': 'CreativeWork',
+            name: s.title,
+            url: s.url,
+            publisher: { '@type': 'Organization', name: s.publisher },
+          }))
+        : undefined,
     mainEntityOfPage: { '@type': 'WebPage', '@id': url },
     author: { '@type': 'Organization', name: 'PawCraft', url: SITE_URL },
     publisher: {
@@ -104,80 +120,104 @@ export default async function BlogPostPage({ params }: { params: Params }) {
         <Link href={`/blog/category/${catSlug}`}>{post.category}</Link>
       </div>
 
-      <header className="blog-post-header">
-        <Link href={`/blog/category/${catSlug}`} className="blog-label">
-          {post.category}
-        </Link>
-        <h1>{post.title}</h1>
-        <p className="blog-post-dek">{post.description}</p>
-        <p className="blog-post-meta">
-          By the PawCraft team · {post.updated && post.updated !== post.date ? 'Updated ' : ''}
-          <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time> ·{' '}
-          {post.readingMinutes} min read
-        </p>
-      </header>
+      <div className="blog-post-layout">
+        <aside className="blog-post-side">{toc.length >= 2 && <TocNav items={toc} />}</aside>
 
-      {post.hero?.src && (
-        <div className="blog-hero">
-          <Image
-            src={post.hero.src}
-            alt={post.hero.alt}
-            width={1200}
-            height={800}
-            priority
-            sizes="(max-width: 760px) 100vw, 720px"
-          />
+        <div className="blog-post-main">
+          <header className="blog-post-header">
+            <Link href={`/blog/category/${catSlug}`} className="blog-label">
+              {post.category}
+            </Link>
+            <h1>{post.title}</h1>
+            <p className="blog-post-dek">{post.description}</p>
+            <p className="blog-post-meta">
+              By the PawCraft team · {post.updated && post.updated !== post.date ? 'Updated ' : ''}
+              <time dateTime={post.updated ?? post.date}>{formatDate(post.updated ?? post.date)}</time> ·{' '}
+              {post.readingMinutes} min read
+            </p>
+          </header>
+
+          {post.hero?.src && (
+            <div className="blog-hero">
+              <Image
+                src={post.hero.src}
+                alt={post.hero.alt}
+                width={1200}
+                height={800}
+                priority
+                sizes="(max-width: 760px) 100vw, 720px"
+              />
+            </div>
+          )}
+
+          <div className="blog-body-wrap">
+            {post.htmlIntro && <div className="blog-body blog-intro" dangerouslySetInnerHTML={{ __html: post.htmlIntro }} />}
+
+            {post.summary.length > 0 && (
+              <section className="blog-summary" aria-label="In short">
+                <p className="blog-summary-title">In short</p>
+                <ul>
+                  {post.summary.map((s, i) => (
+                    <li key={i}>{s}</li>
+                  ))}
+                </ul>
+              </section>
+            )}
+
+            {post.toc.length >= 3 && (
+              <nav className="blog-toc" aria-label="On this page">
+                <p className="blog-toc-title">On this page</p>
+                <ol>
+                  {toc.map((t) => (
+                    <li key={t.id}>
+                      <a href={`#${t.id}`}>{t.text}</a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            )}
+
+            <div className="blog-body" dangerouslySetInnerHTML={{ __html: post.htmlBefore }} />
+            {post.htmlAfter && (
+              <>
+                <QuizCta quiz={post.quiz} />
+                <div className="blog-body" dangerouslySetInnerHTML={{ __html: post.htmlAfter }} />
+              </>
+            )}
+
+            {post.faq.length > 0 && (
+              <section className="blog-faq">
+                <h2 id="faq">Frequently asked questions</h2>
+                {post.faq.map((f, i) => (
+                  <details key={i} className="blog-faq-item">
+                    <summary>{f.q}</summary>
+                    <p>{f.a}</p>
+                  </details>
+                ))}
+              </section>
+            )}
+
+            <QuizCta quiz={post.quiz} variant="end" />
+
+            {post.sources.length > 0 && (
+              <section className="blog-sources" aria-labelledby="sources">
+                <h2 id="sources">Sources</h2>
+                <p className="blog-sources-intro">Where the advice and figures in this guide come from.</p>
+                <ol>
+                  {post.sources.map((s) => (
+                    <li key={s.url}>
+                      <a href={s.url} target="_blank" rel="noopener">
+                        {s.title}
+                      </a>
+                      <span className="blog-sources-publisher">, {s.publisher}</span>
+                      {s.note && <span className="blog-sources-note">. {s.note}</span>}
+                    </li>
+                  ))}
+                </ol>
+              </section>
+            )}
+          </div>
         </div>
-      )}
-
-      <div className="blog-body-wrap">
-        {post.htmlIntro && <div className="blog-body blog-intro" dangerouslySetInnerHTML={{ __html: post.htmlIntro }} />}
-
-        {post.summary.length > 0 && (
-          <section className="blog-summary" aria-label="In short">
-            <p className="blog-summary-title">In short</p>
-            <ul>
-              {post.summary.map((s, i) => (
-                <li key={i}>{s}</li>
-              ))}
-            </ul>
-          </section>
-        )}
-
-        {post.toc.length >= 3 && (
-          <nav className="blog-toc" aria-label="On this page">
-            <p className="blog-toc-title">On this page</p>
-            <ol>
-              {post.toc.map((t) => (
-                <li key={t.id}>
-                  <a href={`#${t.id}`}>{t.text}</a>
-                </li>
-              ))}
-            </ol>
-          </nav>
-        )}
-
-        <div className="blog-body" dangerouslySetInnerHTML={{ __html: post.htmlBefore }} />
-        {post.htmlAfter && (
-          <>
-            <QuizCta quiz={post.quiz} />
-            <div className="blog-body" dangerouslySetInnerHTML={{ __html: post.htmlAfter }} />
-          </>
-        )}
-
-        {post.faq.length > 0 && (
-          <section className="blog-faq">
-            <h2 id="faq">Frequently asked questions</h2>
-            {post.faq.map((f, i) => (
-              <details key={i} className="blog-faq-item">
-                <summary>{f.q}</summary>
-                <p>{f.a}</p>
-              </details>
-            ))}
-          </section>
-        )}
-
-        <QuizCta quiz={post.quiz} variant="end" />
       </div>
 
       {related.length > 0 && (

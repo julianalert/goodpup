@@ -35,6 +35,27 @@ faq:
     a: "Setbacks are common, often somewhere between 4 and 6 months. The usual causes are more freedom too soon, a looser schedule because things were going well, or a change in routine such as a move, visitors or a new work schedule. Go back to the last interval that worked, supervise closely and keep a log for a week or two. If accidents continue, or come with straining, extra drinking or blood in the urine, see your vet."
   - q: "Should I use pee pads for my puppy?"
     a: "Only if you need them. Pads help when you must leave your puppy longer than they can hold it, when you live high up in a building, or for a small dog who will use an indoor toilet for life. Otherwise, they teach that peeing indoors is fine, which can make outdoor training take longer. If you use them, keep them in one place, inside the pen and away from the bed, and still go outside on schedule when you are home."
+sources:
+  - title: "Housetraining for Puppies and Dogs"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/house-training-your-puppy"
+    note: "Trips every 1 to 2 hours while awake and after meals, naps and play, night trips until about 5 months for some puppies, enzymatic cleaning, and why punishment backfires"
+  - title: "How to Potty Train Your Puppy and Prevent Accidents Indoors"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/how-to-potty-train-a-puppy/"
+    note: "Trips every 1 to 2 hours while a young puppy is awake, rewards over punishment, and a vet check when house soiling persists"
+  - title: "Puppy Potty Training Schedule: A Timeline for Housebreaking Your Puppy"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/"
+    note: "The age-in-months-plus-one rule as a maximum, potty trips soon after meals, and a 6-month-old being reliable most of the time"
+  - title: "Urinary tract infections"
+    publisher: "Cornell University College of Veterinary Medicine"
+    url: "https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/urinary-tract-infections"
+    note: "Common signs of a urinary tract infection: straining, frequent small amounts, accidents in the house, strong-smelling or bloody urine"
+  - title: "Infectious Diseases of the Urinary System in Dogs"
+    publisher: "Merck Veterinary Manual"
+    url: "https://www.merckvetmanual.com/dog-owners/kidney-and-urinary-tract-disorders-of-dogs/infectious-diseases-of-the-urinary-system-in-dogs"
+    note: "Frequent or painful urination, accidents, blood in the urine, and more drinking and peeing as signs that need a vet"
 ---
 
 A good puppy potty training schedule follows your puppy's age: take an 8 to 10-week-old out every 1 to 2 hours while awake, a 3-month-old every 2 to 3 hours, and a 5 to 6-month-old every 3 to 4 hours. On top of the clock, go out every time your puppy wakes up, eats, drinks or plays. Those moments matter more than the time.
@@ -43,7 +64,7 @@ Below: intervals by age, trigger moments, how each trip should go, a sample pott
 
 ## Puppy potty training schedule by age
 
-Bladder control improves week by week, so the schedule loosens as your puppy grows. Start from this table, then adjust it with your puppy's potty log.
+Bladder control improves week by week, so the schedule loosens as your puppy grows. The [AKC's potty training guide](https://www.akc.org/expert-advice/training/how-to-potty-train-a-puppy/) also starts young puppies at a trip every 1 to 2 hours while awake. Start from this table, then adjust it with your puppy's potty log.
 
 | Age | Awake: go out every | Napping or crated (day) | Night breaks |
 |-----|---------------------|-------------------------|--------------|
@@ -54,13 +75,13 @@ Bladder control improves week by week, so the schedule loosens as your puppy gro
 | 5 months | 3 to 4 hours | 3 to 4 hours | none |
 | 6 months | about 4 hours | about 4 hours | none |
 
-These are the longest gaps for a puppy who has just emptied, not targets: every trigger moment in the next section resets the clock. Small and toy breeds often need the shorter end of each range for longer.
+These are the longest gaps for a puppy who has just emptied, not targets: every trigger moment in the next section resets the clock. Small and toy breeds, such as a [Pomeranian](/dogs/pomeranian) or a [Maltese](/dogs/maltese), often need the shorter end of each range for longer.
 
 ![A corgi growing from an 8-week-old puppy to a 6-month-old, with the time between potty breaks getting longer](/blog/puppy-potty-training-schedule/intervals-by-age.webp "The gaps between potty breaks grow with age, but trigger moments still come first.")
 
 ### The "age in months plus one" rule is only a rough guide
 
-The popular rule says a puppy can hold it for their age in months plus one hour: about 3 hours at 2 months, 5 at 4 months. It is a rough guide for a resting or sleeping puppy and describes the most they can manage, not what is comfortable. A playing, drinking puppy needs to go much sooner, so use the rule as a ceiling, never as the plan.
+The popular rule says a puppy can hold it for their age in months plus one hour: about 3 hours at 2 months, 5 at 4 months. The [AKC presents it as a maximum](https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/) for time in the crate: it describes the most a resting or sleeping puppy should manage, not a target. A playing, drinking puppy needs to go much sooner, so use the rule as a ceiling, never as the plan.
 
 ### How often does a 10-week-old puppy pee?
 
@@ -79,7 +100,7 @@ The clock sets the longest wait. Trigger moments tell you when your puppy will a
 
 ![Four moments that mean a puppy needs to go out: waking up, eating, playing and sniffing the floor](/blog/puppy-potty-training-schedule/go-out-triggers.webp "Waking up, eating, playing and sniffing all mean the same thing: go out now.")
 
-Meals are the easiest trigger to control, because a full bowl all day makes poops unpredictable. Feed measured meals at set times (three or four at 8 weeks, three by about 3 months, two by about 6 months) and pick up the bowl after 15 to 20 minutes. To check the amount, use our [dog food calculator](/dog-food-calculator).
+Meals are the easiest trigger to control, because a full bowl all day makes poops unpredictable. Feed measured meals at set times (four a day until about 12 weeks, then three, and two by about 6 months) and pick up the bowl after 15 to 20 minutes. To check the amount, use our [dog food calculator](/dog-food-calculator).
 
 ## Potty training an 8-week-old puppy: how each trip should go
 
@@ -138,16 +159,16 @@ Puppies hold it longer at night, when they are asleep and not drinking or playin
 
 - **8 weeks:** 1 or 2 breaks; most puppies sleep 2 to 4 hours at a stretch at first.
 - **10 to 12 weeks:** usually down to one break.
-- **From about 4 months:** most puppies sleep through the night, though an early morning trip is common.
+- **From about 4 months:** most puppies sleep through the night, though an early morning trip is common and some still need a night trip until about 5 months.
 
 To drop the night breaks without accidents:
 
-1. Make the last trip right before you go to bed. Lift the water bowl about 1 to 2 hours before bedtime, as long as your puppy has drunk well during the day.
+1. Make the last trip right before you go to bed. Lift the water bowl about 1 to 2 hours before bedtime, as long as your puppy has drunk well during the day (the [water intake calculator](/tools/dog-water-intake-calculator) shows roughly how much that is).
 2. For the first week or two, set an alarm 4 to 5 hours after that last trip, so your puppy does not learn to soil the crate.
 3. When your puppy is dry and asleep at the alarm for 3 nights in a row, push it 30 minutes later.
 4. When the alarm reaches your normal wake-up time, drop it.
 
-Keep night trips boring: out, wait, quiet praise, straight back to bed. Check the crate size too: room to stand, turn around and lie flat, no more. In a big crate, a puppy can pee in one corner and sleep in the other, so use a divider while they grow.
+Keep night trips boring: out, wait, quiet praise, straight back to bed. Check the crate size too: room to stand, turn around and lie flat, no more (our [crate size calculator](/tools/dog-crate-size-calculator) does the math). In a big crate, a puppy can pee in one corner and sleep in the other, so use a divider while they grow.
 
 If your puppy wakes and cries after sleeping 3 hours or more, assume they need to go. If they have just been out, loneliness is more likely, and our guide to a [puppy crying in the crate at night](/blog/puppy-crying-in-crate-at-night) covers that side.
 
@@ -188,13 +209,13 @@ Some house-training trouble is medical, and no schedule fixes it. Call your vet 
 - accidents again after weeks of being reliable
 - no progress at all after 3 to 4 weeks of a consistent schedule
 
-A urinary infection, for example, needs treatment, not more training.
+A urinary tract infection, for example, needs treatment, not more training: [Cornell University's College of Veterinary Medicine](https://www.vet.cornell.edu/departments-centers-and-institutes/riney-canine-health-center/canine-health-topics/urinary-tract-infections) lists straining, frequent small amounts and accidents in the house among its most common signs. Our [dog symptom checker](/tools/dog-symptom-checker) can help you judge how urgent a sign is.
 
 A few drops when greeting someone, often with a crouch or a roll onto the back, is usually excitement or appeasement peeing, not a house-training failure. Many puppies grow out of it if greetings stay calm and nobody scolds. If it lasts past a year or seems linked to fear, talk to your vet or a reward-based behavior professional.
 
 ## Apartments, long workdays and pee pads
 
-**In an apartment**, carry your puppy from your door to the grass for the first few weeks: hallways and elevators take time, and an 8-week-old cannot wait. Pick one spot close to your building's door, and before vaccinations are complete, ask your vet which places are safe enough.
+**In an apartment**, carry your puppy from your door to the grass for the first few weeks: hallways and elevators take time, and an 8-week-old cannot wait. Pick one spot close to your building's door, and before vaccinations are complete (the [puppy vaccination schedule](/tools/puppy-vaccination-schedule) shows when each shot is due), ask your vet which places are safe enough.
 
 **If you work long days**, remember that a full 8 to 9-hour workday is longer than any puppy in this guide can hold it. Plan for help:
 

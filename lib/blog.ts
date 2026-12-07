@@ -36,6 +36,17 @@ export interface BlogFaq {
   a: string
 }
 
+/** An official or expert page the post relies on, listed under "Sources" */
+export interface BlogSource {
+  /** The page's own title */
+  title: string
+  url: string
+  /** Who publishes it, e.g. "ASPCA" or "VCA Animal Hospitals" */
+  publisher: string
+  /** Optional: what the post takes from it */
+  note?: string
+}
+
 export interface BlogPostMeta {
   slug: string
   title: string
@@ -56,6 +67,7 @@ export interface BlogPostMeta {
   /** "In short" bullets under the hero */
   summary: string[]
   faq: BlogFaq[]
+  sources: BlogSource[]
   readingMinutes: number
 }
 
@@ -106,6 +118,7 @@ function readPost(file: string) {
     images: (data.images ?? []) as BlogImage[],
     summary: (data.summary ?? []) as string[],
     faq: (data.faq ?? []) as BlogFaq[],
+    sources: ((data.sources ?? []) as BlogSource[]).filter((x) => x?.url && x?.title),
     readingMinutes: Math.max(1, Math.round(words / WORDS_PER_MINUTE)),
   }
   return { meta, content }
@@ -160,9 +173,19 @@ export function slugify(text: string): string {
     .normalize('NFKD')
     .replace(/[̀-ͯ]/g, '')
     .replace(/<[^>]+>/g, '')
-    .replace(/&[a-z]+;/g, '')
+    .replace(/&#?[a-z0-9]+;/gi, '')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '')
+}
+
+/** Turns the entities marked emits ("won&#39;t") back into text, for the table of contents */
+function decodeEntities(value: string) {
+  return value
+    .replace(/&#(\d+);/g, (_, n: string) => String.fromCharCode(Number(n)))
+    .replace(/&quot;/g, '"')
+    .replace(/&lt;/g, '<')
+    .replace(/&gt;/g, '>')
+    .replace(/&amp;/g, '&')
 }
 
 function escapeAttr(value: string) {
@@ -198,7 +221,7 @@ function renderBody(markdown: string) {
         usedIds.add(id)
         if (depth === 2) {
           h2Count++
-          toc.push({ id, text: text.replace(/<[^>]+>/g, '') })
+          toc.push({ id, text: decodeEntities(text.replace(/<[^>]+>/g, '')) })
         }
         // The page has the only <h1>; a stray "# " in a post becomes an <h2>
         const level = Math.max(2, depth)

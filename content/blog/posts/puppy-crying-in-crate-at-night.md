@@ -36,6 +36,31 @@ faq:
     a: "Wait until nights have been calm for at least a week or two, usually after the night potty breaks have stopped, around 4 months for many puppies. Then move the crate a few feet every few nights toward where you want it. If crying starts again, go back one step. There is no rule that the crate has to leave the bedroom: many dogs sleep there for life."
   - q: "Should I put water in my puppy's crate at night?"
     a: "Most puppies do not need a water bowl in the crate overnight, and a bowl often gets tipped over, which leaves a wet, cold bed. Offer plenty of water during the day and with the evening meal, then lift the bowl about 1 to 2 hours before bedtime. In hot weather, or if your puppy has a health condition, ask your vet what is right for them."
+sources:
+  - title: "Vet Q&A: Why do puppies cry at night?"
+    publisher: "PDSA"
+    url: "https://www.pdsa.org.uk/what-we-do/blog/vet-qa-why-do-puppies-cry-at-night"
+    note: "Why puppies cry on their first nights alone, checking for a toilet need first, and why leaving a puppy to cry it out can make them more anxious"
+  - title: "Why does my new puppy cry?"
+    publisher: "The Royal Kennel Club"
+    url: "https://www.royalkennelclub.com/health-and-dog-care/health-dog-care/health/health-and-care/a-z-of-health-and-care-issues/why-does-my-new-puppy-cry/"
+    note: "Sleeping near a new puppy for the first few nights, with a hand in their bed if needed"
+  - title: "Housetraining for Puppies and Dogs"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/house-training-your-puppy"
+    note: "Some puppies need overnight potty trips until about 5 months, and daytime crate stays of no more than 3 hours"
+  - title: "Puppy Potty Training Schedule: A Timeline for Housebreaking Your Puppy"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/"
+    note: "The age-in-months-plus-one rule as a maximum, a last potty trip before bed, and a crate in or near the bedroom to hear a puppy whine"
+  - title: "How to Crate Train Your Dog"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/training/how-to-crate-train-dog/"
+    note: "Crate size, crying that starts within minutes as a sign of stress, and never using the crate as punishment"
+  - title: "Infectious Diseases of the Urinary System in Dogs"
+    publisher: "Merck Veterinary Manual"
+    url: "https://www.merckvetmanual.com/dog-owners/kidney-and-urinary-tract-disorders-of-dogs/infectious-diseases-of-the-urinary-system-in-dogs"
+    note: "Frequent urination, accidents and blood in the urine as signs of a urinary infection that needs a vet"
 ---
 
 A puppy crying at night in the crate usually means one of two things: they need to pee, or they are alone for the first time in their life and do not like it. Take them out whenever they might need to go, keep the crate right beside your bed, and respond calmly instead of waiting it out. For most puppies, the crying fades within a week or two.
@@ -51,7 +76,7 @@ The usual reasons, from most to least common:
 - **They need to pee or poop.** Young puppies cannot hold it all night. This is the most likely reason when a sleeping puppy wakes up crying.
 - **They feel alone.** Being able to smell and hear a person is often enough to settle them.
 - **The crate is new.** A puppy who has never spent calm time in a crate during the day will find it strange at night.
-- **They are not tired, or they are overtired.** A puppy who napped all evening is not ready for bed, and one who skipped naps can be too wound up to settle.
+- **They are not tired, or they are overtired.** A puppy who napped all evening is not ready for bed, and one who skipped naps can be too wound up to settle (the [dog sleep calculator](/tools/dog-sleep-calculator) shows how much sleep a puppy needs at each age).
 - **Something is uncomfortable.** Too warm, too cold, hungry, a crate that is too small, or, less often, pain or an upset stomach.
 
 Some puppies are also just louder. A [Beagle](/dogs/beagle) puppy may howl or bay where another puppy whimpers, so judge the crying by its timing and pattern, not its volume.
@@ -76,7 +101,7 @@ There is a third kind, and it needs a different response: **panic**. Screaming w
 
 ## The first night in the crate: put it beside your bed
 
-**Place the crate beside your bed, at arm's reach.** This one choice prevents more crying than anything else. Your puppy can smell you, hear you breathe and see you, and you will hear the first restless rustling that means they need to go out, before it turns into crying.
+**Place the crate beside your bed, at arm's reach.** This one choice prevents more crying than anything else, and the UK's [Royal Kennel Club suggests sleeping near a new puppy](https://www.royalkennelclub.com/health-and-dog-care/health-dog-care/health/health-and-care/a-z-of-health-and-care-issues/why-does-my-new-puppy-cry/) for the first few nights, with a hand in their bed if needed. Your puppy can smell you, hear you breathe and see you, and you will hear the first restless rustling that means they need to go out, before it turns into crying.
 
 A crate in the kitchen, laundry room or garage, with the door shut, is the setup most likely to give you a puppy who cries for hours. You can move the crate later, once nights are calm.
 
@@ -84,7 +109,7 @@ A crate in the kitchen, laundry room or garage, with the door shut, is the setup
 
 Set the crate up for sleep:
 
-- **Size:** big enough to stand up, turn around and lie down stretched out, and not much bigger. A crate with a divider can grow with your puppy. Too much space invites a pee in the far corner.
+- **Size:** big enough to stand up, turn around and lie down stretched out, and not much bigger (our [crate size calculator](/tools/dog-crate-size-calculator) works it out from your puppy's height and length). A crate with a divider can grow with your puppy. Too much space invites a pee in the far corner.
 - **Bedding:** a soft, washable mat or towel. If your puppy shreds and swallows fabric, use a chew-resistant mat instead.
 - **A smell of home:** a T-shirt you have worn, or a blanket from the breeder that smells of the litter.
 - **A safe chew:** a sturdy rubber toy sized for your puppy, nothing that breaks into pieces.
@@ -136,7 +161,7 @@ How long your puppy can sleep without a potty break depends mostly on age, but a
 | 12 to 16 weeks | 5 to 7 hours | 0 or 1 | Drop the alarm once they have been dry at it for about a week. |
 | 4 to 6 months | 7 to 8 hours | Usually none | Still take them out if they wake and cry: it may be a real need. |
 
-You may have heard the rule of thumb "one hour per month of age, plus one." It is a rough guide for a resting puppy and a useful starting point for nights. Toy breeds, with tiny bladders, often need night breaks for longer than bigger puppies.
+You may have heard the rule of thumb "one hour per month of age, plus one," which the [AKC gives as the maximum](https://www.akc.org/expert-advice/training/puppy-potty-training-timeline/) a puppy should hold in the crate. It is a rough ceiling for a resting puppy and a useful starting point for nights. Toy breeds such as the [Chihuahua](/dogs/chihuahua) or the [Yorkshire Terrier](/dogs/yorkshire-terrier), with tiny bladders, often need night breaks for longer than bigger puppies, and [VCA Animal Hospitals notes](https://vcahospitals.com/know-your-pet/house-training-your-puppy) that some puppies need a night trip until about 5 months.
 
 If you see crate accidents or crying just before the alarm, you stretched too fast: go back 30 minutes. For daytime intervals and the moments when puppies need to go (after waking, eating and playing), see our [puppy potty training schedule by age](/blog/puppy-potty-training-schedule).
 
@@ -144,7 +169,7 @@ If you see crate accidents or crying just before the alarm, you stretched too fa
 
 These common reactions make night crying worse:
 
-- **Leaving a young puppy to cry it out in another room.** A puppy who goes quiet after an hour of crying has not learned to love the crate. They may simply be exhausted, and some become more anxious about being left, not less.
+- **Leaving a young puppy to cry it out in another room.** [PDSA vets call this a common mistake](https://www.pdsa.org.uk/what-we-do/blog/vet-qa-why-do-puppies-cry-at-night): a puppy who goes quiet after an hour of crying has not learned to love the crate. They may simply be exhausted, and some become more anxious about being left, not less.
 - **Punishing the crying.** Yelling, banging on the crate, shaking a can of coins, spraying water or using an anti-bark collar make the crate a scarier place. A scared puppy cries more, not less.
 - **Turning night breaks into a party.** Play, cuddles on the sofa or a snack at 2 am teach your puppy that crying starts the fun.
 - **Long crate stays during the day.** At 8 to 10 weeks, 1 to 2 hours at a time in the crate during the day is plenty. A puppy who spent the day shut in has less patience at night.
@@ -162,7 +187,7 @@ If you have followed the plan for several nights and your puppy still cries for 
 
 ### When to call your vet or a behavior professional
 
-Call your vet if night crying comes with any sign of illness: vomiting, diarrhea, straining to pee, peeing small amounts very often, blood in the urine, not eating, or low energy. Peeing much more often than usual can be a sign of a urinary infection.
+Call your vet if night crying comes with any sign of illness: vomiting, diarrhea, straining to pee, peeing small amounts very often, blood in the urine, not eating, or low energy. Peeing much more often than usual can be a sign of a urinary infection. Our [dog symptom checker](/tools/dog-symptom-checker) can help you judge how urgent a sign is.
 
 Talk to a qualified professional (a veterinary behaviorist, or a certified trainer who uses reward-based methods) if your puppy panics in the crate: screaming with no pauses, heavy drooling, frantic escape attempts, sore gums or paws from the bars, or the same panic whenever they are left alone during the day. That pattern can be the start of a separation problem, and it responds best to early, gentle help.
 

@@ -33,6 +33,23 @@ faq:
     a: "The first minutes are the most exciting part of the walk: new smells, pent-up energy and the habit of rushing out the door. Make the exit calm (the door opens only when your dog is calm), then give 3 to 5 minutes of sniffing near the house before you ask for loose-leash walking. Many dogs pull much less once that first burst is spent."
   - q: "Should I let my dog sniff on walks?"
     a: "Yes, and you can use it. Sniffing is how dogs take in the world, and it tires them out mentally. Instead of letting your dog drag you to every smell, give sniffing as a reward: walk a few steps on a loose leash, then say a release word such as \"go sniff\" and let them explore. Your dog learns that a loose leash is the way to get to the good smells."
+sources:
+  - title: "Loose Leash Walking With Dogs"
+    publisher: "VCA Animal Hospitals"
+    url: "https://vcahospitals.com/know-your-pet/controlling-pulling-on-walks"
+    note: "Why dogs lean into collar pressure, why to skip retractable leashes, and how pain-based training collars can build fear or aggression"
+  - title: "How to Stop a Dog From Pulling on the Leash"
+    publisher: "Best Friends Animal Society"
+    url: "https://bestfriends.org/pet-care-resources/how-stop-dog-pulling-leash"
+    note: "Stopping when the leash goes tight, how front-clip harnesses and head halters work, and why never to yank the leash"
+  - title: "Choosing the Right Harness for Your Dog"
+    publisher: "American Kennel Club"
+    url: "https://www.akc.org/expert-advice/lifestyle/choosing-the-right-dog-harness/"
+    note: "Front-clip harnesses for dogs that pull, and the two-finger fit check"
+  - title: "Position Statement on Humane Dog Training"
+    publisher: "American Veterinary Society of Animal Behavior"
+    url: "https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf"
+    note: "Why choke chains, prong and shock collars and leash jerking should not be used: risk of fear, anxiety and aggression"
 ---
 
 To stop a dog from pulling on the leash, make pulling stop working. The moment the leash goes tight, you stop. The moment it goes slack, the walk continues, and you reward your dog right next to your leg. Do that on every training walk for two weeks and most dogs start walking on a loose leash on quiet streets.
@@ -45,11 +62,11 @@ Dogs do not pull to be dominant or stubborn. They pull for a few ordinary reason
 
 - **Pulling works.** Every time your dog leans into the leash and gets one step closer to a smell, a dog or the park, pulling is rewarded. Repeat that a few thousand times and you have a strong habit.
 - **We are slow.** A comfortable pace for most dogs is a trot. Our walking speed is a crawl to them, so they keep surging ahead.
-- **Pressure makes them push.** When something pulls on a dog's collar or harness, the natural reaction is to lean against it. Pulling back on the leash often makes a dog pull harder.
+- **Pressure makes them push.** When something pulls on a dog's collar or harness, the natural reaction, as [VCA Animal Hospitals explains](https://vcahospitals.com/know-your-pet/controlling-pulling-on-walks), is to lean into it. Pulling back on the leash often makes a dog pull harder.
 - **Too much energy.** A dog that has been inside all day will explode out of the door. The first five minutes of a walk are usually the worst.
 - **Mixed messages.** If pulling works on Monday because you were in a hurry and does not work on Tuesday, your dog learns to keep trying.
 
-Some breeds were built to pull or to range ahead: sled dogs like the [Siberian Husky](/dogs/siberian-husky), scent hounds, and strong working breeds. They can learn loose-leash walking too, but expect to practice longer and to use more rewards.
+Some breeds were built to pull or to range ahead: sled dogs like the [Siberian Husky](/dogs/siberian-husky), scent hounds like the [Beagle](/dogs/beagle), and strong working breeds. They can learn loose-leash walking too, but expect to practice longer and to use more rewards.
 
 ## The gear that helps (and what to skip)
 
@@ -58,13 +75,15 @@ Equipment does not teach your dog anything, but the right gear makes training ea
 | Gear | Does it help? | Notes |
 |------|---------------|-------|
 | 6-foot flat leash | Yes | Enough slack for a loose "J" shape. Hold it low and relaxed. |
-| Front-clip harness | Yes, while you train | The leash clips at the chest, so pulling turns the dog sideways. Check the fit: two fingers under the straps, nothing rubbing behind the front legs. |
+| Front-clip harness | Yes, while you train | The leash clips at the chest, so pulling turns the dog sideways. Check the fit: [two fingers under the straps](https://www.akc.org/expert-advice/lifestyle/choosing-the-right-dog-harness/), nothing rubbing behind the front legs or pressing on the shoulders. |
 | Back-clip harness | Not for pullers | Comfortable, but it lets a dog lean into the leash with their whole body. |
-| Head halter | Sometimes | Can work for very strong dogs, but most dogs need days of gradual introduction, and you must never jerk it. |
+| Head halter | Sometimes | Can work for very strong dogs, [according to Best Friends Animal Society](https://bestfriends.org/pet-care-resources/how-stop-dog-pulling-leash), but most dogs need days of gradual introduction, and you must never jerk it. |
 | Retractable leash | No | The leash is always tight, which teaches the dog that tension means "keep going". |
-| Prong, choke or shock collar | No | They work by causing pain or fear. The American Veterinary Society of Animal Behavior advises against aversive methods because they carry a risk of fear and aggression. |
+| Prong, choke or shock collar | No | They work by causing pain or fear. The [American Veterinary Society of Animal Behavior advises against aversive methods](https://avsab.org/wp-content/uploads/2021/08/AVSAB-Humane-Dog-Training-Position-Statement-2021.pdf) because they carry a risk of fear and aggression. |
 
-You also need **small, soft, tasty treats**, cut to the size of a pea. In the first week you may use 50 to 100 per walk. Take them out of your dog's daily food allowance so the waistline stays the same.
+Measure your dog before you buy a harness: the [harness size calculator](/tools/dog-harness-size-calculator) turns chest and neck measurements into a size.
+
+You also need **small, soft, tasty treats**, cut to the size of a pea. In the first week you may use 50 to 100 per walk. Take them out of your dog's daily food allowance so the waistline stays the same: the [dog treat calculator](/tools/dog-treat-calculator) shows how many treats fit into your dog's day.
 
 ## The 2-week loose-leash plan
 
@@ -151,7 +170,7 @@ Other habits that slow progress down:
 
 Be honest with yourself about the timeline. With daily practice, most dogs show a clear change in one to two weeks: fewer stops, more time near you, and a dog that checks in with you. Walking on a loose leash past real distractions, like other dogs or squirrels, usually takes one to three months.
 
-A few things make it take longer: a dog that has pulled for years, a teenage dog between 6 and 18 months old (expect some setbacks), strong breeds with a lot of drive, and a household where not everyone follows the same rules. Puppies who learn it from the start often pick it up fastest. If you have a young dog, our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) shows where short leash games fit into the day.
+A few things make it take longer: a dog that has pulled for years, a teenage dog between 6 and 18 months old (expect some setbacks), strong breeds with a lot of drive, and a household where not everyone follows the same rules. Puppies who learn it from the start often pick it up fastest. If you have a young dog, our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) shows where short leash games fit into the day. If your puppy nips at your ankles as you walk, our guide to [stopping puppy biting](/blog/how-to-stop-puppy-biting) uses the same stop-and-reward idea.
 
 If you want a plan built around your own dog, your walks and what sets the pulling off, the [leash pulling quiz](/start/leash-pulling) takes a couple of minutes and gives you 30 days of short daily sessions.
 

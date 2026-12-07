@@ -1,7 +1,7 @@
 /**
  * Checks every blog post before it ships: front matter, length, structure,
- * images on disk, internal links, house rules (no em dashes). Exits with 1 when
- * something must be fixed; warnings are printed but do not fail.
+ * images on disk, internal links, sources, house rules (no em dashes). Exits
+ * with 1 when something must be fixed; warnings are printed but do not fail.
  *
  *   npx tsx scripts/blog/check.ts            (all posts)
  *   npx tsx scripts/blog/check.ts <slug>     (one post, plus the cross-checks)
@@ -13,13 +13,28 @@
 import { readFileSync, readdirSync, existsSync } from 'node:fs'
 import path from 'node:path'
 import matter from 'gray-matter'
+import { TOOLS } from '../../lib/tools'
 
 const ROOT = process.cwd()
 const POSTS_DIR = path.join(ROOT, 'content/blog/posts')
 const PLAN_FILE = path.join(ROOT, 'content/blog/editorial-plan.json')
 
 const QUIZ_PATHS = ['/start', '/start/leash-pulling', '/start/puppy-training']
-const STATIC_PATHS = ['/', '/blog', '/dogs', '/dog-food-calculator', '/dog-size-calculator', '/dog-bmi-calculator', ...QUIZ_PATHS]
+const TOOL_PATHS = ['/tools', ...TOOLS.map((t) => t.href)]
+const STATIC_PATHS = ['/', '/blog', '/dogs', '/about', ...QUIZ_PATHS, ...TOOL_PATHS]
+
+/** Publishers a source should come from: vets, veterinary and behavior bodies, animal
+ *  welfare organizations, kennel clubs, governments and universities. Others get a warning. */
+const TRUSTED_SOURCES = [
+  'avma.org', 'avsab.org', 'aaha.org', 'dacvb.org', 'wsava.org', 'merckvetmanual.com', 'vcahospitals.com',
+  'aspca.org', 'aspcapro.org', 'humanesociety.org', 'humaneworld.org', 'americanhumane.org', 'bestfriends.org', 'animalhumanesociety.org',
+  'sfspca.org', 'rspca.org.uk', 'rspca.org.au', 'bluecross.org.uk', 'pdsa.org.uk', 'dogstrust.org.uk', 'battersea.org.uk',
+  'akc.org', 'thekennelclub.org.uk', 'royalkennelclub.com', 'ukcdogs.com',
+  'iaabc.org', 'ccpdt.org', 'apdt.com', 'fearfreepets.org', 'fearfreehappyhomes.com',
+  'petpoisonhelpline.com', 'cdc.gov', 'fda.gov', 'usda.gov', 'nih.gov', 'nps.gov', 'gov.uk', 'europa.eu', '.edu', '.ac.uk',
+]
+const isTrusted = (host: string) =>
+  TRUSTED_SOURCES.some((d) => (d.startsWith('.') ? host.endsWith(d) : host === d || host.endsWith(`.${d}`)))
 
 interface PlanItem {
   slug: string
@@ -133,13 +148,38 @@ async function main() {
     if (all.includes('—')) err(w, 'contains an em dash (—); rewrite with a comma, colon, period or parentheses')
     if (/\bAI\b|artificial intelligence|ChatGPT/i.test(p.content)) warn(w, 'mentions AI; the site does not present the plans as AI-made')
 
+    // Sources: official or expert pages the post relies on, listed under the article
+    const sources = (Array.isArray(d.sources) ? d.sources : []) as { title?: string; url?: string; publisher?: string }[]
+    if (sources.length < 3) err(w, `${sources.length} source(s) in front matter; list 3 to 6 official or expert pages (see STYLE-GUIDE.md, "Sources")`)
+    if (sources.length > 8) warn(w, `${sources.length} sources; keep the 3 to 6 that support the post best`)
+    const seen = new Set<string>()
+    for (const src of sources) {
+      let host = ''
+      try {
+        const u = new URL(String(src?.url))
+        if (u.protocol !== 'https:') throw new Error()
+        host = u.hostname.replace(/^www\./, '')
+      } catch {
+        err(w, `source "${src?.title ?? '?'}" needs an https url`)
+        continue
+      }
+      if (host.endsWith('pawcraftplan.com')) err(w, `source ${src.url} is our own site; sources are other publishers`)
+      else if (!isTrusted(host)) warn(w, `source ${host} is not on the trusted list in check.ts; prefer vets, veterinary or welfare organizations, kennel clubs, .gov or .edu`)
+      if (!src.title || src.title.length < 5) err(w, `source ${src.url} needs the page title`)
+      if (!src.publisher) err(w, `source ${src.url} needs a publisher`)
+      if (seen.has(String(src.url))) err(w, `source ${src.url} is listed twice`)
+      seen.add(String(src.url))
+    }
+
     // Links
     const links = [...p.content.matchAll(/(?<!!)\[[^\]]*\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)].map((m) => m[1])
-    let internal = 0
+    const internalTargets = new Set<string>()
+    let external = 0
     for (const raw of links) {
       const href = raw.split('#')[0]
       if (/^https?:\/\//.test(href)) {
         if (href.includes('pawcraftplan.com')) err(w, `use a relative link instead of ${href}`)
+        else external++
         continue
       }
       if (!href.startsWith('/')) {
@@ -147,7 +187,7 @@ async function main() {
         err(w, `link "${raw}" must start with / or http`)
         continue
       }
-      internal++
+      internalTargets.add(href)
       if (STATIC_PATHS.includes(href)) continue
       const blog = href.match(/^\/blog\/([a-z0-9-]+)$/)
       if (blog) {
@@ -169,9 +209,16 @@ async function main() {
         if (!breeds) warn(w, `could not check ${href} (run with --env-file .env.local)`)
         continue
       }
-      err(w, `links to ${href}, which is not a known page (allowed: ${STATIC_PATHS.join(', ')}, /blog/<post>, /blog/category/<topic>, /dogs/<breed>)`)
+      err(w, `links to ${href}, which is not a known page (allowed: the quizzes, /tools and every tool in lib/tools.ts, /blog/<post>, /blog/category/<topic>, /dogs/<breed>, /, /blog, /dogs, /about)`)
     }
-    if (internal < 3) warn(w, `only ${internal} internal links (aim for 3-6)`)
+    const internal = internalTargets.size
+    const toPosts = [...internalTargets].filter((h) => /^\/blog\/(?!category\/)[a-z0-9-]+$/.test(h)).length
+    const toTools = [...internalTargets].filter((h) => TOOL_PATHS.includes(h) && h !== '/tools').length
+    if (internal < 6) warn(w, `links to ${internal} different pages of the site; aim for 6 to 12 (see STYLE-GUIDE.md, "Internal links")`)
+    if (internal > 15) warn(w, `links to ${internal} different pages of the site; above 15 the links stop helping the reader`)
+    if (toPosts < 2 && bySlug.size > 2) warn(w, `links to ${toPosts} other blog post(s); link at least 2 related posts`)
+    if (toTools < 1) warn(w, 'no link to a free tool or calculator; link the one that helps with this problem')
+    if (external < 1) warn(w, 'no source is cited in the body; link the official page where you state a fact or a figure')
     if (!links.some((l) => QUIZ_PATHS.includes(l.split('#')[0]))) warn(w, 'no link to a quiz in the body (the CTA boxes are added anyway)')
   }
 
