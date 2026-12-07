@@ -54,6 +54,7 @@ const COLUMNS = [
   {
     heading: 'Free resources',
     links: [
+      { href: '/blog', label: 'Dog training blog' },
       { href: '/dogs', label: 'Breed training guides' },
       { href: '/tools', label: 'All free dog tools' },
       { href: '/dog-food-calculator', label: 'Dog food calculator' },
@@ -132,7 +133,13 @@ export default function SiteFooter({ disclaimer = DEFAULT_DISCLAIMER }: Props) {
         </div>
 
         <div className={s.bottom}>
-          <p>© {new Date().getFullYear()} PawCraft</p>
+          <div className={s.bottomStart}>
+            <p>© {new Date().getFullYear()} PawCraft</p>
+            <ul className={s.legal} aria-label="Legal">
+              <li><Link href="/privacy">Privacy policy</Link></li>
+              <li><Link href="/terms">Terms of sale and use</Link></li>
+            </ul>
+          </div>
           <p className={s.disclaimer}>{disclaimer}</p>
         </div>
       </div>

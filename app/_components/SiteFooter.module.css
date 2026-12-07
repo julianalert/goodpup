@@ -79,6 +79,12 @@
   font-size: 12px; color: rgba(255,255,255,0.4); line-height: 1.6;
 }
 .bottom p { margin: 0; }
+.bottomStart { display: flex; flex-direction: column; gap: 6px; flex-shrink: 0; }
+.legal { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+.legal a {
+  color: rgba(255,255,255,0.6); text-decoration: none; transition: color 0.15s;
+}
+.legal a:hover { color: white; text-decoration: underline; text-underline-offset: 3px; }
 .disclaimer { max-width: 640px; text-align: right; }
 
 /* Keyboard focus stays visible on the dark background */

@@ -187,15 +187,3 @@
   .blog-post-dek { font-size: 17px; }
   .blog-cta { padding: 22px 20px; }
 }
-
-/* Footer (same look as the dogs library footer) */
-.blog-footer { background: var(--ink); padding: 48px 24px; text-align: center; font-size: 13px; color: rgba(255,255,255,0.35); }
-.blog-footer-inner { max-width: 480px; margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 12px; }
-.blog-footer-icon { border-radius: 8px; }
-.blog-footer-tagline { font-size: 13px; color: rgba(255,255,255,0.4); }
-.blog-footer-link { font-size: 13px; color: rgba(255,255,255,0.5); text-decoration: none; transition: color 0.2s; }
-.blog-footer-link:hover { color: rgba(255,255,255,0.85); }
-.blog-footer-social { display: flex; gap: 16px; margin-top: 4px; }
-.blog-footer-social a { color: rgba(255,255,255,0.45); font-size: 20px; line-height: 1; display: flex; transition: color 0.15s; }
-.blog-footer-social a:hover { color: rgba(255,255,255,0.85); }
-.blog-footer-legal { font-size: 11px; color: rgba(255,255,255,0.25); line-height: 1.6; max-width: 400px; }
