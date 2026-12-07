@@ -2,12 +2,18 @@
 
 import { useState, useRef, useEffect } from 'react'
 import Link from 'next/link'
+import { TOOLS as ALL_TOOLS } from '@/lib/tools'
 import s from './NavToolsDropdown.module.css'
 
+// The most-used tools; the last entry opens the /tools hub with all of them.
 export const TOOLS = [
+  { label: '🍫 Chocolate Toxicity Calculator', href: '/tools/dog-chocolate-toxicity-calculator' },
   { label: '🥣 Dog Food Calculator', href: '/dog-food-calculator' },
+  { label: '🎂 Dog Age Calculator', href: '/tools/dog-age-calculator' },
   { label: '📏 Puppy Size Calculator', href: '/dog-size-calculator' },
   { label: '⚖️ Dog BMI Calculator', href: '/dog-bmi-calculator' },
+  { label: '🩺 Dog Symptom Checker', href: '/tools/dog-symptom-checker' },
+  { label: `→ All ${ALL_TOOLS.length} free tools`, href: '/tools' },
 ]
 
 export default function NavToolsDropdown() {

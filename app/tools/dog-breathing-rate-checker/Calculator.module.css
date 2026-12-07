@@ -1,0 +1,47 @@
+/* Tap counter: a 30-second timer and a big button tapped once per breath. */
+.counter {
+  border: 1px dashed var(--border-med); border-radius: 12px;
+  padding: 16px; background: var(--green-pale);
+  display: flex; flex-direction: column; gap: 12px;
+}
+.counterLive { border-style: solid; border-color: var(--green); background: var(--green-light); }
+.counterHead { display: flex; align-items: center; gap: 14px; flex-wrap: wrap; }
+.counterText { flex: 1; min-width: 180px; font-size: 14px; color: var(--ink-mid); line-height: 1.5; }
+.counterText strong { color: var(--ink); display: block; font-size: 16px; }
+.counterNums { display: flex; gap: 18px; }
+.counterNum { text-align: center; }
+.counterNumValue {
+  font-family: var(--font-playfair), serif;
+  font-size: 36px; font-weight: 600; line-height: 1;
+  color: var(--green); font-variant-numeric: tabular-nums;
+}
+.counterNumReady { color: var(--amber); }
+.counterNumLabel { font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light); margin-top: 4px; }
+
+.tapBtn {
+  width: 100%; min-height: 128px;
+  border: none; border-radius: 16px;
+  background: var(--green); color: white;
+  font-family: var(--font-dm-sans), sans-serif;
+  font-size: 20px; font-weight: 600; line-height: 1.3;
+  cursor: pointer; user-select: none; -webkit-user-select: none;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent;
+  transition: background 0.08s, transform 0.08s;
+}
+.tapBtn:active { background: #155a3d; transform: scale(0.985); }
+.tapBtn:disabled { background: var(--cream-dark); color: var(--ink-mid); cursor: default; transform: none; }
+.tapSub { display: block; font-size: 13px; font-weight: 400; opacity: 0.85; margin-top: 4px; }
+
+.counterActions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+.log { margin-top: 20px; }
+.logHead { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.logTitle { font-size: 12px; font-weight: 500; color: var(--ink-mid); letter-spacing: 0.06em; text-transform: uppercase; }
+.linkBtn {
+  background: none; border: none; padding: 0; cursor: pointer;
+  font-family: var(--font-dm-sans), sans-serif; font-size: 13px;
+  color: var(--red); text-decoration: underline;
+}
+.logNote { font-size: 12px; color: var(--ink-light); margin-top: 8px; line-height: 1.5; }
+.saveRow { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; margin-top: 12px; }
+.savedText { font-size: 13px; color: var(--green); font-weight: 500; }

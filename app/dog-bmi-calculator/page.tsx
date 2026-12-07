@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
-import { FaInstagram } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
 import SiteNav from '@/app/_components/SiteNav'
 import DogBmiCalculator from './_components/DogBmiCalculator'
 import { CalcFaqItem } from './_components/CalcFaqItem'
 import s from './page.module.css'
-import { SITE_URL, SITE_EMAIL } from '@/lib/site'
+import { ToolBreadcrumb, RelatedToolsSection } from '@/app/tools/_components/Silo'
+import { SITE_URL } from '@/lib/site'
+import SiteFooter from '@/app/_components/SiteFooter'
 
 export const metadata: Metadata = {
   title: 'Dog BMI Calculator — Is My Dog a Healthy Weight? | PawCraft',
@@ -93,6 +93,7 @@ export default function DogBmiCalculatorPage() {
         {/* HERO */}
         <section className={s.hero}>
           <div className={s.container}>
+            <ToolBreadcrumb href="/dog-bmi-calculator" />
             <div className={s.heroEyebrow}>⚖️ Free tool — no sign-up required</div>
             <h1>
               Is my dog a<br />
@@ -353,6 +354,9 @@ export default function DogBmiCalculatorPage() {
           </div>
         </section>
 
+        {/* MORE TOOLS */}
+        <RelatedToolsSection href="/dog-bmi-calculator" />
+
         {/* FINAL CTA */}
         <div className={s.finalCta}>
           <div className={s.containerNarrow}>
@@ -365,25 +369,7 @@ export default function DogBmiCalculatorPage() {
         </div>
 
         {/* FOOTER */}
-        <footer className={s.footer}>
-          <div className={s.footerInner}>
-            <div className={s.footerBrand}>
-              <Image src="/icon.png" alt="PawCraft" width={32} height={32} className={s.footerIcon} />
-            </div>
-            <p className={s.footerTagline}>Free tools and personalised dog training plans</p>
-            <Link href="/blog" className={s.footerDogsLink}>Dog training blog →</Link>
-            <Link href="/dogs" className={s.footerDogsLink}>Browse all breed training guides →</Link>
-            <div className={s.footerSocial}>
-              <a href="https://www.instagram.com/trypawcraft/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <FaInstagram />
-              </a>
-              <a href={`mailto:${SITE_EMAIL}`} aria-label="Contact">
-                <HiOutlineMail />
-              </a>
-            </div>
-            <p className={s.footerLegal}>© 2026 PawCraft. This calculator provides general guidance only. Always consult a veterinary professional for weight management or health concerns.</p>
-          </div>
-        </footer>
+        <SiteFooter disclaimer="This calculator provides general guidance only. Always consult a veterinary professional for weight management or health concerns." />
       </main>
     </>
   )

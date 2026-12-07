@@ -1,17 +1,14 @@
 import type { MetadataRoute } from 'next'
-import { getAllBreedSlugs, getAllProblemSlugs, getAllBreedProblemPaths } from '@/lib/supabase-dogs'
+import { getAllBreedSlugs } from '@/lib/supabase-dogs'
 import { SITE_URL } from '@/lib/site'
+import { TOOLS } from '@/lib/tools'
 
 const BASE_URL = SITE_URL
 
 export const revalidate = 86400
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [breedSlugs, problemSlugs, breedProblemPaths] = await Promise.all([
-    getAllBreedSlugs(),
-    getAllProblemSlugs(),
-    getAllBreedProblemPaths(),
-  ])
+  const breedSlugs = await getAllBreedSlugs()
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -44,48 +41,38 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: 'monthly',
       priority: 0.85,
     },
+    {
+      url: `${BASE_URL}/about`,
+      lastModified: new Date(),
+      changeFrequency: 'monthly',
+      priority: 0.7,
+    },
   ]
 
-  const breedRoutes: MetadataRoute.Sitemap = breedSlugs.flatMap((slug) => [
+  // One page per breed: training, problems and daily life are tabs inside it. The 15
+  // behavior problems are sections of /dogs, so they have no URL of their own either.
+  const breedRoutes: MetadataRoute.Sitemap = breedSlugs.map((slug) => ({
+    url: `${BASE_URL}/dogs/${slug}`,
+    lastModified: new Date(),
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }))
+
+  // The /tools hub and every free tool under it (the three original calculators are above).
+  const toolRoutes: MetadataRoute.Sitemap = [
     {
-      url: `${BASE_URL}/dogs/${slug}`,
+      url: `${BASE_URL}/tools`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly',
+      priority: 0.9,
+    },
+    ...TOOLS.filter((t) => t.href.startsWith('/tools/')).map((t) => ({
+      url: `${BASE_URL}${t.href}`,
       lastModified: new Date(),
       changeFrequency: 'monthly' as const,
       priority: 0.8,
-    },
-    {
-      url: `${BASE_URL}/dogs/${slug}/training`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
-      priority: 0.75,
-    },
-    {
-      url: `${BASE_URL}/dogs/${slug}/problems`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
-      priority: 0.75,
-    },
-    {
-      url: `${BASE_URL}/dogs/${slug}/daily-life`,
-      lastModified: new Date(),
-      changeFrequency: 'monthly' as const,
-      priority: 0.75,
-    },
-  ])
+    })),
+  ]
 
-  const problemRoutes: MetadataRoute.Sitemap = problemSlugs.map((slug) => ({
-    url: `${BASE_URL}/dogs/problems/${slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.7,
-  }))
-
-  const breedProblemRoutes: MetadataRoute.Sitemap = breedProblemPaths.map((p) => ({
-    url: `${BASE_URL}/dogs/${p.breed_slug}/${p.problem_slug}`,
-    lastModified: new Date(),
-    changeFrequency: 'monthly',
-    priority: 0.6,
-  }))
-
-  return [...staticRoutes, ...breedRoutes, ...problemRoutes, ...breedProblemRoutes]
+  return [...staticRoutes, ...toolRoutes, ...breedRoutes]
 }

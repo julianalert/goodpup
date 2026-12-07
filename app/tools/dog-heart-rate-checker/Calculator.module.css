@@ -1,0 +1,17 @@
+/* The 15-second countdown used while counting heartbeats. */
+.timer {
+  display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
+  border: 1px dashed var(--border-med); border-radius: 12px;
+  padding: 14px 16px; background: var(--green-pale);
+}
+.timerLive { border-style: solid; border-color: var(--green); background: var(--green-light); }
+.timerDigits {
+  font-family: var(--font-playfair), serif;
+  font-size: 40px; font-weight: 600; line-height: 1;
+  color: var(--green); min-width: 64px; text-align: center;
+  font-variant-numeric: tabular-nums;
+}
+.timerDigitsReady { color: var(--amber); }
+.timerText { flex: 1; min-width: 180px; font-size: 14px; color: var(--ink-mid); line-height: 1.5; }
+.timerText strong { color: var(--ink); display: block; font-size: 16px; }
+.timerActions { display: flex; gap: 8px; }

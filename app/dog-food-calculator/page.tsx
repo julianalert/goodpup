@@ -1,13 +1,13 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
-import { FaInstagram } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
 import SiteNav from '@/app/_components/SiteNav'
 import DogFoodCalculator from './_components/DogFoodCalculator'
 import { CalcFaqItem } from './_components/CalcFaqItem'
 import s from './page.module.css'
-import { SITE_URL, SITE_EMAIL } from '@/lib/site'
+import { ToolBreadcrumb, RelatedToolsSection } from '@/app/tools/_components/Silo'
+import { SITE_URL } from '@/lib/site'
+import SiteFooter from '@/app/_components/SiteFooter'
 
 export const metadata: Metadata = {
   title: 'Dog Food Calculator — How Much Should I Feed My Dog? | PawCraft',
@@ -93,6 +93,7 @@ export default function DogFoodCalculatorPage() {
         {/* HERO */}
         <section className={s.hero}>
           <div className={s.container}>
+            <ToolBreadcrumb href="/dog-food-calculator" />
             <div className={s.heroEyebrow}>🥣 Free tool — no sign-up required</div>
             <h1>
               How much should you feed<br />
@@ -357,6 +358,9 @@ export default function DogFoodCalculatorPage() {
           </div>
         </section>
 
+        {/* MORE TOOLS */}
+        <RelatedToolsSection href="/dog-food-calculator" />
+
         {/* FINAL CTA */}
         <div className={s.finalCta}>
           <div className={s.containerNarrow}>
@@ -369,25 +373,7 @@ export default function DogFoodCalculatorPage() {
         </div>
 
         {/* FOOTER */}
-        <footer className={s.footer}>
-          <div className={s.footerInner}>
-            <div className={s.footerBrand}>
-              <Image src="/icon.png" alt="PawCraft" width={32} height={32} className={s.footerIcon} />
-            </div>
-            <p className={s.footerTagline}>Free tools and personalised dog training plans</p>
-            <Link href="/blog" className={s.footerDogsLink}>Dog training blog →</Link>
-            <Link href="/dogs" className={s.footerDogsLink}>Browse all breed training guides →</Link>
-            <div className={s.footerSocial}>
-              <a href="https://www.instagram.com/trypawcraft/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-                <FaInstagram />
-              </a>
-              <a href={`mailto:${SITE_EMAIL}`} aria-label="Contact">
-                <HiOutlineMail />
-              </a>
-            </div>
-            <p className={s.footerLegal}>© 2026 PawCraft. This calculator provides general guidance only. Always consult a veterinary professional for medical or specialist dietary advice.</p>
-          </div>
-        </footer>
+        <SiteFooter disclaimer="This calculator provides general guidance only. Always consult a veterinary professional for medical or specialist dietary advice." />
       </main>
     </>
   )

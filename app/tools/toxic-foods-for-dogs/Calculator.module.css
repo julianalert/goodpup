@@ -1,0 +1,50 @@
+/* Search, filter chips and food cards for the toxic foods list. */
+
+.toolbar { display: flex; flex-direction: column; gap: 12px; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip {
+  border: 1px solid var(--border-med); background: white; border-radius: 99px;
+  padding: 7px 14px; font-size: 13px; font-weight: 500; color: var(--ink-mid); cursor: pointer;
+  font-family: var(--font-dm-sans), sans-serif; transition: background 0.12s, color 0.12s, border-color 0.12s;
+}
+.chip:hover { border-color: var(--green); }
+.chipActive, .chipActive:hover { background: var(--green); border-color: var(--green); color: white; }
+.chipCount { opacity: 0.7; margin-left: 4px; font-weight: 400; }
+
+.count { font-size: 13px; color: var(--ink-light); margin: 16px 0 10px; }
+
+.list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.item {
+  background: white; border: 1px solid var(--border); border-left: 4px solid var(--border-med);
+  border-radius: 10px; padding: 14px 16px;
+}
+.itemSevere { border-left-color: var(--red); }
+.itemModerate { border-left-color: var(--amber); }
+.itemMild { border-left-color: #6E8C28; }
+
+.itemHead { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
+.itemName { font-size: 16px; font-weight: 600; color: var(--ink); margin: 0; }
+.itemAlso { font-size: 12px; color: var(--ink-light); margin-top: 3px; line-height: 1.45; }
+
+.facts { display: grid; grid-template-columns: 150px 1fr; gap: 6px 14px; margin: 10px 0 0; font-size: 14px; line-height: 1.55; }
+.facts dt {
+  font-size: 11px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-light);
+  font-weight: 500; padding-top: 3px;
+}
+.facts dd { margin: 0; color: var(--ink-mid); }
+.act { font-weight: 600; }
+.actNow { color: var(--red); }
+.actToday { color: #9A6704; }
+.actWatch { color: var(--green); }
+@media (max-width: 560px) {
+  .facts { grid-template-columns: 1fr; gap: 2px; }
+  .facts dd { margin-bottom: 8px; }
+}
+
+.itemLink { display: inline-block; margin-top: 10px; font-size: 14px; font-weight: 500; color: var(--green); }
+.itemLink:hover { text-decoration: underline; }
+
+.empty {
+  background: var(--cream); border: 1px dashed var(--border-med); border-radius: 10px;
+  padding: 18px; font-size: 14px; color: var(--ink-mid); line-height: 1.6;
+}
