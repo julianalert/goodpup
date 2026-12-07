@@ -212,10 +212,12 @@ async function main() {
       err(w, `links to ${href}, which is not a known page (allowed: the quizzes, /tools and every tool in lib/tools.ts, /blog/<post>, /blog/category/<topic>, /dogs/<breed>, /, /blog, /dogs, /about)`)
     }
     const internal = internalTargets.size
+    // A ranked list links every breed it ranks, so breed guides do not count toward the upper limit.
+    const nonBreed = [...internalTargets].filter((h) => !h.startsWith('/dogs/')).length
     const toPosts = [...internalTargets].filter((h) => /^\/blog\/(?!category\/)[a-z0-9-]+$/.test(h)).length
     const toTools = [...internalTargets].filter((h) => TOOL_PATHS.includes(h) && h !== '/tools').length
     if (internal < 6) warn(w, `links to ${internal} different pages of the site; aim for 6 to 12 (see STYLE-GUIDE.md, "Internal links")`)
-    if (internal > 15) warn(w, `links to ${internal} different pages of the site; above 15 the links stop helping the reader`)
+    if (nonBreed > 15) warn(w, `links to ${nonBreed} different pages of the site besides breed guides; above 15 the links stop helping the reader`)
     if (toPosts < 2 && bySlug.size > 2) warn(w, `links to ${toPosts} other blog post(s); link at least 2 related posts`)
     if (toTools < 1) warn(w, 'no link to a free tool or calculator; link the one that helps with this problem')
     if (external < 1) warn(w, 'no source is cited in the body; link the official page where you state a fact or a figure')

@@ -71,7 +71,7 @@ The site's own pages are the blog's biggest asset: 100 breed guides (`/dogs/<bre
 the reader, the way a travel guide links each place it names to that place's page.
 
 **Every post links to 6 to 12 different pages of the site** (the check warns under 6 and
-over 15), in the body, inside sentences:
+over 15, not counting breed guides), in the body, inside sentences:
 
 1. **Breeds: link each breed the first time it is named** to `/dogs/<breed-slug>`, when
    that page exists (the check verifies it). "A [Beagle](/dogs/beagle) may howl where
@@ -159,15 +159,86 @@ sources:
 ### Ranked list (breeds or places)
 
 For "best / easiest / most ..." searches. Use the breed scores in the breeds table so the
-ranking is our own, and say in one section how the scores work, honestly.
+ranking is our own, and say in one section how the scores work, honestly. Topics in
+`editorial-plan.json` with `"format": "ranked-list"` use this template, and their brief
+gives the exact command. Get the data with:
+
+```bash
+npx tsx --env-file .env.local scripts/blog/breed-scores.ts laziest --limit 10
+npx tsx --env-file .env.local scripts/blog/breed-scores.ts calmest --max-weight 40   # small dogs only
+npx tsx --env-file .env.local scripts/blog/breed-scores.ts --by score_energy --asc   # any score column
+```
+
+It prints the ranked breeds, each breed's link and the scores, and the formula in plain
+words for the "How we ranked them" section. Rankings: `laziest`, `calmest`,
+`first-time-owners`, `easiest-to-train`, `most-stubborn`. Use the order it gives; never
+reorder by feel. The scores are PawCraft's own ratings of each breed's typical
+temperament (the ones on every breed guide), not a study or a survey: say so. Facts
+beyond the scores (history, health, grooming) still need a source.
 
 1. Opening: the answer (the top 3) and why this list is different.
 2. "How we ranked them": the scores used, in plain words.
 3. One `##` per entry, numbered ("1. Border Collie"), each with the same mini-structure:
    2 or 3 short paragraphs, then a bullet box (**Best for**, **Training tip**, **Watch
    out for**), and a link to the breed page on the first mention.
-4. A comparison table of all entries.
+4. A comparison table of all entries (the scores used, daily exercise, size).
+   A ranked list links every breed it ranks; that is the one case where the post links
+   more than 12 pages.
 5. Practical sections for the reader's next question (how to train these breeds, what
    to check before choosing).
 6. FAQ and Sources.
 
+A ranked list runs 2,000 to 3,200 words and is the one template where the "5 to 8 `##`
+sections" rule does not apply. When the post has two lists (small and large dogs), give
+each list a `##` and each entry a numbered `###`, so the table of contents stays short.
+
+
+### Breed post (one breed, one problem or question)
+
+For long-tail searches that mix a breed with a problem or a question ("german shepherd
+puppy training", "are chow chows aggressive", "beagle barking"). Topics in
+`editorial-plan.json` with `"format": "breed-post"` use this template; the brief names
+the variant (puppy, question, problem or guide) and the breed.
+
+Each breed guide (`/dogs/<breed>`) is titled "<Breed> Training Guide" and owns the
+"<breed> training" search. A breed post answers one narrower question and links up to
+that guide. So:
+
+- **Never title a breed post "<Breed> Training" or "How to Train a <Breed>"**: that
+  competes with our own breed guide. The one exception is a type with no guide (pit
+  bulls), which the brief says.
+- **Start from our data**: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts
+  --breed <slug>` prints everything the breed guide says (scores, purpose, training
+  notes, adolescence warning, good with kids and dogs). Never contradict it. Link the
+  guide in the first 150 words ("our full [Chow Chow training guide](/dogs/chow-chow)").
+- **Specific, not swapped**: at least half the sections must be about this breed (what
+  it was bred for, its scores, its typical problems). If a section would read the same
+  with another breed's name, keep it to a short paragraph and link the general post on
+  that problem instead. Before writing, read the last breed post of the same variant
+  and make sure this one could not be mistaken for it.
+- **Sources**: the breed's parent club or kennel club breed page, plus 2 or more
+  veterinary or behavior sources (see "Sources" above).
+- 1,500 to 2,200 words, 5 to 8 `##` sections, FAQ built from the secondary keywords
+  (they are often the questions: "are X easy to train", "how much exercise does a X
+  need").
+
+Variants:
+
+1. **Puppy** ("<breed> puppy training"): an age table from 8 weeks to 6 months with
+   the breed-specific focus at each stage, the breed's socialization priorities, its 2
+   or 3 typical puppy problems with a plan for each, exercise for a growing puppy, and
+   the adolescence warning from the data. Link the general puppy posts (schedule,
+   biting, potty, crate) rather than repeating them.
+2. **Question** ("are <breed>s aggressive"): the honest short answer first; what the
+   breed was bred for; what our scores say (guarding instinct, sociability, good with
+   dogs and kids); what research says about breed and aggression (the AVMA's review of
+   breed and bite risk: breed alone is a poor predictor); the situations where this
+   breed may react and the early warning signs; raising one well; when to see a vet
+   and a qualified behavior professional (DACVB, CAAB, IAABC). No fear-mongering, no
+   "dangerous breed" lists, no bite figures by breed unless an official source gives
+   them, with its caveats.
+3. **Problem** ("beagle barking", "how to potty train a dachshund"): why this breed
+   does it (purpose, size, bladder, senses), a step-by-step plan for each cause, what
+   not to do, and a link to the general post on the problem.
+4. **Guide** (only for a type with no breed guide, such as pit bulls): a full training
+   plan from puppy to adult, linking the breed guides of the breeds it covers.

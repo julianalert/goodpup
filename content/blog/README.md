@@ -58,10 +58,16 @@ STYLE-GUIDE.md, "Internal links" and "Sources".
 ```bash
 npx tsx --env-file .env.local scripts/blog/generate-images.ts <slug>   # draw the missing pictures (needs OPENAI_API_KEY)
 npx tsx --env-file .env.local scripts/blog/check.ts                    # check every post before pushing
+npx tsx --env-file .env.local scripts/blog/breed-scores.ts laziest     # breed data for a ranked-list post
 ```
 
 `generate-images.ts` options: `--only hero.webp` to redo one picture with `--force`,
 `--dry-run` to read the prompts, `--quality medium` for a cheaper draft.
+
+`breed-scores.ts` rankings: `laziest`, `calmest`, `first-time-owners`,
+`easiest-to-train`, `most-stubborn`, or `--by <column>` (add `--asc` for lowest first).
+Filters: `--limit 10`, `--min-weight 50`, `--max-weight 40`; `--json` for raw data. The
+formulas are at the top of the script.
 
 ## The daily post
 
