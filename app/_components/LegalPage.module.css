@@ -1,0 +1,128 @@
+/* The privacy policy and the terms. Same palette, type and hero as the About
+   page (app/about/about.module.css), in a narrower column made for reading. */
+
+.page { background: var(--cream); }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+/* Section anchors land below the sticky nav */
+.page section[id] { scroll-margin-top: 72px; }
+
+.label {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; font-weight: 500; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--green);
+  margin-bottom: 14px;
+}
+.label::before { content: ''; width: 20px; height: 2px; border-radius: 2px; background: currentColor; }
+
+.h1 {
+  font-family: var(--font-playfair), serif;
+  font-size: clamp(36px, 5vw, 54px); font-weight: 600;
+  line-height: 1.08; letter-spacing: -0.015em;
+  margin-bottom: 14px;
+}
+.h1 em { font-weight: 400; color: var(--green); }
+
+.h2 {
+  font-family: var(--font-playfair), serif;
+  font-size: clamp(24px, 3vw, 30px); font-weight: 600;
+  line-height: 1.18; letter-spacing: -0.01em;
+  margin-bottom: 16px;
+}
+
+/* ── HERO ───────────────────────────────────────────────────────────────── */
+.hero {
+  padding: 72px 0 48px;
+  background:
+    radial-gradient(circle at 100% 0%, var(--green-pale) 0 320px, transparent 321px),
+    var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.updated { font-size: 14px; color: var(--ink-light); margin-bottom: 22px; }
+.intro p {
+  font-size: clamp(17px, 1.9vw, 19px); line-height: 1.65; color: var(--ink-mid);
+}
+.intro p + p { margin-top: 12px; }
+.intro a { color: var(--green); text-underline-offset: 3px; }
+
+.toc {
+  margin-top: 32px;
+  background: white; border: 1px solid var(--border); border-radius: 18px;
+  padding: 22px 26px;
+}
+.tocHeading {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase;
+  color: var(--ink-light); margin-bottom: 12px;
+}
+.toc ol {
+  list-style: decimal; padding-left: 20px;
+  columns: 2; column-gap: 36px;
+  font-size: 15px; line-height: 1.5;
+}
+.toc li { break-inside: avoid; padding: 3px 0; color: var(--ink-light); }
+.toc a { color: var(--ink-mid); text-decoration: none; }
+.toc a:hover { color: var(--green); text-decoration: underline; text-underline-offset: 3px; }
+
+/* ── SECTIONS ───────────────────────────────────────────────────────────── */
+.body { padding: 24px 0 88px; }
+.section { padding: 36px 0; }
+.section + .section { border-top: 1px solid var(--border); }
+
+.section h3 {
+  font-size: 17px; font-weight: 600; line-height: 1.4; color: var(--ink);
+  margin: 24px 0 8px;
+}
+.section p, .section li { font-size: 16px; line-height: 1.75; color: var(--ink-mid); }
+.section p + p, .section ul + p, .section p + ul { margin-top: 14px; }
+.section strong { color: var(--ink); font-weight: 600; }
+.section a { color: var(--green); text-underline-offset: 3px; }
+
+.section ul { list-style: none; display: flex; flex-direction: column; gap: 8px; }
+.section ul li { position: relative; padding-left: 22px; }
+.section ul li::before {
+  content: ''; position: absolute; left: 4px; top: 0.72em;
+  width: 6px; height: 6px; border-radius: 50%; background: var(--green-mid);
+}
+
+/* A fact the owner has not given yet (lib/legal.ts) */
+.todo {
+  background: var(--amber-light); color: #7A4F00;
+  border: 1px dashed var(--amber); border-radius: 6px;
+  padding: 1px 6px; font-weight: 500;
+  box-decoration-break: clone; -webkit-box-decoration-break: clone;
+}
+
+/* ── PROVIDER TABLE ─────────────────────────────────────────────────────── */
+.tableWrap { margin-top: 18px; }
+.table {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+  background: white; border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
+  font-size: 15px; line-height: 1.55;
+}
+.table th, .table td { padding: 13px 16px; text-align: left; vertical-align: top; }
+.table thead th {
+  font-size: 12px; font-weight: 500; letter-spacing: 0.08em; text-transform: uppercase;
+  color: var(--ink-light); background: var(--cream);
+}
+.table tbody tr th, .table tbody tr td { border-top: 1px solid var(--border); }
+.table tbody th { font-weight: 600; color: var(--ink); white-space: nowrap; }
+.table td { color: var(--ink-mid); }
+
+/* ── RESPONSIVE ─────────────────────────────────────────────────────────── */
+@media (max-width: 760px) {
+  .hero { padding: 48px 0 36px; }
+  .toc { padding: 18px 20px; }
+  .toc ol { columns: 1; }
+  .section { padding: 28px 0; }
+  .body { padding: 12px 0 64px; }
+
+  /* The provider table becomes one card per provider */
+  .table thead { display: none; }
+  .table, .table tbody, .table tr, .table th, .table td { display: block; width: auto; }
+  .table tbody tr + tr { border-top: 1px solid var(--border); }
+  .table tbody tr th, .table tbody tr td { border-top: none; }
+  .table tbody th { padding: 14px 18px 2px; white-space: normal; }
+  .table td { padding: 2px 18px; }
+  .table td:last-child { padding-bottom: 14px; }
+  .table td:first-of-type { color: var(--ink); }
+}
