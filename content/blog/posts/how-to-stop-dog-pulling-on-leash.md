@@ -66,7 +66,7 @@ Dogs do not pull to be dominant or stubborn. They pull for a few ordinary reason
 - **Too much energy.** A dog that has been inside all day will explode out of the door. The first five minutes of a walk are usually the worst.
 - **Mixed messages.** If pulling works on Monday because you were in a hurry and does not work on Tuesday, your dog learns to keep trying.
 
-Some breeds were built to pull or to range ahead: sled dogs like the [Siberian Husky](/dogs/siberian-husky), scent hounds like the [Beagle](/dogs/beagle), and strong working breeds. They can learn loose-leash walking too, but expect to practice longer and to use more rewards.
+Some breeds were built to pull or to range ahead: sled dogs like the [Siberian Husky](/dogs/siberian-husky), scent hounds like the [Beagle](/dogs/beagle), and strong working breeds. They can learn loose-leash walking too, but expect to practice longer and to use more rewards. Low-energy dogs are not exempt: even the [laziest dog breeds](/blog/laziest-dog-breeds) need a daily walk, and a flat-faced one should wear a harness.
 
 ## The gear that helps (and what to skip)
 

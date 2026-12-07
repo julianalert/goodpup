@@ -197,4 +197,6 @@ With the crate beside your bed, a steady bedtime routine and potty breaks at the
 
 Once nights have been calm for a week or two, you can move the crate if you want: a few feet every few nights. If the crying comes back, go back one step. Plenty of owners simply keep the crate in the bedroom, and that is fine too.
 
+Some breeds are more likely to struggle alone than others, and a calm, low-energy dog is not always an independent one: see our ranking of the [laziest dog breeds](/blog/laziest-dog-breeds) for how long each can be left.
+
 If you would like a step-by-step routine built for your puppy's age, breed and home, the [puppy quiz](/start/puppy-training) takes a couple of minutes and gives you a 30-day plan with short daily sessions for crate time, sleep, potty training and biting.

@@ -306,7 +306,8 @@
       }
     ],
     "brief": "Ranked list from our own breed scores. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts laziest --limit 10` for the top 10, then `--min-weight 50 --limit 5` and `--max-weight 25 --limit 5` for short 'laziest large dogs' and 'laziest small dogs' tables (the big searches after the main one). 'How we ranked them': the Energy level score on each breed guide, ties broken by daily exercise minutes. Angle: low energy is not no exercise (give each breed's minutes), several of these breeds are flat-faced and struggle in heat (cite a vet or AVMA source), lazy is not the same as easy to train (show Trainability). Link every breed on first mention, the calmest-breeds post, a schedule post and an exercise or alone-time tool.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-07"
   },
   {
     "order": 8,
