@@ -1,7 +1,7 @@
 ---
 title: "When Do Puppies Stop Biting? An Age-by-Age Timeline"
 description: "Most puppies stop biting people by 6 to 7 months, once their adult teeth are in. What is normal at each age, what speeds it up, and what is not normal."
-date: 2026-12-07
+date: 2026-12-02
 category: Biting & mouthing
 quiz: puppy
 keyword: when do puppies stop biting
@@ -113,6 +113,8 @@ When the teeth are already on your hand or your trouser leg, keep it simple:
 5. **Do not restart the same game.** If rough play caused the biting, switch to something calmer, like a sniffing game with a few kibbles scattered on the floor.
 
 If your puppy latches onto clothes and will not let go, stop moving and trade: hold a treat at their nose, and reward the moment they open their mouth. Pulling the fabric away turns it into a tug game.
+
+For the full method step by step, with a 2-week plan and what to do about kids, visitors and ankle biting, see [how to stop a puppy from biting](/blog/how-to-stop-puppy-biting).
 
 ## What makes it last longer
 

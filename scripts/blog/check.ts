@@ -153,7 +153,9 @@ async function main() {
       if (blog) {
         const target = bySlug.get(blog[1])
         if (!target) err(w, `links to ${href}, which is not a post`)
-        else if (target.date > p.date || target.date > today) err(w, `links to ${href}, which is not published yet`)
+        // An older post may link to a newer one, as long as the target is live by the time
+        // this post is: today for a live post, the post's own date for a scheduled one.
+        else if (target.date > (p.date > today ? p.date : today)) err(w, `links to ${href}, which is not published yet`)
         continue
       }
       const cat = href.match(/^\/blog\/category\/([a-z0-9-]+)$/)

@@ -2,7 +2,7 @@
 title: "How to Stop a Dog From Pulling on the Leash"
 seoTitle: "How to Stop a Dog From Pulling on the Leash: 2-Week Plan"
 description: "Why dogs pull, and a 2-week plan to stop it: the stop-and-wait method, direction changes, where to reward, and which harness actually helps."
-date: 2026-12-07
+date: 2026-12-01
 category: Leash & walking
 quiz: leash
 keyword: how to stop dog from pulling on leash

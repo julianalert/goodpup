@@ -1,7 +1,7 @@
 ---
 title: "8-Week-Old Puppy Schedule: A Realistic Daily Routine"
 description: "A realistic 8-week-old puppy schedule: a sample day hour by hour, how often to go out, nap times, night potty breaks and a plan for working owners."
-date: 2026-12-07
+date: 2026-12-03
 category: Puppy training
 quiz: puppy
 keyword: 8 week old puppy schedule
@@ -110,7 +110,7 @@ Nights are where most new owners lose sleep. A few choices make them much easier
 
 **Set one alarm for the first week or two.** Waking your puppy before they wake you prevents crate accidents. Push the alarm 30 minutes later every few dry nights.
 
-If your puppy cries in the crate, first ask whether they might need to potty (if they slept a while, assume yes). If they just went out, wait for a few seconds of quiet before you respond, and keep a hand near the crate door so they know you are there.
+If your puppy cries in the crate, first ask whether they might need to potty (if they slept a while, assume yes). If they just went out, wait for a few seconds of quiet before you respond, and keep a hand near the crate door so they know you are there. Our guide to a [puppy crying in the crate at night](/blog/puppy-crying-in-crate-at-night) shows how to tell the two apart and what to do each time.
 
 ## If you work: a realistic version
 
@@ -145,6 +145,6 @@ Training at 8 weeks is short and playful: 2 to 5 minutes at a time, a few times 
 
 ## How the schedule changes as your puppy grows
 
-By 10 weeks, awake windows stretch to about an hour, and many puppies need only one night break. By 12 weeks, potty breaks can space out to every 2 to 3 hours, meals go down to three a day, and training sessions can get a little longer. Around 4 months, most puppies sleep through the night.
+By 10 weeks, awake windows stretch to about an hour, and many puppies need only one night break. By 12 weeks, potty breaks can space out to every 2 to 3 hours (our [puppy potty training schedule by age](/blog/puppy-potty-training-schedule) shows the intervals up to 6 months), meals go down to three a day, and training sessions can get a little longer. Around 4 months, most puppies sleep through the night.
 
 If you would like a daily routine built for your own puppy's age, breed and household, the [puppy quiz](/start/puppy-training) takes a couple of minutes and gives you a 30-day plan, with short daily sessions for potty training, crate time, biting and sleep.
