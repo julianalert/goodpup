@@ -1,8 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import Image from 'next/image'
-import { FaInstagram } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
 import {
   PiArrowRightBold,
   PiBrainFill,
@@ -45,6 +43,7 @@ import guiltyPhoto from '@/public/images/how-big-will-my-puppy-get.png'
 import beaglePhoto from '@/public/images/dog-bmi-calculator.png'
 import walkPhoto from '@/public/images/dog-size-calculator-2.png'
 import calmPhoto from '@/public/images/dog-bmi.png'
+import SiteFooter from './_components/SiteFooter'
 
 export const metadata: Metadata = {
   title: "PawCraft — Your Dog's Personalized 30-Day Training Plan",
@@ -758,29 +757,7 @@ export default function LandingPage() {
       </section>
 
       {/* FOOTER */}
-      <footer className={s.footer}>
-        <div className={s.footerInner}>
-          <div className={s.footerBrand}>
-            <Image src="/icon.png" alt="PawCraft" width={32} height={32} className={s.footerIcon} />
-          </div>
-          <p className={s.footerTagline}>30-day personalised dog training plans</p>
-          <Link href="/blog" className={s.footerDogsLink}>
-            Dog training blog →
-          </Link>
-          <Link href="/dogs" className={s.footerDogsLink}>
-            Browse all breed training guides →
-          </Link>
-          <div className={s.footerSocial}>
-            <a href="https://www.instagram.com/trypawcraft/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <FaInstagram />
-            </a>
-            <a href={`mailto:${SITE_EMAIL}`} aria-label="Contact">
-              <HiOutlineMail />
-            </a>
-          </div>
-          <p className={s.footerLegal}>© 2026 PawCraft. Results may vary. Always consult a veterinary professional for medical or severe behavioural issues.</p>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   )
 }

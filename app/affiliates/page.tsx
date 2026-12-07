@@ -1,10 +1,8 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import Image from 'next/image'
-import { FaInstagram } from 'react-icons/fa'
-import { HiOutlineMail } from 'react-icons/hi'
 import s from './page.module.css'
 import { SITE_EMAIL } from '@/lib/site'
+import SiteFooter from '@/app/_components/SiteFooter'
 
 export const metadata: Metadata = {
   title: 'PawCraft Affiliate Program — Earn 50% Per Sale',
@@ -252,23 +250,7 @@ export default function AffiliatesPage() {
       </div>
 
       {/* FOOTER */}
-      <footer className={s.footer}>
-        <div className={s.footerInner}>
-          <div className={s.footerBrand}>
-            <Image src="/icon.png" alt="PawCraft" width={32} height={32} className={s.footerIcon} />
-          </div>
-          <p className={s.footerTagline}>30-day personalised dog training plans</p>
-          <div className={s.footerSocial}>
-            <a href="https://www.instagram.com/trypawcraft/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
-              <FaInstagram />
-            </a>
-            <a href={`mailto:${SITE_EMAIL}`} aria-label="Contact">
-              <HiOutlineMail />
-            </a>
-          </div>
-          <p className={s.footerLegal}>© 2026 PawCraft · All commissions tracked and paid monthly</p>
-        </div>
-      </footer>
+      <SiteFooter disclaimer="All commissions tracked and paid monthly." />
     </>
   )
 }

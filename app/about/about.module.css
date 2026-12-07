@@ -1,0 +1,211 @@
+.page { background: var(--cream); }
+.wrap { max-width: 920px; margin: 0 auto; padding: 0 24px; }
+
+/* Section anchors land below the sticky nav */
+.page section[id] { scroll-margin-top: 72px; }
+
+.section { padding: 80px 0; }
+.sectionWhite { padding: 80px 0; background: white; }
+
+.label {
+  display: inline-flex; align-items: center; gap: 10px;
+  font-size: 12px; font-weight: 500; letter-spacing: 0.12em;
+  text-transform: uppercase; color: var(--green);
+  margin-bottom: 14px;
+}
+.label::before { content: ''; width: 20px; height: 2px; border-radius: 2px; background: currentColor; }
+
+.h1 {
+  font-family: var(--font-playfair), serif;
+  font-size: clamp(38px, 5.4vw, 60px); font-weight: 600;
+  line-height: 1.05; letter-spacing: -0.015em;
+  margin-bottom: 22px;
+}
+.h1 em { font-weight: 400; color: var(--green); }
+
+.h2 {
+  font-family: var(--font-playfair), serif;
+  font-size: clamp(28px, 3.8vw, 40px); font-weight: 600;
+  line-height: 1.12; letter-spacing: -0.01em;
+  margin-bottom: 32px;
+}
+
+.h3 {
+  font-size: 18px; font-weight: 600; line-height: 1.35;
+  color: var(--ink); margin-bottom: 8px;
+}
+
+/* ── HERO ───────────────────────────────────────────────────────────────── */
+.hero {
+  padding: 72px 0 56px;
+  background:
+    radial-gradient(circle at 100% 0%, var(--green-pale) 0 360px, transparent 361px),
+    var(--cream);
+  border-bottom: 1px solid var(--border);
+}
+.valueProp {
+  font-size: clamp(18px, 2vw, 21px); line-height: 1.6; color: var(--ink-mid);
+  max-width: 760px;
+}
+.heroFacts {
+  list-style: none;
+  display: flex; flex-wrap: wrap; gap: 10px 22px;
+  margin: 28px 0 36px;
+  font-size: 15px; font-weight: 500; color: var(--ink);
+}
+.heroFacts li { display: inline-flex; align-items: center; gap: 8px; }
+.heroFacts svg { color: var(--green); font-size: 18px; }
+
+.toc { display: flex; flex-wrap: wrap; gap: 8px; }
+.toc a {
+  font-size: 14px; color: var(--ink-mid); text-decoration: none;
+  padding: 7px 14px; border-radius: 99px;
+  background: white; border: 1px solid var(--border);
+  transition: border-color 0.2s, color 0.2s;
+}
+.toc a:hover { color: var(--green); border-color: var(--green); }
+
+/* ── WHAT WE DO ─────────────────────────────────────────────────────────── */
+.services { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.card {
+  background: white; border: 1px solid var(--border); border-radius: 18px;
+  padding: 26px;
+}
+.card:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.card p, .diff p, .step p, .faqItem p, .teamText p {
+  font-size: 15.5px; color: var(--ink-mid); line-height: 1.7;
+}
+.cardIcon {
+  width: 44px; height: 44px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 21px;
+  background: var(--green-light); color: var(--green);
+  margin-bottom: 16px;
+}
+
+/* ── WHAT'S DIFFERENT ───────────────────────────────────────────────────── */
+.diffs { list-style: none; display: flex; flex-direction: column; }
+.diff {
+  display: grid; grid-template-columns: 64px 1fr; gap: 8px;
+  padding: 26px 0; border-top: 1px solid var(--border);
+}
+.diff:last-child { border-bottom: 1px solid var(--border); }
+.diffNum {
+  font-family: var(--font-playfair), serif; font-size: 28px; font-weight: 600;
+  color: var(--green-mid); line-height: 1.2;
+}
+
+/* ── WHO IT'S FOR ───────────────────────────────────────────────────────── */
+.audience {
+  list-style: none;
+  display: grid; grid-template-columns: 1fr 1fr; gap: 12px;
+}
+.audience li {
+  display: flex; align-items: flex-start; gap: 12px;
+  background: white; border: 1px solid var(--border); border-radius: 14px;
+  padding: 16px 18px;
+  font-size: 15.5px; line-height: 1.6; color: var(--ink);
+}
+.audience svg { color: var(--green); font-size: 20px; flex-shrink: 0; margin-top: 2px; }
+
+/* ── TEAM ───────────────────────────────────────────────────────────────── */
+.team {
+  display: grid; grid-template-columns: 260px 1fr; gap: 40px; align-items: start;
+  background: var(--cream); border: 1px solid var(--border); border-radius: 20px;
+  padding: 32px;
+}
+.founder { display: flex; flex-direction: column; gap: 16px; }
+.monogram {
+  width: 72px; height: 72px; border-radius: 50%;
+  display: grid; place-items: center;
+  font-family: var(--font-playfair), serif; font-size: 32px; font-weight: 600;
+  background: var(--green); color: white;
+}
+.founderRole { font-size: 14px; color: var(--ink-light); line-height: 1.5; }
+.teamText { display: flex; flex-direction: column; gap: 14px; }
+.teamLinks { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 6px; }
+.teamLinks a {
+  display: inline-flex; align-items: center; gap: 8px;
+  font-size: 14px; font-weight: 500; color: var(--green); text-decoration: none;
+  padding: 8px 14px; border-radius: 99px; background: white; border: 1px solid var(--border);
+  transition: border-color 0.2s;
+}
+.teamLinks a:hover { border-color: var(--green); }
+
+/* ── HOW IT WORKS ───────────────────────────────────────────────────────── */
+.steps { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+.step {
+  display: grid; grid-template-columns: 48px 1fr; gap: 18px;
+  background: white; border: 1px solid var(--border); border-radius: 18px;
+  padding: 22px 24px;
+}
+.stepIcon {
+  width: 48px; height: 48px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 22px;
+  background: var(--green-light); color: var(--green);
+}
+
+/* ── KEY FACTS ──────────────────────────────────────────────────────────── */
+.facts {
+  width: 100%; border-collapse: separate; border-spacing: 0;
+  border: 1px solid var(--border); border-radius: 18px; overflow: hidden;
+  font-size: 15px; line-height: 1.55;
+}
+.facts th, .facts td { padding: 14px 20px; text-align: left; vertical-align: top; }
+.facts tr + tr th, .facts tr + tr td { border-top: 1px solid var(--border); }
+.facts th {
+  width: 210px; font-weight: 500; color: var(--ink);
+  background: var(--cream);
+}
+.facts td { color: var(--ink-mid); }
+.facts a { color: var(--green); text-underline-offset: 3px; }
+
+.srOnly {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0;
+}
+
+/* ── FAQ ────────────────────────────────────────────────────────────────── */
+.faq { display: flex; flex-direction: column; gap: 12px; }
+.faqItem {
+  background: white; border: 1px solid var(--border); border-radius: 18px;
+  padding: 22px 24px;
+}
+
+/* ── CTA ────────────────────────────────────────────────────────────────── */
+.cta {
+  padding: 80px 0; text-align: center;
+  background: var(--green); color: white;
+}
+.ctaTitle {
+  font-family: var(--font-playfair), serif;
+  font-size: clamp(28px, 3.8vw, 40px); font-weight: 600; line-height: 1.15;
+  margin-bottom: 12px;
+}
+.cta p { color: rgba(255,255,255,0.75); font-size: 17px; margin-bottom: 28px; }
+.ctaButton {
+  display: inline-flex; align-items: center; gap: 10px;
+  background: white; color: var(--green);
+  font-size: 16px; font-weight: 500; text-decoration: none;
+  padding: 16px 30px; border-radius: 99px;
+  box-shadow: 0 12px 30px -10px rgba(0,0,0,0.35);
+  transition: transform 0.2s;
+}
+.ctaButton:hover { transform: translateY(-2px); }
+
+/* ── RESPONSIVE ─────────────────────────────────────────────────────────── */
+@media (max-width: 760px) {
+  .section, .sectionWhite { padding: 56px 0; }
+  .hero { padding: 48px 0 40px; }
+  .h2 { margin-bottom: 24px; }
+  .services, .audience { grid-template-columns: 1fr; }
+  .card { padding: 22px; }
+  .diff { grid-template-columns: 44px 1fr; }
+  .diffNum { font-size: 22px; }
+  .team { grid-template-columns: 1fr; gap: 24px; padding: 24px; }
+  .step { grid-template-columns: 1fr; gap: 12px; padding: 20px; }
+  .facts th, .facts td { display: block; width: auto; }
+  .facts th { padding: 14px 18px 4px; background: none; font-size: 13px; color: var(--ink-light); text-transform: uppercase; letter-spacing: 0.06em; }
+  .facts td { padding: 0 18px 14px; color: var(--ink); }
+  .facts tr + tr td { border-top: none; }
+  .cta { padding: 56px 0; }
+}
