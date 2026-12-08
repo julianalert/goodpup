@@ -354,7 +354,8 @@
       }
     ],
     "brief": "Ranked list about temperament, not energy, so it does not repeat the laziest-breeds post. Two lists: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts calmest --max-weight 40 --limit 10` (calmest small dogs, its own H2 because 'calm small dog breeds' is searched 2,400 times a month) and `npx tsx --env-file .env.local scripts/blog/breed-scores.ts calmest --min-weight 50 --limit 8` (calmest large dogs). 'How we ranked them': average of (100 minus Energy level), Patience and (100 minus Prey drive), all from our breed guides. Say which breeds are also on the laziest list and link that post. Section on calm being partly taught (settle on a mat, 'place', enough sleep), with the calming and exercise tools. Link every breed on first mention.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-08"
   },
   {
     "order": 9,
