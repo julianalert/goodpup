@@ -65,7 +65,7 @@ sources:
 
 The calmest dog breeds in our ranking are the [Shih Tzu](/dogs/shih-tzu), the [Löwchen](/dogs/lowchen) and the [Maltese](/dogs/maltese) among small dogs, and the [English Bulldog](/dogs/english-bulldog), the [Newfoundland](/dogs/newfoundland) and the [Saint Bernard](/dogs/saint-bernard) among large ones. If you are looking for calm dog breeds, this page gives you two ranked lists, the numbers behind them, and what each breed asks of you in return.
 
-Most "calm dog" lists are opinion. Ours is built from three scores in our breed guides, and it is a different list from our [laziest dog breeds](/blog/laziest-dog-breeds): a dog can be low energy and still be anxious or tense, and a dog can be patient and relaxed with a decent amount of energy. Calm is about temperament, and we measure it that way.
+Most "calm dog" lists are opinion. Ours is built from three scores in our breed guides, and it is a different list from our [laziest dog breeds](/blog/laziest-dog-breeds) and from our ranking of the [best dogs for first-time owners](/blog/best-dogs-for-first-time-owners): a dog can be low energy and still be anxious or tense, and a dog can be patient and relaxed with a decent amount of energy. Calm is about temperament, and we measure it that way.
 
 You also get the part most lists skip: calm can be taught. If your dog is not on this page, the settle plan below works for any breed.
 

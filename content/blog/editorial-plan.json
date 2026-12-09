@@ -402,7 +402,8 @@
       }
     ],
     "brief": "Ranked list. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts first-time-owners --limit 10`; for the 'breeds to wait on for your first dog' section use `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --by score_beginner_friendly --asc --limit 6`. 'How we ranked them': the 'For beginners' score on each breed guide, ties broken by Trainability. Angle: what makes a breed forgiving (trainability, moderate energy, tolerance of mistakes), and that a beginner breed still needs a plan (link the puppy schedule, potty and biting posts). Show grooming and exercise honestly in the comparison table (doodles and poodles need regular grooming). Answer 'are beagles good for first-time owners' in the FAQ from the Beagle breed data. Link every breed on first mention and the puppy quiz once.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-09"
   },
   {
     "order": 10,
