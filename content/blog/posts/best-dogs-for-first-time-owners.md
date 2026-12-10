@@ -214,7 +214,7 @@ Time matters as much. A puppy needs a routine, potty trips, training and company
 
 ## Even a beginner breed needs a plan
 
-A forgiving breed makes mistakes cheaper, not impossible. In the first weeks the same four problems show up with almost every new dog.
+A forgiving breed makes mistakes cheaper, not impossible, and a fast learner is not always an easy one (see the [easiest dog breeds to train](/blog/easiest-dog-breeds-to-train)). In the first weeks the same four problems show up with almost every new dog.
 
 ![A first-week plan for a new dog shown in four steps: potty trip, short lesson, play and rest](/blog/best-dogs-for-first-time-owners/first-week.webp "A calm first week repeats the same simple pattern: potty, lesson, play, rest.")
 

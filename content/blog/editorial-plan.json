@@ -450,7 +450,8 @@
       }
     ],
     "brief": "Ranked list. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts easiest-to-train --limit 10`, plus `npx tsx --env-file .env.local scripts/blog/breed-scores.ts easiest-to-train --max-weight 25 --limit 5` for an 'easiest small dogs to train' table. 'How we ranked them': the Trainability score on each breed guide, ties broken by how much the breed works for praise. Key honesty point: easy to train is not easy to live with. Border Collie and Belgian Malinois top the list but score very low for beginners and need 2 to 3 hours of exercise; put Energy and 'For beginners' in the table and say who each breed suits. Short section on potty training (no breed score for it: say size, schedule and consistency matter more, link the potty posts). Link every breed on first mention and the first-time-owners post.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-10"
   },
   {
     "order": 11,

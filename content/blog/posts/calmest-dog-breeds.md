@@ -136,7 +136,7 @@ The [Cavalier King Charles Spaniel](/dogs/cavalier-king-charles) has the highest
 
 ### 5. Maltipoo
 
-The [Maltipoo](/dogs/maltipoo) is a Maltese and Poodle mix with trainability 78 and a beginner-friendly score of 82. At 50 for energy it is livelier than the top four, but its prey drive is just 20.
+The [Maltipoo](/dogs/maltipoo) is a Maltese and Poodle mix with trainability 78 and a beginner-friendly score of 82. If fast learning matters more than calm, see the [easiest dog breeds to train](/blog/easiest-dog-breeds-to-train). At 50 for energy it is livelier than the top four, but its prey drive is just 20.
 
 - **Best for:** families and beginners wanting a small, adaptable dog.
 - **Training tip:** use its brains: tricks and a polite greeting are fast wins.
