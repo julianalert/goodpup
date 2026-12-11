@@ -182,7 +182,7 @@ Three of the ten above are small. If you filter our data to dogs that weigh 25 p
 | 4 | [Shetland Sheepdog](/dogs/shetland-sheepdog) | 88 | 72 | 72 | 60 min | 15 to 25 lbs |
 | 5 | [Havanese](/dogs/havanese) | 80 | 55 | 82 | 35 min | 7 to 13 lbs |
 
-The Shetland Sheepdog is the one that surprises people, and the Shetland and Havanese are the two newcomers. It is sensitive and very attuned to its owner, and harsh handling produces lasting fear, so only reward-based training works. Its defining behavioral challenge is barking. The Havanese scores lower on trainability (80) but is one of the most enthusiastic learners in the toy group and is rated excellent with kids and cats. If you want a calm small dog rather than a fast learner, see our ranking of the [calmest dog breeds](/blog/calmest-dog-breeds).
+The Shetland Sheepdog is the one that surprises people, and the Shetland and Havanese are the two newcomers. It is sensitive and very attuned to its owner, and harsh handling produces lasting fear, so only reward-based training works. Its defining behavioral challenge is barking. The Havanese scores lower on trainability (80) but is one of the most enthusiastic learners in the toy group and is rated excellent with kids and cats. If you want a calm small dog rather than a fast learner, see our ranking of the [calmest dog breeds](/blog/calmest-dog-breeds). If you want the opposite end of the scale, see our ranking of the [most stubborn dog breeds](/blog/most-stubborn-dog-breeds).
 
 ## What about potty training?
 

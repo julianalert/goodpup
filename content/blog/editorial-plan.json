@@ -483,7 +483,8 @@
       }
     ],
     "brief": "Ranked list. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts most-stubborn --limit 10`. 'How we ranked them': average of the Independence score and (100 minus Trainability) from each breed guide. Angle: 'stubborn' usually means bred to work away from people (sled dogs, scent hounds, guardians, terriers), so each entry says what the breed was bred for and what actually motivates it (food, sniffing, distance) as its training tip. Comparison table with exercise and max hours alone. Link the how-to-train-a-stubborn-dog post and the breed training posts (husky, dachshund) once they are live, the easiest-to-train post for the 'least stubborn' FAQ, and a training tool. Link every breed on first mention.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-11"
   },
   {
     "order": 12,
