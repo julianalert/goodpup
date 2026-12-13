@@ -568,7 +568,8 @@
       }
     ],
     "brief": "Breed post (guide variant: there is no 'pit bull' breed guide, so this post may target the training search). 'Pit bull' is a type, not one breed: say so and link /dogs/american-staffordshire-terrier and /dogs/staffordshire-bull-terrier (data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed american-staffordshire-terrier` and `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed staffordshire-bull-terrier`). Plan: socialization, polite greetings with a strong, enthusiastic dog, leash manners, careful dog-to-dog introductions, enrichment and exercise. Answer 'are pit bulls aggressive' honestly in its own section with AVMA's review on breed and bite risk; one neutral line on breed-specific laws at most.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-13"
   },
   {
     "order": 14,

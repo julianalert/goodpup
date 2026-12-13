@@ -237,4 +237,4 @@ See a qualified, reward-based trainer or a veterinary behaviorist if your dog gr
 
 ## The short version
 
-If you want a dog that does what you ask without a negotiation, look at the Border Collie or the Poodles instead. If you love the independence, choose the breed whose job matches your life: the Husky or Malamute for running, the Bloodhound or Coonhound for scent work, the Dachshund or Scottie for apartment life. Whichever you pick, pay well, train short, and manage the environment. A stubborn dog is not a broken dog. It is a dog that wants a better offer.
+If you want a dog that does what you ask without a negotiation, look at the Border Collie or the Poodles instead. If you love the independence, choose the breed whose job matches your life: the Husky or Malamute for running, the Bloodhound or Coonhound for scent work, the Dachshund or Scottie for apartment life. Whichever you pick, pay well, train short, and manage the environment. A stubborn dog is not a broken dog. It is a dog that wants a better offer. If you share your home with a strong, eager terrier type instead, see our [force-free plan for pit bull type dogs](/blog/pit-bull-training).
