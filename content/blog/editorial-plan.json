@@ -600,7 +600,8 @@
       }
     ],
     "brief": "Honest ranges by age/size/breed, what slows it down, milestones week by week.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-14"
   },
   {
     "order": 15,

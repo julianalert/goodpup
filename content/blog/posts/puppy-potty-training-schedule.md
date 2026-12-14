@@ -174,7 +174,7 @@ If your puppy wakes and cries after sleeping 3 hours or more, assume they need t
 
 ## Accidents: what to do, how to clean up, what not to do
 
-Accidents are part of every puppy potty training schedule. What you do in the next 30 seconds decides whether one turns into a habit.
+Accidents are part of every puppy potty training schedule, and [how long potty training takes](/blog/how-long-does-it-take-to-potty-train-a-puppy) depends on your puppy's age and size. What you do in the next 30 seconds decides whether one turns into a habit.
 
 ### If you catch your puppy in the act
 

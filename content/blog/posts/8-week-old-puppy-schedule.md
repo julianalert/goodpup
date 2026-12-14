@@ -73,7 +73,7 @@ So instead of planning your day around walks and big activities, plan it around 
 
 ![A circular diagram of a puppy's daily cycle: wake, potty, play and training, potty, nap](/blog/8-week-old-puppy-schedule/daily-cycle.webp "The whole day is this loop, repeated 8 to 10 times.")
 
-Meals slot into the cycle: feed after a potty break, then go out again within 10 to 15 minutes.
+Meals slot into the cycle: feed after a potty break, then go out again within 10 to 15 minutes. Wondering when the accidents will stop? See [how long it takes to potty train a puppy](/blog/how-long-does-it-take-to-potty-train-a-puppy).
 
 ## Sample 8-week-old puppy schedule
 
