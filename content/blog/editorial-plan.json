@@ -643,7 +643,8 @@
       }
     ],
     "brief": "Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed german-shepherd`; link /dogs/german-shepherd early as the full German Shepherd training guide (it owns the 'german shepherd training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: a mouthy herding puppy (biting is the first problem), vocal, attached to one person (alone-time training early), wary of strangers if under-socialized; adolescence from the breed data. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-15"
   },
   {
     "order": 16,

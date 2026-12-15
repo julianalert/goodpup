@@ -72,7 +72,7 @@ Most puppies leave their litter at about 8 weeks, right in the middle of learnin
 
 ## When do puppies stop biting? The timeline by age
 
-Every puppy is different, and breed matters. Retrievers like the [Labrador Retriever](/dogs/labrador-retriever) are famously mouthy, and herding breeds like the [Australian Shepherd](/dogs/australian-shepherd) and [Border Collie](/dogs/border-collie) can keep nipping at moving feet well past puppyhood. The [American Kennel Club](https://www.akc.org/expert-advice/training/puppy-mouthing-expert-tips/) puts the big drop in mouthing at 4 to 6 months, as teething ends. Use this as a guide, not a deadline.
+Every puppy is different, and breed matters. Retrievers like the [Labrador Retriever](/dogs/labrador-retriever) are famously mouthy, and herding breeds like the [Australian Shepherd](/dogs/australian-shepherd) and [Border Collie](/dogs/border-collie) can keep nipping at moving feet well past puppyhood (see how it plays out in a [German Shepherd puppy](/blog/german-shepherd-puppy-training)). The [American Kennel Club](https://www.akc.org/expert-advice/training/puppy-mouthing-expert-tips/) puts the big drop in mouthing at 4 to 6 months, as teething ends. Use this as a guide, not a deadline.
 
 | Age | What is typical | What to focus on |
 |-----|-----------------|------------------|

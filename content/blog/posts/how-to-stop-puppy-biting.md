@@ -164,7 +164,7 @@ Puppy biting hands is the most common complaint, because hands are what we play 
 
 ### Feet and ankles
 
-Moving feet look like prey, and herding breeds such as the [Australian Shepherd](/dogs/australian-shepherd), [Border Collie](/dogs/border-collie) and [Pembroke Welsh Corgi](/dogs/welsh-corgi-pembroke) were bred to herd, so nipping at moving heels comes naturally to them. For ankle biters:
+Moving feet look like prey, and herding breeds such as the [Australian Shepherd](/dogs/australian-shepherd), [Border Collie](/dogs/border-collie) and [Pembroke Welsh Corgi](/dogs/welsh-corgi-pembroke) were bred to herd, so nipping at moving heels comes naturally to them (the same goes for a [German Shepherd puppy](/blog/german-shepherd-puppy-training), whose first months have their own plan). For ankle biters:
 
 1. Stop walking the moment teeth land, and stand still.
 2. Hold a treat at your leg and reward your puppy for walking beside you, a few steps at a time. It is also the first step toward [loose-leash walking](/blog/how-to-stop-dog-pulling-on-leash).
