@@ -54,6 +54,14 @@
   border: 1px solid rgba(184,64,52,0.25); border-radius: var(--radius);
   padding: 14px 18px; font-size: 14px;
 }
+.actionRow { margin-top: 10px; }
+.actionButton {
+  font: inherit; font-size: 13px; font-weight: 600;
+  color: white; background: var(--green);
+  border: none; border-radius: 99px;
+  padding: 7px 16px; cursor: pointer;
+}
+.actionButton:hover { opacity: 0.9; }
 
 /* ── Cards ──────────────────────────────────────────────────────────────── */
 .card {

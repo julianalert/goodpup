@@ -58,6 +58,28 @@ function reportOnce(dedupeKey: string, send: () => boolean): () => void {
   }
 }
 
+// What the checkout came to, from Stripe through our server. Undefined when it
+// can't be had within a few seconds: the caller then reports the plan's price.
+const ORDER_VALUE_TIMEOUT_MS = 4000
+
+async function fetchOrderValue(checkoutId: string): Promise<{ value: number; currency: string } | undefined> {
+  const controller = new AbortController()
+  const timer = setTimeout(() => controller.abort(), ORDER_VALUE_TIMEOUT_MS)
+  try {
+    const res = await fetch(`/api/order-value?stripe_session_id=${encodeURIComponent(checkoutId)}`, {
+      signal: controller.signal,
+    })
+    if (!res.ok) return undefined
+    const json: unknown = await res.json()
+    const { value, currency } = (json ?? {}) as { value?: unknown; currency?: unknown }
+    return typeof value === 'number' && value > 0 && typeof currency === 'string' ? { value, currency } : undefined
+  } catch {
+    return undefined
+  } finally {
+    clearTimeout(timer)
+  }
+}
+
 // The buyer's email as typed in the quiz (the one checkout is pre-filled with), when
 // this browser still has the quiz answers. Missing when the buyer lands here in
 // another browser or tab.
@@ -91,11 +113,22 @@ export default function SuccessPage() {
     if (!checkoutId) return
 
     const email = storedEmail()
-    const stops = [
-      reportOnce(`pawcraft_oai_order_${checkoutId}`, measureOrderCreated),
-      reportOnce(`pawcraft_gads_purchase_${checkoutId}`, () => trackPurchaseConversion(checkoutId, email)),
-    ]
-    return () => stops.forEach(stop => stop())
+    const stops = [reportOnce(`pawcraft_oai_order_${checkoutId}`, measureOrderCreated)]
+
+    // Google Ads gets the real order total (plan + add-ons), so it waits for that
+    // number; if it can't be had in a few seconds, the plan's price goes instead.
+    let cancelled = false
+    fetchOrderValue(checkoutId).then((order) => {
+      if (cancelled) return
+      stops.push(
+        reportOnce(`pawcraft_gads_purchase_${checkoutId}`, () => trackPurchaseConversion(checkoutId, email, order)),
+      )
+    })
+
+    return () => {
+      cancelled = true
+      stops.forEach(stop => stop())
+    }
   }, [])
 
   useEffect(() => {

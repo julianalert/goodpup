@@ -196,3 +196,29 @@ export async function sendPlanFailureAlert({ what = 'plan', resetHint, sessionId
   })
   if (sendError) throw new Error(`failure alert not sent: ${sendError.message}`)
 }
+
+interface AdsPausedAlertOptions {
+  /** One sentence per rule that was broken */
+  reasons: string[]
+  adminUrl: string
+}
+
+/**
+ * Internal alert, sent to our own mailbox: a hard stop has paused every ad
+ * campaign (see lib/ad-guard.ts). They stay paused until resumed from /admin.
+ */
+export async function sendAdsPausedAlert({ reasons, adminUrl }: AdsPausedAlertOptions): Promise<void> {
+  const { error: sendError } = await getResend().emails.send({
+    from: `PawCraft alerts <${SITE_EMAIL}>`,
+    to: SITE_EMAIL,
+    subject: 'Ads paused: a spending limit was reached',
+    html: `
+      <div style="font-family: Arial, sans-serif; font-size: 15px; line-height: 1.6; color: #1C1C1A;">
+        <p>Every Google Ads campaign is being paused. The Google Ads script applies it on its next hourly run.</p>
+        <ul>${reasons.map((reason) => `<li>${escapeHtml(reason)}</li>`).join('')}</ul>
+        <p>Nothing restarts by itself. When you are ready, press "Resume ads" on <a href="${escapeHtml(adminUrl)}">the admin page</a>: the stop-loss then starts counting again from the next day.</p>
+      </div>
+    `,
+  })
+  if (sendError) throw new Error(`ads-paused alert not sent: ${sendError.message}`)
+}

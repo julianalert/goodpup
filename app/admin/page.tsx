@@ -1,9 +1,9 @@
 import Link from 'next/link'
 import { requireAdmin } from '@/lib/admin-auth'
-import { getAdminStats, isQuizFilter, isRangeKey, MAX_CHARGES, RANGES, type AdminStats, type QuizFilter, type RangeKey, type TrafficRow } from '@/lib/admin-data'
+import { getAdminStats, isQuizFilter, isRangeKey, MAX_CHARGES, RANGES, type AdminStats, type AdsStats, type QuizFilter, type RangeKey, type TrafficRow } from '@/lib/admin-data'
 import { QUIZZES, QUIZ_IDS, type QuizId } from '@/lib/quizzes'
 import { PRICE_CENTS } from '@/lib/pricing'
-import { logout } from './actions'
+import { logout, resumeAds } from './actions'
 import { BreakdownCard, FunnelChart, TrendChart, fmtDateTime, fmtInt, fmtMoney, fmtPct } from './_components/Charts'
 import s from './admin.module.css'
 
@@ -99,7 +99,7 @@ export default async function AdminPage({
 }
 
 function Dashboard({ stats }: { stats: AdminStats }) {
-  const { totals, revenue, sections, series, traffic, planHealth, recovery, recentOrders, recentAbandoned } = stats
+  const { totals, revenue, sections, series, traffic, ads, planHealth, recovery, recentOrders, recentAbandoned } = stats
   const rangeLabel = RANGES[stats.range].label.toLowerCase()
   // One quiz in view: say which. Every quiz: the tables below say it row by row.
   const oneQuiz = stats.quiz === 'all' ? null : QUIZZES[stats.quiz]
@@ -153,6 +153,8 @@ function Dashboard({ stats }: { stats: AdminStats }) {
         <Tile label="Start → paid" value={fmtPct(totals.conversion)} sub="Overall conversion" />
         <Tile label="Email → paid" value={fmtPct(totals.emailConversion)} sub="Lead conversion" />
       </section>
+
+      <GoogleAdsCard ads={ads} rangeLabel={rangeLabel} />
 
       {/* ── Quiz against quiz ────────────────────────────────────── */}
       {sections.length > 1 && (
@@ -464,6 +466,138 @@ function TrafficTable({ heading, rows, empty }: { heading: string; rows: Traffic
         </tbody>
       </table>
     </div>
+  )
+}
+
+// Google Ads spend against the orders it brought, with the limits the system
+// works inside. Always every quiz: spend is not split by quiz.
+function GoogleAdsCard({ ads, rangeLabel }: { ads: AdsStats; rangeLabel: string }) {
+  if (!ads.available) {
+    return (
+      <section className={s.card}>
+        <div className={s.cardHead}>
+          <h2 className={s.cardTitle}>Google Ads</h2>
+        </div>
+        <p className={s.empty}>
+          Not set up yet. Run <code>supabase/migrations/011_autonomy.sql</code> in the Supabase SQL Editor, then
+          install the script in <code>scripts/google-ads/pawcraft-sync.js</code>.
+        </p>
+      </section>
+    )
+  }
+
+  const { limits } = ads
+  const revenueCents = ads.revenue.ok ? ads.revenue.net : ads.orders * PRICE_CENTS
+  const profitCents = revenueCents - ads.spendCents
+  const costPerSale = ads.orders > 0 ? Math.round(ads.spendCents / ads.orders) : null
+  const overCostLimit = costPerSale !== null && costPerSale > limits.maxCostPerSaleCents
+  const unconverted = ads.accountCurrency !== null && ads.accountCurrency !== 'usd' && ads.fxRate === 1
+  const overBudget = ads.budgetTotalCents !== null && ads.budgetTotalCents > limits.dailyAdBudgetCents
+
+  return (
+    <section className={s.card}>
+      <div className={s.cardHead}>
+        <h2 className={s.cardTitle}>Google Ads · {rangeLabel} · all quizzes</h2>
+        <p className={s.cardHint}>
+          Spend is reported every hour by the Google Ads script
+          {ads.lastSyncAt ? ` (last report ${fmtDateTime(ads.lastSyncAt)})` : ''}. Orders are paid orders whose visitor
+          arrived on a Google Ads click. Limits: {fmtMoney(limits.dailyAdBudgetCents)} a day,{' '}
+          {fmtMoney(limits.maxCostPerSaleCents)} per sale at most, pause after {fmtMoney(limits.stopLossCents)} spent
+          with no order.
+        </p>
+      </div>
+
+      {ads.paused && (
+        <div className={s.errorBox} role="status">
+          <strong>The system has paused every campaign{ads.pausedAt ? ` (${fmtDateTime(ads.pausedAt)})` : ''}.</strong>{' '}
+          {ads.pausedReason} They stay paused until you resume them; the script switches them back on at its next
+          hourly run.
+          <form action={resumeAds} className={s.actionRow}>
+            <button type="submit" className={s.actionButton}>Resume ads</button>
+          </form>
+        </div>
+      )}
+
+      {unconverted && (
+        <p className={s.empty}>
+          The ad account bills in {ads.accountCurrency?.toUpperCase()}, and no exchange rate is set: spend is shown as
+          if it were dollars. Set <code>ads_fx_rate</code> in the <code>limits</code> table (dollars per{' '}
+          {ads.accountCurrency?.toUpperCase()}).
+        </p>
+      )}
+      {overBudget && ads.budgetTotalCents !== null && (
+        <p className={s.empty}>
+          The enabled campaigns&apos; daily budgets add up to {fmtMoney(ads.budgetTotalCents)}, above the{' '}
+          {fmtMoney(limits.dailyAdBudgetCents)} daily limit. Lower them in Google Ads, or raise the limit.
+        </p>
+      )}
+
+      {!ads.lastSyncAt ? (
+        <p className={s.empty}>
+          No spend received yet. Paste <code>scripts/google-ads/pawcraft-sync.js</code> into Google Ads (Tools → Bulk
+          actions → Scripts) and schedule it hourly; the steps are at the top of that file.
+        </p>
+      ) : (
+        <>
+          <div className={s.kpis}>
+            <Tile label="Ad spend" value={fmtMoney(ads.spendCents)} sub={`${fmtInt(ads.clicks)} clicks`} />
+            <Tile
+              label="Revenue from ads"
+              value={fmtMoney(revenueCents)}
+              sub={`${fmtInt(ads.orders)} order${ads.orders === 1 ? '' : 's'}${ads.revenue.ok ? '' : ' · estimate, Stripe unavailable'}`}
+            />
+            <Tile
+              label="Revenue minus ad spend"
+              value={fmtMoney(profitCents)}
+              sub="Before Stripe fees and add-ons bought later"
+            />
+            <Tile
+              label="Cost per sale"
+              value={costPerSale === null ? '—' : fmtMoney(costPerSale)}
+              sub={
+                costPerSale === null
+                  ? 'No order from ads in this range'
+                  : overCostLimit
+                    ? `Above the ${fmtMoney(limits.maxCostPerSaleCents)} limit`
+                    : `Within the ${fmtMoney(limits.maxCostPerSaleCents)} limit`
+              }
+            />
+          </div>
+
+          {ads.campaigns.length > 0 && (
+            <div className={s.tableWrap}>
+              <table className={s.dataTable}>
+                <thead>
+                  <tr>
+                    <th scope="col">Campaign</th>
+                    <th scope="col" className={s.num}>Spend</th>
+                    <th scope="col" className={s.num}>Clicks</th>
+                    <th scope="col" className={s.num}>Orders</th>
+                    <th scope="col" className={s.num}>Cost per sale</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {ads.campaigns.map((c) => (
+                    <tr key={c.id}>
+                      <td><strong>{c.name}</strong></td>
+                      <td className={s.num}>{fmtMoney(c.spendCents)}</td>
+                      <td className={s.num}>{fmtInt(c.clicks)}</td>
+                      <td className={`${s.num} ${c.orders > 0 ? '' : s.muted}`}>{fmtInt(c.orders)}</td>
+                      <td className={s.num}>{c.orders > 0 ? fmtMoney(Math.round(c.spendCents / c.orders)) : '—'}</td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+          )}
+          <p className={s.cardHint}>
+            Orders are split by campaign only when the ad&apos;s link names it. In Google Ads, set the account&apos;s
+            Final URL suffix to <code>utm_source=google&amp;utm_medium=cpc&amp;utm_campaign={'{campaignid}'}</code>.
+            Until then every order counts in the totals above, and the campaign rows show none.
+          </p>
+        </>
+      )}
+    </section>
   )
 }
 

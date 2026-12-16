@@ -5,6 +5,7 @@ import { createServerClient } from './supabase'
 import { stripe } from './stripe'
 import { RECOVERY_EMAIL_SEQUENCE } from './recovery-emails'
 import { QUIZZES, QUIZ_IDS, emailStepOf, isQuizId, quizIdOf, type QuizId } from './quizzes'
+import { isGoogleAdsVisit } from './ad-guard'
 
 // ── Quiz filter ────────────────────────────────────────────────────────────
 
@@ -239,6 +240,174 @@ function computeRevenue(fetched: ChargeFetch, paidRows: Row[], allPaidRows: Row[
   }
 }
 
+// ── Google Ads: spend, limits, pause state ─────────────────────────────────
+
+export interface AdsCampaignRow {
+  id: string
+  name: string
+  /** US cents */
+  spendCents: number
+  clicks: number
+  /** Paid orders whose utm_campaign is this campaign's name or ID */
+  orders: number
+}
+
+export interface AdsStats {
+  /** False until migration 011 has created the tables */
+  available: boolean
+  /** When the Google Ads script last reported; null until its first run */
+  lastSyncAt: string | null
+  /** The ad account's currency (lowercase); null until the first sync */
+  accountCurrency: string | null
+  /** US dollars per unit of the account currency, from the limits table */
+  fxRate: number
+  /** Spend in range, in US cents (account currency x fxRate) */
+  spendCents: number
+  clicks: number
+  /** Paid orders in range from a Google Ads click, every quiz */
+  orders: number
+  /** Stripe revenue of those orders */
+  revenue: RevenueStats
+  campaigns: AdsCampaignRow[]
+  limits: { dailyAdBudgetCents: number; maxCostPerSaleCents: number; stopLossCents: number }
+  /** Daily budgets of the enabled campaigns added up, in US cents; null until the first sync */
+  budgetTotalCents: number | null
+  paused: boolean
+  pausedReason: string | null
+  pausedAt: string | null
+}
+
+interface SpendRow {
+  day: string
+  campaign_id: string
+  campaign_name: string | null
+  cost_cents: number
+  clicks: number
+}
+
+interface LimitsRow {
+  daily_ad_budget_cents: number
+  max_cost_per_sale_cents: number
+  stop_loss_cents: number
+  ads_fx_rate: number | string
+  ads_paused: boolean
+  ads_paused_reason: string | null
+  ads_paused_at: string | null
+  ads_last_sync_at: string | null
+  ads_currency: string | null
+  ads_budget_total_cents: number | null
+}
+
+interface AdsFetch {
+  limits: LimitsRow | null
+  spend: SpendRow[]
+}
+
+// Before migration 011 neither table exists: the report then shows a note
+// instead of the Google Ads card, and everything else loads as before.
+async function fetchAds(since: Date | null): Promise<AdsFetch> {
+  const supabase = createServerClient()
+
+  const { data: limits, error: limitsError } = await supabase.from('limits').select('*').eq('id', true).maybeSingle()
+  if (limitsError || !limits) return { limits: null, spend: [] }
+
+  const spend: SpendRow[] = []
+  for (let from = 0; from < MAX_ROWS; from += PAGE_SIZE) {
+    let query = supabase
+      .from('ad_spend_daily')
+      .select('day, campaign_id, campaign_name, cost_cents, clicks')
+      .eq('platform', 'google')
+      .order('day', { ascending: false })
+      .range(from, from + PAGE_SIZE - 1)
+    // Spend days are in the ad account's time zone; a day either side of the range's edge is close enough
+    if (since) query = query.gte('day', since.toISOString().slice(0, 10))
+
+    const { data, error } = await query
+    if (error) return { limits: limits as LimitsRow, spend: [] }
+    const page = (data ?? []) as SpendRow[]
+    spend.push(...page)
+    if (page.length < PAGE_SIZE) break
+  }
+
+  return { limits: limits as LimitsRow, spend }
+}
+
+function buildAds(fetched: AdsFetch, allRows: Row[], chargeFetch: ChargeFetch): AdsStats {
+  const allPaidRows = allRows.filter((r) => r.status === 'paid')
+  const adOrders = allPaidRows.filter(isGoogleAdsVisit)
+  const revenue = computeRevenue(chargeFetch, adOrders, allPaidRows)
+
+  const { limits } = fetched
+  if (!limits) {
+    return {
+      available: false,
+      lastSyncAt: null,
+      accountCurrency: null,
+      fxRate: 1,
+      spendCents: 0,
+      clicks: 0,
+      orders: adOrders.length,
+      revenue,
+      campaigns: [],
+      limits: { dailyAdBudgetCents: 0, maxCostPerSaleCents: 0, stopLossCents: 0 },
+      budgetTotalCents: null,
+      paused: false,
+      pausedReason: null,
+      pausedAt: null,
+    }
+  }
+
+  const fxRate = Number(limits.ads_fx_rate) > 0 ? Number(limits.ads_fx_rate) : 1
+  const toUsd = (cents: number) => Math.round(cents * fxRate)
+
+  // An order belongs to a campaign when the ad link named it: utm_campaign is the
+  // campaign's name or its ID (Google's {campaignid}). A bare gclid names none.
+  const ordersBy = new Map<string, number>()
+  for (const row of adOrders) {
+    const key = row.utm_campaign?.trim().toLowerCase()
+    if (key) ordersBy.set(key, (ordersBy.get(key) ?? 0) + 1)
+  }
+
+  const campaigns = new Map<string, AdsCampaignRow>()
+  // Rows come newest first, so the first name seen for a campaign is its current one
+  for (const s of fetched.spend) {
+    const entry =
+      campaigns.get(s.campaign_id) ??
+      { id: s.campaign_id, name: s.campaign_name ?? s.campaign_id, spendCents: 0, clicks: 0, orders: 0 }
+    entry.spendCents += toUsd(s.cost_cents)
+    entry.clicks += s.clicks
+    campaigns.set(s.campaign_id, entry)
+  }
+  for (const entry of campaigns.values()) {
+    const byName = ordersBy.get(entry.name.trim().toLowerCase()) ?? 0
+    const byId = entry.name === entry.id ? 0 : ordersBy.get(entry.id) ?? 0
+    entry.orders = byName + byId
+  }
+
+  const list = Array.from(campaigns.values()).sort((a, b) => b.spendCents - a.spendCents)
+
+  return {
+    available: true,
+    lastSyncAt: limits.ads_last_sync_at,
+    accountCurrency: limits.ads_currency,
+    fxRate,
+    spendCents: list.reduce((sum, c) => sum + c.spendCents, 0),
+    clicks: list.reduce((sum, c) => sum + c.clicks, 0),
+    orders: adOrders.length,
+    revenue,
+    campaigns: list,
+    limits: {
+      dailyAdBudgetCents: limits.daily_ad_budget_cents,
+      maxCostPerSaleCents: limits.max_cost_per_sale_cents,
+      stopLossCents: limits.stop_loss_cents,
+    },
+    budgetTotalCents: limits.ads_budget_total_cents === null ? null : toUsd(limits.ads_budget_total_cents),
+    paused: Boolean(limits.ads_paused),
+    pausedReason: limits.ads_paused_reason,
+    pausedAt: limits.ads_paused_at,
+  }
+}
+
 // ── Aggregations ───────────────────────────────────────────────────────────
 
 export interface FunnelStage {
@@ -358,6 +527,8 @@ export interface AdminStats {
   revenue: RevenueStats
   series: { bucket: 'day' | 'week'; points: SeriesPoint[] }
   traffic: TrafficStats
+  /** Google Ads spend against the orders it brought; always every quiz, whatever `quiz` is */
+  ads: AdsStats
   planHealth: { ready: number; generating: number; pending: number; failed: number }
   recovery: {
     withEmailSent: number
@@ -693,7 +864,11 @@ function buildSection(rows: Row[], quiz: QuizId): QuizSection {
 export async function getAdminStats(range: RangeKey, quiz: QuizFilter = 'all'): Promise<AdminStats> {
   const since = rangeStart(range)
 
-  const [{ rows: allRows, hasTraffic, hasQuiz }, chargeFetch] = await Promise.all([fetchRows(since), fetchCharges(since)])
+  const [{ rows: allRows, hasTraffic, hasQuiz }, chargeFetch, adsFetch] = await Promise.all([
+    fetchRows(since),
+    fetchCharges(since),
+    fetchAds(since),
+  ])
 
   // Everything below is about the quiz in view; `allRows` is only used to tell
   // another quiz's Stripe charge from a charge that isn't ours at all.
@@ -775,6 +950,7 @@ export async function getAdminStats(range: RangeKey, quiz: QuizFilter = 'all'): 
     revenue,
     series: buildSeries(rows, since),
     traffic: buildTraffic(rows, hasTraffic),
+    ads: buildAds(adsFetch, allRows, chargeFetch),
     planHealth,
     recovery,
     recentOrders,
