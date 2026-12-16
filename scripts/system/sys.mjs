@@ -158,7 +158,7 @@ async function health() {
       })
       status = res.status
       const text = await res.text()
-      if (res.ok && text.length < 300) note = `very short response (${text.length} bytes)`
+      if (res.ok && text.length < 300 && path !== '/robots.txt') note = `very short response (${text.length} bytes)`
       if (res.ok && /noindex/i.test(res.headers.get('x-robots-tag') ?? '') && path !== '/order') note = 'sent with X-Robots-Tag noindex'
     } catch (err) {
       note = err instanceof Error ? err.message : 'request failed'
