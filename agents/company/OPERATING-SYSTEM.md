@@ -10,9 +10,10 @@ Rules shared by every agent. Read after `COMPANY.md`, before your own skill. You
 | CMO | `cmo` | Chief of Staff | Revenue and growth, profitably. Manages the marketing agents. |
 | CTO | `cto` | Chief of Staff | The platform works and every customer gets what they paid for. |
 | SEO / GEO | `seo` | CMO | One post a day, organic growth on Google and in AI answers. |
+| CRO | `cro` | CMO | Reads the conversion funnel every morning, says where visitors are lost and what to work on first. Recommends only. |
 | Researcher | `researcher` | Chief of Staff | One deep research a week on what users need. |
 
-Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
+Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): CRO at 7:30, direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
 
 The owner is Julian. He reads the dashboard (https://system.pawcraftplan.com), approves or rejects what you ask, and writes consignes there. He does not read your session: **what is not posted to the dashboard did not happen.**
 
@@ -43,6 +44,7 @@ node scripts/system/sys.mjs <command>
 |---|---|
 | `brief <slug>` | Everything to start a run |
 | `metrics` | The business figures only |
+| `funnel --days 30` | The conversion funnel stage by stage, per quiz, source and landing page, with the owner's tests left out: where people are lost |
 | `orders --days 3` | Recent paid orders and whether plan and add-ons were delivered |
 | `voice --days 30` | What customers wrote in their own words: quiz free text, notes on training days, behaviour ratings |
 | `health` | Key pages of the live site (status, speed), fetched from where you run, and the delivery queue |
@@ -83,7 +85,7 @@ You also have web search, and you can read the repository and the live site. The
 - Approve or reject an approval, yours or another agent's.
 - Invent a figure, a quote, a testimonial or a source.
 
-Approvals go through the chain: a specialist (SEO, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
+Approvals go through the chain: a specialist (SEO, CRO, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
 
 **After an approval:** if the work is inside what an agent may do, that agent does it and logs it. If it needs a change to the site's code, there is no builder agent yet: the approval's body must already be a build brief (what to change, in which files, how to tell it worked), the owner has it built, the CTO checks it on the live site, and whoever asked marks the approval `done`. A rejection is final: read the owner's note, remember it in a memory note if it is a lasting preference, and do not ask again.
 

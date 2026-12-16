@@ -74,6 +74,18 @@ export const AGENTS: AgentDef[] = [
     tasks: ['PawCraft daily blog post'],
   },
   {
+    slug: 'cro',
+    name: 'CRO',
+    role: "Conversion de l'entonnoir (quiz, commande, paiement)",
+    tier: 'specialiste',
+    reportsTo: 'cmo',
+    mission:
+      "Analyse chaque matin l'entonnoir de conversion étape par étape, repère où l'on perd des visiteurs et pourquoi, et recommande quoi travailler en premier. Pour l'instant il recommande, il ne modifie rien.",
+    cadence: 'Chaque matin à 7 h 30, avant la réunion de direction',
+    maxSilenceHours: 30,
+    tasks: ["PawCraft · Analyse de l'entonnoir (CRO)"],
+  },
+  {
     slug: 'researcher',
     name: 'Researcher',
     role: 'Recherche utilisateurs et opportunités produit',

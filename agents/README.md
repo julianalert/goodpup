@@ -6,7 +6,8 @@ The agents that run PawCraft day to day, and what they know. Their dashboard is 
 Julian (owner)
 └── Chief of Staff        co-CEO, chairs the meetings, daily report
     ├── CMO               revenue and growth
-    │   └── SEO / GEO     one post a day, organic growth
+    │   ├── SEO / GEO     one post a day, organic growth
+    │   └── CRO           the conversion funnel every morning, recommendations
     ├── CTO               the platform works, customers get what they paid for
     └── Researcher        one deep research a week
 ```
@@ -28,6 +29,7 @@ Each agent is a **cloud scheduled task** (claude.ai/code/routines, environment "
 
 | Task | When | Who |
 |---|---|---|
+| PawCraft · Analyse de l'entonnoir (CRO) | Every day, 7:30 | CRO |
 | PawCraft · Réunion de direction du matin | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
 | PawCraft daily blog post | Every day, 10:00 | SEO / GEO |
 | PawCraft · Recherche de la semaine | Monday, 14:00 | Researcher |

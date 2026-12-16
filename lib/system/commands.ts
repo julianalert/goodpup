@@ -17,6 +17,7 @@ import {
   type ItemType,
 } from './agents'
 import { buildMeetingEmail, ownerEmail, sendMeetingEmail } from './mail'
+import { funnelMarkdown } from './funnel'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
 
@@ -562,7 +563,7 @@ async function mailMeeting(args: string[]) {
 
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'orders', 'voice', 'health', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'orders', 'voice', 'health', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -571,6 +572,11 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
     case 'metrics': {
       const metrics = await getSystemMetrics()
       return print(args.includes('--json') ? JSON.stringify(metrics, null, 2) : metricsMarkdown(metrics))
+    }
+    case 'funnel': {
+      const days = numberFlag(args, 'days', 30)
+      if (days < 1 || days > 180) die('funnel: --days must be between 1 and 180')
+      return print(await funnelMarkdown(Math.round(days)))
     }
     case 'orders':
       return orders(args)

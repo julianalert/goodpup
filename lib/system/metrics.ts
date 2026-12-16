@@ -176,7 +176,7 @@ async function fetchOpenAddons(): Promise<AddonRow[]> {
 // Paid Checkout sessions of the window. The Stripe account is shared with other
 // products, so a session only counts when it carries our metadata and comes back
 // to a PawCraft URL.
-async function fetchSessions(since: Date): Promise<{ sessions: Stripe.Checkout.Session[]; error: string | null }> {
+export async function fetchSessions(since: Date): Promise<{ sessions: Stripe.Checkout.Session[]; error: string | null }> {
   if (!process.env.STRIPE_SECRET_KEY) return { sessions: [], error: 'STRIPE_SECRET_KEY is not set' }
   try {
     const all = await stripe.checkout.sessions
@@ -210,7 +210,12 @@ const SEARCH_ENGINES = /(^|\.)(google|bing|duckduckgo|yahoo|ecosia|yandex|baidu|
 const AI_ENGINES = /(^|\.)(chatgpt|openai|perplexity|claude|gemini|copilot)\./
 
 // "source / medium", the way the admin names a channel, with AI assistants called out
-function sourceLabel(row: Row): string {
+export function sourceLabel(row: {
+  utm_source: string | null
+  utm_medium: string | null
+  referrer: string | null
+  landing_page: string | null
+}): string {
   if (row.utm_source) return `${row.utm_source} / ${row.utm_medium || '(no medium)'}`
   if (row.referrer) {
     const engine = row.referrer.match(SEARCH_ENGINES)?.[2]

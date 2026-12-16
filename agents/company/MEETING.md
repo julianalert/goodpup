@@ -8,7 +8,7 @@ Read `COMPANY.md` and `OPERATING-SYSTEM.md` first. This file is for the three pa
 
 | | Morning (8:30) | Evening (18:30) |
 |---|---|---|
-| Looks at | Yesterday as a whole day, the night, what the owner decided or wrote since last evening | Today so far, what the morning's decisions produced, what the specialists delivered |
+| Looks at | Yesterday as a whole day, the night, what the owner decided or wrote since last evening, the CRO's funnel report of the morning | Today so far, what the morning's decisions produced, what the specialists delivered |
 | Decides | The plan of the day: what each agent does, what the SEO agent is told before it runs at 10:00 | What changes tomorrow, what goes to the owner for approval |
 | Ends with | Minutes + email | Minutes + **the Chief of Staff's daily report** + email |
 
@@ -99,7 +99,7 @@ The chair posts **one `meeting` item with its children**, in one JSON file, so n
 
 - `decision`: `agent` is `chief-of-staff`, `to_agent` is the responsible agent.
 - `approval`: `agent` is whoever asks (`chief-of-staff`, `cmo` or `cto`).
-- `directive`: from a boss to its report (`cmo` → `seo`, `chief-of-staff` → `researcher`, `cmo` or `cto`). Write it so the specialist can act on it alone, with no knowledge of the meeting.
+- `directive`: from a boss to its report (`cmo` → `seo` or `cro`, `chief-of-staff` → `researcher`, `cmo` or `cto`). Write it so the specialist can act on it alone, with no knowledge of the meeting.
 - Evening only: the Chief of Staff's daily `report` to `owner` is one more child (its skill gives the format).
 
 The minutes (`body_file`, Markdown, French, at most about 600 words):
