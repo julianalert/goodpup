@@ -61,6 +61,31 @@ function parseRows(input: unknown): IncomingRow[] {
   return rows
 }
 
+/** A search-term or keyword row of the 30-day snapshots; `key` fields are required */
+function parseSnapshot(input: unknown, keys: string[], texts: string[]): Record<string, string | number | null>[] {
+  if (!Array.isArray(input)) return []
+  const out: Record<string, string | number | null>[] = []
+  for (const item of input.slice(0, MAX_ROWS)) {
+    if (!item || typeof item !== 'object') continue
+    const r = item as Record<string, unknown>
+    const row: Record<string, string | number | null> = {}
+    let complete = true
+    for (const key of keys) {
+      const value = text(typeof r[key] === 'number' ? String(r[key]) : r[key], 200)
+      if (!value) complete = false
+      row[key] = value
+    }
+    if (!complete) continue
+    for (const key of texts) row[key] = text(r[key], 200)
+    row.cost_cents = Math.round(num(r.costMicros) / 10_000)
+    row.clicks = Math.round(num(r.clicks))
+    row.impressions = Math.round(num(r.impressions))
+    row.conversions = num(r.conversions)
+    out.push(row)
+  }
+  return out
+}
+
 const dayOf = (iso: string | null | undefined): string | null => (iso ? iso.slice(0, 10) : null)
 
 function daysBefore(day: string, days: number): string {
@@ -78,6 +103,9 @@ function daysBefore(day: string, days: number): string {
  *   2. answer with what the script must do now: `run` or `pause`. The answer comes
  *      from the hard stops in lib/ad-guard.ts. Once paused, the answer stays
  *      `pause` until someone presses "Resume ads" on /admin.
+ *   3. take the 30-day search terms and keywords the agents read, and hand back
+ *      the changes they have queued (ad_commands). The script applies them and
+ *      calls again with `{ results: [...] }`.
  *
  * Unlike the cron routes, this one is called from outside Vercel, so it refuses
  * every request while ADS_SYNC_SECRET is not set.
@@ -97,6 +125,41 @@ export async function POST(req: NextRequest) {
     body = (await req.json()) as Record<string, unknown>
   } catch {
     return NextResponse.json({ error: 'Invalid JSON' }, { status: 400 })
+  }
+
+  // The script's second call of a run: what became of the commands it was given
+  if (Array.isArray(body.results)) {
+    const supabase = createServerClient()
+    let recorded = 0
+    for (const item of body.results.slice(0, 50)) {
+      const r = (item && typeof item === 'object' ? item : {}) as Record<string, unknown>
+      const id = text(r.id, 40)
+      if (!id) continue
+      const message = text(r.message, 500)
+      const { data: updated, error } = await supabase
+        .from('ad_commands')
+        .update({ status: r.ok === true ? 'done' : 'failed', result: message, finished_at: new Date().toISOString() })
+        .eq('id', id)
+        .eq('status', 'sent')
+        .select('decision_id')
+      if (error) {
+        console.error('[ads/sync] could not record a command result:', error.message)
+        continue
+      }
+      recorded += 1
+
+      // The decision behind the command now has its outcome. One the owner
+      // approved moves on to `executed`; a failed one stays visible as failed.
+      const decisionId = updated?.[0]?.decision_id
+      if (decisionId) {
+        const outcome = `${r.ok === true ? 'Applied' : 'Failed'} in Google Ads: ${message ?? 'no detail'}`
+        await supabase.from('decisions').update({ outcome }).eq('id', decisionId)
+        if (r.ok === true) {
+          await supabase.from('decisions').update({ status: 'executed' }).eq('id', decisionId).eq('status', 'approved')
+        }
+      }
+    }
+    return NextResponse.json({ ok: true, recorded })
   }
 
   const today = text(body.today, 10)
@@ -146,6 +209,36 @@ export async function POST(req: NextRequest) {
       console.error('[ads/sync] could not store spend:', upsertError.message)
       return NextResponse.json({ error: 'Could not store spend', detail: upsertError.message }, { status: 500 })
     }
+  }
+
+  // Search terms and keywords: a 30-day picture, replaced whole on every sync.
+  // Before migration 012 the tables don't exist: logged, and the sync carries on.
+  const snapshotAt = new Date().toISOString()
+  const snapshots = [
+    {
+      table: 'ad_search_terms',
+      conflict: 'term,campaign_id,ad_group_id',
+      rows: parseSnapshot(body.searchTerms, ['term', 'campaignId', 'adGroupId'], ['campaignName', 'adGroupName']),
+    },
+    {
+      table: 'ad_keywords',
+      conflict: 'keyword_id,ad_group_id',
+      rows: parseSnapshot(body.keywords, ['keywordId', 'adGroupId', 'campaignId'], ['campaignName', 'adGroupName', 'text', 'matchType', 'status']),
+    },
+  ]
+  for (const snapshot of snapshots) {
+    if (snapshot.rows.length === 0) continue
+    const records = snapshot.rows.map((r) => ({
+      ...Object.fromEntries(Object.entries(r).map(([key, value]) => [key.replace(/[A-Z]/g, (c) => `_${c.toLowerCase()}`), value])),
+      synced_at: snapshotAt,
+    }))
+    const { error } = await supabase.from(snapshot.table).upsert(records, { onConflict: snapshot.conflict })
+    if (error) {
+      console.error(`[ads/sync] could not store ${snapshot.table}:`, error.message)
+      continue
+    }
+    // Rows the script no longer reports have dropped out of the 30 days
+    await supabase.from(snapshot.table).delete().lt('synced_at', snapshotAt)
   }
 
   // 2. Decide: may the ads run?
@@ -237,7 +330,38 @@ export async function POST(req: NextRequest) {
   }
 
   const paused = wasPaused || pauseNow
+
+  // 3. Hand over the changes the agents have queued. None while paused: a pause
+  // means "touch nothing until the owner resumes".
+  let commands: { id: string; kind: string; params: Record<string, unknown> }[] = []
+  if (!paused) {
+    const { data: queued, error: queueError } = await supabase
+      .from('ad_commands')
+      .select('id, kind, params')
+      .eq('status', 'queued')
+      .order('created_at', { ascending: true })
+      .limit(20)
+    if (queueError) {
+      // Before migration 012 there is no queue
+      console.error('[ads/sync] no command queue:', queueError.message)
+    } else if (queued && queued.length > 0) {
+      const { error: sentError } = await supabase
+        .from('ad_commands')
+        .update({ status: 'sent', sent_at: new Date().toISOString() })
+        .in('id', queued.map((c) => c.id))
+      if (!sentError) {
+        commands = queued.map((c) => {
+          const params = { ...(c.params as Record<string, unknown>) }
+          // Budgets are kept in US cents; the script sets them in the account's own currency
+          if (typeof params.amountCents === 'number') params.amount = Math.round(params.amountCents / fxRate) / 100
+          return { id: c.id, kind: c.kind, params }
+        })
+      }
+    }
+  }
+
   return NextResponse.json({
+    commands,
     ok: true,
     action: paused ? 'pause' : 'run',
     reasons: paused ? (pauseNow ? reasons : [limits.ads_paused_reason ?? 'Paused earlier; resume from /admin.']) : [],

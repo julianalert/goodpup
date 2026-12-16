@@ -78,6 +78,7 @@ export default async function AdminPage({
           </nav>
         </div>
         <div className={s.headerRight}>
+          <Link href="/admin/today" className={s.rangeLink}>Today</Link>
           {stats && <span className={s.updated}>Updated {fmtDateTime(stats.generatedAt)} UTC</span>}
           <form action={logout}>
             <button type="submit" className={s.logout}>Log out</button>
