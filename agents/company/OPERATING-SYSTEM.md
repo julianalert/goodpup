@@ -139,7 +139,7 @@ What each type is for:
 - **meeting**: the minutes. Only the Chief of Staff writes it.
 - **decision**: something decided at a meeting, with who does it and by when. Child of the meeting.
 - **action**: something you did that changed the world (published a post, added 12 topics to the editorial plan). Past tense, with the link.
-- **recommendation**: something you advise, that the reader can ignore. No answer is expected.
+- **recommendation**: something you advise, that the reader can ignore. No answer is expected. When the owner closes one in the dashboard (or an incident), with or without a note, your brief shows it for 4 days under "The owner's answers": `done` means he did it or took it into account, `dismissed` means no. Read his note, build on it, and do not raise the same thing again.
 - **approval**: something you want to do and may not do alone. The body says exactly what the owner says yes to, why, what result you expect and how it will be measured, what it costs, what can go wrong, and how to undo it. One decision per approval.
 - **incident**: something broken or at risk, with the evidence (figure, URL, error) and who is affected. Mark it `resolved` when you have checked it is fixed.
 - **directive**: an instruction to one of your reports. Mark it `done` when it is carried out.

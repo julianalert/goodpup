@@ -201,11 +201,13 @@ async function brief(slug: string) {
   const since = (days: number) => new Date(now.getTime() - days * DAY_MS).toISOString()
   const reports = directReports(agent.slug)
 
-  const [metrics, pending, decided, ownerDirectives, myDirectives, incidents, recos, meetings, notes, mine, reportItems] =
+  const [metrics, pending, decided, answered, ownerDirectives, myDirectives, incidents, recos, meetings, notes, mine, reportItems] =
     await Promise.all([
       getSystemMetrics(),
       listItems({ types: ['approval'], statuses: ['pending'], limit: 50 }),
       listItems({ types: ['approval'], statuses: ['approved', 'rejected'], updatedSince: since(4), limit: 30 }),
+      // Recommendations and incidents closed in the dashboard: the owner's note is his answer
+      listItems({ types: ['recommendation', 'incident'], statuses: ['done', 'dismissed', 'resolved'], updatedSince: since(4), limit: 30 }),
       listItems({ types: ['directive'], agent: OWNER, statuses: ['open'], limit: 30, withBody: true }),
       listItems({ types: ['directive'], to: agent.slug, statuses: ['open'], limit: 30, withBody: true }),
       listItems({ types: ['incident'], statuses: ['open'], limit: 30 }),
@@ -241,6 +243,14 @@ async function brief(slug: string) {
   out.push(section('Directives addressed to you (open)', myDirectives.filter((d) => d.agent !== OWNER), 'None.'))
   for (const d of myDirectives) if (d.agent !== OWNER && d.body) out.push(`<directive id="${d.id}">\n${d.body}\n</directive>\n`)
   out.push(section("The owner's decisions of the last 4 days (act on yours: an approved item is yours to carry out or hand over, then mark done)", decided, 'None.'))
+  out.push(
+    section(
+      "The owner's answers to recommendations and incidents, last 4 days (he did it, or set it aside: read his note, do not raise the same thing again)",
+      // decided_at is only set when the owner closes an item himself, in the dashboard
+      answered.filter((item) => item.decided_at),
+      'None.',
+    ),
+  )
   out.push(section('Waiting for the owner (do not ask again for the same thing)', pending, 'Nothing is waiting.'))
   out.push(section('Open incidents', incidents, 'None.'))
   out.push(section('Open recommendations', recos, 'None.'))

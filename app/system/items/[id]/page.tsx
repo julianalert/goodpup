@@ -4,7 +4,7 @@ import { agentName, getAgent } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
 import { countItems, getItem, listItems } from '@/lib/system/store'
 import { trySystem } from '../../_components/data'
-import { CloseButton, DecisionForm, ItemRows, ListCard, PriorityStatus, Prose, Shell, StatusChip, TypeChip, fmtDateTime } from '../../_components/ui'
+import { CloseButton, DecisionForm, ItemRows, ListCard, NoteForm, PriorityStatus, Prose, ReplyForm, Shell, StatusChip, TypeChip, fmtDateTime } from '../../_components/ui'
 import s from '../../system.module.css'
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
@@ -59,16 +59,9 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
             )}
           </p>
         </div>
-        {(item.status === 'open') && (
+        {item.status === 'open' && item.type === 'directive' && (
           <div className={s.pageActions}>
-            {item.type === 'recommendation' && (
-              <>
-                <CloseButton item={item} status="dismissed" label="Écarter" back={here} />
-                <CloseButton item={item} status="done" label="Marquer comme fait" back={here} />
-              </>
-            )}
-            {item.type === 'incident' && <CloseButton item={item} status="resolved" label="Marquer comme résolu" back={here} />}
-            {item.type === 'directive' && <CloseButton item={item} status="done" label="Clore la consigne" back={here} />}
+            <CloseButton item={item} status="done" label="Clore la consigne" back={here} />
           </div>
         )}
       </div>
@@ -95,6 +88,26 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
             <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
           </div>
           <DecisionForm item={item} back={systemPath(base, '/inbox')} />
+        </section>
+      )}
+
+      {item.status === 'open' && (item.type === 'recommendation' || item.type === 'incident') && (
+        <section className={s.card}>
+          <div className={s.cardHead}>
+            <h2 className={s.cardTitle}>Votre réponse</h2>
+            <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
+          </div>
+          <ReplyForm item={item} back={here} />
+        </section>
+      )}
+
+      {item.status !== 'open' && !item.owner_note && (item.type === 'recommendation' || item.type === 'incident') && (
+        <section className={s.card}>
+          <div className={s.cardHead}>
+            <h2 className={s.cardTitle}>Ajouter une note</h2>
+            <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
+          </div>
+          <NoteForm item={item} back={here} />
         </section>
       )}
 

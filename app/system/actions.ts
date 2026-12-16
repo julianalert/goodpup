@@ -85,6 +85,19 @@ export async function closeItem(formData: FormData) {
   redirect(backTo(formData, base, '/'))
 }
 
+/** The owner adds his note to a recommendation or an incident already closed without one */
+export async function addNote(formData: FormData) {
+  const base = await requireSystem()
+  const id = text(formData, 'id', 64)
+  const note = text(formData, 'note', 4000)
+  const item = id ? await getItem(id) : null
+  if (item && note && !item.owner_note && item.status !== 'open' && (item.type === 'recommendation' || item.type === 'incident')) {
+    // Same status: only the note and its date change, which puts the item back in the agents' brief
+    await setItemStatus(id, item.status, { ownerNote: note, decided: true })
+  }
+  redirect(backTo(formData, base, '/'))
+}
+
 /** The owner writes to the agents: read by the recipient at the start of its next run */
 export async function sendDirective(formData: FormData) {
   const base = await requireSystem()

@@ -10,7 +10,7 @@ import {
 import { systemPath } from '@/lib/system/auth'
 import { renderMarkdown } from '@/lib/system/markdown'
 import type { SystemItem } from '@/lib/system/store'
-import { closeItem, decide, logout } from '../actions'
+import { addNote, closeItem, decide, logout } from '../actions'
 import s from '../system.module.css'
 
 // ── Formats (fr-FR, the owner's timezone) ──────────────────────────────────
@@ -334,6 +334,61 @@ export function DecisionForm({ item, back }: { item: SystemItem; back: string })
         </button>
         <button type="submit" name="decision" value="rejected" className={s.btn}>
           Refuser
+        </button>
+      </div>
+    </form>
+  )
+}
+
+/** The owner answers a recommendation or an incident: an optional note, and the button that closes it */
+export function ReplyForm({ item, back }: { item: SystemItem; back: string }) {
+  const incident = item.type === 'incident'
+  return (
+    <form action={closeItem} className={s.form}>
+      <input type="hidden" name="id" value={item.id} />
+      <input type="hidden" name="back" value={back} />
+      <label className={s.label} htmlFor={`note-${item.id}`}>
+        Note pour les agents (facultatif)
+      </label>
+      <textarea
+        id={`note-${item.id}`}
+        name="note"
+        className={s.textarea}
+        placeholder={incident ? "Ce qui a été fait, ce qu'il reste à surveiller…" : "Ce que vous avez fait, ce que vous avez trouvé, pourquoi vous l'écartez…"}
+      />
+      <div className={s.formRow}>
+        {incident ? (
+          <button type="submit" name="status" value="resolved" className={`${s.btn} ${s.btnPrimary}`}>
+            Marquer comme résolu
+          </button>
+        ) : (
+          <>
+            <button type="submit" name="status" value="done" className={`${s.btn} ${s.btnPrimary}`}>
+              Marquer comme fait
+            </button>
+            <button type="submit" name="status" value="dismissed" className={s.btn}>
+              Écarter
+            </button>
+          </>
+        )}
+      </div>
+    </form>
+  )
+}
+
+/** A note added after the fact, on a recommendation or an incident closed without one */
+export function NoteForm({ item, back }: { item: SystemItem; back: string }) {
+  return (
+    <form action={addNote} className={s.form}>
+      <input type="hidden" name="id" value={item.id} />
+      <input type="hidden" name="back" value={back} />
+      <label className={s.label} htmlFor={`note-${item.id}`}>
+        Note pour les agents
+      </label>
+      <textarea id={`note-${item.id}`} name="note" className={s.textarea} required placeholder="Ce que vous avez fait, ce que vous avez trouvé…" />
+      <div className={s.formRow}>
+        <button type="submit" className={`${s.btn} ${s.btnPrimary}`}>
+          Enregistrer la note
         </button>
       </div>
     </form>
