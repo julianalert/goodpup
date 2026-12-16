@@ -1,6 +1,6 @@
 // Server-only: reads and writes system_items (migration 011) with the service-role
 // client. Used by the dashboard (app/system) and by the agents' command line
-// (scripts/system/sys.ts). Never import from client code.
+// (scripts/system/sys.mjs, through /api/system/agent). Never import from client code.
 import { createServerClient } from '../supabase'
 import { ALLOWED_STATUS, DEFAULT_STATUS, type ItemType } from './agents'
 
@@ -42,6 +42,9 @@ function fail(error: { code?: string; message: string }): never {
   throw new Error(`Supabase: ${error.message}`)
 }
 
+/** Rows of this type are the system's own settings, not something an agent wrote */
+const SETTING_TYPE = 'setting'
+
 export interface ListFilter {
   types?: ItemType[]
   statuses?: string[]
@@ -67,6 +70,8 @@ export async function listItems(filter: ListFilter = {}): Promise<SystemItem[]> 
     .limit(filter.limit ?? 100)
 
   if (filter.types?.length) query = query.in('type', filter.types)
+  // Settings (below) live in the same table and are never part of a list
+  else query = query.neq('type', SETTING_TYPE)
   if (filter.statuses?.length) query = query.in('status', filter.statuses)
   if (filter.agent) query = query.eq('agent', filter.agent)
   if (filter.to) query = query.eq('to_agent', filter.to)
@@ -147,6 +152,7 @@ export async function lastActivityByAgent(): Promise<Record<string, string>> {
   const { data, error } = await supabase
     .from('system_items')
     .select('agent, created_at')
+    .neq('type', SETTING_TYPE)
     .order('created_at', { ascending: false })
     .limit(1000)
   if (error) fail(error)
@@ -182,4 +188,34 @@ export async function mergeItemData(id: string, patch: Record<string, unknown>):
     .single()
   if (error) fail(error)
   return data as unknown as SystemItem
+}
+
+// ── Settings ───────────────────────────────────────────────────────────────
+// A value the system needs and that belongs neither in the code nor in every
+// environment's variables (the owner's address for the meeting email). One row
+// per key: type 'setting', title = the key, data = { value }.
+
+export async function getSetting(key: string): Promise<string | null> {
+  const supabase = createServerClient()
+  const { data, error } = await supabase
+    .from('system_items')
+    .select('data')
+    .eq('type', SETTING_TYPE)
+    .eq('title', key)
+    .order('created_at', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  if (error) fail(error)
+  const value = (data as { data: Record<string, unknown> | null } | null)?.data?.value
+  return typeof value === 'string' && value ? value : null
+}
+
+export async function setSetting(key: string, value: string): Promise<void> {
+  const supabase = createServerClient()
+  const { error: deleteError } = await supabase.from('system_items').delete().eq('type', SETTING_TYPE).eq('title', key)
+  if (deleteError) fail(deleteError)
+  const { error } = await supabase
+    .from('system_items')
+    .insert({ type: SETTING_TYPE, agent: 'owner', title: key, data: { value }, status: 'active' })
+  if (error) fail(error)
 }

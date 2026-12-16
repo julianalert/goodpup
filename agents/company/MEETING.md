@@ -28,7 +28,7 @@ The Chief of Staff does the start of its own run (`OPERATING-SYSTEM.md`, "Every 
 
 The chair starts two agents at the same time with the Agent tool (general-purpose), one per participant, with this prompt (replace the capitals):
 
-> You are the ROLE of PawCraft and you are preparing the MORNING/EVENING direction meeting of DATE. Work in /Users/juliend/goodpup. Read, in this order, agents/company/COMPANY.md, agents/company/OPERATING-SYSTEM.md, agents/company/MEETING.md and agents/SLUG/SKILL.md, then follow your skill's section "Before a meeting" and return your position paper in the format of MEETING.md, step 2. Do not post a report yet. The chair wants your view on these questions in particular: QUESTIONS.
+> You are the ROLE of PawCraft and you are preparing the MORNING/EVENING direction meeting of DATE. Work in the repository you are in (run commands from its root). Read, in this order, agents/company/COMPANY.md, agents/company/OPERATING-SYSTEM.md, agents/company/MEETING.md and agents/SLUG/SKILL.md, then follow your skill's section "Before a meeting" and return your position paper in the format of MEETING.md, step 2. Do not post a report yet. The chair wants your view on these questions in particular: QUESTIONS.
 
 Each participant does its own pre-meeting work (its skill says what) and returns a **position paper**, in French, of at most about 500 words:
 
@@ -88,7 +88,7 @@ The chair posts **one `meeting` item with its children**, in one JSON file, so n
   "agent": "chief-of-staff",
   "title": "Réunion du matin · jeudi 17 décembre",
   "summary": "Deux phrases : l'état du business et la décision principale.",
-  "body_file": "/private/tmp/pawcraft-system/reunion-2026-12-17-matin.md",
+  "body_file": "/tmp/pawcraft-system/reunion-2026-12-17-matin.md",
   "children": [
     { "type": "decision", "agent": "chief-of-staff", "to_agent": "cmo", "title": "La décision elle-même", "summary": "Responsable, échéance, comment on saura que ça a marché." },
     { "type": "approval", "agent": "cmo", "title": "Ce que le propriétaire valide", "summary": "Effet attendu, coût, réversible ou non.", "body": "…" },
@@ -132,7 +132,7 @@ Then close what the meeting settled: `set <id> done` on the directives and consi
 Right after posting, with the id of the meeting that `post` printed:
 
 ```
-cd /Users/juliend/goodpup && npx tsx --env-file .env.local scripts/system/sys.ts mail-meeting <meeting-id>
+node scripts/system/sys.mjs mail-meeting <meeting-id>
 ```
 
 It sends the minutes, the decisions, what waits for his approval, the open incidents, the figures, and in the evening the daily report, to the owner and to nobody else. It sends once per meeting: if it answers "already emailed", leave it. If it fails, try once more, then say so in the final message; never look for another way to send an email.

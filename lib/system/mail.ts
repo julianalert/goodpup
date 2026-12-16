@@ -1,13 +1,14 @@
 // The one email the agents send: the minutes of a direction meeting, from the Chief
-// of Staff to the owner. The recipient is read from SYSTEM_OWNER_EMAIL and nowhere
-// else, so no agent can write to anyone but the owner with this.
+// of Staff to the owner. The recipient is the owner's address, read from the
+// SYSTEM_OWNER_EMAIL variable or from the system's settings (store.ts), and from
+// nowhere else: no agent can write to anyone but the owner with this.
 import { Resend } from 'resend'
 import { SITE_EMAIL } from '../site'
 import { agentName } from './agents'
 import { SYSTEM_URL } from './host'
 import { renderMarkdown } from './markdown'
 import type { SystemMetrics } from './metrics'
-import type { SystemItem } from './store'
+import { getSetting, type SystemItem } from './store'
 
 // Sodobat design system, as inline values (mail clients read no custom properties)
 const C = {
@@ -220,22 +221,24 @@ ${parts.join('\n')}
   return { subject: subject.slice(0, 180), html, text: lines.join('\n') }
 }
 
-/** The owner's address, from the environment only */
-export function ownerEmail(): string {
-  const to = process.env.SYSTEM_OWNER_EMAIL?.trim()
-  if (!to || !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) {
-    throw new Error('SYSTEM_OWNER_EMAIL is missing or is not an email address: add it to .env.local')
+export const OWNER_EMAIL_SETTING = 'owner_email'
+
+/** The owner's address: the environment variable if set, otherwise the stored setting */
+export async function ownerEmail(): Promise<string> {
+  const to = (process.env.SYSTEM_OWNER_EMAIL ?? (await getSetting(OWNER_EMAIL_SETTING)) ?? '').trim()
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(to)) {
+    throw new Error("The owner's email address is not set (SYSTEM_OWNER_EMAIL, or the owner_email setting)")
   }
   return to
 }
 
-export async function sendMeetingEmail(email: MeetingEmail): Promise<string | null> {
+export async function sendMeetingEmail(email: MeetingEmail, to: string): Promise<string | null> {
   if (!process.env.RESEND_API_KEY) throw new Error('RESEND_API_KEY is missing')
   const resend = new Resend(process.env.RESEND_API_KEY)
   // Resend reports a failed send in its return value instead of throwing
   const { data, error } = await resend.emails.send({
     from: `Chief of Staff @ PawCraft <${SITE_EMAIL}>`,
-    to: ownerEmail(),
+    to,
     subject: email.subject,
     html: email.html,
     text: email.text,

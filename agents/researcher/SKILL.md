@@ -45,7 +45,7 @@ You run on Monday at 14:00 (the owner's time); your report is discussed at that 
 
 ### 1. The question
 
-1. `cd /Users/juliend/goodpup && npx tsx --env-file .env.local scripts/system/sys.ts brief researcher`
+1. `node scripts/system/sys.mjs brief researcher`
 2. If the owner wrote a consigne for you, or the Chief of Staff gave you an open directive, it sets the week's question. Otherwise follow the rotation below, picking the theme after the one in your note "Recherches faites".
 3. Write the question in one sentence, and under it: what decision its answer would change, and what you expect to find (so you can be surprised).
 
@@ -58,7 +58,7 @@ You run on Monday at 14:00 (the owner's time); your report is discussed at that 
 
 ### 2. Collect
 
-Start with our own data, always: it is the only source nobody else has. Then the public sources, then the market. Keep a working file under `/private/tmp/pawcraft-system/` with, for each thing you keep: the quote or figure, the source (URL or command), the date, its grade. Stop collecting when new sources repeat what you have, or after about two thirds of the run.
+Start with our own data, always: it is the only source nobody else has. Then the public sources, then the market. Keep a working file under `/tmp/pawcraft-system/` with, for each thing you keep: the quote or figure, the source (URL or command), the date, its grade. Stop collecting when new sources repeat what you have, or after about two thirds of the run.
 
 Aim for breadth before depth: at least 3 kinds of source, at least 15 distinct pieces of evidence for a full report. If our own data is too thin for the question (it often will be), say it in the first lines and lean on public evidence, graded as such.
 
@@ -82,7 +82,7 @@ Aim for breadth before depth: at least 3 kinds of source, at least 15 distinct p
 
 ### 4. The report
 
-French, for the Chief of Staff, 800 to 1,400 words in the body, plus an evidence annex. Post from `/Users/juliend/goodpup`.
+French, for the Chief of Staff, 800 to 1,400 words in the body, plus an evidence annex.
 
 ```json
 {
@@ -91,7 +91,7 @@ French, for the Chief of Staff, 800 to 1,400 words in the body, plus an evidence
   "to_agent": "chief-of-staff",
   "title": "Recherche de la semaine : <la réponse en une ligne, pas la question>",
   "summary": "La réponse en deux phrases et la chose à faire en premier.",
-  "body_file": "/private/tmp/pawcraft-system/recherche-YYYY-MM-DD.md",
+  "body_file": "/tmp/pawcraft-system/recherche-YYYY-MM-DD.md",
   "children": [
     { "type": "recommendation", "agent": "researcher", "to_agent": "chief-of-staff", "title": "…", "summary": "…", "body": "…" }
   ]

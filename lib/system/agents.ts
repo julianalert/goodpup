@@ -1,6 +1,6 @@
 // The agents that run the business, and who reports to whom.
 // One entry per agent: the dashboard (app/system), the agents' command line
-// (scripts/system/sys.ts) and the skill files (agents/<slug>/SKILL.md) all use these slugs.
+// (scripts/system/sys.mjs) and the skill files (agents/<slug>/SKILL.md) all use these slugs.
 // To add an agent: add it here, write agents/<slug>/SKILL.md, and schedule its task.
 
 export const OWNER = 'owner'
@@ -20,7 +20,7 @@ export interface AgentDef {
   cadence: string
   /** Hours without any item after which the dashboard calls the agent late */
   maxSilenceHours: number
-  /** Scheduled tasks (Claude desktop app) that run this agent */
+  /** Cloud scheduled tasks (claude.ai/code/routines) that run this agent */
   tasks: string[]
 }
 
@@ -35,7 +35,7 @@ export const AGENTS: AgentDef[] = [
       "Dirige les agents. Lit tous les chiffres et tous les signaux qualitatifs, préside les deux réunions quotidiennes, tranche, et remet chaque soir le rapport complet de la journée.",
     cadence: 'Réunions à 8 h 30 et 18 h 30, rapport du jour après la réunion du soir',
     maxSilenceHours: 20,
-    tasks: ['pawcraft-reunion-matin', 'pawcraft-reunion-soir'],
+    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
   },
   {
     slug: 'cmo',
@@ -47,7 +47,7 @@ export const AGENTS: AgentDef[] = [
       "Faire plus de revenu que la veille en restant rentable (l'entreprise est bootstrappée). Pilote l'acquisition, la conversion du quiz et les agents marketing.",
     cadence: 'Participe aux deux réunions quotidiennes',
     maxSilenceHours: 20,
-    tasks: ['pawcraft-reunion-matin', 'pawcraft-reunion-soir'],
+    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
   },
   {
     slug: 'cto',
@@ -59,7 +59,7 @@ export const AGENTS: AgentDef[] = [
       "S'assure chaque jour que le site fonctionne et que chaque client reçoit ce qu'il a payé : incidents, plans en échec, e-mails, paiement, tâches planifiées.",
     cadence: 'Participe aux deux réunions quotidiennes, contrôle la plateforme avant chacune',
     maxSilenceHours: 20,
-    tasks: ['pawcraft-reunion-matin', 'pawcraft-reunion-soir'],
+    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
   },
   {
     slug: 'seo',
@@ -71,7 +71,7 @@ export const AGENTS: AgentDef[] = [
       "Senior SEO, 15 ans de métier. Publie un article par jour, cherche chaque jour de nouvelles opportunités et fait grandir le trafic organique.",
     cadence: 'Chaque jour à 10 h',
     maxSilenceHours: 30,
-    tasks: ['pawcraft-daily-blog-post'],
+    tasks: ['PawCraft daily blog post'],
   },
   {
     slug: 'researcher',
@@ -83,7 +83,7 @@ export const AGENTS: AgentDef[] = [
       "Chaque semaine, une recherche approfondie à partir des besoins réels des utilisateurs : nouvelles opportunités de produit, ce qu'il faut améliorer.",
     cadence: 'Chaque lundi à 14 h',
     maxSilenceHours: 24 * 8,
-    tasks: ['pawcraft-recherche-hebdo'],
+    tasks: ['PawCraft · Recherche de la semaine'],
   },
 ]
 

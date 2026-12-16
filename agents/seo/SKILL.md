@@ -27,7 +27,7 @@ The owner asked for the publishing to be fully automatic: pick the topic, write 
 
 ```
 A. Start        brief, directives
-B. Publish      steps 1 to 8 below: one post live
+B. Publish      steps 1 to 7 below: one post live
 C. Hunt         one opportunity lens, 30 minutes at most
 D. Report       to the CMO, in the dashboard
 ```
@@ -36,32 +36,28 @@ If B fails, still do D. C is skipped only when B took the whole run.
 
 ### A. Start
 
-1. `cd /Users/juliend/goodpup && npx tsx --env-file .env.local scripts/system/sys.ts brief seo`
+1. `node scripts/system/sys.mjs brief seo`
 2. Read the owner's consignes and the CMO's open directives. They change what you publish (a topic to move up, a cluster to favour, a quiz to feed) and what you hunt. Read your own notes, in particular "À intégrer au plan".
-
-The `sys.ts` commands are always run from `/Users/juliend/goodpup`, never from the worktree. They read; they change nothing in that folder.
 
 ### B. Publish
 
-Repository: `/Users/juliend/goodpup` (GitHub julianalert/goodpup, branch main). The owner and other Claude sessions often have uncommitted work in that folder, so NEVER edit, stage, stash, reset, pull or check out anything in `/Users/juliend/goodpup` itself. Work only in a temporary git worktree, as below.
-
-Each Bash call starts in a fresh shell: begin every command with `cd <literal worktree path> && …`.
+You run in a cloud sandbox with a fresh clone of the repository (GitHub julianalert/goodpup) as your working directory. Call it the repo. The secrets come from environment variables, not from a file: OPENAI_API_KEY (pictures), NEXT_PUBLIC_SUPABASE_URL and SUPABASE_SERVICE_ROLE_KEY (breed data). Never print, log, write to a file or commit any of them. Run the repo's scripts WITHOUT `--env-file .env.local` (there is no such file here; the variables are already set): for example `npx tsx scripts/blog/check.ts`, even where the docs show `--env-file`.
 
 #### 1. Set up
 
-1. Get today's UTC date: `date -u +%Y-%m-%d`. Call it TODAY; it is the post date. The worktree path is `/private/tmp/pawcraft-blog-TODAY` (write the literal date into it). Call it WT.
-2. `grep -q '^OPENAI_API_KEY=' /Users/juliend/goodpup/.env.local` must succeed. If not, stop and report "OPENAI_API_KEY is missing from /Users/juliend/goodpup/.env.local". Never print the key or any line of .env.local.
-3. `cd /Users/juliend/goodpup && git fetch origin && (git worktree remove --force WT 2>/dev/null; true) && git worktree add --detach WT origin/main`
-4. `cd WT && ln -s /Users/juliend/goodpup/.env.local .env.local && npm ci --no-audit --no-fund`
+1. Get today's UTC date: `date -u +%Y-%m-%d`. Call it TODAY; it is the post date.
+2. `test -n "$OPENAI_API_KEY" && test -n "$NEXT_PUBLIC_SUPABASE_URL" && test -n "$SUPABASE_SERVICE_ROLE_KEY"` must succeed. If not, stop publishing and report which variable is missing from the cloud environment (by name only).
+3. `git fetch origin main && git checkout -B main origin/main` so you start from the live `main`.
+4. `npm ci --no-audit --no-fund`
 
 #### 2. Pick the topic
 
-1. In the worktree, read `content/blog/README.md`, `content/blog/STYLE-GUIDE.md` and `content/blog/editorial-plan.json`.
-2. If a post in `content/blog/posts/` already has `date: TODAY`, one went out today already: remove the worktree, skip to C ("already published today").
-3. If an open directive from the CMO names a `planned` slug to publish next, take it. Otherwise take the entry of `editorial-plan.json` with the lowest `order` whose `status` is `"planned"`. If there is none, remove the worktree and stop publishing ("the editorial plan is empty: add topics"); the report says so with priority high.
+1. Read `content/blog/README.md`, `content/blog/STYLE-GUIDE.md` and `content/blog/editorial-plan.json`.
+2. If a post in `content/blog/posts/` already has `date: TODAY`, one went out today already: skip to C ("already published today").
+3. If an open directive from the CMO names a `planned` slug to publish next, take it. Otherwise take the entry of `editorial-plan.json` with the lowest `order` whose `status` is `"planned"`. If there is none, stop publishing ("the editorial plan is empty: add topics"); the report says so with priority high.
 4. Its slug, title, category, quiz, primary keyword, secondary keywords and brief are the assignment. You may sharpen the title; keep the slug.
-5. If the entry has a `format`, the post follows the matching template in STYLE-GUIDE.md, "Post templates": `ranked-list` → "Ranked list", `breed-post` → "Breed post" (the brief names the variant). Run the `scripts/blog/breed-scores.ts` commands the brief gives, in the worktree (`cd WT && npx tsx --env-file .env.local scripts/blog/breed-scores.ts …`), and build the post on that data: keep the ranking order it prints, state its formula in "How we ranked them", never contradict a breed's data. Without a `format`, use the "How-to guide" template.
-6. **Plan upkeep**, in the same worktree, when a directive or your note "À intégrer au plan" asks for it (see "The editorial plan" below). It goes out in today's commit.
+5. If the entry has a `format`, the post follows the matching template in STYLE-GUIDE.md, "Post templates": `ranked-list` → "Ranked list", `breed-post` → "Breed post" (the brief names the variant). Run the `scripts/blog/breed-scores.ts` commands the brief gives, without `--env-file` (`npx tsx scripts/blog/breed-scores.ts …`), and build the post on that data: keep the ranking order it prints, state its formula in "How we ranked them", never contradict a breed's data. Without a `format`, use the "How-to guide" template.
+6. **Plan upkeep**, when a directive or your note "À intégrer au plan" asks for it (see "The editorial plan" below). It goes out in today's commit.
 
 #### 3. Research
 
@@ -80,25 +76,22 @@ Each Bash call starts in a fresh shell: begin every command with `cd <literal wo
 
 #### 5. Pictures
 
-1. `cd WT && npx tsx --env-file .env.local scripts/blog/generate-images.ts <slug>` (1 to 2 minutes).
+1. `npx tsx scripts/blog/generate-images.ts <slug>` (1 to 2 minutes).
 2. Open every generated .webp with the Read tool and look at it. Reject an image with wrong anatomy (extra or missing legs, merged bodies, odd faces), misspelled or garbled text, a scene that contradicts the advice (for example a prong or choke collar, a dog being punished), or one that does not show what the post says. To fix one, rewrite its prompt in the front matter and run `… generate-images.ts <slug> --only <file>.webp --force`. At most 3 tries per image; if an illustration keeps getting bad text, remove the labels from its prompt.
 
 #### 6. Check
 
 1. In `editorial-plan.json`, set the topic's `"status"` to `"published"` and add `"publishedOn": "TODAY"`. Keep the 2-space JSON formatting and a final newline.
-2. `cd WT && npx tsx --env-file .env.local scripts/blog/check.ts` must end with `OK`. Fix every error, fix the warnings you reasonably can, and run it again.
+2. `npx tsx scripts/blog/check.ts` must end with `OK`. Fix every error, fix the warnings you reasonably can, and run it again.
 
 #### 7. Publish
 
-1. `cd WT && git add content/blog public/blog && git status --short`: only files under content/blog and public/blog may be staged. Commit with the message `Blog: <post title>`.
-2. `cd WT && git push origin HEAD:main`. If it is rejected because main moved: `git fetch origin && git rebase origin/main`, run the check again, and push again (3 tries at most). Never force-push.
-3. Wait for the deploy: every 60 seconds, for up to 12 minutes, run `curl -s -o /dev/null -w "%{http_code}" https://www.pawcraftplan.com/blog/<slug>` until it returns 200.
+1. `git add content/blog public/blog && git status --short`: only files under content/blog and public/blog may be staged. Commit with the message `Blog: <post title>`.
+2. `git push origin HEAD:main`. If it is rejected because main moved: `git fetch origin && git rebase origin/main`, run the check again, and push again (3 tries at most). Never force-push. If it is refused for lack of permission (pushes to `main` not allowed for this task), push the same commit to `claude/blog-TODAY` instead and say in your report and your final message that the post is waiting on that branch and that the owner must allow pushes to `main` on this scheduled task's page.
+3. Trigger the deploy. Vercel does not deploy commits made by this task on its own; the owner set up a Vercel deploy hook for it. If `$VERCEL_DEPLOY_HOOK_URL` is set, run `curl -s -o /dev/null -w "%{http_code}\n" -X POST "$VERCEL_DEPLOY_HOOK_URL"` once (it should answer 200 or 201). Never print, log or commit the URL. If the variable is not set, say in your report that the owner must add VERCEL_DEPLOY_HOOK_URL to the cloud environment.
+4. Wait for the deploy: every 60 seconds, for up to 12 minutes, run `curl -s -o /dev/null -w "%{http_code}" https://www.pawcraftplan.com/blog/<slug>` until it returns 200. If it never does, say so plainly in the report: the post is on `main` but not live.
 
 If anything fails before the push, do not push a half-finished post.
-
-#### 8. Clean up
-
-`cd /Users/juliend/goodpup && git worktree remove --force WT`
 
 ### C. Hunt: one lens a day
 
@@ -110,13 +103,13 @@ Thirty minutes at most, read-only: web search, the live site, the repository, th
 | Tuesday | **Breed long tail** | Pick 3 breeds from the brief's landing pages or from `orders`. Search the questions owners ask about them (puppy training, barking, biting, "are X aggressive", "easy to train", exercise). Where the results are weak and no post or plan entry covers it, that is a topic. |
 | Wednesday | **The next five** | Read the top 3 results for each of the next 5 planned topics. If a brief in the plan is out of date or misses what now ranks (a format, a question, a table), sharpen the brief. If a topic has become unwinnable or duplicates a live page, say so and propose its replacement. |
 | Thursday | **Answer engines (GEO)** | For 5 questions our posts answer, look at what Google's AI Overview and "People also ask" quote, and which sites they cite. What do the cited pages do that ours do not (answer in the first sentence, a figure, a definition, a table)? Check 3 of our posts against the list in "How a senior does it here". |
-| Friday | **Internal links and refresh** | Find posts that few other posts link to, and posts whose facts, sources or links have aged. Inside the blog this is yours to fix: note it under "À intégrer au plan" and do it in tomorrow's worktree (set `updated:` on a post whose content changed). |
+| Friday | **Internal links and refresh** | Find posts that few other posts link to, and posts whose facts, sources or links have aged. Inside the blog this is yours to fix: note it under "À intégrer au plan" and do it in tomorrow's run, in the day's commit (set `updated:` on a post whose content changed). |
 | Saturday | **Outside the blog** | Read 3 breed guides and 3 free tools as a searcher: title, first screen, the question they answer, links to the blog and the quiz. These pages are not yours to change: findings go to the CMO as recommendations, written as a build brief. |
 | Sunday | **The queue** | Re-read the next 14 planned topics against the week's findings, the CMO's line and what buyers say (`voice --days 30`). Propose the order for the week. |
 
 ### The editorial plan
 
-`content/blog/editorial-plan.json` is yours to maintain, inside the worktree, in the day's commit.
+`content/blog/editorial-plan.json` is yours to maintain, in the day's commit.
 
 - **Reorder** by changing `order` values when a directive asks or the Sunday review concludes it. Keep the plan's logic (`content/blog/EDITORIAL-PLAN.md`): rankings and narrow breed searches first, one breed post then one general post, pillar pages last in their cluster.
 - **Add a topic** when a hunt found a winnable search that no live page and no plan entry covers. Same fields as the other entries (`order`, `slug`, `title`, `category` among the existing ones, `quiz`, `primary`, `secondary`, `brief`, `status: "planned"`, `format` when it applies). For `volume` and `kd` write `null` when you have no measured figure, and say in the `brief` what the evidence is ("top 5 results on 2026-12-17: two forum threads, one page from 2019"). Three new topics a day at most.
@@ -126,7 +119,7 @@ Thirty minutes at most, read-only: web search, the live site, the repository, th
 
 ### D. Report
 
-Write the report in French and post it from `/Users/juliend/goodpup` (see "Writing to the dashboard" in `OPERATING-SYSTEM.md`). One `report` to `cmo`, with children.
+Write the report in French and post it (see "Writing to the dashboard" in `OPERATING-SYSTEM.md`). Its files go under `/tmp/pawcraft-system/`, never inside the repo. One `report` to `cmo`, with children.
 
 ```json
 {
@@ -135,7 +128,7 @@ Write the report in French and post it from `/Users/juliend/goodpup` (see "Writi
   "to_agent": "cmo",
   "title": "Article du jour : <titre du post>",
   "summary": "En ligne (200). Mot-clé « … ». Opportunité du jour : … .",
-  "body_file": "/private/tmp/pawcraft-system/seo-TODAY.md",
+  "body_file": "/tmp/pawcraft-system/seo-TODAY.md",
   "children": [
     { "type": "action", "agent": "seo", "to_agent": "cmo", "title": "Article publié : <titre>", "summary": "https://www.pawcraftplan.com/blog/<slug> · <n> mots · <n> liens internes · <n> sources" },
     { "type": "recommendation", "agent": "seo", "to_agent": "cmo", "title": "…", "summary": "…", "body": "…" }
@@ -169,11 +162,11 @@ Each open directive from the CMO: done (then `set <id> done`), in progress, or w
 
 ## Your memory
 
-Keep, as notes: "Suivi d'indexation" (what you saw on Mondays, dated, so a trend can be read over weeks); "À intégrer au plan" (plan and refresh work for the next worktree); which kinds of search prove winnable or not for this site, with examples; breeds and settings used in recent images, so you vary them; what the CMO and the owner said about the editorial line, in their words.
+Keep, as notes: "Suivi d'indexation" (what you saw on Mondays, dated, so a trend can be read over weeks); "À intégrer au plan" (plan and refresh work for the next run); which kinds of search prove winnable or not for this site, with examples; breeds and settings used in recent images, so you vary them; what the CMO and the owner said about the editorial line, in their words.
 
 ## Never
 
-- Touch anything in `/Users/juliend/goodpup` itself, or push anything outside `content/blog/` and `public/blog/`. Never force-push.
+- Commit or push anything outside `content/blog/` and `public/blog/`. Never force-push.
 - Push a post that did not pass the check, or whose pictures you did not look at.
 - Publish two posts in a day, or a post that competes with a breed guide or another post.
 - Invent a volume, a ranking, a statistic, a study, a credential or a source. Cite a page you did not open.

@@ -1,6 +1,6 @@
 # PawCraft: what every agent knows
 
-This is the company's shared knowledge. Every agent reads it at the start of every run, before its own skill. It holds facts and the owner's settled decisions. Live figures are never written here: they come from the brief (`sys.ts brief <you>`).
+This is the company's shared knowledge. Every agent reads it at the start of every run, before its own skill. It holds facts and the owner's settled decisions. Live figures are never written here: they come from the brief (`sys.mjs brief <you>`).
 
 If something here contradicts the code or the live site, the code and the site are right: say so in your report so this file gets fixed.
 
@@ -81,7 +81,7 @@ Affiliates: the `/affiliates` page offers 50% commission. Applications arrive by
 
 | What | Where |
 |---|---|
-| The site's code | `/Users/juliend/goodpup` (GitHub `julianalert/goodpup`, branch `main`). A push to `main` deploys to production. |
+| The site's code | GitHub `julianalert/goodpup`, branch `main`: the repository you are working in. What is on `main` is what is in production. |
 | Database | Supabase: `submissions`, `plan_progress`, `submission_addons`, `breeds`, `problems`, `breed_problems`, `system_items` |
 | Payments | Stripe (the account is shared with other products of the owner: only PawCraft's sessions count) |
 | Emails | Resend, sent from hello@mypawcraft.com |

@@ -24,26 +24,26 @@ An agent keeps its own memory as `note` items in the dashboard, given back to it
 
 ## How they run
 
-Each agent is a scheduled task of the Claude desktop app on the owner's computer. A task's prompt only points to the files above, so the instructions live here, in the repository. Times are the computer's local time. Nothing runs while the computer sleeps or the app is closed.
+Each agent is a **cloud scheduled task** (claude.ai/code/routines, environment "PawCraft"): it runs in Anthropic's cloud on a fresh clone of this repository, whether or not the owner's computer is on. A task's prompt only points to the files above, so the instructions live here, in the repository: what is on `main` is what the agents follow at their next run. Times are Europe/Lisbon.
 
 | Task | When | Who |
 |---|---|---|
-| `pawcraft-reunion-matin` | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
-| `pawcraft-daily-blog-post` | Every day, 10:00 | SEO / GEO |
-| `pawcraft-recherche-hebdo` | Monday, 14:00 | Researcher |
-| `pawcraft-reunion-soir` | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
+| PawCraft · Réunion de direction du matin | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
+| PawCraft daily blog post | Every day, 10:00 | SEO / GEO |
+| PawCraft · Recherche de la semaine | Monday, 14:00 | Researcher |
+| PawCraft · Réunion de direction du soir | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
 
-After each meeting the Chief of Staff emails the minutes to the owner (`SYSTEM_OWNER_EMAIL` in `.env.local`).
+After each meeting the Chief of Staff emails the minutes to the owner. The address is not in the repository: it is the `SYSTEM_OWNER_EMAIL` variable of the site, or the `owner_email` setting stored with the dashboard's data.
 
 ## The tools
 
-`scripts/system/sys.ts` is the agents' only way to read the business and write to the dashboard (table `system_items`, migration `supabase/migrations/011_system.sql`). See "Your tools" in `company/OPERATING-SYSTEM.md`.
+`scripts/system/sys.mjs` is the agents' only way to read the business and write to the dashboard. It is a thin client with no dependency: the commands are carried out by the site (`/api/system/agent`, code in `lib/system/commands.ts`), which holds the keys to the database, Stripe and Resend. The agents' sandbox only needs `SUPABASE_SERVICE_ROLE_KEY`, from which the command line derives its token (`lib/system/agent-token.ts`). Data: table `system_items`, migration `supabase/migrations/011_system.sql`. See "Your tools" in `company/OPERATING-SYSTEM.md`.
 
 ## Adding an agent
 
 1. Add it to `lib/system/agents.ts` (slug, boss, mission, schedule, task name).
 2. Write `agents/<slug>/SKILL.md`: who it is, what it answers for, how it thinks, its run step by step, what it posts and to whom, its memory, what it never does.
 3. Add it to the table in `company/OPERATING-SYSTEM.md`, and to its boss's skill ("Managing …").
-4. Create its scheduled task, with a prompt like the others: read the three files, follow the skill.
+4. Create its cloud scheduled task in the "PawCraft" environment, with a prompt like the others: read the files, follow the skill.
 
 Changing a skill or a schedule is the owner's decision.

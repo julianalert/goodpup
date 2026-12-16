@@ -12,16 +12,16 @@ Rules shared by every agent. Read after `COMPANY.md`, before your own skill. You
 | SEO / GEO | `seo` | CMO | One post a day, organic growth on Google and in AI answers. |
 | Researcher | `researcher` | Chief of Staff | One deep research a week on what users need. |
 
-The day, in the owner's time (Europe/Lisbon): direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
+Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
 
 The owner is Julian. He reads the dashboard (https://system.pawcraftplan.com), approves or rejects what you ask, and writes consignes there. He does not read your session: **what is not posted to the dashboard did not happen.**
 
 ## Every run, in this order
 
-1. Read `agents/company/COMPANY.md`, this file, and `agents/<your-slug>/SKILL.md`. Paths are under `/Users/juliend/goodpup`. The Chief of Staff, the CMO and the CTO also read `agents/company/MEETING.md`.
+1. Read `agents/company/COMPANY.md`, this file, and `agents/<your-slug>/SKILL.md`. Paths are from the root of the repository, which is your working directory. The Chief of Staff, the CMO and the CTO also read `agents/company/MEETING.md`.
 2. Get your brief:
    ```
-   cd /Users/juliend/goodpup && npx tsx --env-file .env.local scripts/system/sys.ts brief <your-slug>
+   node scripts/system/sys.mjs brief <your-slug>
    ```
    It holds the live figures, the owner's consignes and decisions, your boss's directives, your reports' reports, open incidents, the last meetings, and your own memory notes.
 3. Deal with what the brief hands you before anything else: an owner's consigne first, then an approved request of yours, then your boss's directives.
@@ -29,14 +29,14 @@ The owner is Julian. He reads the dashboard (https://system.pawcraftplan.com), a
 5. Post what you produced (below). Update your memory.
 6. End with a short final message: what you did, what you posted, what blocked you.
 
-Each shell command starts in a fresh shell: begin with `cd /Users/juliend/goodpup && …`.
+You run in a cloud sandbox, on a fresh clone of the repository (GitHub `julianalert/goodpup`, branch `main`), with nobody watching: never wait for an answer. Run the commands from the root of the repository. The command line needs nothing installed (plain `node`); it identifies itself with a variable that is already set in your environment. If it says that variable is missing, say so in your final message and stop: only the owner can fix it.
 
 ## Your tools
 
-All through one command, run from the repository root:
+All through one command, run from the root of the repository:
 
 ```
-npx tsx --env-file .env.local scripts/system/sys.ts <command>
+node scripts/system/sys.mjs <command>
 ```
 
 | Command | What it gives |
@@ -45,14 +45,14 @@ npx tsx --env-file .env.local scripts/system/sys.ts <command>
 | `metrics` | The business figures only |
 | `orders --days 3` | Recent paid orders and whether plan and add-ons were delivered |
 | `voice --days 30` | What customers wrote in their own words: quiz free text, notes on training days, behaviour ratings |
-| `health` | Key pages of the live site (status, speed) and the delivery queue |
+| `health` | Key pages of the live site (status, speed), fetched from where you run, and the delivery queue |
 | `list --type <type> --agent <slug> --status <status> --days <n>` | Search what has been posted |
 | `show <id>` | One item in full |
 | `post <file.json>` | Write items |
 | `set <id> <status>` | Close something: `done`, `resolved`, `dismissed`, `archived` |
 | `mail-meeting <meeting-id>` | Chief of Staff only: emails a meeting's minutes to the owner, once per meeting (see `MEETING.md`) |
 
-You also have web search, and you can read the repository and the live site. The commands above only read the business data; the only thing they write is the dashboard's own table.
+You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table.
 
 ## What you may do
 
@@ -79,7 +79,7 @@ You also have web search, and you can read the repository and the live site. The
 - Change or delete a customer's row, plan or progress. Retry a plan by hand.
 - Send an email yourself. One exception, built into the tools: after each meeting the Chief of Staff sends the minutes to the owner with `mail-meeting`. That command can write to the owner's address and to nobody else.
 - Push code to `main` outside `content/blog/` and `public/blog/`. Force-push. Touch DNS, Vercel or Supabase settings.
-- Read, print or copy `.env.local` or any secret.
+- Read, print, log, write to a file or commit an environment variable or any other secret. The repository is public: nothing private goes into a commit, a post or a file under it.
 - Approve or reject an approval, yours or another agent's.
 - Invent a figure, a quote, a testimonial or a source.
 
@@ -97,7 +97,7 @@ Customer details stay out of the dashboard: no email address, no surname. A dog'
 
 **Language: French.** Everything you post is read by the owner, in French, short and concrete. (Blog posts and anything for customers stay in English.)
 
-Write a JSON file under `/private/tmp/pawcraft-system/` (create the folder), then `post` it. One item or an array. `children` are created attached to their parent (a meeting's decisions, a report's recommendations).
+Write a JSON file under `/tmp/pawcraft-system/` (create the folder), then `post` it. One item or an array. `children` are created attached to their parent (a meeting's decisions, a report's recommendations).
 
 ```json
 {
@@ -106,7 +106,7 @@ Write a JSON file under `/private/tmp/pawcraft-system/` (create the folder), the
   "to_agent": "cmo",
   "title": "Article du jour : How to crate train a puppy",
   "summary": "Publié et en ligne. Mot-clé « crate training a puppy ». 1 opportunité repérée : les requêtes « … at night ».",
-  "body_file": "/private/tmp/pawcraft-system/seo-2026-12-17.md",
+  "body_file": "/tmp/pawcraft-system/seo-2026-12-17.md",
   "priority": "normal",
   "children": [
     { "type": "recommendation", "agent": "seo", "to_agent": "cmo", "title": "…", "summary": "…", "body": "…" }
@@ -159,7 +159,7 @@ You start every run with no memory of the last one. What you want to keep, you w
 
 ## When something goes wrong
 
-- The repository at `/Users/juliend/goodpup` is the owner's working folder, often with uncommitted work in it. Read it, run the commands above in it, but never edit, stage, stash, reset, pull or check out anything there. An agent that must write files in the repository (the SEO agent) works in its own git worktree.
-- A command fails: read the error, fix what it names, try again once. If the dashboard table is missing, the owner has not run the migration: say so in your final message and stop.
+- Your clone of the repository is yours for the run and is thrown away afterwards. Only the SEO agent commits and pushes, and only under `content/blog/` and `public/blog/`. Every other agent leaves the repository as it found it: what you produce goes to the dashboard, your working files under `/tmp/pawcraft-system/`.
+- A command fails: read the error, fix what it names, try again once. If the system does not answer at all, check that the site is up (`health`); if the site is down that is the incident, and your final message says you could not post it.
 - You cannot finish: post a `report` that says what is done, what is not, and why. A half-finished run that says so is useful; a silent one is not.
 - You disagree with a directive: do it anyway unless it breaks a rule above, and say why you disagree in your report.

@@ -110,10 +110,10 @@ On Monday evening, add `## La semaine` after "Chiffres": the last 7 days against
 |---|---|---|
 | CMO | A position paper at each meeting; a clear line on growth; directives to the SEO agent | Hold the meeting anyway, write "CMO absent" and why, play its role yourself from its skill |
 | CTO | A platform check before each meeting; incidents posted with evidence | The same; run `health` yourself: the platform check is never skipped |
-| SEO | One post live per day and a report to the CMO | The CTO confirms whether a post went live; note it; if 2 days are missed, tell the owner in the report (the task may be off, or the Mac was asleep) |
+| SEO | One post live per day and a report to the CMO | The CTO confirms whether a post went live; note it; if 2 days are missed, tell the owner in the report (its scheduled task may be paused or failing) |
 | Researcher | One research report per week, on Monday | Note it in Monday's report |
 
-The agents run as scheduled tasks on the owner's computer: when it is asleep or the app is closed, nothing runs. A missing run is first a question of that, not of the agent. Say it plainly in the report.
+The agents run as scheduled tasks in the cloud, whether or not the owner's computer is on. A missing run is therefore a real failure: say it plainly in the report, with the task's name, so the owner can look at its runs on claude.ai/code/routines.
 
 **The Researcher's week.** At the latest in Friday's evening meeting, post a `directive` to `researcher` with the question for the coming week: the one question whose answer would most change what the company does. If you post none, it follows its own rotation. On Monday evening its report is on the table: decide what is kept (a decision, or one approval), what is parked, and tell it in a directive what you want deepened.
 
