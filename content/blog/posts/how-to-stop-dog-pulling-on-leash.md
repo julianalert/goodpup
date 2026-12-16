@@ -128,7 +128,7 @@ Now add **life rewards**. Things your dog wants on the walk are the strongest re
 
 - A few loose-leash steps, then "go sniff" and let them explore a bush for 10 seconds.
 - A loose leash at the corner, then you cross toward the park.
-- Calm next to you, then you let them say hello to a friendly neighbor.
+- Calm next to you, then you let them say hello to a friendly neighbor (with four paws on the floor: see how to [stop a dog from jumping on people](/blog/how-to-stop-dog-jumping-on-people)).
 
 ![A person walking with a dog at their left leg, feeding a treat right at the seam of their trousers](/blog/how-to-stop-dog-pulling-on-leash/reward-zone.webp "The reward zone: always pay your dog right next to your leg, never in front of you.")
 

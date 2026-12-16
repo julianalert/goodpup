@@ -183,7 +183,7 @@ Children get nipped more than adults because they move fast, squeal and wave the
 
 - **Supervise every moment** children and the puppy are together. When you cannot watch, the puppy goes in the pen or behind a gate with a chew.
 - **No chase games.** When kids run or play loud games, the puppy watches from behind a gate.
-- **Teach kids to "be a tree":** stand still, fold their arms and look at their feet if the puppy nips or jumps. Then an adult steps in.
+- **Teach kids to "be a tree":** stand still, fold their arms and look at their feet if the puppy nips or jumps. Then an adult steps in. Our guide to [stopping a dog from jumping on people](/blog/how-to-stop-dog-jumping-on-people) has the same turn-away rule for greetings.
 - **Give kids a job:** tossing treats on the floor for a puppy who sits keeps little fingers away from the teeth.
 - **Keep sessions short:** 5 to 10 minutes, then a nap or a chew.
 
