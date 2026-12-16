@@ -153,6 +153,39 @@ CREATE TRIGGER submission_addons_updated_at
 
 ALTER TABLE submission_addons ENABLE ROW LEVEL SECURITY;
 
+-- 3d. THE AGENT SYSTEM (system.pawcraftplan.com; see migrations/011)
+-- ============================================================
+-- Everything the agents produce and everything the owner answers, one row per item.
+
+CREATE TABLE system_items (
+  id          UUID PRIMARY KEY DEFAULT gen_random_uuid(),
+  type        TEXT NOT NULL,                    -- 'report' | 'meeting' | 'decision' | 'action' | 'recommendation' | 'approval' | 'incident' | 'directive' | 'note'
+  agent       TEXT NOT NULL,                    -- who wrote it: an agent slug (lib/system/agents.ts) or 'owner'
+  to_agent    TEXT,                             -- who it is for: an agent slug, 'owner', or NULL for everyone
+  title       TEXT NOT NULL,
+  summary     TEXT,
+  body        TEXT,                             -- Markdown
+  data        JSONB,
+  status      TEXT NOT NULL DEFAULT 'logged',   -- by type, see lib/system/agents.ts (ALLOWED_STATUS)
+  priority    TEXT NOT NULL DEFAULT 'normal',   -- 'low' | 'normal' | 'high' | 'urgent'
+  parent_id   UUID REFERENCES system_items(id) ON DELETE SET NULL,
+  owner_note  TEXT,
+  decided_at  TIMESTAMPTZ,
+  created_at  TIMESTAMPTZ NOT NULL DEFAULT NOW(),
+  updated_at  TIMESTAMPTZ NOT NULL DEFAULT NOW()
+);
+
+CREATE INDEX system_items_created_idx ON system_items (created_at DESC);
+CREATE INDEX system_items_type_idx    ON system_items (type, status, created_at DESC);
+CREATE INDEX system_items_agent_idx   ON system_items (agent, created_at DESC);
+CREATE INDEX system_items_parent_idx  ON system_items (parent_id) WHERE parent_id IS NOT NULL;
+
+CREATE TRIGGER system_items_updated_at
+  BEFORE UPDATE ON system_items
+  FOR EACH ROW EXECUTE FUNCTION update_updated_at();
+
+ALTER TABLE system_items ENABLE ROW LEVEL SECURITY;
+
 -- 4. ROW LEVEL SECURITY
 -- ============================================================
 -- The table is only written to by the Next.js API route, which uses

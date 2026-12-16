@@ -1,0 +1,556 @@
+import Link from 'next/link'
+import {
+  PRIORITY_LABELS,
+  STATUS_LABELS,
+  TYPE_LABELS,
+  agentName,
+  type AgentDef,
+  type Priority,
+} from '@/lib/system/agents'
+import { systemPath } from '@/lib/system/auth'
+import { renderMarkdown } from '@/lib/system/markdown'
+import type { SystemItem } from '@/lib/system/store'
+import { closeItem, decide, logout } from '../actions'
+import s from '../system.module.css'
+
+// ── Formats (fr-FR, the owner's timezone) ──────────────────────────────────
+// Thin space for thousands, a real minus sign, an explicit + on a positive change,
+// "–" for a missing value: the rules of the design system (system.module.css).
+
+const TZ = 'Europe/Lisbon'
+const MINUS = '−'
+export const MISSING = '–'
+
+export function fmtInt(n: number): string {
+  return n.toLocaleString('fr-FR').replace('-', MINUS)
+}
+
+/** Dollars without the sign: the unit is set beside the value, in grey */
+export function fmtAmount(cents: number): string {
+  return (cents / 100)
+    .toLocaleString('fr-FR', { minimumFractionDigits: cents % 100 === 0 ? 0 : 2, maximumFractionDigits: 2 })
+    .replace('-', MINUS)
+}
+
+export function fmtMoney(cents: number): string {
+  return `${fmtAmount(cents)} $`
+}
+
+export function fmtPct(ratio: number): string {
+  return `${(ratio * 100).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`
+}
+
+export function fmtDateTime(iso: string): string {
+  return new Date(iso).toLocaleString('fr-FR', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
+}
+
+export function fmtTime(date: Date = new Date()): string {
+  return date.toLocaleTimeString('fr-FR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })
+}
+
+export function fmtDay(isoDate: string): string {
+  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString('fr-FR', { timeZone: 'UTC', day: 'numeric', month: 'short' })
+}
+
+export function fmtDayNumber(isoDate: string): string {
+  return String(Number(isoDate.slice(8, 10)))
+}
+
+export function fmtToday(): string {
+  return new Date().toLocaleDateString('fr-FR', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' })
+}
+
+export function fmtAgo(iso: string): string {
+  const minutes = Math.max(1, Math.round((Date.now() - new Date(iso).getTime()) / 60_000))
+  if (minutes < 60) return `il y a ${minutes} min`
+  const hours = Math.round(minutes / 60)
+  if (hours < 48) return `il y a ${hours} h`
+  return `il y a ${Math.round(hours / 24)} j`
+}
+
+/** A change against a previous value: "+12 %", "−40 %", or "–" when there is no base */
+export function change(now: number, before: number): { label: string; tone: 'good' | 'bad' | 'flat' } {
+  if (before === 0) return now === 0 ? { label: '0 %', tone: 'flat' } : { label: 'nouveau', tone: 'good' }
+  const delta = Math.round(((now - before) / before) * 100)
+  if (delta === 0) return { label: '0 %', tone: 'flat' }
+  return { label: `${delta > 0 ? '+' : MINUS}${Math.abs(delta).toLocaleString('fr-FR')} %`, tone: delta > 0 ? 'good' : 'bad' }
+}
+
+// ── Frame ──────────────────────────────────────────────────────────────────
+
+export type NavKey = 'situation' | 'inbox' | 'journal' | 'agents'
+
+const NAV: { key: NavKey; label: string; path: string }[] = [
+  { key: 'situation', label: 'Situation', path: '/' },
+  { key: 'inbox', label: 'À valider', path: '/inbox' },
+  { key: 'journal', label: 'Journal', path: '/journal' },
+  { key: 'agents', label: 'Agents', path: '/agents' },
+]
+
+export function Brand() {
+  return (
+    <>
+      <span className={s.logo} aria-hidden="true">
+        P
+      </span>
+      <span className={s.brandText}>
+        <span className={s.brandName}>PawCraft</span>
+        <span className={s.brandSub}>Système d&apos;agents</span>
+      </span>
+    </>
+  )
+}
+
+export function Shell({
+  base,
+  active,
+  pending = 0,
+  children,
+}: {
+  base: string
+  active: NavKey | null
+  /** Approvals waiting for the owner */
+  pending?: number
+  children: React.ReactNode
+}) {
+  return (
+    <div className={s.page}>
+      <header className={s.header}>
+        <Link href={systemPath(base, '/')} className={s.brand}>
+          <Brand />
+        </Link>
+        <nav className={s.nav} aria-label="Sections">
+          {NAV.map((item) => (
+            <Link
+              key={item.key}
+              href={systemPath(base, item.path)}
+              className={`${s.navLink} ${item.key === active ? s.navActive : ''}`}
+              aria-current={item.key === active ? 'page' : undefined}
+            >
+              {item.label}
+              {item.key === 'inbox' && pending > 0 && (
+                <span className={s.counter} aria-label={`${pending} en attente`}>
+                  {pending}
+                </span>
+              )}
+            </Link>
+          ))}
+        </nav>
+        <div className={s.headerRight}>
+          <span className={s.control}>À jour à {fmtTime()}</span>
+          <form action={logout}>
+            <button type="submit" className={`${s.btn} ${s.btnSmall}`}>
+              Quitter
+            </button>
+          </form>
+          <span className={s.avatar} title="Julien">
+            JD
+          </span>
+        </div>
+      </header>
+      <main className={s.main}>{children}</main>
+    </div>
+  )
+}
+
+export function PageHead({ title, lead, children }: { title: string; lead?: React.ReactNode; children?: React.ReactNode }) {
+  return (
+    <div className={s.pageHead}>
+      <div className={s.pageHeadText}>
+        <h1 className={s.pageTitle}>{title}</h1>
+        {lead && <p className={s.pageLead}>{lead}</p>}
+      </div>
+      {children && <div className={s.pageActions}>{children}</div>}
+    </div>
+  )
+}
+
+/** Shown while supabase/migrations/011_system.sql has not been run */
+export function NotReadyNotice() {
+  return (
+    <p className={s.notice} role="status">
+      La table des agents n&apos;existe pas encore dans Supabase. Lancer <code>supabase/migrations/011_system.sql</code> dans
+      l&apos;éditeur SQL : réunions, rapports et validations apparaîtront dès le premier passage des agents. Les chiffres sont
+      déjà en direct.
+    </p>
+  )
+}
+
+// ── Chips ──────────────────────────────────────────────────────────────────
+
+const STATUS_TONE: Record<string, string> = {
+  approved: s.chipGood,
+  done: s.chipGood,
+  resolved: s.chipGood,
+  rejected: s.chipBad,
+  pending: s.chipWarn,
+  open: s.chipWarn,
+}
+
+export function StatusChip({ item }: { item: SystemItem }) {
+  // "Consigné" and "Actif" say nothing: only a status that can change is shown
+  if (item.status === 'logged' || item.status === 'active') return null
+  return <span className={`${s.chip} ${STATUS_TONE[item.status] ?? ''}`}>{STATUS_LABELS[item.status] ?? item.status}</span>
+}
+
+export function PriorityStatus({ item }: { item: SystemItem }) {
+  if (item.priority !== 'high' && item.priority !== 'urgent') return null
+  const urgent = item.priority === 'urgent'
+  return (
+    <span className={`${s.status} ${urgent ? s.statusBad : s.statusWarn}`}>
+      <span className={`${s.dot} ${urgent ? s.dotBad : s.dotWarn}`} aria-hidden="true" />
+      Priorité {PRIORITY_LABELS[item.priority as Priority].toLowerCase()}
+    </span>
+  )
+}
+
+export function TypeChip({ item }: { item: SystemItem }) {
+  return <span className={s.chip}>{TYPE_LABELS[item.type]?.one ?? item.type}</span>
+}
+
+// ── Items ──────────────────────────────────────────────────────────────────
+
+export function ItemRow({
+  item,
+  base,
+  showType = true,
+  action,
+}: {
+  item: SystemItem
+  base: string
+  showType?: boolean
+  /** Label of a small button on the right that opens the item, e.g. "Décider" */
+  action?: string
+}) {
+  const href = systemPath(base, `/items/${item.id}`)
+  return (
+    <li className={s.row}>
+      <div className={s.rowMain}>
+        <div className={s.rowTop}>
+          {showType && <TypeChip item={item} />}
+          <Link href={href} className={s.rowTitle}>
+            {item.title}
+          </Link>
+          <StatusChip item={item} />
+        </div>
+        {item.summary && <p className={s.rowSub}>{item.summary}</p>}
+        {item.owner_note && <p className={s.rowNote}>Votre note · {item.owner_note}</p>}
+      </div>
+      <div className={s.rowSide}>
+        <PriorityStatus item={item} />
+        <span>
+          {agentName(item.agent)}
+          {item.to_agent ? ` → ${agentName(item.to_agent)}` : ''} · {fmtDateTime(item.created_at)}
+        </span>
+        {action && (
+          <Link href={href} className={`${s.btn} ${s.btnSmall}`}>
+            {action}
+          </Link>
+        )}
+      </div>
+    </li>
+  )
+}
+
+export function ItemRows({
+  items,
+  base,
+  empty,
+  showType = true,
+  action,
+}: {
+  items: SystemItem[]
+  base: string
+  empty: string
+  showType?: boolean
+  action?: string
+}) {
+  if (items.length === 0) return <p className={s.empty}>{empty}</p>
+  return (
+    <ul className={s.rows}>
+      {items.map((item) => (
+        <ItemRow key={item.id} item={item} base={base} showType={showType} action={action} />
+      ))}
+    </ul>
+  )
+}
+
+/** A flush card: a title bar (with an optional counter and an action link), then rows */
+export function ListCard({
+  title,
+  counter,
+  counterQuiet,
+  meta,
+  link,
+  children,
+}: {
+  title: string
+  counter?: string
+  /** A neutral counter instead of the amber one */
+  counterQuiet?: boolean
+  meta?: React.ReactNode
+  link?: { href: string; label: string }
+  children: React.ReactNode
+}) {
+  return (
+    <section className={`${s.card} ${s.cardFlush}`}>
+      <div className={s.cardBar}>
+        <div className={s.cardTitleRow}>
+          <h2 className={s.cardTitle}>{title}</h2>
+          {counter && <span className={`${s.counter} ${counterQuiet ? s.counterQuiet : ''}`}>{counter}</span>}
+        </div>
+        {link ? (
+          <Link href={link.href} className={s.linkAction}>
+            {link.label} →
+          </Link>
+        ) : (
+          meta && <span className={s.cardMeta}>{meta}</span>
+        )}
+      </div>
+      {children}
+    </section>
+  )
+}
+
+export function Prose({ markdown }: { markdown: string | null | undefined }) {
+  if (!markdown) return null
+  // renderMarkdown escapes raw HTML and restricts links (lib/system/markdown.ts)
+  return <div className={s.prose} dangerouslySetInnerHTML={{ __html: renderMarkdown(markdown) }} />
+}
+
+/** Approve or reject, with an optional note the agents read on their next run */
+export function DecisionForm({ item, back }: { item: SystemItem; back: string }) {
+  return (
+    <form action={decide} className={s.form}>
+      <input type="hidden" name="id" value={item.id} />
+      <input type="hidden" name="back" value={back} />
+      <label className={s.label} htmlFor={`note-${item.id}`}>
+        Note pour les agents (facultatif)
+      </label>
+      <textarea id={`note-${item.id}`} name="note" className={s.textarea} placeholder="Une condition, une précision, la raison d'un refus…" />
+      <div className={s.formRow}>
+        <button type="submit" name="decision" value="approved" className={`${s.btn} ${s.btnPrimary}`}>
+          Approuver
+        </button>
+        <button type="submit" name="decision" value="rejected" className={s.btn}>
+          Refuser
+        </button>
+      </div>
+    </form>
+  )
+}
+
+/** One button that closes a recommendation, an incident or a consigne */
+export function CloseButton({ item, status, label, back }: { item: SystemItem; status: string; label: string; back: string }) {
+  return (
+    <form action={closeItem}>
+      <input type="hidden" name="id" value={item.id} />
+      <input type="hidden" name="status" value={status} />
+      <input type="hidden" name="back" value={back} />
+      <button type="submit" className={s.btn}>
+        {label}
+      </button>
+    </form>
+  )
+}
+
+// ── Agents ─────────────────────────────────────────────────────────────────
+
+export type AgentHealth = { state: 'ok' | 'late' | 'never'; label: string }
+
+/** On time, late, or never run: from the last thing the agent wrote and how often it is meant to work */
+export function agentHealth(agent: AgentDef, lastActivity: string | undefined): AgentHealth {
+  if (!lastActivity) return { state: 'never', label: 'Pas encore lancé' }
+  const hours = (Date.now() - new Date(lastActivity).getTime()) / 3_600_000
+  return hours > agent.maxSilenceHours
+    ? { state: 'late', label: `En retard · ${fmtAgo(lastActivity)}` }
+    : { state: 'ok', label: `À l'heure · ${fmtAgo(lastActivity)}` }
+}
+
+export function initials(name: string): string {
+  const words = name.replace(/[^\p{L}\s]/gu, ' ').split(/\s+/).filter(Boolean)
+  return (words.length > 1 ? words[0][0] + words[1][0] : name.slice(0, 2)).toUpperCase()
+}
+
+export function HealthStatus({ health }: { health: AgentHealth }) {
+  return (
+    <span className={`${s.status} ${health.state === 'late' ? s.statusBad : ''}`}>
+      <span className={`${s.dot} ${health.state === 'ok' ? s.dotGood : health.state === 'late' ? s.dotBad : ''}`} aria-hidden="true" />
+      {health.label}
+    </span>
+  )
+}
+
+export function AgentWho({ agent }: { agent: AgentDef }) {
+  return (
+    <span className={s.who}>
+      <span className={s.avatar} aria-hidden="true">
+        {initials(agent.name)}
+      </span>
+      <span className={s.whoText}>
+        <span className={s.whoName}>{agent.name}</span>
+        <span className={s.whoRole}>{agent.role}</span>
+      </span>
+    </span>
+  )
+}
+
+/** The team as a table: who, reports to, rhythm, state */
+export function AgentsTable({
+  agents,
+  lastActivity,
+  base,
+}: {
+  agents: AgentDef[]
+  lastActivity: Record<string, string>
+  base: string
+}) {
+  return (
+    <div className={s.tableWrap}>
+      <table className={s.table}>
+        <thead>
+          <tr>
+            <th scope="col">Agent</th>
+            <th scope="col">Rend compte à</th>
+            <th scope="col">Rythme</th>
+            <th scope="col">État</th>
+            <th scope="col" aria-label="Ouvrir" />
+          </tr>
+        </thead>
+        <tbody>
+          {agents.map((agent) => (
+            <tr key={agent.slug}>
+              <td>
+                <AgentWho agent={agent} />
+              </td>
+              <td>{agentName(agent.reportsTo)}</td>
+              <td>{agent.cadence}</td>
+              <td>
+                <HealthStatus health={agentHealth(agent, lastActivity[agent.slug])} />
+              </td>
+              <td className={s.num}>
+                <Link href={systemPath(base, `/agents/${agent.slug}`)} className={`${s.btn} ${s.btnSmall}`}>
+                  Ouvrir
+                </Link>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </div>
+  )
+}
+
+// ── Figures ────────────────────────────────────────────────────────────────
+
+export function Kpi({
+  label,
+  value,
+  unit,
+  tone,
+  chip,
+  chipTone,
+  context,
+}: {
+  label: string
+  value: string
+  unit?: string
+  /** Colour of the value: only when the figure itself is good, bad or to check */
+  tone?: 'good' | 'bad' | 'warn'
+  chip?: string
+  chipTone?: 'good' | 'bad' | 'warn' | 'flat'
+  context?: string
+}) {
+  const chipClass = chipTone === 'good' ? s.chipGood : chipTone === 'bad' ? s.chipBad : chipTone === 'warn' ? s.chipWarn : ''
+  return (
+    <div className={s.kpi}>
+      <p className={s.kpiLabel}>{label}</p>
+      <div className={s.kpiFigure}>
+        <span className={`${s.kpiValue} ${tone ? s[tone] : ''}`}>{value}</span>
+        {unit && <span className={s.kpiUnit}>{unit}</span>}
+      </div>
+      <div className={s.kpiContext}>
+        {chip && <span className={`${s.chip} ${chipClass}`}>{chip}</span>}
+        {context && <span>{context}</span>}
+      </div>
+    </div>
+  )
+}
+
+/** Label, value, share and a thin bar per line: a funnel, a breakdown */
+export function ShareLines({ lines }: { lines: { label: string; value: string; share: string; ratio: number }[] }) {
+  return (
+    <div className={s.lines}>
+      {lines.map((line) => (
+        <div key={line.label} className={s.line}>
+          <div className={s.lineTop}>
+            <span className={s.lineLabel}>{line.label}</span>
+            <span className={s.lineValues}>
+              <span className={s.lineValue}>{line.value}</span>
+              <span className={s.lineShare}>{line.share}</span>
+            </span>
+          </div>
+          <div className={s.track}>
+            <div className={s.trackFill} style={{ width: `${Math.min(100, Math.max(0, line.ratio * 100))}%` }} />
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
+/**
+ * One series over days, on one axis: light bars, the last day in petrol, the average
+ * as a dashed line, the value above each bar that has one and the full reading on hover.
+ */
+export function Histogram({
+  title,
+  points,
+  format,
+}: {
+  title: string
+  points: { date: string; value: number }[]
+  format: (value: number) => string
+}) {
+  const max = Math.max(...points.map((p) => p.value), 0)
+  const average = points.reduce((sum, p) => sum + p.value, 0) / Math.max(points.length, 1)
+  // The plot is 190px high with 20px kept for the value labels above the tallest bar
+  const AREA = 150
+  const height = (value: number) => (max > 0 ? Math.max(Math.round((value / max) * AREA), value > 0 ? 3 : 0) : 0)
+
+  return (
+    <figure className={s.chart}>
+      <div className={s.chartPlot} aria-hidden="true">
+        {max > 0 && <div className={s.chartAvg} style={{ bottom: Math.round((average / max) * AREA) }} />}
+        {points.map((p, i) => (
+          <div key={p.date} className={`${s.chartCol} ${i === points.length - 1 ? s.chartLast : ''}`}>
+            {p.value > 0 && <span className={s.chartVal}>{format(p.value)}</span>}
+            <div className={s.chartBar} style={{ height: height(p.value) }} />
+            <span className={s.chartTip}>
+              {fmtDay(p.date)} · {format(p.value)}
+            </span>
+          </div>
+        ))}
+      </div>
+      <div className={s.chartAxis} aria-hidden="true">
+        {points.map((p, i) => (
+          <span key={p.date} className={s.chartTick}>
+            {i === 0 || p.date.endsWith('-01') ? fmtDay(p.date) : fmtDayNumber(p.date)}
+          </span>
+        ))}
+      </div>
+      {/* The same data for a screen reader */}
+      <table className={s.srOnly}>
+        <caption>{title}</caption>
+        <tbody>
+          {points.map((p) => (
+            <tr key={p.date}>
+              <th scope="row">{fmtDay(p.date)}</th>
+              <td>{format(p.value)}</td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+    </figure>
+  )
+}
