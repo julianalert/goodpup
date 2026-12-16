@@ -8,10 +8,14 @@
 //     sessions), so a quiz opened on Monday and paid on Wednesday after a recovery
 //     email is Wednesday's revenue.
 // All days are UTC days, like the admin dashboard.
+//
+// Tests are not visitors (lib/system/tests.ts): a quiz opened by the owner or with
+// utm_source=test is left out of the funnel and counted apart, as testOpens.
 import type Stripe from 'stripe'
 import { createServerClient } from '../supabase'
 import { stripe } from '../stripe'
 import { QUIZZES, QUIZ_IDS, quizIdOf, type QuizId } from '../quizzes'
+import { findTests, freeSessionIds, loadTestEmails } from './tests'
 
 const DAY_MS = 86_400_000
 export const METRIC_DAYS = 30
@@ -48,6 +52,8 @@ export interface DayMetrics {
   starts: number
   emails: number
   checkouts: number
+  /** Quizzes opened that day by the owner or a test: left out of the four counts above */
+  testOpens: number
   /** Plans paid that day (Stripe), with money collected */
   orders: number
   /** Plans "bought" for $0 with a 100% promo code: the owner's tests, never counted as orders */
@@ -63,6 +69,7 @@ export interface PeriodTotals {
   starts: number
   emails: number
   checkouts: number
+  testOpens: number
   orders: number
   freeOrders: number
   addonOrders: number
@@ -117,7 +124,7 @@ function dayKey(date: Date): string {
 }
 
 function emptyDay(date: string): DayMetrics {
-  return { date, opens: 0, starts: 0, emails: 0, checkouts: 0, orders: 0, freeOrders: 0, addonOrders: 0, revenueCents: 0 }
+  return { date, opens: 0, starts: 0, emails: 0, checkouts: 0, testOpens: 0, orders: 0, freeOrders: 0, addonOrders: 0, revenueCents: 0 }
 }
 
 function reachedStep1(row: Row): boolean {
@@ -192,12 +199,13 @@ export async function fetchSessions(since: Date): Promise<{ sessions: Stripe.Che
 }
 
 function sum(days: DayMetrics[]): PeriodTotals {
-  const t = { opens: 0, starts: 0, emails: 0, checkouts: 0, orders: 0, freeOrders: 0, addonOrders: 0, revenueCents: 0 }
+  const t = { opens: 0, starts: 0, emails: 0, checkouts: 0, testOpens: 0, orders: 0, freeOrders: 0, addonOrders: 0, revenueCents: 0 }
   for (const d of days) {
     t.opens += d.opens
     t.starts += d.starts
     t.emails += d.emails
     t.checkouts += d.checkouts
+    t.testOpens += d.testOpens
     t.orders += d.orders
     t.freeOrders += d.freeOrders
     t.addonOrders += d.addonOrders
@@ -250,7 +258,18 @@ export async function getSystemMetrics(): Promise<SystemMetrics> {
   const todayStart = new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate()))
   const since = new Date(todayStart.getTime() - (METRIC_DAYS - 1) * DAY_MS)
 
-  const [rows, stripeResult, openAddons] = await Promise.all([fetchRows(since), fetchSessions(since), fetchOpenAddons()])
+  const [rows, stripeResult, openAddons, testEmails] = await Promise.all([
+    fetchRows(since),
+    fetchSessions(since),
+    fetchOpenAddons(),
+    loadTestEmails(),
+  ])
+
+  // Visitors on one side, tests on the other. Delivery (further down) still looks at
+  // every paid row: a test order that fails is a real platform problem.
+  const testIds = findTests(rows, { emails: testEmails, freeSessions: freeSessionIds(stripeResult.sessions) })
+  const visitors = rows.filter((row) => !testIds.has(row.session_id))
+  const tests = rows.filter((row) => testIds.has(row.session_id))
 
   const byDate = new Map<string, DayMetrics>()
   for (let i = 0; i < METRIC_DAYS; i++) {
@@ -258,13 +277,17 @@ export async function getSystemMetrics(): Promise<SystemMetrics> {
     byDate.set(key, emptyDay(key))
   }
 
-  for (const row of rows) {
+  for (const row of visitors) {
     const day = byDate.get(dayKey(new Date(row.created_at)))
     if (!day) continue
     day.opens += 1
     if (reachedStep1(row)) day.starts += 1
     if (hasEmail(row)) day.emails += 1
     if (startedCheckout(row)) day.checkouts += 1
+  }
+  for (const row of tests) {
+    const day = byDate.get(dayKey(new Date(row.created_at)))
+    if (day) day.testOpens += 1
   }
 
   for (const session of stripeResult.sessions) {
@@ -282,7 +305,7 @@ export async function getSystemMetrics(): Promise<SystemMetrics> {
   const yesterday = days[days.length - 2]
 
   const weekStart = new Date(todayStart.getTime() - 6 * DAY_MS)
-  const weekRows = rows.filter((r) => new Date(r.created_at) >= weekStart)
+  const weekRows = visitors.filter((r) => new Date(r.created_at) >= weekStart)
 
   // Delivery: anything paid that is failed, or still not ready 20 minutes after its last change
   const deliveryIssues: DeliveryIssue[] = []

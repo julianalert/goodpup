@@ -45,6 +45,8 @@ node scripts/system/sys.mjs <command>
 | `brief <slug>` | Everything to start a run |
 | `metrics` | The business figures only |
 | `funnel --days 30` | The conversion funnel stage by stage, per quiz, source and landing page, with the owner's tests left out: where people are lost |
+| `opens --days 3`, `opens --day 2026-12-04` | The quizzes opened, one line each: when, how far it went, source, landing page, and whether it is a test (and why). `--tests` or `--visitors` to see one side only. The first thing to run when a day's figures look odd |
+| `emails --days 3` | Every email sent, read from the mail service: to whom (masked), subject, delivered or bounced. Then the abandoned-cart queue: who is waiting for which email, what is late, and the addresses the cron gave up on |
 | `orders --days 3` | Recent paid orders and whether plan and add-ons were delivered |
 | `voice --days 30` | What customers wrote in their own words: quiz free text, notes on training days, behaviour ratings |
 | `health` | Key pages of the live site (status, speed), fetched from where you run, and the delivery queue |
@@ -53,6 +55,8 @@ node scripts/system/sys.mjs <command>
 | `post <file.json>` | Write items |
 | `set <id> <status>` | Close something: `done`, `resolved`, `dismissed`, `archived` |
 | `mail-meeting <meeting-id>` | Chief of Staff only: emails a meeting's minutes to the owner, once per meeting (see `MEETING.md`) |
+
+**Look before you ask.** A spike, a drop, an email that did not go out, a row you cannot explain: `opens` and `emails` show the rows themselves. Ask the owner only for what no command can show (see "What you cannot see" in your skill), and say which command you ran first.
 
 You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table.
 

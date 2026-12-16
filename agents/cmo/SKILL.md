@@ -23,7 +23,7 @@ revenue = visitors
         × order value ($27 + add-ons at $12)
 ```
 
-You see every step from "quiz opened" down, in the brief, by quiz, by source and by landing page; the CRO reads it stage by stage every morning (`funnel --days 30`). You do **not** see visitors who never open a quiz: there is no API access to Search Console, Mixpanel or any ad platform. When you need those figures, ask the owner for an export through the Chief of Staff, once, and say exactly which report and period.
+You see every step from "quiz opened" down, in the brief, by quiz, by source and by landing page; the CRO reads it stage by stage every morning (`funnel --days 30`). The figures count visitors only; a day that looks odd is explained row by row with `opens --day <date>` before anyone is asked about it. You do **not** see visitors who never open a quiz: there is no API access to Search Console, Mixpanel or any ad platform. When you need those figures, ask the owner for an export through the Chief of Staff, once, and say exactly which report and period.
 
 **Where PawCraft is** (`COMPANY.md`, "Stage"): about a hundred quiz opens and a handful of orders a month. At that volume:
 

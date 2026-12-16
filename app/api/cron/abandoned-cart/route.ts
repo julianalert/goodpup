@@ -11,6 +11,7 @@ import { quizIdOf, type QuizId } from '@/lib/quizzes'
 import { LEASH_RECOVERY_SEQUENCE } from '@/lib/quizzes/leash-emails'
 import { PUPPY_RECOVERY_SEQUENCE } from '@/lib/quizzes/puppy-emails'
 import type { RecoveryEmailFn } from '@/lib/recovery-emails'
+import { isReservedAddress } from '@/lib/system/tests'
 
 // Each quiz has its own four emails, sent on the same schedule. A leash-quiz row
 // whose answers were never stored (before migration 009) reads as a general row,
@@ -19,6 +20,29 @@ const SEQUENCES: Record<QuizId, RecoveryEmailFn[]> = {
   general: RECOVERY_EMAIL_SEQUENCE,
   leash: LEASH_RECOVERY_SEQUENCE,
   puppy: PUPPY_RECOVERY_SEQUENCE,
+}
+
+type Supabase = ReturnType<typeof createServerClient>
+
+// Why the last attempt for a row did not send (migration 012), so the reason is in the
+// database, where the agents read it (`sys.mjs emails`), and not only in Vercel's logs.
+// `giveUp` also takes the row out of the sequence: without it, an address that can
+// never receive mail would be tried again every 15 minutes for ever.
+async function recordFailure(supabase: Supabase, sessionId: string, reason: string, giveUp: boolean) {
+  const patch: Record<string, unknown> = { recovery_error: `${new Date().toISOString().slice(0, 16)}Z ${reason}`.slice(0, 500) }
+  if (giveUp) patch.recovery_suppressed = true
+  const { error } = await supabase.from('submissions').update(patch).eq('session_id', sessionId)
+  // Before migration 012 the column does not exist: still stop trying a dead address
+  if (error && giveUp) {
+    await supabase.from('submissions').update({ recovery_suppressed: true }).eq('session_id', sessionId)
+  }
+}
+
+// Resend answers 422 "validation_error" when the request itself is wrong. Only a
+// message about the `to` field means this address will never work: anything else
+// (the sender, the domain, a quota) is ours to fix, and the row must stay in the queue.
+function isBadRecipient(error: { statusCode?: number | null; name?: string; message?: string }): boolean {
+  return error.statusCode === 422 && error.name === 'validation_error' && /[`'"]to[`'"]/.test(error.message ?? '')
 }
 
 // Vercel Cron sends `Authorization: Bearer <CRON_SECRET>` — we verify it.
@@ -84,6 +108,13 @@ export async function GET(req: NextRequest) {
       continue
     }
 
+    // example.com and the like: nobody receives mail there, and Resend refuses them
+    if (isReservedAddress(row.email)) {
+      await recordFailure(supabase, row.session_id, 'made-up address (reserved domain): nothing sent', true)
+      results.push({ session_id: row.session_id, emailIndex, outcome: 'gave_up_bad_address' })
+      continue
+    }
+
     const data: RecoveryEmailData = {
       sessionId:  row.session_id,
       dogName:    row.dog_name    ?? 'your dog',
@@ -112,7 +143,9 @@ export async function GET(req: NextRequest) {
 
       if (sendResult.error) {
         console.error(`[cron/abandoned-cart] Resend error for ${row.session_id}:`, sendResult.error)
-        results.push({ session_id: row.session_id, emailIndex, outcome: 'resend_error' })
+        const giveUp = isBadRecipient(sendResult.error)
+        await recordFailure(supabase, row.session_id, `Resend refused email ${emailIndex + 1}: ${sendResult.error.message}`, giveUp)
+        results.push({ session_id: row.session_id, emailIndex, outcome: giveUp ? 'gave_up_bad_address' : 'resend_error' })
         continue
       }
 
@@ -124,9 +157,16 @@ export async function GET(req: NextRequest) {
         .update({ recovery_emails_sent: emailIndex + 1 })
         .eq('session_id', row.session_id)
 
+      // An earlier attempt had failed and this one went through: forget the error.
+      // (Only set once migration 012 is run, so this never touches a missing column.)
+      if (row.recovery_error) {
+        await supabase.from('submissions').update({ recovery_error: null }).eq('session_id', row.session_id)
+      }
+
       results.push({ session_id: row.session_id, emailIndex, outcome: 'sent' })
     } catch (err) {
       console.error(`[cron/abandoned-cart] Unexpected error for ${row.session_id}:`, err)
+      await recordFailure(supabase, row.session_id, `email ${emailIndex + 1} failed: ${err instanceof Error ? err.message : 'unknown error'}`, false)
       results.push({ session_id: row.session_id, emailIndex, outcome: 'error' })
     }
   }

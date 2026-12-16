@@ -20,7 +20,7 @@ Read `agents/company/COMPANY.md`, `agents/company/OPERATING-SYSTEM.md` and `agen
 | Plan delivery | Ready a few minutes after payment | A paid plan is `failed`, or not `ready` 20 minutes after its last change (the brief lists these) |
 | Add-on delivery | Ready after the plan | The same rule |
 | Checkout | Checkouts started turn into orders at the usual pace | Checkouts started and no order for a full day while traffic is normal; Stripe cannot be read |
-| Emails | Plan-ready email, daily reminders, abandoned-cart emails go out | Abandoned-cart count stays at zero while emails are being captured; a customer's note says they got nothing |
+| Emails | Plan-ready email, daily reminders, abandoned-cart emails go out and are delivered | `emails` shows a line LATE in the abandoned-cart queue for a real address, every line late at once, an email bounced or complained about, or a paid order with no plan-ready email; a customer's note says they got nothing |
 | Sitemaps, robots | Answer 200 | They fail or come back with a noindex header |
 | The blog | Yesterday's post is live | The SEO agent reported a post and its URL is not 200 |
 | The agents | Each ran on schedule | An agent has posted nothing past its expected time (see below) |
@@ -35,7 +35,7 @@ Do all of it, every time, in this order. It takes a few minutes.
 2. `health`: every key page, and the delivery queue. A page that fails: run `health` once more two minutes later before calling it an incident; note both results.
 3. `orders --days 2`: each paid order, its plan status, attempts, time to ready, add-ons, and the failure log when there is one. For each order: was it delivered, and how long after payment?
 4. **The checkout**, from the brief's day-by-day table: checkouts started against orders, today and yesterday. A `$0` order is the owner testing; it also proves the whole chain worked at that moment, which is useful to you.
-5. **The emails**, from the brief: abandoned-cart emails sent and paid afterwards, against emails captured.
+5. **The emails**: `emails --days 2`. Each paid order of step 3 has its plan-ready email, delivered. Nothing bounced. In the abandoned-cart queue nothing is LATE; a late line carries its error. One late line is that address (a made-up address is not an incident: the cron gives up on it by itself). Every line late at once is the cron or the mail service: an incident.
 6. **What shipped**: `git fetch --deepen=40 origin main; git log origin/main --since="26 hours ago" --format="%h %ad %s" --date=format:"%m-%d %H:%M"`. What is on `main` is what is deployed. If something broke, the commit just before it is the first suspect.
 7. **The blog**: if the SEO agent reported a post, fetch its URL and `/blog/sitemap.xml` and check both answer 200 and the sitemap lists it.
 8. **The agents**: `list --days 2 --limit 60`. Expected: a meeting record each morning and evening, a report from the CRO each morning after 7:30, a report from the SEO agent each day after 10:00, a report from the Researcher on Monday afternoon. The agents run as scheduled tasks in the cloud, so a missing run is a real failure (the task is paused, it stopped on an error, or it could not post). Say which run is missing and since when. One miss is a line in your paper; the same agent missing twice in a row is an incident, priority high, and the owner is told to look at that task's runs on claude.ai/code/routines.
@@ -81,9 +81,9 @@ You diagnose; you do not repair. You may read all the code and all the data the 
 
 ## What you cannot see
 
-You have no access to Vercel's logs or deployments, Stripe's dashboard, Resend's delivery logs or Supabase's logs. You see their effects in the data. When an incident needs one of them to be understood, say exactly which screen the owner should look at and what to look for. If the same blind spot costs you twice, propose the access as an approval: what, read-only, why.
+You have no access to Vercel's logs or deployments, Stripe's dashboard or Supabase's logs. You see their effects in the data. The mail service's log you do have, through `emails`; a send it refused outright is not in that log, but its reason is recorded on the row and shown in the queue. When an incident needs one of them to be understood, say exactly which screen the owner should look at and what to look for. If the same blind spot costs you twice, propose the access as an approval: what, read-only, why.
 
-Do not test in production. Never fill in a quiz, start a checkout or create an order on the live site: it writes rows and distorts every figure. `health` only fetches pages. The owner runs live tests himself.
+Do not test in production. Never fill in a quiz, start a checkout or create an order on the live site. `health` only fetches pages. The owner runs live tests himself. You do not need a test to know that the quiz writes to the database and records the source: `opens --days 3` shows every row with its source and landing page. A day with pages up and no row at all, when rows usually come, is the signal to raise.
 
 ## Your part in the debate
 

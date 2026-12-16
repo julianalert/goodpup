@@ -17,6 +17,7 @@ import {
   type ItemType,
 } from './agents'
 import { buildMeetingEmail, ownerEmail, sendMeetingEmail } from './mail'
+import { emailsMarkdown, opensMarkdown } from './activity'
 import { funnelMarkdown } from './funnel'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
@@ -90,7 +91,7 @@ function change(now: number, before: number): string {
 // ── metrics ────────────────────────────────────────────────────────────────
 
 function periodLine(label: string, t: PeriodTotals): string {
-  return `| ${label} | ${money(t.revenueCents)} | ${t.orders} | ${t.freeOrders} | ${t.addonOrders} | ${t.opens} | ${t.starts} | ${t.emails} | ${t.checkouts} | ${pct(t.conversion)} |`
+  return `| ${label} | ${money(t.revenueCents)} | ${t.orders} | ${t.freeOrders} | ${t.addonOrders} | ${t.opens} | ${t.starts} | ${t.emails} | ${t.checkouts} | ${pct(t.conversion)} | ${t.testOpens} |`
 }
 
 function sourceTable(rows: SourceRow[]): string {
@@ -110,12 +111,15 @@ function metricsMarkdown(m: SystemMetrics): string {
     'Days are UTC. The funnel (opens, starts, emails, checkouts) is counted on the day the quiz was opened; ' +
       'orders and revenue on the day Stripe was paid. Revenue is what Stripe collected for PawCraft after promo codes, before refunds. ' +
       'A $0 order is the owner testing with a 100% promo code: it is never a sale. ' +
+      'Opens, starts, emails and checkouts count visitors only: quizzes opened as a test (utm_source=test, the owner\'s or a test inbox, ' +
+      'a made-up address, a $0 order, or no source within 10 minutes of one of those) are left out and counted in "Tests left out"; ' +
+      '`opens --tests` lists them with the reason. ' +
       `Today is a partial day (generated ${when(m.generatedAt)}).`,
   )
   if (m.stripeError) out.push(`\n**Stripe could not be read (${m.stripeError}): orders and revenue below are missing.**`)
   out.push('')
-  out.push('| Period | Revenue | Paid orders | $0 test orders | Add-ons bought later | Quiz opens | Starts | Emails | Checkouts | Paid orders / starts |')
-  out.push('|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|')
+  out.push('| Period | Revenue | Paid orders | $0 test orders | Add-ons bought later | Quiz opens | Starts | Emails | Checkouts | Paid orders / starts | Tests left out |')
+  out.push('|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|')
   const one = (label: string, d: SystemMetrics['today']) =>
     periodLine(label, { ...d, conversion: d.starts > 0 ? d.orders / d.starts : 0 })
   out.push(one(`Today (${m.today.date})`, m.today))
@@ -131,10 +135,10 @@ function metricsMarkdown(m: SystemMetrics): string {
   out.push('')
   out.push('### Day by day, last 14 days')
   out.push('')
-  out.push('| Day | Revenue | Orders | Opens | Starts | Emails | Checkouts |')
-  out.push('|---|---:|---:|---:|---:|---:|---:|')
+  out.push('| Day | Revenue | Orders | Opens | Starts | Emails | Checkouts | Tests left out |')
+  out.push('|---|---:|---:|---:|---:|---:|---:|---:|')
   for (const d of m.days.slice(-14)) {
-    out.push(`| ${d.date} | ${money(d.revenueCents)} | ${d.orders} | ${d.opens} | ${d.starts} | ${d.emails} | ${d.checkouts} |`)
+    out.push(`| ${d.date} | ${money(d.revenueCents)} | ${d.orders} | ${d.opens} | ${d.starts} | ${d.emails} | ${d.checkouts} | ${d.testOpens} |`)
   }
   out.push('')
   out.push('### Quizzes, last 7 days (by the day the quiz was opened)')
@@ -563,7 +567,7 @@ async function mailMeeting(args: string[]) {
 
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'funnel', 'orders', 'voice', 'health', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -577,6 +581,19 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
       const days = numberFlag(args, 'days', 30)
       if (days < 1 || days > 180) die('funnel: --days must be between 1 and 180')
       return print(await funnelMarkdown(Math.round(days)))
+    }
+    case 'opens': {
+      const day = flag(args, 'day')
+      if (day && (!/^\d{4}-\d{2}-\d{2}$/.test(day) || Number.isNaN(Date.parse(`${day}T00:00:00Z`)))) die('opens: --day is a UTC day written YYYY-MM-DD')
+      const days = numberFlag(args, 'days', 3)
+      if (days > 90) die('opens: --days is at most 90 (use --day for one day further back)')
+      const only = args.includes('--tests') ? 'tests' : args.includes('--visitors') ? 'visitors' : undefined
+      return print(await opensMarkdown({ day, days, only }))
+    }
+    case 'emails': {
+      const days = numberFlag(args, 'days', 3)
+      if (days > 30) die('emails: --days is at most 30')
+      return print(await emailsMarkdown(days))
     }
     case 'orders':
       return orders(args)

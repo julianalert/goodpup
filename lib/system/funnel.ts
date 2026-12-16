@@ -3,11 +3,13 @@
 // how far each one went, per quiz, per source and per landing page, and where
 // people are lost.
 //
-// The owner's own tests are left out, or they would read as real visitors:
-// rows opened with utm_source=test, and rows "paid" with a 100% promo code ($0).
+// Tests are left out, or they would read as real visitors: the rule is in
+// lib/system/tests.ts (utm_source=test, the owner's and test inboxes, made-up
+// addresses, plans "paid" $0 with a promo code, and untagged opens right next to one).
 import { createServerClient } from '../supabase'
 import { QUIZZES, QUIZ_IDS, quizIdOf, type QuizId } from '../quizzes'
 import { fetchSessions, sourceLabel } from './metrics'
+import { findTests, freeSessionIds, loadTestEmails } from './tests'
 
 const DAY_MS = 86_400_000
 
@@ -55,20 +57,23 @@ async function fetchRows(since: Date): Promise<Row[]> {
 
 // ── How far a row went ─────────────────────────────────────────────────────
 
-const reachedStep = (row: Row, step: number) => row.current_step >= step || row.status !== 'partial'
-const gaveEmail = (row: Row) => Boolean(row.email) || row.status !== 'partial'
-const startedCheckout = (row: Row) => Boolean(row.stripe_session_id) || row.status === 'paid'
-const paid = (row: Row) => row.status === 'paid'
+/** What it takes to say how far a row went */
+export type StageRow = Pick<Row, 'status' | 'current_step' | 'email' | 'stripe_session_id' | 'quiz'>
+
+const reachedStep = (row: StageRow, step: number) => row.current_step >= step || row.status !== 'partial'
+const gaveEmail = (row: StageRow) => Boolean(row.email) || row.status !== 'partial'
+const startedCheckout = (row: StageRow) => Boolean(row.stripe_session_id) || row.status === 'paid'
+const paid = (row: StageRow) => row.status === 'paid'
 
 interface Stage {
   label: string
-  reached: (row: Row) => boolean
+  reached: (row: StageRow) => boolean
 }
 
 function stagesOf(quiz: QuizId): Stage[] {
   return [
     { label: 'Quiz opened', reached: () => true },
-    ...QUIZZES[quiz].steps.map((label, i) => ({ label: `Step ${i + 1}: ${label}`, reached: (row: Row) => reachedStep(row, i + 1) })),
+    ...QUIZZES[quiz].steps.map((label, i) => ({ label: `Step ${i + 1}: ${label}`, reached: (row: StageRow) => reachedStep(row, i + 1) })),
     { label: 'Email given', reached: gaveEmail },
     { label: 'Checkout started', reached: startedCheckout },
     { label: 'Paid', reached: paid },
@@ -76,7 +81,7 @@ function stagesOf(quiz: QuizId): Stage[] {
 }
 
 /** The last stage a row reached, as a label */
-function stoppedAt(row: Row): string {
+export function stoppedAt(row: StageRow): string {
   const stages = stagesOf(quizIdOf(row))
   let last = stages[0].label
   for (const stage of stages) if (stage.reached(row)) last = stage.label
@@ -137,16 +142,10 @@ export async function funnelMarkdown(days: number): Promise<string> {
   const since = new Date(now.getTime() - days * DAY_MS)
   const before = new Date(now.getTime() - 2 * days * DAY_MS)
 
-  const [allRows, stripe] = await Promise.all([fetchRows(before), fetchSessions(before)])
+  const [allRows, stripe, testEmails] = await Promise.all([fetchRows(before), fetchSessions(before), loadTestEmails()])
 
-  // The owner's tests: opened with utm_source=test, or "paid" $0 with a 100% promo code
-  const freeSessions = new Set(
-    stripe.sessions
-      .filter((s) => (s.amount_total ?? 0) === 0 && s.metadata?.kind !== 'addon')
-      .map((s) => s.metadata?.session_id)
-      .filter((id): id is string => Boolean(id)),
-  )
-  const isTest = (row: Row) => row.utm_source?.trim().toLowerCase() === 'test' || freeSessions.has(row.session_id)
+  const testIds = findTests(allRows, { emails: testEmails, freeSessions: freeSessionIds(stripe.sessions) })
+  const isTest = (row: Row) => testIds.has(row.session_id)
   const real = allRows.filter((r) => !isTest(r))
   const rows = real.filter((r) => new Date(r.created_at) >= since)
   const prev = real.filter((r) => new Date(r.created_at) < since)
@@ -158,7 +157,8 @@ export async function funnelMarkdown(days: number): Promise<string> {
   out.push(
     `Quizzes opened from ${since.toISOString().slice(0, 16).replace('T', ' ')} to ${now.toISOString().slice(0, 16).replace('T', ' ')} UTC, ` +
       'followed to wherever each one went (a quiz opened in the window and paid later counts as paid). ' +
-      `${rows.length} quizzes opened by visitors. Left out: ${testsInWindow} of the owner's tests (utm_source=test, or paid $0 with a promo code).`,
+      `${rows.length} quizzes opened by visitors. Left out: ${testsInWindow} tests (utm_source=test, the owner's or a test inbox, a made-up address, paid $0 with a promo code, or no source within 10 minutes of one of those). ` +
+      '`opens --tests` lists them.',
   )
   if (stripe.error) {
     out.push('')

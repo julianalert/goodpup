@@ -12,6 +12,11 @@
  *   metrics [--json]          the business figures only
  *   funnel [--days 30]       the conversion funnel stage by stage: each quiz step, email, checkout,
  *                             paid; by source and landing page; where people are lost
+ *   opens [--days 3] [--day YYYY-MM-DD] [--tests | --visitors]
+ *                             the quizzes opened, one line each: when, how far it went, source,
+ *                             landing page, and whether it is a test. Explains a spike.
+ *   emails [--days 3]         every email sent (Resend's log), the abandoned-cart queue and
+ *                             what is late in it. No full address.
  *   orders [--days 3]         recent paid orders and whether each plan and add-on was delivered
  *   voice [--days 30]         what customers wrote in their own words. No names, no emails.
  *   health                    is the site up: key pages (checked from here), delivery queue
@@ -185,7 +190,7 @@ async function health() {
 async function main() {
   const [command, ...args] = process.argv.slice(2)
   if (!command || command === 'help' || command === '--help') {
-    console.log('commands: brief <agent> | metrics | funnel | orders | voice | health | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
+    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
     return
   }
   if (command === 'post') return post(args[0])
