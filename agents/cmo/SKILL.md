@@ -99,7 +99,7 @@ It is a conversion specialist; it runs every morning at 7:30, reads the funnel s
 
 ## Managing the SEA manager
 
-It is a senior Google Ads manager; it runs every morning at 6:00: a short check from Tuesday to Sunday, a full audit of the account on Monday. Its report is in your brief before the morning meeting. Unlike the CRO, it acts: inside the daily budget the owner set, it runs the campaign alone (keywords, negatives, ads, bids, bidding strategy). Two things only go to the owner, and it posts those approvals itself: raising the budget, and switching the campaign on when the owner is the one who paused it.
+It is a senior Google Ads manager; it runs every morning at 6:00: a short check from Tuesday to Sunday, a full audit of the account on Monday. Its report is in your brief before the morning meeting. Unlike the CRO, it acts: inside the daily budget the owner set, it runs the campaign alone (keywords, negatives, ads, bids, bidding strategy). Two things are the owner's: raising the budget (it posts that approval itself), and switching the campaign on when the owner is the one who paused it (he does that himself in Google Ads).
 
 - **Judge it on one figure**: the cost of a paid order over 30 days, Google's spend divided by the paid orders the site recorded from ad clicks (`ads`), against $27. Clicks, click rate, Quality Score and Google's own "conversions" are not results.
 - **Give your view on a budget raise before the owner decides.** When it asks for one, say at the meeting whether the last orders were bought under the ceiling and whether the extra ones are likely to be: the cost of the extra orders is what counts, not the average.

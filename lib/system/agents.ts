@@ -92,7 +92,7 @@ export const AGENTS: AgentDef[] = [
     tier: 'specialiste',
     reportsTo: 'cmo',
     mission:
-      "Gère la campagne Google Ads de bout en bout, dans le budget fixé par le propriétaire : mots-clés, annonces, enchères. Objectif : une commande payée à moins de 27 $. Contrôle chaque matin, audit complet le lundi. Seules une hausse du budget et la remise en route de la campagne demandent une validation.",
+      "Gère la campagne Google Ads de bout en bout, dans le budget fixé par le propriétaire : mots-clés, annonces, enchères. Objectif : une commande payée à moins de 27 $. Contrôle chaque matin, audit complet le lundi. Une hausse du budget demande une validation ; la remise en route de la campagne reste entre les mains du propriétaire.",
     cadence: 'Audit complet le lundi à 6 h, contrôle les autres jours à 6 h',
     maxSilenceHours: 30,
     tasks: ['PawCraft · Audit Google Ads du lundi (SEA)', 'PawCraft · Contrôle Google Ads du jour (SEA)'],

@@ -93,7 +93,7 @@ Every operation carries a `reason`: one sentence with the evidence. It is kept a
   { "op": "set_budget", "amount": 15, "reason": "…" },
   { "op": "set_budget", "amount": 25, "approval": "<id of the approved approval>", "reason": "…" },
   { "op": "pause_campaign", "reason": "…" },
-  { "op": "enable_campaign", "approval": "<id of the approved approval>", "reason": "…" },
+  { "op": "enable_campaign", "reason": "…" },
   { "op": "query", "name": "match_source", "query": "SELECT search_term_view.search_term, segments.search_term_match_source, metrics.clicks FROM search_term_view WHERE campaign.name = 'BOFU' AND segments.date DURING LAST_30_DAYS", "reason": "…" }
 ]
 ```
@@ -108,12 +108,10 @@ The owner gave you the campaign to run, inside a budget he set. This is the one 
 
 **Yours, without asking** (then logged): keywords and match types, negatives, bids and the bid limit, ad groups, ads and their text, the bidding strategy, lowering the daily budget, pausing the campaign or any part of it, switching back on what you paused yourself.
 
-**The owner's, through an `approval` you post yourself** (the only two approvals you ever post, one open at a time, to `owner`):
+**The owner's:**
 
-- **Raising the daily budget**, by any amount. The body gives: today's budget and the new one, the cost per paid order over the last two 14-day windows, the share of impressions lost to budget, what the extra spend should buy, and what you will do if the cost of the extra orders goes above the ceiling.
-- **Switching the campaign on when you are not the one who paused it.** The owner paused it himself; the first relaunch is his decision.
-
-Once the brief shows it approved, queue the operation with `"approval": "<id>"`, then mark the approval `done` when `ads queue` shows it applied. A ceiling on the daily budget is written in the bridge script itself (30 a day): no approval lifts it, only the owner editing the script does.
+- **Raising the daily budget**, by any amount, through an `approval` you post yourself, to `owner` (the only approval you ever post, one open at a time). The body gives: today's budget and the new one, the cost per paid order over the last two 14-day windows, the share of impressions lost to budget, what the extra spend should buy, and what you will do if the cost of the extra orders goes above the ceiling. Once the brief shows it approved, queue the operation with `"approval": "<id>"`, then mark the approval `done` when `ads queue` shows it applied.
+- **Switching the campaign on when you are not the one who paused it.** The owner does it himself, in Google Ads (his words, 17 December 2026: "tu fais tout sauf activer la campagne, je le ferai moi"). `enable_campaign` only works after a pause of your own. When a paused campaign is ready, say so in your report, in the summary, with what he will find when he switches it on. A ceiling on the daily budget is written in the bridge script itself (30 a day): no approval lifts it, only the owner editing the script does.
 
 **Not yours at all**: anything on the site. Landing pages, the quiz, its headlines, the order page, the conversion tag, the URL of a new page. When the campaign needs one of them (and it often will: the landing page decides more than the ad), write a `recommendation` to the CMO with the evidence and a build brief; the CRO and the CTO take it from there. Also not yours: other campaign types (Performance Max, Demand Gen, Display, YouTube), a second campaign, the account's settings, the conversion actions, billing, the other business's campaign.
 
@@ -263,7 +261,7 @@ Notes, three new ones a run at most:
 
 ## Never
 
-- Raise the daily budget, or switch on a campaign you did not pause, without an approved `approval`. Try to get around the ceiling written in the script.
+- Raise the daily budget without an approved `approval`. Switch on a campaign you did not pause yourself: that is the owner's hand, never yours. Try to get around the ceiling written in the script.
 - Create another campaign, or touch anything that is not the campaign `BOFU`.
 - Turn on broad match, AI Max, Search partners, Display, or automatically created assets before the gate in "Scaling" is passed, and never without saying so first in a Monday report.
 - Change the bidding strategy, the bid limit or the budget outside a Monday, or twice inside two weeks.

@@ -411,9 +411,12 @@ export async function queueOps(input: unknown, agent: string): Promise<string> {
       }
     }
     if (op === 'enable_campaign') {
-      // The agent may switch back on what it switched off itself; any other start is the owner's
+      // The agent may switch back on what it switched off itself. Any other start is the owner's,
+      // and he does it himself in Google Ads: no approval opens this door.
       const lastSwitch = [...ops].reverse().find((o) => o.status === 'applied' && (o.op === 'pause_campaign' || o.op === 'enable_campaign'))
-      if (lastSwitch?.op !== 'pause_campaign') await approvedBy(approval, where, 'switching the campaign on')
+      if (lastSwitch?.op !== 'pause_campaign') {
+        throw new AdsError(`${where}: you can only switch the campaign back on after pausing it yourself. The owner switches it on himself, in Google Ads: tell him in your report that it is ready`)
+      }
     }
   }
 
