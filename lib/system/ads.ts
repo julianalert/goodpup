@@ -120,6 +120,10 @@ function buildQueries(now: Date): { name: string; query: string }[] {
     { name: 'campaign_ai_max', query: `SELECT campaign.id, campaign.ai_max_setting.enable_ai_max FROM campaign WHERE ${C}` },
     { name: 'campaign_goals', query: `SELECT campaign.id, campaign.selective_optimization.conversion_actions FROM campaign WHERE ${C}` },
     {
+      name: 'campaign_conversion_goals',
+      query: `SELECT campaign.name, campaign_conversion_goal.category, campaign_conversion_goal.origin, campaign_conversion_goal.biddable FROM campaign_conversion_goal WHERE ${C}`,
+    },
+    {
       name: 'campaign_daily',
       query:
         `SELECT segments.date, ${M}, metrics.all_conversions, metrics.search_impression_share, metrics.search_budget_lost_impression_share, metrics.search_rank_lost_impression_share, ` +
@@ -172,7 +176,7 @@ function buildQueries(now: Date): { name: string; query: string }[] {
       name: 'campaign_assets',
       query:
         'SELECT campaign_asset.field_type, campaign_asset.status, asset.type, asset.name, asset.final_urls, asset.sitelink_asset.link_text, asset.sitelink_asset.description1, asset.sitelink_asset.description2, ' +
-        `asset.callout_asset.callout_text, asset.structured_snippet_asset.header, asset.structured_snippet_asset.values FROM campaign_asset WHERE ${C} AND campaign_asset.status != 'REMOVED'`,
+        `asset.callout_asset.callout_text, asset.structured_snippet_asset.header, asset.structured_snippet_asset.values, campaign.name FROM campaign_asset WHERE ${C} AND campaign_asset.status != 'REMOVED'`,
     },
     {
       name: 'conversion_actions',
@@ -188,14 +192,14 @@ function buildQueries(now: Date): { name: string; query: string }[] {
     },
     { name: 'devices_30d', query: `SELECT segments.device, ${M} FROM campaign WHERE ${C} AND ${between(30)}` },
     { name: 'hours_30d', query: `SELECT segments.day_of_week, segments.hour, ${M} FROM campaign WHERE ${C} AND ${between(30)}` },
-    { name: 'regions_30d', query: `SELECT segments.geo_target_region, geographic_view.location_type, ${M} FROM geographic_view WHERE ${C} AND ${between(30)}` },
+    { name: 'regions_30d', query: `SELECT segments.geo_target_region, geographic_view.location_type, ${M}, campaign.name FROM geographic_view WHERE ${C} AND ${between(30)}` },
     {
       name: 'us_states',
       query: "SELECT geo_target_constant.resource_name, geo_target_constant.name FROM geo_target_constant WHERE geo_target_constant.country_code = 'US' AND geo_target_constant.target_type = 'State'",
     },
     {
       name: 'landing_pages_30d',
-      query: `SELECT landing_page_view.unexpanded_final_url, metrics.impressions, metrics.clicks, metrics.cost_micros, metrics.mobile_friendly_clicks_percentage, metrics.speed_score FROM landing_page_view WHERE ${C} AND ${between(30)}`,
+      query: `SELECT landing_page_view.unexpanded_final_url, metrics.impressions, metrics.clicks, metrics.cost_micros, metrics.mobile_friendly_clicks_percentage, metrics.speed_score, campaign.name FROM landing_page_view WHERE ${C} AND ${between(30)}`,
     },
     {
       name: 'changes',
@@ -889,6 +893,8 @@ function keywordsView(snapshot: Snapshot, args: string[], site: PaidRow[]): stri
     })
     .sort((a, b) => b.t.cost - a.t.cost || b.t.impressions - a.t.impressions)
 
+  // A keyword's own bid only counts under Manual CPC; otherwise Google sets the bid, under the campaign's limit
+  const manualBids = str(first(snapshot, 'campaign')?.['campaign.bidding_strategy_type']) === 'MANUAL_CPC'
   const out = [`# Google Ads: keywords, last ${days} days`, '', ...freshness(snapshot)]
   out.push(
     'Quality Score is a diagnosis, shown only when a keyword has enough exact-match impressions. The site columns count quizzes whose `utm_term` is the keyword ' +
@@ -903,7 +909,7 @@ function keywordsView(snapshot: Snapshot, args: string[], site: PaidRow[]): stri
         str(k['ad_group.name']),
         str(k['ad_group_criterion.status']) + (str(k['ad_group_criterion.approval_status']) && str(k['ad_group_criterion.approval_status']) !== 'APPROVED' ? ` (${str(k['ad_group_criterion.approval_status'])})` : ''),
         q && q['ad_group_criterion.quality_info.quality_score'] ? str(q['ad_group_criterion.quality_info.quality_score']) : '—',
-        money(micros(k['ad_group_criterion.cpc_bid_micros']) ?? micros(k['ad_group_criterion.effective_cpc_bid_micros']), currency),
+        manualBids ? money(micros(k['ad_group_criterion.cpc_bid_micros']) ?? micros(k['ad_group_criterion.effective_cpc_bid_micros']), currency) : 'auto',
         q ? money(micros(q['ad_group_criterion.position_estimates.first_page_cpc_micros']), currency) : '—',
         t.impressions, t.clicks, pct(t.clicks, t.impressions), per(t.cost, t.clicks, currency), money(t.cost, currency), t.conversions.toFixed(1), s.starts, s.paid,
       ]),
@@ -1091,7 +1097,13 @@ async function conversionsView(snapshot: Snapshot): Promise<string[]> {
     ),
   )
   const selected = goals?.['campaign.selective_optimization.conversion_actions']
-  out.push(`The campaign bids on: ${Array.isArray(selected) && selected.length ? `its own selection, ${selected.join(', ')}` : "the account's default goals (or the table could not be read)"}.`, '')
+  const biddable = rowsOf(snapshot, 'campaign_conversion_goals').filter((g) => g['campaign_conversion_goal.biddable'] === true || g['campaign_conversion_goal.biddable'] === 'true')
+  const goalLine = Array.isArray(selected) && selected.length
+    ? `its own selection of actions, ${selected.join(', ')}`
+    : biddable.length
+      ? `these goals (category / origin): ${biddable.map((g) => `${str(g['campaign_conversion_goal.category'])} / ${str(g['campaign_conversion_goal.origin'])}`).join(', ')}`
+      : 'not read (the goals table is empty or could not be read)'
+  out.push(`The campaign bids on: ${goalLine}. Only PURCHASE should be there: a lead or contact goal in this list belongs to the other business and would feed bidding with its conversions.`, '')
 
   out.push('## Conversions Google recorded, last 60 days', '')
   const byDay = rowsOf(snapshot, 'conversions_daily').filter((row) => num(row['metrics.all_conversions']) > 0)
@@ -1205,8 +1217,9 @@ async function funnelView(snapshot: Snapshot | null, args: string[]): Promise<st
 async function changesView(snapshot: Snapshot): Promise<string[]> {
   const campaign = str(first(snapshot, 'campaign')?.['campaign.resource_name'])
   const out = ['# Google Ads: what changed, last 14 days', '', ...freshness(snapshot)]
-  out.push('Every change made in the account to this campaign, whoever made it: the owner in the interface (GOOGLE_ADS_WEB_CLIENT), the bridge script (GOOGLE_ADS_SCRIPTS), or Google itself (recommendations applied automatically).', '')
-  const events = rowsOf(snapshot, 'changes').filter((e) => !campaign || !e['change_event.campaign'] || str(e['change_event.campaign']) === campaign)
+  out.push('Every change made to this campaign, whoever made it (changes to account-level assets are not listed): the owner in the interface (GOOGLE_ADS_WEB_CLIENT), the bridge script (GOOGLE_ADS_SCRIPTS), or Google itself (recommendations applied automatically).', '')
+  // Only what names this campaign: the account also holds another business's campaign and assets
+  const events = rowsOf(snapshot, 'changes').filter((e) => campaign && str(e['change_event.campaign']) === campaign)
   out.push(
     ...table(
       ['When (account time)', 'What', 'Operation', 'By', 'Fields'],
@@ -1214,7 +1227,7 @@ async function changesView(snapshot: Snapshot): Promise<string[]> {
       5,
     ),
   )
-  const recommendations = rowsOf(snapshot, 'recommendations').filter((r) => (!campaign || !r['recommendation.campaign'] || str(r['recommendation.campaign']) === campaign) && r['recommendation.dismissed'] !== true)
+  const recommendations = rowsOf(snapshot, 'recommendations').filter((r) => campaign && str(r['recommendation.campaign']) === campaign && r['recommendation.dismissed'] !== true)
   const kinds = new Map<string, number>()
   for (const r of recommendations) kinds.set(str(r['recommendation.type']), (kinds.get(str(r['recommendation.type'])) ?? 0) + 1)
   out.push(`## Google's open recommendations: ${recommendations.length}`, '')
