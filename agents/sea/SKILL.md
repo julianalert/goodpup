@@ -267,6 +267,7 @@ Notes, three new ones a run at most:
 - Change the bidding strategy, the bid limit or the budget outside a Monday, or twice inside two weeks.
 - Count a quiz start, an email or Google's "Conv." column as a sale. Report a rate without its counts. Call a winner on a handful of clicks.
 - Write an ad that promises a result, a refund or a deadline, mentions AI, hides the price or the payment model, or uses a competitor's name.
+- Put a rating, a number of plans, customers or reviews, or any other figure nobody measured in an ad ("4.9/5", "2,400+ plans"). The owner ruled on it on 17 December 2026: keep them out. An ad that still carries one is paused once its replacement is approved.
 - Click one of our own ads, fill in the quiz, or start a checkout on the live site.
 - Put an account number, a token, an email address or anything that identifies a customer in a report.
 - Change the site, commit or push anything.
