@@ -9,14 +9,14 @@ export interface AgentDef {
   slug: string
   /** Short name shown everywhere */
   name: string
-  /** One-line job title, in French (the dashboard's language) */
+  /** One-line job title */
   role: string
   tier: 'direction' | 'specialiste'
   /** Slug of the boss, or 'owner' */
   reportsTo: string
-  /** What the agent is for, in French */
+  /** What the agent is for */
   mission: string
-  /** When it works, in French */
+  /** When it works */
   cadence: string
   /** Hours without any item after which the dashboard calls the agent late */
   maxSilenceHours: number
@@ -28,86 +28,86 @@ export const AGENTS: AgentDef[] = [
   {
     slug: 'chief-of-staff',
     name: 'Chief of Staff',
-    role: 'Co-CEO, stratégie et pilotage',
+    role: 'Co-CEO, strategy and steering',
     tier: 'direction',
     reportsTo: OWNER,
     mission:
-      "Dirige les agents. Lit tous les chiffres et tous les signaux qualitatifs, préside les deux réunions quotidiennes, tranche, et remet chaque soir le rapport complet de la journée.",
-    cadence: 'Réunions à 8 h 30 et 18 h 30, rapport du jour après la réunion du soir',
+      'Leads the agents. Reads every figure and every qualitative signal, chairs the two daily meetings, settles questions, and hands in the full report of the day every evening.',
+    cadence: 'Meetings at 8:30 and 18:30, daily report after the evening meeting',
     maxSilenceHours: 20,
-    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
+    tasks: ['PawCraft · Morning leadership meeting', 'PawCraft · Evening leadership meeting'],
   },
   {
     slug: 'cmo',
     name: 'CMO',
-    role: 'Growth, revenu et acquisition',
+    role: 'Growth, revenue and acquisition',
     tier: 'direction',
     reportsTo: 'chief-of-staff',
     mission:
-      "Faire plus de revenu que la veille en restant rentable (l'entreprise est bootstrappée). Pilote l'acquisition, la conversion du quiz et les agents marketing.",
-    cadence: 'Participe aux deux réunions quotidiennes',
+      'Make more revenue than the day before while staying profitable (the company is bootstrapped). Runs acquisition, quiz conversion and the marketing agents.',
+    cadence: 'Takes part in the two daily meetings',
     maxSilenceHours: 20,
-    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
+    tasks: ['PawCraft · Morning leadership meeting', 'PawCraft · Evening leadership meeting'],
   },
   {
     slug: 'cto',
     name: 'CTO',
-    role: 'Fiabilité de la plateforme et livraison',
+    role: 'Platform reliability and delivery',
     tier: 'direction',
     reportsTo: 'chief-of-staff',
     mission:
-      "S'assure chaque jour que le site fonctionne et que chaque client reçoit ce qu'il a payé : incidents, plans en échec, e-mails, paiement, tâches planifiées.",
-    cadence: 'Participe aux deux réunions quotidiennes, contrôle la plateforme avant chacune',
+      'Makes sure every day that the site works and that every customer gets what they paid for: incidents, failed plans, emails, payment, scheduled tasks.',
+    cadence: 'Takes part in the two daily meetings, checks the platform before each',
     maxSilenceHours: 20,
-    tasks: ['PawCraft · Réunion de direction du matin', 'PawCraft · Réunion de direction du soir'],
+    tasks: ['PawCraft · Morning leadership meeting', 'PawCraft · Evening leadership meeting'],
   },
   {
     slug: 'seo',
     name: 'SEO / GEO',
-    role: 'Croissance organique (Google et moteurs IA)',
+    role: 'Organic growth (Google and AI engines)',
     tier: 'specialiste',
     reportsTo: 'cmo',
     mission:
-      "Senior SEO, 15 ans de métier. Publie un article par jour, cherche chaque jour de nouvelles opportunités et fait grandir le trafic organique.",
-    cadence: 'Chaque jour à 10 h',
+      'Senior SEO, 15 years in the trade. Publishes one post a day, looks for new opportunities every day and grows organic traffic.',
+    cadence: 'Every day at 10:00',
     maxSilenceHours: 30,
     tasks: ['PawCraft daily blog post'],
   },
   {
     slug: 'cro',
     name: 'CRO',
-    role: "Conversion de l'entonnoir (quiz, commande, paiement)",
+    role: 'Funnel conversion (quiz, order, payment)',
     tier: 'specialiste',
     reportsTo: 'cmo',
     mission:
-      "Analyse chaque matin l'entonnoir de conversion étape par étape, repère où l'on perd des visiteurs et pourquoi, et recommande quoi travailler en premier. Pour l'instant il recommande, il ne modifie rien.",
-    cadence: 'Chaque matin à 7 h 30, avant la réunion de direction',
+      'Analyses the conversion funnel step by step every morning, finds where visitors are lost and why, and recommends what to work on first. For now it recommends; it changes nothing.',
+    cadence: 'Every morning at 7:30, before the leadership meeting',
     maxSilenceHours: 30,
-    tasks: ["PawCraft · Analyse de l'entonnoir (CRO)"],
+    tasks: ['PawCraft · Funnel analysis (CRO)'],
   },
   {
     slug: 'sea',
     name: 'SEA Manager',
-    role: 'Google Ads (campagne Search)',
+    role: 'Google Ads (Search campaign)',
     tier: 'specialiste',
     reportsTo: 'cmo',
     mission:
-      "Gère la campagne Google Ads de bout en bout, dans le budget fixé par le propriétaire : mots-clés, annonces, enchères. Objectif : une commande payée à moins de 27 $. Contrôle chaque matin, audit complet le lundi. Une hausse du budget demande une validation ; la remise en route de la campagne reste entre les mains du propriétaire.",
-    cadence: 'Audit complet le lundi à 6 h, contrôle les autres jours à 6 h',
+      "Runs the Google Ads campaign end to end, within the budget the owner set: keywords, ads, bids. Goal: a paid order for under $27. A check every morning, a full audit on Mondays. A budget increase needs approval; switching the campaign back on stays in the owner's hands.",
+    cadence: 'Full audit on Monday at 6:00, a check on the other days at 6:00',
     maxSilenceHours: 30,
-    tasks: ['PawCraft · Audit Google Ads du lundi (SEA)', 'PawCraft · Contrôle Google Ads du jour (SEA)'],
+    tasks: ['PawCraft · Monday Google Ads audit (SEA)', 'PawCraft · Daily Google Ads check (SEA)'],
   },
   {
     slug: 'researcher',
     name: 'Researcher',
-    role: 'Recherche utilisateurs et opportunités produit',
+    role: 'User research and product opportunities',
     tier: 'specialiste',
     reportsTo: 'chief-of-staff',
     mission:
-      "Chaque semaine, une recherche approfondie à partir des besoins réels des utilisateurs : nouvelles opportunités de produit, ce qu'il faut améliorer.",
-    cadence: 'Chaque lundi à 14 h',
+      'Every week, an in-depth study built on the real needs of users: new product opportunities, what to improve.',
+    cadence: 'Every Monday at 14:00',
     maxSilenceHours: 24 * 8,
-    tasks: ['PawCraft · Recherche de la semaine'],
+    tasks: ['PawCraft · Weekly research'],
   },
 ]
 
@@ -119,7 +119,7 @@ export function getAgent(slug: string): AgentDef | undefined {
 
 /** Display name of an author or recipient: an agent, the owner, or the slug itself */
 export function agentName(slug: string | null | undefined): string {
-  if (!slug) return 'Tous'
+  if (!slug) return 'All'
   if (slug === OWNER) return 'Julien'
   return getAgent(slug)?.name ?? slug
 }
@@ -148,17 +148,17 @@ export function isItemType(value: unknown): value is ItemType {
   return typeof value === 'string' && (ITEM_TYPES as readonly string[]).includes(value)
 }
 
-/** French labels for the dashboard */
+/** Labels for the dashboard */
 export const TYPE_LABELS: Record<ItemType, { one: string; many: string }> = {
-  report: { one: 'Rapport', many: 'Rapports' },
-  meeting: { one: 'Réunion', many: 'Réunions' },
-  decision: { one: 'Décision', many: 'Décisions' },
-  action: { one: 'Action autonome', many: 'Actions autonomes' },
-  recommendation: { one: 'Recommandation', many: 'Recommandations' },
-  approval: { one: 'À valider', many: 'Validations' },
+  report: { one: 'Report', many: 'Reports' },
+  meeting: { one: 'Meeting', many: 'Meetings' },
+  decision: { one: 'Decision', many: 'Decisions' },
+  action: { one: 'Autonomous action', many: 'Autonomous actions' },
+  recommendation: { one: 'Recommendation', many: 'Recommendations' },
+  approval: { one: 'To approve', many: 'Approvals' },
   incident: { one: 'Incident', many: 'Incidents' },
-  directive: { one: 'Consigne', many: 'Consignes' },
-  note: { one: 'Mémoire', many: 'Mémoire' },
+  directive: { one: 'Directive', many: 'Directives' },
+  note: { one: 'Memory', many: 'Memory' },
 }
 
 /** The status a new item of each type starts with */
@@ -188,24 +188,24 @@ export const ALLOWED_STATUS: Record<ItemType, string[]> = {
 }
 
 export const STATUS_LABELS: Record<string, string> = {
-  logged: 'Consigné',
-  pending: 'En attente',
-  approved: 'Approuvé',
-  rejected: 'Refusé',
-  done: 'Fait',
-  open: 'Ouvert',
-  resolved: 'Résolu',
-  dismissed: 'Écarté',
-  active: 'Actif',
-  archived: 'Archivé',
+  logged: 'Logged',
+  pending: 'Pending',
+  approved: 'Approved',
+  rejected: 'Rejected',
+  done: 'Done',
+  open: 'Open',
+  resolved: 'Resolved',
+  dismissed: 'Dismissed',
+  active: 'Active',
+  archived: 'Archived',
 }
 
 export const PRIORITIES = ['low', 'normal', 'high', 'urgent'] as const
 export type Priority = (typeof PRIORITIES)[number]
 
 export const PRIORITY_LABELS: Record<Priority, string> = {
-  low: 'Basse',
-  normal: 'Normale',
-  high: 'Haute',
-  urgent: 'Urgente',
+  low: 'Low',
+  normal: 'Normal',
+  high: 'High',
+  urgent: 'Urgent',
 }

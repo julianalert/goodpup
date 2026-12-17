@@ -19,7 +19,7 @@ Julian (owner)
 |---|---|---|
 | `company/COMPANY.md` | What the company is, what it sells, what the owner has decided | Every agent, every run |
 | `company/OPERATING-SYSTEM.md` | How any agent works: the run, the tools, what it may do, how it writes to the dashboard | Every agent, every run |
-| `company/MEETING.md` | The two daily direction meetings, the record, the email to the owner | Chief of Staff, CMO, CTO |
+| `company/MEETING.md` | The two daily leadership meetings, the record, the email to the owner | Chief of Staff, CMO, CTO |
 | `<slug>/SKILL.md` | One agent's own job and expertise | That agent. Shown on its page in the dashboard |
 | `sea/PLAYBOOK.md` | The research behind the SEA manager's rules: low-budget Google Ads, with sources (December 2026) | The SEA manager, on Mondays |
 
@@ -31,13 +31,13 @@ Each agent is a **cloud scheduled task** (claude.ai/code/routines, environment "
 
 | Task | When | Who |
 |---|---|---|
-| PawCraft · Audit Google Ads du lundi (SEA) | Monday, 6:00 | SEA Manager |
-| PawCraft · Contrôle Google Ads du jour (SEA) | Tuesday to Sunday, 6:00 | SEA Manager |
-| PawCraft · Analyse de l'entonnoir (CRO) | Every day, 7:30 | CRO |
-| PawCraft · Réunion de direction du matin | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
+| PawCraft · Monday Google Ads audit (SEA) | Monday, 6:00 | SEA Manager |
+| PawCraft · Daily Google Ads check (SEA) | Tuesday to Sunday, 6:00 | SEA Manager |
+| PawCraft · Funnel analysis (CRO) | Every day, 7:30 | CRO |
+| PawCraft · Morning leadership meeting | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
 | PawCraft daily blog post | Every day, 10:00 | SEO / GEO |
-| PawCraft · Recherche de la semaine | Monday, 14:00 | Researcher |
-| PawCraft · Réunion de direction du soir | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
+| PawCraft · Weekly research | Monday, 14:00 | Researcher |
+| PawCraft · Evening leadership meeting | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
 
 After each meeting the Chief of Staff emails the minutes to the owner. The address is not in the repository: it is the `SYSTEM_OWNER_EMAIL` variable of the site, or the `owner_email` setting stored with the dashboard's data.
 

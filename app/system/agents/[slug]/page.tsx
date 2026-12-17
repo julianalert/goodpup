@@ -49,7 +49,7 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
         <div className={s.pageHeadText}>
           <h1 className={s.pageTitle}>{agent.name}</h1>
           <p className={s.pageLead}>
-            {agent.role} · rend compte à {agentName(agent.reportsTo)}
+            {agent.role} · reports to {agentName(agent.reportsTo)}
           </p>
         </div>
         <div className={s.pageActions}>
@@ -63,25 +63,25 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
         <AgentWho agent={agent} size={72} />
         <p className={s.body}>{agent.mission}</p>
         <dl className={s.defList}>
-          <dt>Rend compte à</dt>
+          <dt>Reports to</dt>
           <dd>{agentName(agent.reportsTo)}</dd>
-          <dt>Dirige</dt>
+          <dt>Leads</dt>
           <dd>{reports.length ? reports.map((r) => r.name).join(' · ') : <span className={s.missing}>–</span>}</dd>
-          <dt>Rythme</dt>
+          <dt>Schedule</dt>
           <dd>{agent.cadence}</dd>
-          <dt>Tâches planifiées</dt>
+          <dt>Scheduled tasks</dt>
           <dd className={s.mono}>{agent.tasks.join(' · ')}</dd>
         </dl>
       </section>
 
       {result.ready && (
         <div className={s.grid2}>
-          <ListCard title="Ce qu'il a écrit" meta="40 derniers éléments">
-            <ItemRows items={result.value.items} base={base} empty="Rien pour l'instant." />
+          <ListCard title="What it wrote" meta="last 40 items">
+            <ItemRows items={result.value.items} base={base} empty="Nothing yet." />
           </ListCard>
-          <ListCard title="Sa mémoire" counter={result.value.notes.length ? `${result.value.notes.length}` : undefined} counterQuiet meta="relue au début de chaque passage">
+          <ListCard title="Its memory" counter={result.value.notes.length ? `${result.value.notes.length}` : undefined} counterQuiet meta="read again at the start of every run">
             {result.value.notes.length === 0 ? (
-              <p className={s.empty}>Aucune note pour l&apos;instant.</p>
+              <p className={s.empty}>No note yet.</p>
             ) : (
               <ul className={s.rows}>
                 {result.value.notes.map((note) => (
@@ -100,10 +100,10 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
 
       <section className={s.card}>
         <div className={s.cardHead}>
-          <h2 className={s.cardTitle}>Son skill</h2>
+          <h2 className={s.cardTitle}>Its skill</h2>
           <span className={s.mono}>agents/{agent.slug}/SKILL.md</span>
         </div>
-        {skill ? <Prose markdown={skill} /> : <p className={s.empty}>Fichier introuvable.</p>}
+        {skill ? <Prose markdown={skill} /> : <p className={s.empty}>File not found.</p>}
       </section>
     </Shell>
   )

@@ -9,7 +9,7 @@ const geistMono = Geist_Mono({ subsets: ['latin'], weight: ['400', '500'], varia
 // Private area: never indexed. robots.ts disallows /system, and next.config.ts and
 // proxy.ts send an X-Robots-Tag header for the whole area.
 export const metadata: Metadata = {
-  title: 'Système — PawCraft',
+  title: 'System — PawCraft',
   robots: {
     index: false,
     follow: false,

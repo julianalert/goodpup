@@ -32,7 +32,7 @@ const CHART_DAYS = 14
 
 async function loadSystem() {
   const since48h = new Date(Date.now() - 48 * HOUR_MS).toISOString()
-  const [pending, lastActivity, meetings, reports, actions, recommendations, incidents, consignes] = await Promise.all([
+  const [pending, lastActivity, meetings, reports, actions, recommendations, incidents, ownerDirectives] = await Promise.all([
     listItems({ types: ['approval'], statuses: ['pending'], limit: 20 }),
     lastActivityByAgent(),
     listItems({ types: ['meeting'], limit: 1 }),
@@ -44,7 +44,7 @@ async function loadSystem() {
   ])
   const meeting = meetings[0] ?? null
   const decisions = meeting ? await listItems({ types: ['decision'], parentId: meeting.id, limit: 20 }) : []
-  return { pending, lastActivity, meeting, decisions, report: reports[0] ?? null, actions, recommendations, incidents, consignes }
+  return { pending, lastActivity, meeting, decisions, report: reports[0] ?? null, actions, recommendations, incidents, ownerDirectives }
 }
 
 type SystemData = Awaited<ReturnType<typeof loadSystem>>
@@ -55,7 +55,7 @@ export default async function SituationPage() {
   const [metricsResult, system] = await Promise.all([
     getSystemMetrics().then(
       (value) => ({ value, error: null as string | null }),
-      (err) => ({ value: null as SystemMetrics | null, error: err instanceof Error ? err.message : 'Chiffres indisponibles' }),
+      (err) => ({ value: null as SystemMetrics | null, error: err instanceof Error ? err.message : 'Figures unavailable' }),
     ),
     trySystem(loadSystem),
   ])
@@ -66,45 +66,45 @@ export default async function SituationPage() {
 
   return (
     <Shell base={base} active="situation" pending={data?.pending.length ?? 0}>
-      <PageHead title="Situation" lead={`${fmtToday()} · ${teamLine(data)} · chiffres en direct, jours UTC`}>
+      <PageHead title="Situation" lead={`${fmtToday()} · ${teamLine(data)} · live figures, UTC days`}>
         <Link href={systemPath(base, '/journal')} className={s.btn}>
-          Ouvrir le journal
+          Open the journal
         </Link>
-        <a href="#consigne" className={`${s.btn} ${s.btnPrimary}`}>
-          Donner une consigne
+        <a href="#directive" className={`${s.btn} ${s.btnPrimary}`}>
+          Give a directive
         </a>
       </PageHead>
 
       {!system.ready && <NotReadyNotice />}
-      {metricsResult.error && <p className={s.errorBox}>Chiffres indisponibles · {metricsResult.error}</p>}
-      {metrics?.stripeError && <p className={s.errorBox}>Stripe ne répond pas ({metrics.stripeError}) · commandes et revenu manquent.</p>}
+      {metricsResult.error && <p className={s.errorBox}>Figures unavailable · {metricsResult.error}</p>}
+      {metrics?.stripeError && <p className={s.errorBox}>Stripe is not answering ({metrics.stripeError}) · orders and revenue are missing.</p>}
 
       {/* ── What needs the owner ── */}
-      {(data || (metrics && metrics.deliveryIssues.length > 0)) && <h2 className={s.sectionLabel}>À traiter</h2>}
+      {(data || (metrics && metrics.deliveryIssues.length > 0)) && <h2 className={s.sectionLabel}>Needs you</h2>}
 
       {data && (
         <ListCard
-          title="À valider"
-          counter={data.pending.length > 0 ? `${data.pending.length} en attente` : undefined}
-          link={{ href: systemPath(base, '/inbox'), label: 'Tout gérer' }}
+          title="To approve"
+          counter={data.pending.length > 0 ? `${data.pending.length} pending` : undefined}
+          link={{ href: systemPath(base, '/inbox'), label: 'Manage all' }}
         >
-          <ItemRows items={data.pending.slice(0, 5)} base={base} empty="Rien n'attend votre décision." showType={false} action="Décider" />
-          {data.pending.length > 5 && <p className={s.cardFoot}>+ {data.pending.length - 5} autres demandes</p>}
+          <ItemRows items={data.pending.slice(0, 5)} base={base} empty="Nothing is waiting for your decision." showType={false} action="Decide" />
+          {data.pending.length > 5 && <p className={s.cardFoot}>+ {data.pending.length - 5} more requests</p>}
         </ListCard>
       )}
 
       {data && data.incidents.length > 0 && (
         <ListCard
           title="Incidents"
-          counter={`${data.incidents.length} ouvert${data.incidents.length > 1 ? 's' : ''}`}
-          link={{ href: journal('incident'), label: 'Tous les incidents' }}
+          counter={`${data.incidents.length} open`}
+          link={{ href: journal('incident'), label: 'All incidents' }}
         >
-          <ItemRows items={data.incidents} base={base} empty="" showType={false} action="Vérifier" />
+          <ItemRows items={data.incidents} base={base} empty="" showType={false} action="Check" />
         </ListCard>
       )}
 
       {metrics && metrics.deliveryIssues.length > 0 && (
-        <ListCard title="Livraisons en échec ou en retard" counter={`${metrics.deliveryIssues.length} à vérifier`} meta="payé, pas livré après 20 min">
+        <ListCard title="Failed or late deliveries" counter={`${metrics.deliveryIssues.length} to check`} meta="paid, not delivered after 20 min">
           <ul className={s.rows}>
             {metrics.deliveryIssues.map((issue) => (
               <li key={`${issue.kind}-${issue.session_id}-${issue.what}`} className={s.row}>
@@ -115,9 +115,9 @@ export default async function SituationPage() {
                 <div className={s.rowSide}>
                   <span className={`${s.status} ${s.statusWarn}`}>
                     <span className={`${s.dot} ${s.dotWarn}`} aria-hidden="true" />
-                    {issue.status} · {issue.attempts} essai{issue.attempts > 1 ? 's' : ''}
+                    {issue.status} · {issue.attempts} attempt{issue.attempts === 1 ? '' : 's'}
                   </span>
-                  <span>depuis le {fmtDateTime(issue.since)}</span>
+                  <span>since {fmtDateTime(issue.since)}</span>
                   <span className={s.mono}>{issue.session_id.slice(0, 8)}</span>
                 </div>
               </li>
@@ -129,7 +129,7 @@ export default async function SituationPage() {
       {/* ── The figures, live ── */}
       {metrics && (
         <>
-          <h2 className={s.sectionLabel}>Chiffres</h2>
+          <h2 className={s.sectionLabel}>Figures</h2>
           <Figures metrics={metrics} />
         </>
       )}
@@ -137,14 +137,14 @@ export default async function SituationPage() {
       {/* ── What the agents said and did ── */}
       {data && (
         <>
-          <h2 className={s.sectionLabel}>Les agents</h2>
+          <h2 className={s.sectionLabel}>The agents</h2>
           <div className={s.grid2}>
             <section className={s.card}>
               <div className={s.cardHead}>
-                <h3 className={s.cardTitle}>Dernière réunion</h3>
+                <h3 className={s.cardTitle}>Latest meeting</h3>
                 {data.meeting && (
                   <Link href={systemPath(base, `/items/${data.meeting.id}`)} className={s.linkAction}>
-                    Compte rendu →
+                    Minutes →
                   </Link>
                 )}
               </div>
@@ -168,16 +168,16 @@ export default async function SituationPage() {
                   )}
                 </>
               ) : (
-                <p className={s.empty}>Aucune réunion pour l&apos;instant · la direction se réunit à 8 h 30 et 18 h 30.</p>
+                <p className={s.empty}>No meeting yet · the leadership meets at 8:30 and 18:30.</p>
               )}
             </section>
 
             <section className={s.card}>
               <div className={s.cardHead}>
-                <h3 className={s.cardTitle}>Rapport du Chief of Staff</h3>
+                <h3 className={s.cardTitle}>Chief of Staff&apos;s report</h3>
                 {data.report && (
                   <Link href={systemPath(base, `/items/${data.report.id}`)} className={s.linkAction}>
-                    Lire en entier →
+                    Read in full →
                   </Link>
                 )}
               </div>
@@ -189,56 +189,56 @@ export default async function SituationPage() {
                   {data.report.summary ? <p className={s.body}>{data.report.summary}</p> : <Prose markdown={data.report.body?.slice(0, 900)} />}
                 </>
               ) : (
-                <p className={s.empty}>Le premier rapport arrive après la réunion du soir.</p>
+                <p className={s.empty}>The first report comes after the evening meeting.</p>
               )}
             </section>
           </div>
 
           <div className={s.grid2}>
-            <ListCard title="Fait en autonomie" meta="48 dernières heures" link={{ href: journal('action'), label: 'Tout voir' }}>
-              <ItemRows items={data.actions} base={base} empty="Aucune action autonome depuis 48 heures." showType={false} />
+            <ListCard title="Done autonomously" meta="last 48 hours" link={{ href: journal('action'), label: 'See all' }}>
+              <ItemRows items={data.actions} base={base} empty="No autonomous action in the last 48 hours." showType={false} />
             </ListCard>
             <ListCard
-              title="Recommandations"
-              counter={data.recommendations.length > 0 ? `${data.recommendations.length} ouverte${data.recommendations.length > 1 ? 's' : ''}` : undefined}
+              title="Recommendations"
+              counter={data.recommendations.length > 0 ? `${data.recommendations.length} open` : undefined}
               counterQuiet
-              link={{ href: journal('recommendation'), label: 'Tout voir' }}
+              link={{ href: journal('recommendation'), label: 'See all' }}
             >
-              <ItemRows items={data.recommendations} base={base} empty="Aucune recommandation ouverte." showType={false} />
+              <ItemRows items={data.recommendations} base={base} empty="No open recommendation." showType={false} />
             </ListCard>
           </div>
         </>
       )}
 
       {/* ── The team ── */}
-      <h2 className={s.sectionLabel}>Équipe</h2>
-      <ListCard title="Agents" meta={`${AGENTS.length} agents`} link={{ href: systemPath(base, '/agents'), label: 'Organigramme' }}>
+      <h2 className={s.sectionLabel}>Team</h2>
+      <ListCard title="Agents" meta={`${AGENTS.length} agents`} link={{ href: systemPath(base, '/agents'), label: 'Org chart' }}>
         <AgentsTable agents={AGENTS} lastActivity={data?.lastActivity ?? {}} base={base} />
       </ListCard>
 
       {/* ── Talk to the agents ── */}
       {data && (
         <>
-          <h2 className={s.sectionLabel} id="consigne">
-            Consigne
+          <h2 className={s.sectionLabel} id="directive">
+            Directive
           </h2>
           <section className={s.card}>
             <div className={s.cardHead}>
-              <h3 className={s.cardTitle}>Donner une consigne aux agents</h3>
-              <span className={s.cardMeta}>lue au prochain passage · prime sur leurs priorités</span>
+              <h3 className={s.cardTitle}>Give the agents a directive</h3>
+              <span className={s.cardMeta}>read at their next run · outranks their priorities</span>
             </div>
             <form action={sendDirective} className={s.form}>
               <input type="hidden" name="back" value={systemPath(base, '/')} />
               <label className={s.srOnly} htmlFor="message">
-                Votre consigne
+                Your directive
               </label>
-              <textarea id="message" name="message" className={s.textarea} required placeholder="Cette semaine, priorité au quiz chiot. Ne pas toucher à la page d'accueil." />
+              <textarea id="message" name="message" className={s.textarea} required placeholder="This week, the puppy quiz comes first. Do not touch the home page." />
               <div className={s.formRow}>
                 <label className={s.label} htmlFor="to">
-                  Pour
+                  To
                 </label>
                 <select id="to" name="to" className={s.select} defaultValue="">
-                  <option value="">Tous les agents</option>
+                  <option value="">All agents</option>
                   {AGENTS.map((a) => (
                     <option key={a.slug} value={a.slug}>
                       {a.name}
@@ -249,14 +249,14 @@ export default async function SituationPage() {
                   <input type="checkbox" name="urgent" /> Urgent
                 </label>
                 <button type="submit" className={`${s.btn} ${s.btnPrimary}`}>
-                  Envoyer
+                  Send
                 </button>
               </div>
             </form>
           </section>
-          {data.consignes.length > 0 && (
-            <ListCard title="Vos consignes en cours" counter={`${data.consignes.length}`} counterQuiet link={{ href: journal('directive'), label: 'Tout voir' }}>
-              <ItemRows items={data.consignes} base={base} empty="" showType={false} />
+          {data.ownerDirectives.length > 0 && (
+            <ListCard title="Your open directives" counter={`${data.ownerDirectives.length}`} counterQuiet link={{ href: journal('directive'), label: 'See all' }}>
+              <ItemRows items={data.ownerDirectives} base={base} empty="" showType={false} />
             </ListCard>
           )}
         </>
@@ -265,16 +265,16 @@ export default async function SituationPage() {
   )
 }
 
-/** "5 agents à l'heure", "2 agents en retard", or that nothing has run yet */
+/** "5 agents on time", "2 agents late", or that nothing has run yet */
 function teamLine(data: SystemData | null): string {
   if (!data) return `${AGENTS.length} agents`
   const states = AGENTS.map((a) => agentHealth(a, data.lastActivity[a.slug]).state)
   const late = states.filter((x) => x === 'late').length
   const never = states.filter((x) => x === 'never').length
-  if (never === AGENTS.length) return 'les agents ne sont pas encore lancés'
-  if (late > 0) return `${late} agent${late > 1 ? 's' : ''} en retard`
-  if (never > 0) return `${AGENTS.length - never} agents à l'heure, ${never} pas encore lancé${never > 1 ? 's' : ''}`
-  return `${AGENTS.length} agents à l'heure`
+  if (never === AGENTS.length) return 'the agents have not run yet'
+  if (late > 0) return `${late} agent${late > 1 ? 's' : ''} late`
+  if (never > 0) return `${AGENTS.length - never} agents on time, ${never} not run yet`
+  return `${AGENTS.length} agents on time`
 }
 
 function Figures({ metrics: m }: { metrics: SystemMetrics }) {
@@ -293,77 +293,77 @@ function Figures({ metrics: m }: { metrics: SystemMetrics }) {
   const paid = m.quizzes7d.reduce((sum, q) => sum + q.paid, 0)
   const share = (n: number) => (week.opens > 0 ? n / week.opens : 0)
   const funnel = [
-    { label: 'Quiz ouverts', n: week.opens },
-    { label: 'Quiz démarrés', n: week.starts },
-    { label: 'E-mails laissés', n: week.emails },
-    { label: 'Paiements lancés', n: week.checkouts },
-    { label: 'Payés', n: paid },
+    { label: 'Quizzes opened', n: week.opens },
+    { label: 'Quizzes started', n: week.starts },
+    { label: 'Emails left', n: week.emails },
+    { label: 'Checkouts started', n: week.checkouts },
+    { label: 'Paid', n: paid },
   ].map((line) => ({ label: line.label, value: fmtInt(line.n), share: fmtPct(share(line.n)), ratio: share(line.n) }))
 
   const sources = m.sources7d.slice(0, 6).map((row) => ({
     label: row.label,
-    value: `${fmtInt(row.opens)} ouvert${row.opens > 1 ? 's' : ''} · ${fmtInt(row.paid)} payé${row.paid > 1 ? 's' : ''}`,
+    value: `${fmtInt(row.opens)} opened · ${fmtInt(row.paid)} paid`,
     share: fmtPct(share(row.opens)),
     ratio: share(row.opens),
   }))
 
   return (
     <>
-      <section className={s.kpis} aria-label="Chiffres clés">
+      <section className={s.kpis} aria-label="Key figures">
         <Kpi
-          label="Revenu aujourd'hui"
+          label="Revenue today"
           value={fmtAmount(m.today.revenueCents)}
-          unit="$"
+          prefix="$"
           chip={revenueDay.label}
           chipTone={revenueDay.tone}
-          context={`hier : ${fmtMoney(m.yesterday.revenueCents)}`}
+          context={`yesterday: ${fmtMoney(m.yesterday.revenueCents)}`}
         />
         <Kpi
-          label="Revenu 7 jours"
+          label="Revenue 7 days"
           value={fmtAmount(m.last7.revenueCents)}
-          unit="$"
+          prefix="$"
           chip={revenueWeek.label}
           chipTone={revenueWeek.tone}
-          context={`7 j d'avant : ${fmtMoney(m.prev7.revenueCents)}`}
+          context={`previous 7 days: ${fmtMoney(m.prev7.revenueCents)}`}
         />
         <Kpi
-          label="Commandes 7 jours"
+          label="Orders 7 days"
           value={fmtInt(m.last7.orders)}
           chip={ordersWeek.label}
           chipTone={ordersWeek.tone}
-          context={`7 j d'avant : ${fmtInt(m.prev7.orders)} · ${fmtInt(m.last7.addonOrders)} add-on`}
+          context={`previous 7 days: ${fmtInt(m.prev7.orders)} · ${fmtInt(m.last7.addonOrders)} add-on${m.last7.addonOrders === 1 ? '' : 's'}`}
         />
         <Kpi
-          label="Quiz démarrés 7 jours"
+          label="Quizzes started 7 days"
           value={fmtInt(m.last7.starts)}
           chip={startsWeek.label}
           chipTone={startsWeek.tone}
-          context={`7 j d'avant : ${fmtInt(m.prev7.starts)} · aujourd'hui ${fmtInt(m.today.starts)}`}
+          context={`previous 7 days: ${fmtInt(m.prev7.starts)} · today ${fmtInt(m.today.starts)}`}
         />
         <Kpi
-          label="Livraisons en échec"
+          label="Failed deliveries"
           value={fmtInt(issues)}
           tone={issues > 0 ? 'bad' : 'good'}
-          chip={issues > 0 ? 'à vérifier' : 'tout est livré'}
+          chip={issues > 0 ? 'to check' : 'all delivered'}
           chipTone={issues > 0 ? 'warn' : 'flat'}
-          context={`${fmtInt(m.planHealth.ready)} plans livrés sur 30 j`}
+          context={`${fmtInt(m.planHealth.ready)} plans delivered in 30 days`}
         />
       </section>
 
       <div className={s.grid2}>
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h3 className={s.cardTitle}>Revenu par jour</h3>
+            <h3 className={s.cardTitle}>Revenue per day</h3>
             <span className={s.cardMeta}>
-              Moyenne <strong>{fmtMoney(Math.round(avgRevenue))}</strong> / jour · {CHART_DAYS} jours
+              Average <strong>{fmtMoney(Math.round(avgRevenue))}</strong> / day · {CHART_DAYS} days
             </span>
           </div>
-          <Histogram title="Revenu par jour, en dollars" points={days.map((d) => ({ date: d.date, value: d.revenueCents }))} format={fmtAmount} />
+          <Histogram title="Revenue per day, in dollars" points={days.map((d) => ({ date: d.date, value: d.revenueCents }))} format={fmtAmount} />
         </section>
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h3 className={s.cardTitle}>Entonnoir du quiz</h3>
-            <span className={s.cardMeta}>7 jours · en % des quiz ouverts</span>
+            <h3 className={s.cardTitle}>Quiz funnel</h3>
+            <span className={s.cardMeta}>7 days · as a % of quizzes opened</span>
           </div>
           <ShareLines lines={funnel} />
         </section>
@@ -372,19 +372,19 @@ function Figures({ metrics: m }: { metrics: SystemMetrics }) {
       <div className={s.grid2}>
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h3 className={s.cardTitle}>Quiz démarrés par jour</h3>
+            <h3 className={s.cardTitle}>Quizzes started per day</h3>
             <span className={s.cardMeta}>
-              Moyenne <strong>{avgStarts.toLocaleString('fr-FR', { maximumFractionDigits: 1 })}</strong> / jour · {CHART_DAYS} jours
+              Average <strong>{avgStarts.toLocaleString('en-US', { maximumFractionDigits: 1 })}</strong> / day · {CHART_DAYS} days
             </span>
           </div>
-          <Histogram title="Quiz démarrés par jour" points={days.map((d) => ({ date: d.date, value: d.starts }))} format={fmtInt} />
+          <Histogram title="Quizzes started per day" points={days.map((d) => ({ date: d.date, value: d.starts }))} format={fmtInt} />
         </section>
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h3 className={s.cardTitle}>Sources de trafic</h3>
-            <span className={s.cardMeta}>7 jours · en % des quiz ouverts</span>
+            <h3 className={s.cardTitle}>Traffic sources</h3>
+            <span className={s.cardMeta}>7 days · as a % of quizzes opened</span>
           </div>
-          {sources.length > 0 ? <ShareLines lines={sources} /> : <p className={s.empty}>Aucun quiz ouvert sur la période.</p>}
+          {sources.length > 0 ? <ShareLines lines={sources} /> : <p className={s.empty}>No quiz opened in the period.</p>}
         </section>
       </div>
     </>

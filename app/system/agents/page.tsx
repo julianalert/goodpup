@@ -36,26 +36,26 @@ export default async function AgentsPage() {
     <Shell base={base} active="agents" pending={result.ready ? result.value.pending : 0}>
       <PageHead
         title="Agents"
-        lead={`${AGENTS.length} agents · ${direction.length} de direction, ${specialists.length} spécialistes · chacun a son skill et partage le savoir commun de l'entreprise`}
+        lead={`${AGENTS.length} agents · ${direction.length} in leadership, ${specialists.length} specialists · each has its own skill and shares the company's common knowledge`}
       />
 
       {!result.ready && <NotReadyNotice />}
 
-      <h2 className={s.sectionLabel}>Direction</h2>
-      <ListCard title="Agents de direction" meta="se réunissent à 8 h 30 et 18 h 30">
+      <h2 className={s.sectionLabel}>Leadership</h2>
+      <ListCard title="Leadership agents" meta="meet at 8:30 and 18:30">
         <AgentsTable agents={direction} lastActivity={lastActivity} base={base} />
       </ListCard>
 
-      <h2 className={s.sectionLabel}>Spécialistes</h2>
-      <ListCard title="Agents spécialistes" meta="exécutent une tâche et rendent compte à leur responsable">
+      <h2 className={s.sectionLabel}>Specialists</h2>
+      <ListCard title="Specialist agents" meta="carry out one job and report to their manager">
         <AgentsTable agents={specialists} lastActivity={lastActivity} base={base} />
       </ListCard>
 
-      <h2 className={s.sectionLabel}>Organigramme</h2>
+      <h2 className={s.sectionLabel}>Org chart</h2>
       <section className={s.card}>
         <ul className={s.org}>
           <li>
-            <strong>Julien</strong> <span className={s.orgRole}>· fondateur · valide ce que les agents ne peuvent pas décider seuls</span>
+            <strong>Julien</strong> <span className={s.orgRole}>· founder · approves what the agents cannot decide alone</span>
             <ul>
               {directReports(OWNER).map((a) => (
                 <OrgBranch key={a.slug} agent={a} base={base} />

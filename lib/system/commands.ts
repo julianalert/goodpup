@@ -235,12 +235,12 @@ async function brief(slug: string) {
   out.push('')
   out.push(
     section(
-      "Consignes from the owner (open). Read every one; they outrank everything except the rules in OPERATING-SYSTEM.md",
+      "Directives from the owner (open). Read every one; they outrank everything except the rules in OPERATING-SYSTEM.md",
       ownerDirectives.filter((d) => !d.to_agent || d.to_agent === agent.slug || agent.slug === 'chief-of-staff'),
       'None.',
     ),
   )
-  for (const d of ownerDirectives) if (d.body) out.push(`<owner-consigne id="${d.id}">\n${d.body}\n</owner-consigne>\n`)
+  for (const d of ownerDirectives) if (d.body) out.push(`<owner-directive id="${d.id}">\n${d.body}\n</owner-directive>\n`)
   out.push(section('Directives addressed to you (open)', myDirectives.filter((d) => d.agent !== OWNER), 'None.'))
   for (const d of myDirectives) if (d.agent !== OWNER && d.body) out.push(`<directive id="${d.id}">\n${d.body}\n</directive>\n`)
   out.push(section("The owner's decisions of the last 4 days (act on yours: an approved item is yours to carry out or hand over, then mark done)", decided, 'None.'))

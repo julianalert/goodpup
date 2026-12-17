@@ -6,7 +6,7 @@
  *   node scripts/system/sys.mjs <command>
  *
  *   brief <agent>             everything the agent needs to start its run: live figures,
- *                             what waits for the owner, the owner's decisions and consignes,
+ *                             what waits for the owner, the owner's decisions and directives,
  *                             its boss's directives, its reports' reports, open incidents,
  *                             the last meetings, and its own memory notes
  *   metrics [--json]          the business figures only

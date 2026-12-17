@@ -46,14 +46,14 @@ export default async function JournalPage({
 
   return (
     <Shell base={base} active="journal" pending={result.ready ? result.value.pending : 0}>
-      <PageHead title="Journal" lead="Tout ce que les agents ont écrit, du plus récent au plus ancien · réunions, rapports, décisions, actions, incidents" />
+      <PageHead title="Journal" lead="Everything the agents wrote, newest first · meetings, reports, decisions, actions, incidents" />
 
       {!result.ready && <NotReadyNotice />}
 
       <div className={s.filters}>
         <nav className={s.seg} aria-label="Type">
           <Link href={href({ type: null })} className={seg(type === null)} aria-current={type === null ? 'page' : undefined}>
-            Tout
+            All
           </Link>
           {JOURNAL_TYPES.map((t) => (
             <Link key={t} href={href({ type: t })} className={seg(type === t)} aria-current={type === t ? 'page' : undefined}>
@@ -61,9 +61,9 @@ export default async function JournalPage({
             </Link>
           ))}
         </nav>
-        <nav className={s.seg} aria-label="Auteur">
+        <nav className={s.seg} aria-label="Author">
           <Link href={href({ agent: null })} className={seg(agent === null)} aria-current={agent === null ? 'page' : undefined}>
-            Tous les auteurs
+            All authors
           </Link>
           {AGENTS.map((a) => (
             <Link key={a.slug} href={href({ agent: a.slug })} className={seg(agent === a.slug)} aria-current={agent === a.slug ? 'page' : undefined}>
@@ -78,10 +78,10 @@ export default async function JournalPage({
 
       {result.ready && (
         <ListCard
-          title={type ? TYPE_LABELS[type].many : 'Tous les éléments'}
-          meta={result.value.items.length === PAGE_SIZE ? `${PAGE_SIZE} plus récents · filtrer pour remonter plus loin` : `${result.value.items.length} élément${result.value.items.length > 1 ? 's' : ''}`}
+          title={type ? TYPE_LABELS[type].many : 'All items'}
+          meta={result.value.items.length === PAGE_SIZE ? `${PAGE_SIZE} most recent · filter to go further back` : `${result.value.items.length} item${result.value.items.length === 1 ? '' : 's'}`}
         >
-          <ItemRows items={result.value.items} base={base} empty="Rien à afficher avec ces filtres." showType={type === null} />
+          <ItemRows items={result.value.items} base={base} empty="Nothing to show with these filters." showType={type === null} />
         </ListCard>
       )}
     </Shell>

@@ -72,7 +72,7 @@ export async function decide(formData: FormData) {
   redirect(backTo(formData, base, '/inbox'))
 }
 
-/** The owner closes a recommendation, an incident or a consigne */
+/** The owner closes a recommendation, an incident or a directive */
 export async function closeItem(formData: FormData) {
   const base = await requireSystem()
   const id = text(formData, 'id', 64)

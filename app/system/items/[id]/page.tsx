@@ -57,7 +57,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
             {item.to_agent ? ` → ${agentName(item.to_agent)}` : ''} · {fmtDateTime(item.created_at)}
             {parent && (
               <>
-                {' · issu de '}
+                {' · from '}
                 <Link href={systemPath(base, `/items/${parent.id}`)} className={s.linkAction}>
                   {parent.title}
                 </Link>
@@ -67,20 +67,20 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
         </div>
         {item.status === 'open' && item.type === 'directive' && (
           <div className={s.pageActions}>
-            <CloseButton item={item} status="done" label="Clore la consigne" back={here} />
+            <CloseButton item={item} status="done" label="Close the directive" back={here} />
           </div>
         )}
       </div>
 
       <section className={s.card}>
         {item.summary && <p className={s.body} style={{ fontWeight: 500, color: 'var(--s-ink)' }}>{item.summary}</p>}
-        {item.body ? <Prose markdown={item.body} /> : !item.summary && <p className={s.empty}>Pas de détail.</p>}
+        {item.body ? <Prose markdown={item.body} /> : !item.summary && <p className={s.empty}>No detail.</p>}
       </section>
 
       {item.owner_note && (
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h2 className={s.cardTitle}>Votre note</h2>
+            <h2 className={s.cardTitle}>Your note</h2>
             {item.decided_at && <span className={s.cardMeta}>{fmtDateTime(item.decided_at)}</span>}
           </div>
           <p className={s.body}>{item.owner_note}</p>
@@ -90,8 +90,8 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
       {item.type === 'approval' && item.status === 'pending' && (
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h2 className={s.cardTitle}>Votre décision</h2>
-            <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
+            <h2 className={s.cardTitle}>Your decision</h2>
+            <span className={s.cardMeta}>read by the agents at their next run</span>
           </div>
           <DecisionForm item={item} back={systemPath(base, '/inbox')} />
         </section>
@@ -100,8 +100,8 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
       {item.status === 'open' && (item.type === 'recommendation' || item.type === 'incident') && (
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h2 className={s.cardTitle}>Votre réponse</h2>
-            <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
+            <h2 className={s.cardTitle}>Your answer</h2>
+            <span className={s.cardMeta}>read by the agents at their next run</span>
           </div>
           <ReplyForm item={item} back={here} />
         </section>
@@ -110,15 +110,15 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
       {item.status !== 'open' && !item.owner_note && (item.type === 'recommendation' || item.type === 'incident') && (
         <section className={s.card}>
           <div className={s.cardHead}>
-            <h2 className={s.cardTitle}>Ajouter une note</h2>
-            <span className={s.cardMeta}>lue par les agents à leur prochain passage</span>
+            <h2 className={s.cardTitle}>Add a note</h2>
+            <span className={s.cardMeta}>read by the agents at their next run</span>
           </div>
           <NoteForm item={item} back={here} />
         </section>
       )}
 
       {children.length > 0 && (
-        <ListCard title="Rattaché à cet élément" counter={`${children.length}`} counterQuiet>
+        <ListCard title="Attached to this item" counter={`${children.length}`} counterQuiet>
           <ItemRows items={children} base={base} empty="" />
         </ListCard>
       )}

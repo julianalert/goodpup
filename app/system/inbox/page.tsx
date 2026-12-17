@@ -25,15 +25,15 @@ export default async function InboxPage() {
   return (
     <Shell base={base} active="inbox" pending={pending.length}>
       <PageHead
-        title="À valider"
-        lead={`${pending.length} en attente · ce que les agents n'ont pas le droit de faire seuls · votre réponse est lue à leur prochain passage`}
+        title="To approve"
+        lead={`${pending.length} pending · what the agents may not do alone · your answer is read at their next run`}
       />
 
       {!result.ready && <NotReadyNotice />}
 
       {result.ready && pending.length === 0 && (
         <section className={s.card}>
-          <p className={s.empty}>Rien n&apos;attend votre décision.</p>
+          <p className={s.empty}>Nothing is waiting for your decision.</p>
         </section>
       )}
 
@@ -61,13 +61,13 @@ export default async function InboxPage() {
 
       {result.ready && (
         <>
-          <h2 className={s.sectionLabel}>Approuvé, en cours d&apos;exécution</h2>
-          <ListCard title="À exécuter" counter={result.value.approved.length ? `${result.value.approved.length}` : undefined} counterQuiet meta="approuvé, pas encore marqué comme fait">
-            <ItemRows items={result.value.approved} base={base} empty="Rien en cours." showType={false} />
+          <h2 className={s.sectionLabel}>Approved, being carried out</h2>
+          <ListCard title="To carry out" counter={result.value.approved.length ? `${result.value.approved.length}` : undefined} counterQuiet meta="approved, not marked as done yet">
+            <ItemRows items={result.value.approved} base={base} empty="Nothing in progress." showType={false} />
           </ListCard>
-          <h2 className={s.sectionLabel}>Historique</h2>
-          <ListCard title="Refusé ou terminé" meta="30 derniers">
-            <ItemRows items={result.value.closed} base={base} empty="Aucune décision close pour l'instant." showType={false} />
+          <h2 className={s.sectionLabel}>History</h2>
+          <ListCard title="Rejected or done" meta="last 30">
+            <ItemRows items={result.value.closed} base={base} empty="No closed decision yet." showType={false} />
           </ListCard>
         </>
       )}

@@ -6,12 +6,12 @@ import { Brand } from '../_components/ui'
 import s from '../system.module.css'
 
 export const metadata: Metadata = {
-  title: 'Connexion — Système PawCraft',
+  title: 'Sign in — PawCraft System',
 }
 
 const ERROR_MESSAGES: Record<string, string> = {
-  invalid: 'Mot de passe incorrect.',
-  unconfigured: "ADMIN_PASSWORD n'est pas défini sur le serveur : personne ne peut se connecter.",
+  invalid: 'Wrong password.',
+  unconfigured: 'ADMIN_PASSWORD is not set on the server: nobody can sign in.',
 }
 
 export default async function SystemLoginPage({
@@ -23,7 +23,7 @@ export default async function SystemLoginPage({
 
   const params = await searchParams
   const errorKey = Array.isArray(params.error) ? params.error[0] : params.error
-  const error = errorKey ? ERROR_MESSAGES[errorKey] ?? 'Une erreur est survenue.' : null
+  const error = errorKey ? ERROR_MESSAGES[errorKey] ?? 'Something went wrong.' : null
 
   return (
     <main className={s.loginPage}>
@@ -31,9 +31,9 @@ export default async function SystemLoginPage({
         <div className={s.brand}>
           <Brand />
         </div>
-        <h1 className={s.loginTitle}>Connexion</h1>
+        <h1 className={s.loginTitle}>Sign in</h1>
         <label htmlFor="password" className={s.label}>
-          Mot de passe · le même que l&apos;admin
+          Password · the same as the admin
         </label>
         <input id="password" name="password" type="password" autoComplete="current-password" required autoFocus className={s.input} />
         {error && (
@@ -42,7 +42,7 @@ export default async function SystemLoginPage({
           </p>
         )}
         <button type="submit" className={`${s.btn} ${s.btnPrimary}`}>
-          Entrer
+          Enter
         </button>
       </form>
     </main>

@@ -8,9 +8,9 @@
  *   - Colour has a meaning: green = favourable, red = unfavourable, amber = to check. Never decoration.
  *     Two exceptions, where colour is identity: the kind of an item (one hue per type, on its chip) and an agent's portrait.
  *   - Borders, no shadows: white cards, 1px line, radius 12. The only shadow is the active tab of a segmented control.
- *   - Writing: French, a capital at the start of a label only, " · " between metadata, " → " on action links,
- *     short infinitive verbs on buttons, no emoji. Numbers in fr-FR: thin space for thousands, a real minus sign,
- *     an explicit + on a positive change, "–" for a missing value.
+ *   - Writing: English, a capital at the start of a label only, " · " between metadata, " → " on action links,
+ *     short imperative verbs on buttons, no emoji. Numbers in en-US: commas for thousands, "$" before the amount,
+ *     a 24-hour clock, a real minus sign, an explicit + on a positive change, "–" for a missing value.
  * Tokens are the custom properties below; nothing in this file uses a colour outside them.
  */
 
@@ -191,6 +191,7 @@
 .kpiFigure { display: flex; align-items: baseline; gap: 6px; }
 .kpiValue { font-size: 36px; font-weight: 600; letter-spacing: -0.025em; line-height: 1.1; font-variant-numeric: tabular-nums; }
 .kpiUnit { font-size: 16px; color: var(--s-500); font-weight: 500; }
+.kpiPrefix { font-size: 24px; margin-right: -4px; }
 .kpiContext { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--s-500); }
 .good { color: var(--s-good); }
 .bad { color: var(--s-bad); }

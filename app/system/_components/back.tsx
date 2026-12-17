@@ -5,12 +5,12 @@ import { useRouter } from 'next/navigation'
 import s from '../system.module.css'
 
 /**
- * "Retour", at the top of a page reached from a list: goes back to wherever the owner
+ * "Back", at the top of a page reached from a list: goes back to wherever the owner
  * came from (the journal, the home page, an agent's page), with his place in the list.
  * Opened directly (a link in the meeting email, a new tab) there is nothing to go back
  * to, so it is a plain link to `href`.
  */
-export function BackLink({ href, label = 'Retour' }: { href: string; label?: string }) {
+export function BackLink({ href, label = 'Back' }: { href: string; label?: string }) {
   const router = useRouter()
   return (
     <Link

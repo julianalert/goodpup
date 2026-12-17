@@ -14,43 +14,44 @@ import { addNote, closeItem, decide, logout } from '../actions'
 import { Avatar } from './avatars'
 import s from '../system.module.css'
 
-// ── Formats (fr-FR, the owner's timezone) ──────────────────────────────────
-// Thin space for thousands, a real minus sign, an explicit + on a positive change,
+// ── Formats (en-US, a 24-hour clock, the owner's timezone) ─────────────────
+// Commas for thousands, a real minus sign, an explicit + on a positive change,
 // "–" for a missing value: the rules of the design system (system.module.css).
 
+const LOCALE = 'en-US'
 const TZ = 'Europe/Lisbon'
 const MINUS = '−'
 export const MISSING = '–'
 
 export function fmtInt(n: number): string {
-  return n.toLocaleString('fr-FR').replace('-', MINUS)
+  return n.toLocaleString(LOCALE).replace('-', MINUS)
 }
 
 /** Dollars without the sign: the unit is set beside the value, in grey */
 export function fmtAmount(cents: number): string {
   return (cents / 100)
-    .toLocaleString('fr-FR', { minimumFractionDigits: cents % 100 === 0 ? 0 : 2, maximumFractionDigits: 2 })
+    .toLocaleString(LOCALE, { minimumFractionDigits: cents % 100 === 0 ? 0 : 2, maximumFractionDigits: 2 })
     .replace('-', MINUS)
 }
 
 export function fmtMoney(cents: number): string {
-  return `${fmtAmount(cents)} $`
+  return cents < 0 ? `${MINUS}$${fmtAmount(-cents)}` : `$${fmtAmount(cents)}`
 }
 
 export function fmtPct(ratio: number): string {
-  return `${(ratio * 100).toLocaleString('fr-FR', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} %`
+  return `${(ratio * 100).toLocaleString(LOCALE, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`
 }
 
 export function fmtDateTime(iso: string): string {
-  return new Date(iso).toLocaleString('fr-FR', { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })
+  return new Date(iso).toLocaleString(LOCALE, { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
 }
 
 export function fmtTime(date: Date = new Date()): string {
-  return date.toLocaleTimeString('fr-FR', { timeZone: TZ, hour: '2-digit', minute: '2-digit' })
+  return date.toLocaleTimeString(LOCALE, { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
 }
 
 export function fmtDay(isoDate: string): string {
-  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString('fr-FR', { timeZone: 'UTC', day: 'numeric', month: 'short' })
+  return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString(LOCALE, { timeZone: 'UTC', day: 'numeric', month: 'short' })
 }
 
 export function fmtDayNumber(isoDate: string): string {
@@ -58,23 +59,23 @@ export function fmtDayNumber(isoDate: string): string {
 }
 
 export function fmtToday(): string {
-  return new Date().toLocaleDateString('fr-FR', { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' })
+  return new Date().toLocaleDateString(LOCALE, { timeZone: TZ, weekday: 'long', day: 'numeric', month: 'long' })
 }
 
 export function fmtAgo(iso: string): string {
   const minutes = Math.max(1, Math.round((Date.now() - new Date(iso).getTime()) / 60_000))
-  if (minutes < 60) return `il y a ${minutes} min`
+  if (minutes < 60) return `${minutes} min ago`
   const hours = Math.round(minutes / 60)
-  if (hours < 48) return `il y a ${hours} h`
-  return `il y a ${Math.round(hours / 24)} j`
+  if (hours < 48) return `${hours} h ago`
+  return `${Math.round(hours / 24)} days ago`
 }
 
-/** A change against a previous value: "+12 %", "−40 %", or "–" when there is no base */
+/** A change against a previous value: "+12%", "−40%", or "new" when there is no base */
 export function change(now: number, before: number): { label: string; tone: 'good' | 'bad' | 'flat' } {
-  if (before === 0) return now === 0 ? { label: '0 %', tone: 'flat' } : { label: 'nouveau', tone: 'good' }
+  if (before === 0) return now === 0 ? { label: '0%', tone: 'flat' } : { label: 'new', tone: 'good' }
   const delta = Math.round(((now - before) / before) * 100)
-  if (delta === 0) return { label: '0 %', tone: 'flat' }
-  return { label: `${delta > 0 ? '+' : MINUS}${Math.abs(delta).toLocaleString('fr-FR')} %`, tone: delta > 0 ? 'good' : 'bad' }
+  if (delta === 0) return { label: '0%', tone: 'flat' }
+  return { label: `${delta > 0 ? '+' : MINUS}${Math.abs(delta).toLocaleString(LOCALE)}%`, tone: delta > 0 ? 'good' : 'bad' }
 }
 
 // ── Frame ──────────────────────────────────────────────────────────────────
@@ -83,7 +84,7 @@ export type NavKey = 'situation' | 'inbox' | 'journal' | 'agents'
 
 const NAV: { key: NavKey; label: string; path: string }[] = [
   { key: 'situation', label: 'Situation', path: '/' },
-  { key: 'inbox', label: 'À valider', path: '/inbox' },
+  { key: 'inbox', label: 'To approve', path: '/inbox' },
   { key: 'journal', label: 'Journal', path: '/journal' },
   { key: 'agents', label: 'Agents', path: '/agents' },
 ]
@@ -96,7 +97,7 @@ export function Brand() {
       </span>
       <span className={s.brandText}>
         <span className={s.brandName}>PawCraft</span>
-        <span className={s.brandSub}>Système d&apos;agents</span>
+        <span className={s.brandSub}>Agent system</span>
       </span>
     </>
   )
@@ -130,7 +131,7 @@ export function Shell({
             >
               {item.label}
               {item.key === 'inbox' && pending > 0 && (
-                <span className={s.counter} aria-label={`${pending} en attente`}>
+                <span className={s.counter} aria-label={`${pending} pending`}>
                   {pending}
                 </span>
               )}
@@ -138,10 +139,10 @@ export function Shell({
           ))}
         </nav>
         <div className={s.headerRight}>
-          <span className={s.control}>À jour à {fmtTime()}</span>
+          <span className={s.control}>Updated at {fmtTime()}</span>
           <form action={logout}>
             <button type="submit" className={`${s.btn} ${s.btnSmall}`}>
-              Quitter
+              Sign out
             </button>
           </form>
           <Avatar slug="owner" />
@@ -168,9 +169,9 @@ export function PageHead({ title, lead, children }: { title: string; lead?: Reac
 export function NotReadyNotice() {
   return (
     <p className={s.notice} role="status">
-      La table des agents n&apos;existe pas encore dans Supabase. Lancer <code>supabase/migrations/011_system.sql</code> dans
-      l&apos;éditeur SQL : réunions, rapports et validations apparaîtront dès le premier passage des agents. Les chiffres sont
-      déjà en direct.
+      The agents&apos; table does not exist in Supabase yet. Run <code>supabase/migrations/011_system.sql</code> in the SQL
+      editor: meetings, reports and approvals will show up after the agents&apos; first run. The figures are already
+      live.
     </p>
   )
 }
@@ -187,7 +188,7 @@ const STATUS_TONE: Record<string, string> = {
 }
 
 export function StatusChip({ item }: { item: SystemItem }) {
-  // "Consigné" and "Actif" say nothing: only a status that can change is shown
+  // "Logged" and "Active" say nothing: only a status that can change is shown
   if (item.status === 'logged' || item.status === 'active') return null
   return <span className={`${s.chip} ${STATUS_TONE[item.status] ?? ''}`}>{STATUS_LABELS[item.status] ?? item.status}</span>
 }
@@ -198,7 +199,7 @@ export function PriorityStatus({ item }: { item: SystemItem }) {
   return (
     <span className={`${s.status} ${urgent ? s.statusBad : s.statusWarn}`}>
       <span className={`${s.dot} ${urgent ? s.dotBad : s.dotWarn}`} aria-hidden="true" />
-      Priorité {PRIORITY_LABELS[item.priority as Priority].toLowerCase()}
+      {PRIORITY_LABELS[item.priority as Priority]} priority
     </span>
   )
 }
@@ -230,7 +231,7 @@ export function ItemRow({
   item: SystemItem
   base: string
   showType?: boolean
-  /** Label of a small button on the right that opens the item, e.g. "Décider" */
+  /** Label of a small button on the right that opens the item, e.g. "Decide" */
   action?: string
 }) {
   const href = systemPath(base, `/items/${item.id}`)
@@ -246,7 +247,7 @@ export function ItemRow({
           <StatusChip item={item} />
         </div>
         {item.summary && <p className={s.rowSub}>{item.summary}</p>}
-        {item.owner_note && <p className={s.rowNote}>Votre note · {item.owner_note}</p>}
+        {item.owner_note && <p className={s.rowNote}>Your note · {item.owner_note}</p>}
       </div>
       <div className={s.rowSide}>
         <PriorityStatus item={item} />
@@ -337,15 +338,15 @@ export function DecisionForm({ item, back }: { item: SystemItem; back: string })
       <input type="hidden" name="id" value={item.id} />
       <input type="hidden" name="back" value={back} />
       <label className={s.label} htmlFor={`note-${item.id}`}>
-        Note pour les agents (facultatif)
+        Note for the agents (optional)
       </label>
-      <textarea id={`note-${item.id}`} name="note" className={s.textarea} placeholder="Une condition, une précision, la raison d'un refus…" />
+      <textarea id={`note-${item.id}`} name="note" className={s.textarea} placeholder="A condition, a detail, the reason for a rejection…" />
       <div className={s.formRow}>
         <button type="submit" name="decision" value="approved" className={`${s.btn} ${s.btnPrimary}`}>
-          Approuver
+          Approve
         </button>
         <button type="submit" name="decision" value="rejected" className={s.btn}>
-          Refuser
+          Reject
         </button>
       </div>
     </form>
@@ -360,26 +361,26 @@ export function ReplyForm({ item, back }: { item: SystemItem; back: string }) {
       <input type="hidden" name="id" value={item.id} />
       <input type="hidden" name="back" value={back} />
       <label className={s.label} htmlFor={`note-${item.id}`}>
-        Note pour les agents (facultatif)
+        Note for the agents (optional)
       </label>
       <textarea
         id={`note-${item.id}`}
         name="note"
         className={s.textarea}
-        placeholder={incident ? "Ce qui a été fait, ce qu'il reste à surveiller…" : "Ce que vous avez fait, ce que vous avez trouvé, pourquoi vous l'écartez…"}
+        placeholder={incident ? 'What was done, what is left to watch…' : 'What you did, what you found, why you set it aside…'}
       />
       <div className={s.formRow}>
         {incident ? (
           <button type="submit" name="status" value="resolved" className={`${s.btn} ${s.btnPrimary}`}>
-            Marquer comme résolu
+            Mark as resolved
           </button>
         ) : (
           <>
             <button type="submit" name="status" value="done" className={`${s.btn} ${s.btnPrimary}`}>
-              Marquer comme fait
+              Mark as done
             </button>
             <button type="submit" name="status" value="dismissed" className={s.btn}>
-              Écarter
+              Dismiss
             </button>
           </>
         )}
@@ -395,19 +396,19 @@ export function NoteForm({ item, back }: { item: SystemItem; back: string }) {
       <input type="hidden" name="id" value={item.id} />
       <input type="hidden" name="back" value={back} />
       <label className={s.label} htmlFor={`note-${item.id}`}>
-        Note pour les agents
+        Note for the agents
       </label>
-      <textarea id={`note-${item.id}`} name="note" className={s.textarea} required placeholder="Ce que vous avez fait, ce que vous avez trouvé…" />
+      <textarea id={`note-${item.id}`} name="note" className={s.textarea} required placeholder="What you did, what you found…" />
       <div className={s.formRow}>
         <button type="submit" className={`${s.btn} ${s.btnPrimary}`}>
-          Enregistrer la note
+          Save the note
         </button>
       </div>
     </form>
   )
 }
 
-/** One button that closes a recommendation, an incident or a consigne */
+/** One button that closes a recommendation, an incident or a directive */
 export function CloseButton({ item, status, label, back }: { item: SystemItem; status: string; label: string; back: string }) {
   return (
     <form action={closeItem}>
@@ -427,11 +428,11 @@ export type AgentHealth = { state: 'ok' | 'late' | 'never'; label: string }
 
 /** On time, late, or never run: from the last thing the agent wrote and how often it is meant to work */
 export function agentHealth(agent: AgentDef, lastActivity: string | undefined): AgentHealth {
-  if (!lastActivity) return { state: 'never', label: 'Pas encore lancé' }
+  if (!lastActivity) return { state: 'never', label: 'Not run yet' }
   const hours = (Date.now() - new Date(lastActivity).getTime()) / 3_600_000
   return hours > agent.maxSilenceHours
-    ? { state: 'late', label: `En retard · ${fmtAgo(lastActivity)}` }
-    : { state: 'ok', label: `À l'heure · ${fmtAgo(lastActivity)}` }
+    ? { state: 'late', label: `Late · ${fmtAgo(lastActivity)}` }
+    : { state: 'ok', label: `On time · ${fmtAgo(lastActivity)}` }
 }
 
 export function HealthStatus({ health }: { health: AgentHealth }) {
@@ -471,10 +472,10 @@ export function AgentsTable({
         <thead>
           <tr>
             <th scope="col">Agent</th>
-            <th scope="col">Rend compte à</th>
-            <th scope="col">Rythme</th>
-            <th scope="col">État</th>
-            <th scope="col" aria-label="Ouvrir" />
+            <th scope="col">Reports to</th>
+            <th scope="col">Schedule</th>
+            <th scope="col">State</th>
+            <th scope="col" aria-label="Open" />
           </tr>
         </thead>
         <tbody>
@@ -490,7 +491,7 @@ export function AgentsTable({
               </td>
               <td className={s.num}>
                 <Link href={systemPath(base, `/agents/${agent.slug}`)} className={`${s.btn} ${s.btnSmall}`}>
-                  Ouvrir
+                  Open
                 </Link>
               </td>
             </tr>
@@ -506,6 +507,7 @@ export function AgentsTable({
 export function Kpi({
   label,
   value,
+  prefix,
   unit,
   tone,
   chip,
@@ -514,6 +516,8 @@ export function Kpi({
 }: {
   label: string
   value: string
+  /** A unit set before the value, in grey: "$" */
+  prefix?: string
   unit?: string
   /** Colour of the value: only when the figure itself is good, bad or to check */
   tone?: 'good' | 'bad' | 'warn'
@@ -526,6 +530,7 @@ export function Kpi({
     <div className={s.kpi}>
       <p className={s.kpiLabel}>{label}</p>
       <div className={s.kpiFigure}>
+        {prefix && <span className={`${s.kpiUnit} ${s.kpiPrefix}`}>{prefix}</span>}
         <span className={`${s.kpiValue} ${tone ? s[tone] : ''}`}>{value}</span>
         {unit && <span className={s.kpiUnit}>{unit}</span>}
       </div>

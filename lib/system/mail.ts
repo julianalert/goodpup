@@ -31,18 +31,19 @@ const FONT = "Geist, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, A
 const esc = (value: string) =>
   value.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
 
-const int = (n: number) => new Intl.NumberFormat('fr-FR').format(n)
+const int = (n: number) => new Intl.NumberFormat('en-US').format(n)
 const dollars = (cents: number) =>
-  `${new Intl.NumberFormat('fr-FR', { maximumFractionDigits: cents % 100 === 0 ? 0 : 2 }).format(cents / 100)} $`
+  `$${new Intl.NumberFormat('en-US', { minimumFractionDigits: cents % 100 === 0 ? 0 : 2, maximumFractionDigits: 2 }).format(cents / 100)}`
 
 function heldAt(iso: string): string {
-  return new Intl.DateTimeFormat('fr-FR', {
+  return new Intl.DateTimeFormat('en-US', {
     timeZone: 'Europe/Lisbon',
     weekday: 'long',
     day: 'numeric',
     month: 'long',
     hour: '2-digit',
     minute: '2-digit',
+    hourCycle: 'h23',
   }).format(new Date(iso))
 }
 
@@ -75,10 +76,10 @@ function button(text: string, href: string): string {
 
 function figures(m: SystemMetrics): string {
   const cells: [string, string, string][] = [
-    ['Revenu aujourd’hui', dollars(m.today.revenueCents), `hier ${dollars(m.yesterday.revenueCents)}`],
-    ['Revenu 7 jours', dollars(m.last7.revenueCents), `7 j d’avant ${dollars(m.prev7.revenueCents)}`],
-    ['Commandes 7 jours', int(m.last7.orders), `7 j d’avant ${int(m.prev7.orders)}`],
-    ['Quiz démarrés 7 jours', int(m.last7.starts), `7 j d’avant ${int(m.prev7.starts)}`],
+    ['Revenue today', dollars(m.today.revenueCents), `yesterday ${dollars(m.yesterday.revenueCents)}`],
+    ['Revenue 7 days', dollars(m.last7.revenueCents), `previous 7 days ${dollars(m.prev7.revenueCents)}`],
+    ['Orders 7 days', int(m.last7.orders), `previous 7 days ${int(m.prev7.orders)}`],
+    ['Quizzes started 7 days', int(m.last7.starts), `previous 7 days ${int(m.prev7.starts)}`],
   ]
   const tds = cells
     .map(
@@ -123,12 +124,12 @@ export function buildMeetingEmail(
   parts.push(
     `<table role="presentation" cellpadding="0" cellspacing="0" style="margin:0 0 24px;"><tr>` +
       `<td style="width:32px;height:32px;background:${C.brand};border-radius:8px;color:#FFFFFF;font-size:15px;font-weight:600;text-align:center;">P</td>` +
-      `<td style="padding-left:10px;font-size:13px;color:${C.muted};"><strong style="color:${C.ink};">PawCraft</strong> · Système d’agents</td>` +
+      `<td style="padding-left:10px;font-size:13px;color:${C.muted};"><strong style="color:${C.ink};">PawCraft</strong> · Agent system</td>` +
       `</tr></table>`,
   )
   parts.push(
     `<h1 style="margin:0 0 6px;font-size:24px;font-weight:600;color:${C.ink};line-height:1.25;">${esc(meeting.title)}</h1>` +
-      `<p style="margin:0 0 20px;font-size:13px;color:${C.muted};">Compte rendu du Chief of Staff · ${esc(heldAt(meeting.created_at))}</p>`,
+      `<p style="margin:0 0 20px;font-size:13px;color:${C.muted};">Minutes by the Chief of Staff · ${esc(heldAt(meeting.created_at))}</p>`,
   )
   if (meeting.summary) {
     parts.push(`<p style="margin:0 0 24px;font-size:16px;color:${C.text};line-height:1.55;">${esc(meeting.summary)}</p>`)
@@ -137,9 +138,9 @@ export function buildMeetingEmail(
   if (pending.length > 0) {
     parts.push(
       card(
-        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.warn};">À valider · ${pending.length}</p>` +
+        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.warn};">To approve · ${pending.length}</p>` +
           itemList(pending) +
-          `<p style="margin:16px 0 0;">${button('Répondre', inbox)}</p>`,
+          `<p style="margin:16px 0 0;">${button('Answer', inbox)}</p>`,
         C.warnBg,
       ),
     )
@@ -147,30 +148,30 @@ export function buildMeetingEmail(
   if (incidents.length > 0) {
     parts.push(
       card(
-        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.bad};">Incidents ouverts · ${incidents.length}</p>` +
+        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.bad};">Open incidents · ${incidents.length}</p>` +
           itemList(incidents),
         C.badBg,
       ),
     )
   }
-  if (metrics) parts.push(card(label('Chiffres') + figures(metrics)))
-  if (decisions.length > 0) parts.push(card(label(`Décisions · ${decisions.length}`) + itemList(decisions)))
-  if (meeting.body) parts.push(card(label('Compte rendu') + `<div class="md">${renderMarkdown(meeting.body)}</div>`))
+  if (metrics) parts.push(card(label('Figures') + figures(metrics)))
+  if (decisions.length > 0) parts.push(card(label(`Decisions · ${decisions.length}`) + itemList(decisions)))
+  if (meeting.body) parts.push(card(label('Minutes') + `<div class="md">${renderMarkdown(meeting.body)}</div>`))
   for (const report of reports) {
     parts.push(card(label(report.title) + `<div class="md">${renderMarkdown(report.body ?? report.summary ?? '')}</div>`))
   }
-  if (actions.length > 0) parts.push(card(label(`Fait en autonomie · ${actions.length}`) + itemList(actions)))
-  if (recommendations.length > 0) parts.push(card(label(`Recommandations · ${recommendations.length}`) + itemList(recommendations)))
+  if (actions.length > 0) parts.push(card(label(`Done autonomously · ${actions.length}`) + itemList(actions)))
+  if (recommendations.length > 0) parts.push(card(label(`Recommendations · ${recommendations.length}`) + itemList(recommendations)))
 
   parts.push(
     `<p style="margin:24px 0 0;font-size:13px;color:${C.muted};">` +
-      `<a href="${esc(page)}" style="color:${C.brand};font-weight:600;text-decoration:none;">Ouvrir la réunion dans le tableau de bord →</a></p>` +
-      `<p style="margin:12px 0 0;font-size:12px;color:${C.faint};line-height:1.5;">Envoyé automatiquement après chaque réunion de direction. ` +
-      `Pour répondre aux agents, écrivez une consigne dans le tableau de bord : ils ne lisent pas les réponses à cet e-mail.</p>`,
+      `<a href="${esc(page)}" style="color:${C.brand};font-weight:600;text-decoration:none;">Open the meeting in the dashboard →</a></p>` +
+      `<p style="margin:12px 0 0;font-size:12px;color:${C.faint};line-height:1.5;">Sent automatically after every leadership meeting. ` +
+      `To answer the agents, write a directive in the dashboard: they do not read replies to this email.</p>`,
   )
 
   const html = `<!doctype html>
-<html lang="fr">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -198,26 +199,26 @@ ${parts.join('\n')}
 </body>
 </html>`
 
-  const lines: string[] = [meeting.title, `Compte rendu du Chief of Staff, ${heldAt(meeting.created_at)}`, '']
+  const lines: string[] = [meeting.title, `Minutes by the Chief of Staff, ${heldAt(meeting.created_at)}`, '']
   if (meeting.summary) lines.push(meeting.summary, '')
   const plain = (title: string, items: SystemItem[]) => {
     if (items.length === 0) return
     lines.push(`${title.toUpperCase()} (${items.length})`)
-    for (const item of items) lines.push(`- ${item.title}${item.summary ? ` : ${item.summary}` : ''}`)
+    for (const item of items) lines.push(`- ${item.title}${item.summary ? `: ${item.summary}` : ''}`)
     lines.push('')
   }
-  plain('À valider', pending)
-  if (pending.length) lines.push(`Répondre : ${inbox}`, '')
-  plain('Incidents ouverts', incidents)
-  plain('Décisions', decisions)
-  if (meeting.body) lines.push('COMPTE RENDU', '', meeting.body, '')
+  plain('To approve', pending)
+  if (pending.length) lines.push(`Answer: ${inbox}`, '')
+  plain('Open incidents', incidents)
+  plain('Decisions', decisions)
+  if (meeting.body) lines.push('MINUTES', '', meeting.body, '')
   for (const report of reports) lines.push(report.title.toUpperCase(), '', report.body ?? report.summary ?? '', '')
-  plain('Fait en autonomie', actions)
-  plain('Recommandations', recommendations)
-  lines.push(`Tableau de bord : ${page}`)
+  plain('Done autonomously', actions)
+  plain('Recommendations', recommendations)
+  lines.push(`Dashboard: ${page}`)
 
   const count = pending.length
-  const subject = `${meeting.title}${count ? ` · ${count} à valider` : ''}`
+  const subject = `${meeting.title}${count ? ` · ${count} to approve` : ''}`
   return { subject: subject.slice(0, 180), html, text: lines.join('\n') }
 }
 

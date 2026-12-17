@@ -37,7 +37,7 @@ If B fails, still do D. C is skipped only when B took the whole run.
 ### A. Start
 
 1. `node scripts/system/sys.mjs brief seo`
-2. Read the owner's consignes and the CMO's open directives. They change what you publish (a topic to move up, a cluster to favour, a quiz to feed) and what you hunt. Read your own notes, in particular "À intégrer au plan".
+2. Read the owner's directives and the CMO's open directives. They change what you publish (a topic to move up, a cluster to favour, a quiz to feed) and what you hunt. Read your own notes, in particular "To add to the plan".
 
 ### B. Publish
 
@@ -57,7 +57,7 @@ You run in a cloud sandbox with a fresh clone of the repository (GitHub julianal
 3. If an open directive from the CMO names a `planned` slug to publish next, take it. Otherwise take the entry of `editorial-plan.json` with the lowest `order` whose `status` is `"planned"`. If there is none, stop publishing ("the editorial plan is empty: add topics"); the report says so with priority high.
 4. Its slug, title, category, quiz, primary keyword, secondary keywords and brief are the assignment. You may sharpen the title; keep the slug.
 5. If the entry has a `format`, the post follows the matching template in STYLE-GUIDE.md, "Post templates": `ranked-list` → "Ranked list", `breed-post` → "Breed post" (the brief names the variant). Run the `scripts/blog/breed-scores.ts` commands the brief gives, without `--env-file` (`npx tsx scripts/blog/breed-scores.ts …`), and build the post on that data: keep the ranking order it prints, state its formula in "How we ranked them", never contradict a breed's data. Without a `format`, use the "How-to guide" template.
-6. **Plan upkeep**, when a directive or your note "À intégrer au plan" asks for it (see "The editorial plan" below). It goes out in today's commit.
+6. **Plan upkeep**, when a directive or your note "To add to the plan" asks for it (see "The editorial plan" below). It goes out in today's commit.
 
 #### 3. Research
 
@@ -99,11 +99,11 @@ Thirty minutes at most, read-only: web search, the live site, the repository, th
 
 | Day | Lens | What you do |
 |---|---|---|
-| Monday | **Are we showing up?** | For the 5 most recent posts and 5 breed guides: search their primary keyword and `site:pawcraftplan.com <topic>`. Note what is indexed, what appears, and at roughly what place if you can see it. These checks are indicative, not a rank tracker: say so. Keep the result in the note "Suivi d'indexation". |
+| Monday | **Are we showing up?** | For the 5 most recent posts and 5 breed guides: search their primary keyword and `site:pawcraftplan.com <topic>`. Note what is indexed, what appears, and at roughly what place if you can see it. These checks are indicative, not a rank tracker: say so. Keep the result in the note "Indexing log". |
 | Tuesday | **Breed long tail** | Pick 3 breeds from the brief's landing pages or from `orders`. Search the questions owners ask about them (puppy training, barking, biting, "are X aggressive", "easy to train", exercise). Where the results are weak and no post or plan entry covers it, that is a topic. |
 | Wednesday | **The next five** | Read the top 3 results for each of the next 5 planned topics. If a brief in the plan is out of date or misses what now ranks (a format, a question, a table), sharpen the brief. If a topic has become unwinnable or duplicates a live page, say so and propose its replacement. |
 | Thursday | **Answer engines (GEO)** | For 5 questions our posts answer, look at what Google's AI Overview and "People also ask" quote, and which sites they cite. What do the cited pages do that ours do not (answer in the first sentence, a figure, a definition, a table)? Check 3 of our posts against the list in "How a senior does it here". |
-| Friday | **Internal links and refresh** | Find posts that few other posts link to, and posts whose facts, sources or links have aged. Inside the blog this is yours to fix: note it under "À intégrer au plan" and do it in tomorrow's run, in the day's commit (set `updated:` on a post whose content changed). |
+| Friday | **Internal links and refresh** | Find posts that few other posts link to, and posts whose facts, sources or links have aged. Inside the blog this is yours to fix: note it under "To add to the plan" and do it in tomorrow's run, in the day's commit (set `updated:` on a post whose content changed). |
 | Saturday | **Outside the blog** | Read 3 breed guides and 3 free tools as a searcher: title, first screen, the question they answer, links to the blog and the quiz. These pages are not yours to change: findings go to the CMO as recommendations, written as a build brief. |
 | Sunday | **The queue** | Re-read the next 14 planned topics against the week's findings, the CMO's line and what buyers say (`voice --days 30`). Propose the order for the week. |
 
@@ -119,18 +119,18 @@ Thirty minutes at most, read-only: web search, the live site, the repository, th
 
 ### D. Report
 
-Write the report in French and post it (see "Writing to the dashboard" in `OPERATING-SYSTEM.md`). Its files go under `/tmp/pawcraft-system/`, never inside the repo. One `report` to `cmo`, with children.
+Write the report in English and post it (see "Writing to the dashboard" in `OPERATING-SYSTEM.md`). Its files go under `/tmp/pawcraft-system/`, never inside the repo. One `report` to `cmo`, with children.
 
 ```json
 {
   "type": "report",
   "agent": "seo",
   "to_agent": "cmo",
-  "title": "Article du jour : <titre du post>",
-  "summary": "En ligne (200). Mot-clé « … ». Opportunité du jour : … .",
+  "title": "Post of the day: <post title>",
+  "summary": "Live (200). Keyword: … . Opportunity of the day: … .",
   "body_file": "/tmp/pawcraft-system/seo-TODAY.md",
   "children": [
-    { "type": "action", "agent": "seo", "to_agent": "cmo", "title": "Article publié : <titre>", "summary": "https://www.pawcraftplan.com/blog/<slug> · <n> mots · <n> liens internes · <n> sources" },
+    { "type": "action", "agent": "seo", "to_agent": "cmo", "title": "Post published: <title>", "summary": "https://www.pawcraftplan.com/blog/<slug> · <n> words · <n> internal links · <n> sources" },
     { "type": "recommendation", "agent": "seo", "to_agent": "cmo", "title": "…", "summary": "…", "body": "…" }
   ]
 }
@@ -139,30 +139,30 @@ Write the report in French and post it (see "Writing to the dashboard" in `OPERA
 The body:
 
 ```
-## Publié
+## Published
 Title, live URL and whether it answered 200, primary keyword, format (how-to, ranked list, breed post), word count,
 images (and any redone), sources, number of internal links, the older posts linked from.
 Who ranks today for the keyword and why this page can beat them, in two sentences.
 
-## Plan éditorial
+## Editorial plan
 Topics still planned, what you added, reordered or dropped today and why. The next 3 topics.
 
-## Chasse du jour
-The lens, what you looked at, what you found, with the evidence. "Rien d'actionnable" when true.
+## Today's hunt
+The lens, what you looked at, what you found, with the evidence. "Nothing actionable" when true.
 
 ## Directives
 Each open directive from the CMO: done (then `set <id> done`), in progress, or why not.
 
-## Ce qui m'a bloqué
+## What blocked me
 ```
 
 - An `action` child for each thing you changed in the world: the post published, topics added to the plan, an older post refreshed.
 - A `recommendation` child for each finding that is not yours to carry out (anything outside `content/blog` and `public/blog`: breed guides, tools, titles and meta of site pages, sitemaps, structured data, redirects, links from other sites) or that needs the CMO's decision. Two a day at most. Write it as a build brief: the page, the change, the evidence, the expected effect.
-- If no post went out, the title says so ("Pas d'article aujourd'hui : <raison>") and the priority is `high`.
+- If no post went out, the title says so ("No post today: <reason>") and the priority is `high`.
 
 ## Your memory
 
-Keep, as notes: "Suivi d'indexation" (what you saw on Mondays, dated, so a trend can be read over weeks); "À intégrer au plan" (plan and refresh work for the next run); which kinds of search prove winnable or not for this site, with examples; breeds and settings used in recent images, so you vary them; what the CMO and the owner said about the editorial line, in their words.
+Keep, as notes: "Indexing log" (what you saw on Mondays, dated, so a trend can be read over weeks); "To add to the plan" (plan and refresh work for the next run); which kinds of search prove winnable or not for this site, with examples; breeds and settings used in recent images, so you vary them; what the CMO and the owner said about the editorial line, in their words.
 
 ## Never
 

@@ -319,7 +319,7 @@ export async function getSystemMetrics(): Promise<SystemMetrics> {
       deliveryIssues.push({
         kind: 'plan',
         session_id: row.session_id,
-        what: `Plan de ${row.dog_name || 'chien sans nom'}${row.dog_breed ? ` (${row.dog_breed})` : ''}`,
+        what: `Plan for ${row.dog_name || 'unnamed dog'}${row.dog_breed ? ` (${row.dog_breed})` : ''}`,
         status,
         attempts: row.plan_attempts ?? 0,
         lastError: row.plan_error?.trim().split('\n').pop() ?? null,

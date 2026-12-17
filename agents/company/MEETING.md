@@ -1,4 +1,4 @@
-# The direction meeting
+# The leadership meeting
 
 Twice a day the Chief of Staff, the CMO and the CTO meet: 8:30 and 18:30 in the owner's time (Europe/Lisbon). The meeting is where the three views of the business are put side by side, disagreements are argued, and decisions are taken. It ends with minutes in the dashboard and an email to the owner.
 
@@ -28,16 +28,16 @@ The Chief of Staff does the start of its own run (`OPERATING-SYSTEM.md`, "Every 
 
 The chair starts two agents at the same time with the Agent tool (general-purpose), one per participant, with this prompt (replace the capitals):
 
-> You are the ROLE of PawCraft and you are preparing the MORNING/EVENING direction meeting of DATE. Work in the repository you are in (run commands from its root). Read, in this order, agents/company/COMPANY.md, agents/company/OPERATING-SYSTEM.md, agents/company/MEETING.md and agents/SLUG/SKILL.md, then follow your skill's section "Before a meeting" and return your position paper in the format of MEETING.md, step 2. Do not post a report yet. The chair wants your view on these questions in particular: QUESTIONS.
+> You are the ROLE of PawCraft and you are preparing the MORNING/EVENING leadership meeting of DATE. Work in the repository you are in (run commands from its root). Read, in this order, agents/company/COMPANY.md, agents/company/OPERATING-SYSTEM.md, agents/company/MEETING.md and agents/SLUG/SKILL.md, then follow your skill's section "Before a meeting" and return your position paper in the format of MEETING.md, step 2. Do not post a report yet. The chair wants your view on these questions in particular: QUESTIONS.
 
-Each participant does its own pre-meeting work (its skill says what) and returns a **position paper**, in French, of at most about 500 words:
+Each participant does its own pre-meeting work (its skill says what) and returns a **position paper**, in English, of at most about 500 words:
 
-1. **Ce que je vois.** The figures that matter for my job, with their period and counts. What changed since the last meeting.
-2. **Ce que j'ai fait et vérifié.** What I checked, what I did on my own, what my reports delivered.
-3. **Ce qui m'inquiète.** Risks and problems, most serious first, each with its evidence.
-4. **Ce que je propose.** At most 3 proposals. For each: what exactly, who does it, the result I expect and how it will be measured, the cost, and whether it needs the owner's approval.
-5. **Ce dont j'ai besoin des autres.** Questions or requests to the CMO, the CTO or the chair.
-6. **Réponses aux questions du président.**
+1. **What I see.** The figures that matter for my job, with their period and counts. What changed since the last meeting.
+2. **What I did and checked.** What I checked, what I did on my own, what my reports delivered.
+3. **What worries me.** Risks and problems, most serious first, each with its evidence.
+4. **What I propose.** At most 3 proposals. For each: what exactly, who does it, the result I expect and how it will be measured, the cost, and whether it needs the owner's approval.
+5. **What I need from the others.** Questions or requests to the CMO, the CTO or the chair.
+6. **Answers to the chair's questions.**
 
 A participant posts nothing during this step, except the CTO, who posts an `incident` at once when customers are being hurt.
 
@@ -71,12 +71,12 @@ Nobody defers out of politeness. The CTO can veto a change that puts customers' 
 For each open point the chair takes a decision or says plainly that none is taken and why. Order of precedence:
 
 1. The rules of `OPERATING-SYSTEM.md` and the owner's settled decisions in `COMPANY.md`.
-2. The owner's open consignes.
+2. The owner's open directives.
 3. Customers who paid get what they paid for.
 4. Revenue, profitably.
 5. Everything else.
 
-Every decision has one responsible agent, a date, and a way to tell whether it worked. A decision that an agent may carry out alone starts now. A decision that needs the owner becomes an `approval`: **three new ones at most per meeting**, each for one decision, each complete enough to be built from (see "approval" in `OPERATING-SYSTEM.md`). If more than three are wanted, the chair keeps the three with the most effect and notes the others in the minutes as "non soumis cette fois".
+Every decision has one responsible agent, a date, and a way to tell whether it worked. A decision that an agent may carry out alone starts now. A decision that needs the owner becomes an `approval`: **three new ones at most per meeting**, each for one decision, each complete enough to be built from (see "approval" in `OPERATING-SYSTEM.md`). If more than three are wanted, the chair keeps the three with the most effect and notes the others in the minutes as "not submitted this time".
 
 ### Step 5. The record
 
@@ -86,13 +86,13 @@ The chair posts **one `meeting` item with its children**, in one JSON file, so n
 {
   "type": "meeting",
   "agent": "chief-of-staff",
-  "title": "Réunion du matin · jeudi 17 décembre",
-  "summary": "Deux phrases : l'état du business et la décision principale.",
-  "body_file": "/tmp/pawcraft-system/reunion-2026-12-17-matin.md",
+  "title": "Morning meeting · Thursday, December 17",
+  "summary": "Two sentences: the state of the business and the main decision.",
+  "body_file": "/tmp/pawcraft-system/meeting-2026-12-17-morning.md",
   "children": [
-    { "type": "decision", "agent": "chief-of-staff", "to_agent": "cmo", "title": "La décision elle-même", "summary": "Responsable, échéance, comment on saura que ça a marché." },
-    { "type": "approval", "agent": "cmo", "title": "Ce que le propriétaire valide", "summary": "Effet attendu, coût, réversible ou non.", "body": "…" },
-    { "type": "directive", "agent": "cmo", "to_agent": "seo", "title": "L'instruction", "body": "…" }
+    { "type": "decision", "agent": "chief-of-staff", "to_agent": "cmo", "title": "The decision itself", "summary": "Responsible agent, deadline, how we will know it worked." },
+    { "type": "approval", "agent": "cmo", "title": "What the owner approves", "summary": "Expected effect, cost, reversible or not.", "body": "…" },
+    { "type": "directive", "agent": "cmo", "to_agent": "seo", "title": "The instruction", "body": "…" }
   ]
 }
 ```
@@ -102,7 +102,7 @@ The chair posts **one `meeting` item with its children**, in one JSON file, so n
 - `directive`: from a boss to its report (`cmo` → `seo`, `cro` or `sea`, `chief-of-staff` → `researcher`, `cmo` or `cto`). Write it so the specialist can act on it alone, with no knowledge of the meeting.
 - Evening only: the Chief of Staff's daily `report` to `owner` is one more child (its skill gives the format).
 
-The minutes (`body_file`, Markdown, French, at most about 600 words):
+The minutes (`body_file`, Markdown, English, at most about 600 words):
 
 ```
 ## Situation
@@ -112,20 +112,20 @@ A table of the figures that matter today, with the comparison period. Two senten
 **CMO.** Three or four sentences: what it saw, what it proposed.
 **CTO.** The same.
 
-## Débat
-The real disagreements and how each was settled, with the argument that won. "Aucun désaccord" if there was none.
+## Debate
+The real disagreements and how each was settled, with the argument that won. "No disagreement" if there was none.
 
-## Décisions
+## Decisions
 A numbered list: decision, responsible agent, date.
 
-## Soumis au propriétaire
+## Submitted to the owner
 What was sent for approval and why now. What was wanted but not sent.
 
-## Suite
+## Next
 What each agent does before the next meeting.
 ```
 
-Then close what the meeting settled: `set <id> done` on the directives and consignes that were carried out, `set <id> dismissed` on recommendations that were examined and not kept (say why in the minutes).
+Then close what the meeting settled: `set <id> done` on the directives (the owner's included) that were carried out, `set <id> dismissed` on recommendations that were examined and not kept (say why in the minutes).
 
 ### Step 6. The email to the owner
 
@@ -139,12 +139,12 @@ It sends the minutes, the decisions, what waits for his approval, the open incid
 
 ## If the Agent tool is not available
 
-Hold the meeting alone, one role at a time, and say so in the minutes ("réunion tenue en session unique"). Read the CMO's skill and its brief (`brief cmo`), write the CMO's paper completely, and only then read the CTO's skill and brief and write the CTO's paper. Write your own position last, then the debate: for each proposal, the strongest objection the other two roles would make. Post each role's `report` under its slug, then the record as above.
+Hold the meeting alone, one role at a time, and say so in the minutes ("meeting held in a single session"). Read the CMO's skill and its brief (`brief cmo`), write the CMO's paper completely, and only then read the CTO's skill and brief and write the CTO's paper. Write your own position last, then the debate: for each proposal, the strongest objection the other two roles would make. Post each role's `report` under its slug, then the record as above.
 
 ## What a meeting never does
 
 - Decide against a rule of `OPERATING-SYSTEM.md` or a settled decision of the owner.
 - Ask the owner again for something that is still waiting or that he refused.
 - Send more than three approvals, or bundle several decisions into one.
-- Conclude from a handful of events. "Trop tôt pour conclure, on regarde de nouveau lundi" is a decision.
+- Conclude from a handful of events. "Too early to conclude, we look again on Monday" is a decision.
 - End without the record and the email.
