@@ -19,6 +19,7 @@ const PEOPLE = {
   cto: 'A woman in her thirties, focused half smile, black hair in a high bun, East Asian, rectangular dark glasses, grey hoodie. Background colour: soft blue-grey #D5DCE6.',
   seo: 'A man in his fifties, experienced and kind, short grey hair and a trimmed grey beard, light skin, dark green shirt with an open collar. Background colour: soft green #DCEBCF.',
   cro: 'A woman in her late twenties, sharp attentive look, long red hair in a ponytail, freckles, light skin, white shirt under a coral cardigan. Background colour: soft coral pink #F6D5CE.',
+  sea: 'A man in his forties, confident relaxed smile, shaved head, dark brown skin, short black beard with a little grey, light blue oxford shirt with the top button open. Background colour: soft apricot orange #F8CFA6.',
   researcher: 'A man in his thirties, curious thoughtful smile, wavy dark blond hair, light stubble, round thin glasses, plum turtleneck. Background colour: soft lavender #E2D8F0.',
 }
 

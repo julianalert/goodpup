@@ -86,6 +86,18 @@ export const AGENTS: AgentDef[] = [
     tasks: ["PawCraft · Analyse de l'entonnoir (CRO)"],
   },
   {
+    slug: 'sea',
+    name: 'SEA Manager',
+    role: 'Google Ads (campagne Search)',
+    tier: 'specialiste',
+    reportsTo: 'cmo',
+    mission:
+      "Gère la campagne Google Ads de bout en bout, dans le budget fixé par le propriétaire : mots-clés, annonces, enchères. Objectif : une commande payée à moins de 27 $. Contrôle chaque matin, audit complet le lundi. Seules une hausse du budget et la remise en route de la campagne demandent une validation.",
+    cadence: 'Audit complet le lundi à 6 h, contrôle les autres jours à 6 h',
+    maxSilenceHours: 30,
+    tasks: ['PawCraft · Audit Google Ads du lundi (SEA)', 'PawCraft · Contrôle Google Ads du jour (SEA)'],
+  },
+  {
     slug: 'researcher',
     name: 'Researcher',
     role: 'Recherche utilisateurs et opportunités produit',

@@ -18,6 +18,7 @@ import {
 } from './agents'
 import { buildMeetingEmail, ownerEmail, sendMeetingEmail } from './mail'
 import { emailsMarkdown, opensMarkdown } from './activity'
+import { AdsError, adsMarkdown, queueOps } from './ads'
 import { funnelMarkdown } from './funnel'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
@@ -577,7 +578,7 @@ async function mailMeeting(args: string[]) {
 
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -611,6 +612,15 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
       return voice(args)
     case 'health':
       return health()
+    case 'ads':
+    case 'ads-do':
+      // Google Ads, through the bridge script (lib/system/ads.ts). Only the SEA agent changes the account.
+      try {
+        return print(command === 'ads' ? await adsMarkdown(args) : await queueOps(input, 'sea'))
+      } catch (err) {
+        if (err instanceof AdsError) die(`${command}: ${err.message}`)
+        throw err
+      }
     case 'post':
       return post(input)
     case 'set':

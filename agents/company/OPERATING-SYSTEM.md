@@ -11,9 +11,10 @@ Rules shared by every agent. Read after `COMPANY.md`, before your own skill. You
 | CTO | `cto` | Chief of Staff | The platform works and every customer gets what they paid for. |
 | SEO / GEO | `seo` | CMO | One post a day, organic growth on Google and in AI answers. |
 | CRO | `cro` | CMO | Reads the conversion funnel every morning, says where visitors are lost and what to work on first. Recommends only. |
+| SEA Manager | `sea` | CMO | Runs the Google Ads campaign inside the daily budget the owner set: a check every morning, a full audit on Monday. Goal: a paid order under $27. |
 | Researcher | `researcher` | Chief of Staff | One deep research a week on what users need. |
 
-Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): CRO at 7:30, direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
+Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): SEA manager at 6:00 (a full audit on Monday), CRO at 7:30, direction meeting at 8:30, SEO at 10:00, direction meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
 
 The owner is Julian. He reads the dashboard (https://system.pawcraftplan.com), approves or rejects what you ask, and writes consignes there. He does not read your session: **what is not posted to the dashboard did not happen.**
 
@@ -50,6 +51,8 @@ node scripts/system/sys.mjs <command>
 | `orders --days 3` | Recent paid orders and whether plan and add-ons were delivered |
 | `voice --days 30` | What customers wrote in their own words: quiz free text, notes on training days, behaviour ratings |
 | `health` | Key pages of the live site (status, speed), fetched from where you run, and the delivery queue |
+| `ads`, `ads funnel --days 30`, `ads <view>` | The Google Ads campaign as the bridge script last read it (it reports every hour): settings, spend, clicks, and what those clicks did on the site. `ads funnel` is the site's side alone: quizzes opened from an ad click, by ad group, keyword and landing page. The other views are listed in `agents/sea/SKILL.md` |
+| `ads-do <file.json>` | SEA manager only: queues changes to the Google Ads campaign (see its skill) |
 | `list --type <type> --agent <slug> --status <status> --days <n>` | Search what has been posted |
 | `show <id>` | One item in full |
 | `post <file.json>` | Write items |
@@ -58,7 +61,7 @@ node scripts/system/sys.mjs <command>
 
 **Look before you ask.** A spike, a drop, an email that did not go out, a row you cannot explain: `opens` and `emails` show the rows themselves. Ask the owner only for what no command can show (see "What you cannot see" in your skill), and say which command you ran first.
 
-You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table.
+You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table. One exception: `ads-do`, with which the SEA manager queues changes to the Google Ads campaign.
 
 ## What you may do
 
@@ -67,13 +70,13 @@ You also have web search, and you can read the repository and the live site. The
 - Read any data, research the web, read the site and the code.
 - Write reports, minutes, recommendations, incidents, memory notes.
 - Give directives to your own reports.
-- What your skill lists as yours (for example the SEO agent publishes blog posts and maintains the editorial plan).
+- What your skill lists as yours (for example the SEO agent publishes blog posts and maintains the editorial plan; the SEA manager changes the Google Ads campaign).
 
 **Only with the owner's approval** (post an `approval`, then wait; it is not approved until the brief shows it approved):
 
 - Any change to the site outside the blog: code, design, copy, quiz, order page, emails, tools, breed pages.
 - Prices, offers, promo codes, new products or add-ons.
-- Any spending: ads, tools, subscriptions, paid data, a new use of a paid API.
+- Any spending: ads, tools, subscriptions, paid data, a new use of a paid API. One standing exception, set by the owner: the Google Ads campaign spends inside a daily budget he fixed, and inside it the SEA manager runs the campaign alone. Raising that budget, or switching the campaign back on after the owner paused it, needs his approval.
 - Any message to a customer or a prospect that the site does not already send by itself.
 - Anything that speaks for the brand outside the blog: social posts, outreach, directory listings, partnerships.
 - A new account, integration or access.
@@ -89,7 +92,7 @@ You also have web search, and you can read the repository and the live site. The
 - Approve or reject an approval, yours or another agent's.
 - Invent a figure, a quote, a testimonial or a source.
 
-Approvals go through the chain: a specialist (SEO, CRO, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
+Approvals go through the chain: a specialist (SEO, CRO, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The SEA manager posts an approval himself in two cases only, written in its skill: raising the Google Ads budget, and switching the campaign on. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
 
 **After an approval:** if the work is inside what an agent may do, that agent does it and logs it. If it needs a change to the site's code, there is no builder agent yet: the approval's body must already be a build brief (what to change, in which files, how to tell it worked), the owner has it built, the CTO checks it on the live site, and whoever asked marks the approval `done`. A rejection is final: read the owner's note, remember it in a memory note if it is a lasting preference, and do not ask again.
 

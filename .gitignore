@@ -39,3 +39,6 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# the Google Ads bridge script with its token filled in (scripts/system/ads-bridge-install.mjs)
+/scripts/system/google-ads-bridge.local.js

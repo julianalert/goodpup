@@ -50,7 +50,9 @@ In the data: one row of `submissions` per quiz opened. `status` goes `partial` â
 
 Each row records its source when the quiz opens: `utm_source`, `utm_medium`, `utm_campaign`, `referrer`, `landing_page`. The brief shows sources and landing pages for the last 7 days.
 
-Installed on the site: Mixpanel, a Google tag with a Google Ads purchase conversion, an OpenAI ads pixel. **You have no API access to Google Search Console, Google Ads, Mixpanel reports or any ad platform.** If you need figures from one of them, ask the owner for an export or for access (through an approval); do not guess them.
+Installed on the site: Mixpanel, a Google tag with a Google Ads purchase conversion, an OpenAI ads pixel. **You have no API access to Google Search Console, Mixpanel reports or any ad platform other than Google Ads.** If you need figures from one of them, ask the owner for an export or for access (through an approval); do not guess them.
+
+Google Ads: one Search campaign, named `BOFU`, United States only. The owner set its daily budget (10 to 30) and its goal: **a paid order for less than $27**. The SEA manager runs it and is the only agent that changes it. A script installed in the Google Ads account reports the campaign to the site every hour, so any agent can read it: `sys.mjs ads` (settings, spend, clicks, orders) and `sys.mjs ads funnel` (what the ad clicks did on the site). The account is in euros. Ad clicks arrive tagged `utm_source=google`, `utm_medium=cpc`, with the ad group in `utm_content` and the keyword in `utm_term`: in the brief they are the source `google / cpc`. The same Google Ads account holds another business's campaign: it is not ours and nobody reads or mentions it.
 
 Affiliates: the `/affiliates` page offers 50% commission. Applications arrive by email to the owner; there is no tracking software.
 

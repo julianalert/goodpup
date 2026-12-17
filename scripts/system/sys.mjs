@@ -20,6 +20,12 @@
  *   orders [--days 3]         recent paid orders and whether each plan and add-on was delivered
  *   voice [--days 30]         what customers wrote in their own words. No names, no emails.
  *   health                    is the site up: key pages (checked from here), delivery queue
+ *   ads [view] [--days n]     Google Ads, as the bridge script last read it (it reports every hour):
+ *                             no view = the campaign, its settings and results; views: keywords, terms,
+ *                             negatives, creatives, conversions, segments, funnel, changes, queue,
+ *                             raw <table>, cancel <op id>
+ *   ads-do <file.json>        SEA agent only: queue changes to the campaign (one operation or an
+ *                             array). The script applies them at its next run (agents/sea/SKILL.md)
  *   post <file.json>          write one item or an array of items (agents/company/OPERATING-SYSTEM.md)
  *   set <id> <status>         change an item's status (an agent can never approve or reject)
  *   show <id>                 print one item in full
@@ -112,13 +118,17 @@ function inlineBodies(item, baseDir, where) {
   return out
 }
 
-async function post(file) {
-  if (!file) die('usage: post <file.json>')
+async function post(file, command = 'post') {
+  if (!file) die(`usage: ${command} <file.json>`)
   let parsed
   try {
     parsed = JSON.parse(readFileSync(file, 'utf8'))
   } catch (err) {
     die(`cannot read ${file} as JSON: ${err instanceof Error ? err.message : err}`)
+  }
+  if (command !== 'post') {
+    const { output } = await call(command, [], parsed)
+    return console.log(output)
   }
   const baseDir = dirname(resolve(file))
   const input = Array.isArray(parsed)
@@ -190,10 +200,11 @@ async function health() {
 async function main() {
   const [command, ...args] = process.argv.slice(2)
   if (!command || command === 'help' || command === '--help') {
-    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
+    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | ads [view] | ads-do <file.json> | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
     return
   }
   if (command === 'post') return post(args[0])
+  if (command === 'ads-do') return post(args[0], 'ads-do')
   if (command === 'health') return health()
 
   const { output, attachment } = await call(command, args)

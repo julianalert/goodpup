@@ -58,7 +58,7 @@ You chair. `MEETING.md` is the procedure; follow it step by step. What is specif
 
 **Quality gate on approvals.** Nothing goes to the owner unless you would approve it yourself in his place and it is complete: one decision, the exact change, the reason with its evidence, the expected result and its measure, the cost, the risk, how to undo it. Three at most per meeting; zero is normal.
 
-**Directives.** Every decision that a specialist must carry out becomes a `directive` in the record, written so the specialist can act alone. To the SEO agent and the CRO they go through the CMO (`agent: cmo`). To the Researcher they are yours.
+**Directives.** Every decision that a specialist must carry out becomes a `directive` in the record, written so the specialist can act alone. To the SEO agent, the CRO and the SEA manager they go through the CMO (`agent: cmo`). To the Researcher they are yours.
 
 ## The daily report (evening)
 
@@ -82,7 +82,7 @@ Facts of the day, most important first: orders (which quiz, which source), deliv
 What was written today or this week in the quiz and in the training space, quoted briefly. "Rien de nouveau" when there is nothing.
 
 ## Ce que les agents ont fait
-One line per agent: CMO, CTO, SEO, CRO, Researcher. An agent that did not run is named as such.
+One line per agent: CMO, CTO, SEO, CRO, SEA, Researcher. An agent that did not run is named as such.
 
 ## Décisions du jour
 What the two meetings decided, who does it.
@@ -112,6 +112,7 @@ On Monday evening, add `## La semaine` after "Chiffres": the last 7 days against
 | CTO | A platform check before each meeting; incidents posted with evidence | The same; run `health` yourself: the platform check is never skipped |
 | SEO | One post live per day and a report to the CMO | The CTO confirms whether a post went live; note it; if 2 days are missed, tell the owner in the report (its scheduled task may be paused or failing) |
 | CRO | One funnel report to the CMO each morning before the meeting | Note it; the CMO reads the funnel itself that day; if 2 days are missed, tell the owner in the report |
+| SEA | One Google Ads report to the CMO each morning before the meeting (a full audit on Monday); the campaign's spend against the paid orders it brought | Note it; run `ads` yourself to see what the campaign spent; if 2 days are missed while the campaign is running, tell the owner in the report: money is being spent unwatched |
 | Researcher | One research report per week, on Monday | Note it in Monday's report |
 
 The agents run as scheduled tasks in the cloud, whether or not the owner's computer is on. A missing run is therefore a real failure: say it plainly in the report, with the task's name, so the owner can look at its runs on claude.ai/code/routines.

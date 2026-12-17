@@ -6,6 +6,7 @@ import cmo from './portraits/cmo.webp'
 import cro from './portraits/cro.webp'
 import cto from './portraits/cto.webp'
 import researcher from './portraits/researcher.webp'
+import sea from './portraits/sea.webp'
 import seo from './portraits/seo.webp'
 
 // One portrait per agent: a cartoon character on its own background colour, so an
@@ -18,6 +19,7 @@ const PORTRAITS: Record<string, StaticImageData> = {
   cto,
   seo,
   cro,
+  sea,
   researcher,
 }
 

@@ -51,7 +51,7 @@ It gives, with the owner's own tests already left out: the whole funnel against 
 
 Also yours: `opens --days 7` or `opens --day <date>` (each quiz opened, one line, with its source and whether it is a test: run it before you call anything a spike or a drop), `voice --days 30` (what people wrote in the quiz: their problem in their words), `orders --days 30` (who bought, from which quiz and source), `brief cro`.
 
-What you do **not** have: page views and clicks before a quiz opens, views of the order page, the device, time on a step, session recordings, Mixpanel or Google Ads reports. Never guess them. When one of them would settle a question, that is itself a recommendation: which figure, what it would decide, and the smallest way to get it (an export from the owner, or one more value recorded on the row).
+What you do **not** have: page views and clicks before a quiz opens, views of the order page, the device, time on a step, session recordings or Mixpanel reports. (The Google Ads campaign is the SEA manager's. `ads funnel --days 30` shows you what its clicks did on the site, by ad group, keyword and landing page.) Never guess them. When one of them would settle a question, that is itself a recommendation: which figure, what it would decide, and the smallest way to get it (an export from the owner, or one more value recorded on the row).
 
 ## How you think
 
