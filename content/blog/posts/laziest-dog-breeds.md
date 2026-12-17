@@ -202,13 +202,13 @@ If you want a bigger dog, the five lowest-energy large breeds (top weight 50 lbs
 
 | Rank | Breed | Energy score | Exercise per day | Size | Notes |
 |------|-------|--------------|------------------|------|-------|
-| 1 | [English Bulldog](/dogs/english-bulldog) | 30 | 20 min | 40 to 50 lbs | Apartment-friendly |
-| 2 | [Chow Chow](/dogs/chow-chow) | 45 | 45 min | 45 to 70 lbs | Experienced owners |
-| 3 | [Shar Pei](/dogs/shar-pei) | 50 | 45 min | 45 to 60 lbs | Experienced owners |
+| 1 | English Bulldog | 30 | 20 min | 40 to 50 lbs | Apartment-friendly |
+| 2 | Chow Chow | 45 | 45 min | 45 to 70 lbs | Experienced owners |
+| 3 | Shar Pei | 50 | 45 min | 45 to 60 lbs | Experienced owners |
 | 4 | [Bullmastiff](/dogs/bullmastiff) | 55 | 60 min | 100 to 130 lbs | Guarding instinct |
 | 5 | [Newfoundland](/dogs/newfoundland) | 55 | 60 min | 100 to 150 lbs | Gentle giant, 4 hours alone |
 
-Two of these are very different from the rest. The [Newfoundland](/dogs/newfoundland) has the best temperament for a family: it scores 88 for patience and 75 for trainability, and it is a gentle giant. The [Bullmastiff](/dogs/bullmastiff) was bred for estate guarding and our guide advises an experienced owner. Both are giant breeds, so early training is a safety matter. A calm 100-pound dog that pulls on the leash is still a problem.
+Two of these are very different from the rest. The Newfoundland has the best temperament for a family: it scores 88 for patience and 75 for trainability, and it is a gentle giant. The Bullmastiff was bred for estate guarding and our guide advises an experienced owner. Both are giant breeds, so early training is a safety matter. A calm 100-pound dog that pulls on the leash is still a problem.
 
 ## The laziest small dog breeds
 
@@ -222,7 +222,7 @@ For small dogs, the lowest-energy five (top weight 25 lbs or less) are:
 | 4 | Löwchen | 42 | 30 min | 9 to 18 lbs |
 | 5 | Cavalier King Charles Spaniel | 45 | 45 min | 12 to 18 lbs |
 
-Medium-sized dogs are not far behind: the [French Bulldog](/dogs/french-bulldog) and [Maltipoo](/dogs/maltipoo) sit in the 45 to 50 range for energy.
+Medium-sized dogs are not far behind: the French Bulldog and Maltipoo sit in the 45 to 50 range for energy.
 
 ## Lazy is not the same as easy to train
 
@@ -255,4 +255,4 @@ Call your vet if your lazy dog suddenly becomes much lazier, tires quickly on wa
 
 ## Which one is right for you?
 
-If you want the easiest combination of low energy and trainability, start with the Löwchen, Cavalier or Maltipoo, and if this is your first dog see our ranking of the [best dogs for first-time owners](/blog/best-dogs-for-first-time-owners). For a true couch potato, the English Bulldog and the Pug are the laziest, as long as you manage heat and weight. Large-dog people should look hard at the Newfoundland, and if temperament matters more than energy, see our ranking of the [calmest dog breeds](/blog/calmest-dog-breeds). And once your dog is home, a plan that fits its age and temperament makes training far easier: our [quiz](/start) builds one in about two minutes.
+If you want the easiest combination of low energy and trainability, start with the Löwchen, Cavalier or Maltipoo, and if this is your first dog see our ranking of the [best dogs for first-time owners](/blog/best-dogs-for-first-time-owners). For a true couch potato, the English Bulldog and the Pug are the laziest, as long as you manage heat and weight. Large-dog people should look hard at the Newfoundland, and if temperament matters more than energy, see our ranking of the [calmest dog breeds](/blog/calmest-dog-breeds). And once your dog is home, a plan that fits its age and temperament makes training far easier: our quiz builds one in about two minutes.

@@ -82,7 +82,7 @@ That is why we train the dog, not the label. What we can say about the two pureb
 | With other dogs | Low | Low |
 | Adolescence to watch | 10 to 24 months | 10 to 20 months |
 
-These are PawCraft's own ratings of each breed's typical temperament, not a study, and any one dog can differ. Read the full guides for the [American Staffordshire Terrier](/dogs/american-staffordshire-terrier) and the [Staffordshire Bull Terrier](/dogs/staffordshire-bull-terrier) for more.
+These are PawCraft's own ratings of each breed's typical temperament, not a study, and any one dog can differ. Both breed guides, linked above, go into more detail.
 
 The pattern is clear: willing, affectionate, strong, and not always calm around other dogs. Your plan needs to channel that energy early.
 
@@ -157,7 +157,7 @@ Introductions with dogs need a different mindset: slow, short and on your terms.
 3. **Allow a brief sniff.** Only if both dogs look loose and wiggly. Count to three, call your dog away and reward.
 4. **End on a good note.** Leave while both dogs are still calm.
 
-Pick calm, friendly adult dogs and owners who understand the plan. Skip the dog park for now: the AVSAB says to avoid dog parks and other busy areas full of dogs of unknown vaccination status while puppies are young, and the crowd and chaos make mistakes more likely at any age. If your dog stiffens, stares, lunges or fights, stop and see "When to get help" below.
+Pick calm, friendly adult dogs and owners who understand the plan. Skip the dog park for now: the AVSAB says to avoid dog parks and other busy areas full of dogs of unknown vaccination status while puppies are young, and the crowd and chaos make mistakes more likely at any age. If your dog stiffens, stares or lunges on walks, our guide to [calming a leash reactive dog](/blog/leash-reactivity-training) explains how to work at a safe distance; if there is a fight, stop and see "When to get help" below.
 
 ## Exercise and enrichment
 

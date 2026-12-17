@@ -263,7 +263,7 @@ The [Bullmastiff](/dogs/bullmastiff) rounds out the list. It was bred as an esta
 
 ## Which breeds are on both the calm and the lazy list?
 
-Seven of the breeds on this page also appear on our [laziest dog breeds](/blog/laziest-dog-breeds) list: Shih Tzu, Löwchen, Maltese, Cavalier King Charles Spaniel, Maltipoo, Pug and English Bulldog. They are the safest bet if you want a dog that is both low energy and patient.
+Seven of the breeds on this page also appear on our laziest dog breeds list: Shih Tzu, Löwchen, Maltese, Cavalier King Charles Spaniel, Maltipoo, Pug and English Bulldog. They are the safest bet if you want a dog that is both low energy and patient.
 
 The ones that appear only here are the more interesting. The Cavapoo, Havanese, Bichon Frise and Toy Poodle have middling energy (52 to 55) but excellent patience and low prey drive, and the large breeds from the Newfoundland to the Bullmastiff are calm in temperament but need an hour of exercise. If you want a quiet house, that is the right way to read the numbers: calm and lazy are different things.
 

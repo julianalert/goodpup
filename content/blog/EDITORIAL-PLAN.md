@@ -17,7 +17,7 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 4. **General posts** (puppy schedules, biting, crate, potty, barking, reactivity, commands) fill every other day; the two pillar pages (potty training and crate training, complete guides) stay last so they can link every post of their cluster.
 5. **Not in the plan, worth doing on the breed guides**: "are <breed>s easy to train" (Golden Retriever 720/mo, German Shepherd 590, Beagle 390, Rottweiler, Dachshund, Doberman, Chihuahua, Shih Tzu 320 each) and "how much exercise does a <breed> need" are best answered by a FAQ on each breed guide, from its scores.
 
-**97 topics** (6 published, 91 planned), about 221,540 searches a month on the primary keywords alone. At one post a day from December 8, the queue lasts until about March 8, 2027.
+**97 topics** (17 published, 80 planned), about 221,540 searches a month on the primary keywords alone. At one post a day from December 8, the queue lasts until about March 8, 2027.
 
 ## Topics by category
 
@@ -42,46 +42,46 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 | 4 | Puppy Crying in the Crate at Night: What to Do | puppy crying at night in crate (1,600/mo, KD 0) | Crate training | How-to | published 2026-12-04 |
 | 5 | How to Stop a Puppy From Biting: 7 Steps That Work | how to stop puppy from biting (14,800/mo, KD 10) | Biting & mouthing | How-to | published 2026-12-05 |
 | 6 | Puppy Potty Training Schedule by Age (8 Weeks to 6 Months) | puppy potty training schedule (4,400/mo, KD 1) | Potty training | How-to | published 2026-12-06 |
-| 7 | The Laziest Dog Breeds: 10 Low-Energy Dogs, Ranked | lazy dog breeds (5,400/mo, KD 0) | Training by breed | Ranked list | planned |
-| 8 | The Calmest Dog Breeds: Small and Large Dogs, Ranked | calm dog breeds (3,600/mo, KD 8) | Training by breed | Ranked list | planned |
-| 9 | Best Dogs for First-Time Owners: 10 Forgiving Breeds | best dogs for first time owners (2,400/mo, KD 6) | Training by breed | Ranked list | planned |
-| 10 | Easiest Dog Breeds to Train: 10 Fast Learners, Ranked | easy to train dogs (2,900/mo, KD 0) | Training by breed | Ranked list | planned |
-| 11 | The Most Stubborn Dog Breeds (and How to Train Them) | most stubborn dog breeds (720/mo, KD 0) | Training by breed | Ranked list | planned |
-| 12 | Leash Training a Puppy: Step by Step (Even if They Won't Walk) | leash training a puppy (2,900/mo, KD 15) | Leash & walking | How-to | planned |
-| 13 | Pit Bull Training: A Force-Free Plan From Puppy to Adult | pit bull training (14,800/mo, KD 0) | Training by breed | Breed post | planned |
-| 14 | How Long Does It Take to Potty Train a Puppy? | how long does it take to potty train a puppy (5,400/mo, KD 9) | Potty training | How-to | planned |
-| 15 | German Shepherd Puppy Training: The First 6 Months | german shepherd puppy training (3,600/mo, KD 0) | Training by breed | Breed post | planned |
-| 16 | How to Stop a Dog From Jumping on People | how to stop a dog from jumping on people (1,600/mo, KD 2) | Behavior problems | How-to | planned |
-| 17 | Are Chow Chows Aggressive? What Their Temperament Really Means | are chow chows aggressive (2,400/mo, KD 0) | Training by breed | Breed post | planned |
-| 18 | Dog Barking at Night: Why It Happens and How to Stop It | dog barking at night (1,900/mo, KD 0) | Barking & whining | How-to | planned |
-| 19 | Chihuahua Barking: Why They Bark So Much and How to Stop It | chihuahua barking (2,900/mo, KD 0) | Training by breed | Breed post | planned |
-| 20 | Leash Reactivity Training: How to Calm a Reactive Dog on Walks | dog leash reactivity training (1,900/mo, KD 0) | Reactivity & aggression | How-to | planned |
-| 21 | Cane Corso Puppy Training: The First 6 Months | cane corso puppy training (2,900/mo, KD 4) | Training by breed | Breed post | planned |
-| 22 | How to Teach a Dog to Come When Called (Reliable Recall) | how to teach a dog to come when called (1,300/mo, KD 6) | Commands & tricks | How-to | planned |
-| 23 | Are Dalmatians Aggressive? What Their Temperament Really Means | are dalmatians aggressive (2,400/mo, KD 0) | Training by breed | Breed post | planned |
-| 24 | Crate Training a Puppy: Schedule for Day and Night | crate training a puppy schedule (1,600/mo, KD 6) | Crate training | How-to | planned |
-| 25 | English Bulldog Puppy Training: The First 6 Months | english bulldog puppy training (1,900/mo, KD 0) | Training by breed | Breed post | planned |
-| 26 | Potty Training a Puppy With Pee Pads (and Moving Outside Later) | potty training a puppy with puppy pads (4,400/mo, KD 6) | Potty training | How-to | planned |
-| 27 | Are Rottweilers Aggressive? What Their Temperament Really Means | are rottweilers aggressive (1,900/mo, KD 2) | Training by breed | Breed post | planned |
-| 28 | How to Stop a Dog From Digging | how to stop a dog from digging (5,400/mo, KD 2) | Behavior problems | How-to | planned |
-| 29 | Beagle Barking and Howling: Why It Happens and What Helps | beagle barking (1,300/mo, KD 0) | Training by breed | Breed post | planned |
-| 30 | How to Stop Resource Guarding in Dogs | how to stop a dog from resource guarding (1,000/mo, KD 4) | Reactivity & aggression | How-to | planned |
-| 31 | Doberman Puppy Training: The First 6 Months | doberman puppy training (1,600/mo, KD 0) | Training by breed | Breed post | planned |
-| 32 | How to Stop a Dog From Chewing Everything | how to stop a dog from chewing everything (1,000/mo, KD 7) | Behavior problems | How-to | planned |
-| 33 | Are Huskies Aggressive? What Their Temperament Really Means | are huskies aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
-| 34 | Why Does My Dog Follow Me Everywhere? | why does my dog follow me everywhere (4,400/mo, KD 9) | Behavior problems | How-to | planned |
-| 35 | How to Potty Train a Yorkie (Small Bladder, Big Plan) | yorkie potty training (320/mo, KD 0) | Training by breed | Breed post | planned |
-| 36 | How to Get Your Dog to Stop Barking: A Trainer's Method | how to get my dog to stop barking (3,600/mo, KD 7) | Barking & whining | How-to | planned |
-| 37 | Labrador Puppy Training: The First 6 Months | labrador puppy training (1,000/mo, KD 0) | Training by breed | Breed post | planned |
-| 38 | How to Stop Your Dog Barking at Other Dogs on Walks | how to stop your dog barking at other dogs (720/mo, KD 0) | Reactivity & aggression | How-to | planned |
-| 39 | Are German Shepherds Aggressive? What Their Temperament Really Means | are german shepherds aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
-| 40 | 10-Week-Old Puppy Schedule: Sample Day and What Changes | 10 week old puppy schedule (320/mo, KD 0) | Puppy training | How-to | planned |
-| 41 | French Bulldog Potty Training: A Schedule That Works | french bulldog potty training (390/mo, KD 0) | Training by breed | Breed post | planned |
-| 42 | Puppy Separation Anxiety: How to Prevent It Early | puppy separation anxiety training (880/mo, KD 9) | Behavior problems | How-to | planned |
-| 43 | Golden Retriever Puppy Training: The First 6 Months | golden retriever puppy training (880/mo, KD 0) | Training by breed | Breed post | planned |
-| 44 | Crate Training a Dog With Separation Anxiety | crate training a dog with separation anxiety (390/mo, KD 1) | Crate training | How-to | planned |
-| 45 | Are Dobermans Aggressive? What Their Temperament Really Means | are dobermans aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
-| 46 | How to Teach a Dog to Heel | how to teach a dog to heel (1,000/mo, KD 4) | Leash & walking | How-to | planned |
+| 7 | The Laziest Dog Breeds: 10 Low-Energy Dogs, Ranked | lazy dog breeds (5,400/mo, KD 0) | Training by breed | Ranked list | published 2026-12-07 |
+| 8 | The Calmest Dog Breeds: Small and Large Dogs, Ranked | calm dog breeds (3,600/mo, KD 8) | Training by breed | Ranked list | published 2026-12-08 |
+| 9 | Best Dogs for First-Time Owners: 10 Forgiving Breeds | best dogs for first time owners (2,400/mo, KD 6) | Training by breed | Ranked list | published 2026-12-09 |
+| 10 | Easiest Dog Breeds to Train: 10 Fast Learners, Ranked | easy to train dogs (2,900/mo, KD 0) | Training by breed | Ranked list | published 2026-12-10 |
+| 11 | The Most Stubborn Dog Breeds (and How to Train Them) | most stubborn dog breeds (720/mo, KD 0) | Training by breed | Ranked list | published 2026-12-11 |
+| 12 | Leash Training a Puppy: Step by Step (Even if They Won't Walk) | leash training a puppy (2,900/mo, KD 15) | Leash & walking | How-to | published 2026-12-12 |
+| 13 | Pit Bull Training: A Force-Free Plan From Puppy to Adult | pit bull training (14,800/mo, KD 0) | Training by breed | Breed post | published 2026-12-13 |
+| 14 | How Long Does It Take to Potty Train a Puppy? | how long does it take to potty train a puppy (5,400/mo, KD 9) | Potty training | How-to | published 2026-12-14 |
+| 15 | German Shepherd Puppy Training: The First 6 Months | german shepherd puppy training (3,600/mo, KD 0) | Training by breed | Breed post | published 2026-12-15 |
+| 16 | How to Stop a Dog From Jumping on People | how to stop a dog from jumping on people (1,600/mo, KD 2) | Behavior problems | How-to | published 2026-12-16 |
+| 17 | Leash Reactivity Training: How to Calm a Reactive Dog on Walks | dog leash reactivity training (1,900/mo, KD 0) | Reactivity & aggression | How-to | published 2026-12-17 |
+| 18 | How to Stop Your Dog Barking at Other Dogs on Walks | how to stop your dog barking at other dogs (720/mo, KD 0) | Reactivity & aggression | How-to | planned |
+| 19 | How to Teach a Dog to Heel | how to teach a dog to heel (1,000/mo, KD 4) | Leash & walking | How-to | planned |
+| 20 | Are Chow Chows Aggressive? What Their Temperament Really Means | are chow chows aggressive (2,400/mo, KD 0) | Training by breed | Breed post | planned |
+| 21 | Dog Barking at Night: Why It Happens and How to Stop It | dog barking at night (1,900/mo, KD 0) | Barking & whining | How-to | planned |
+| 22 | Chihuahua Barking: Why They Bark So Much and How to Stop It | chihuahua barking (2,900/mo, KD 0) | Training by breed | Breed post | planned |
+| 23 | Cane Corso Puppy Training: The First 6 Months | cane corso puppy training (2,900/mo, KD 4) | Training by breed | Breed post | planned |
+| 24 | How to Teach a Dog to Come When Called (Reliable Recall) | how to teach a dog to come when called (1,300/mo, KD 6) | Commands & tricks | How-to | planned |
+| 25 | Are Dalmatians Aggressive? What Their Temperament Really Means | are dalmatians aggressive (2,400/mo, KD 0) | Training by breed | Breed post | planned |
+| 26 | Crate Training a Puppy: Schedule for Day and Night | crate training a puppy schedule (1,600/mo, KD 6) | Crate training | How-to | planned |
+| 27 | English Bulldog Puppy Training: The First 6 Months | english bulldog puppy training (1,900/mo, KD 0) | Training by breed | Breed post | planned |
+| 28 | Potty Training a Puppy With Pee Pads (and Moving Outside Later) | potty training a puppy with puppy pads (4,400/mo, KD 6) | Potty training | How-to | planned |
+| 29 | Are Rottweilers Aggressive? What Their Temperament Really Means | are rottweilers aggressive (1,900/mo, KD 2) | Training by breed | Breed post | planned |
+| 30 | How to Stop a Dog From Digging | how to stop a dog from digging (5,400/mo, KD 2) | Behavior problems | How-to | planned |
+| 31 | Beagle Barking and Howling: Why It Happens and What Helps | beagle barking (1,300/mo, KD 0) | Training by breed | Breed post | planned |
+| 32 | How to Stop Resource Guarding in Dogs | how to stop a dog from resource guarding (1,000/mo, KD 4) | Reactivity & aggression | How-to | planned |
+| 33 | Doberman Puppy Training: The First 6 Months | doberman puppy training (1,600/mo, KD 0) | Training by breed | Breed post | planned |
+| 34 | How to Stop a Dog From Chewing Everything | how to stop a dog from chewing everything (1,000/mo, KD 7) | Behavior problems | How-to | planned |
+| 35 | Are Huskies Aggressive? What Their Temperament Really Means | are huskies aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
+| 36 | Why Does My Dog Follow Me Everywhere? | why does my dog follow me everywhere (4,400/mo, KD 9) | Behavior problems | How-to | planned |
+| 37 | How to Potty Train a Yorkie (Small Bladder, Big Plan) | yorkie potty training (320/mo, KD 0) | Training by breed | Breed post | planned |
+| 38 | How to Get Your Dog to Stop Barking: A Trainer's Method | how to get my dog to stop barking (3,600/mo, KD 7) | Barking & whining | How-to | planned |
+| 39 | Labrador Puppy Training: The First 6 Months | labrador puppy training (1,000/mo, KD 0) | Training by breed | Breed post | planned |
+| 40 | Are German Shepherds Aggressive? What Their Temperament Really Means | are german shepherds aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
+| 41 | 10-Week-Old Puppy Schedule: Sample Day and What Changes | 10 week old puppy schedule (320/mo, KD 0) | Puppy training | How-to | planned |
+| 42 | French Bulldog Potty Training: A Schedule That Works | french bulldog potty training (390/mo, KD 0) | Training by breed | Breed post | planned |
+| 43 | Puppy Separation Anxiety: How to Prevent It Early | puppy separation anxiety training (880/mo, KD 9) | Behavior problems | How-to | planned |
+| 44 | Golden Retriever Puppy Training: The First 6 Months | golden retriever puppy training (880/mo, KD 0) | Training by breed | Breed post | planned |
+| 45 | Crate Training a Dog With Separation Anxiety | crate training a dog with separation anxiety (390/mo, KD 1) | Crate training | How-to | planned |
+| 46 | Are Dobermans Aggressive? What Their Temperament Really Means | are dobermans aggressive (1,900/mo, KD 0) | Training by breed | Breed post | planned |
 | 47 | How to Potty Train a Dachshund (and Why It Takes Longer) | how to potty train a dachshund (390/mo, KD 0) | Training by breed | Breed post | planned |
 | 48 | How to Train a Stubborn Dog (That Doesn't Listen) | how to train a stubborn dog (320/mo, KD 0) | Commands & tricks | How-to | planned |
 | 49 | Border Collie Puppy Training: The First 6 Months | border collie puppy training (880/mo, KD 0) | Training by breed | Breed post | planned |
@@ -255,7 +255,28 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: how to train a dog not to jump on people (1,600/mo, KD 3); how to stop a dog from jumping (720/mo, KD 0); how to stop dog from jumping on you when excited (320/mo, KD 0); dog training for jumping up (260/mo, KD 2)
 - Angle: Why dogs jump (greeting), four-on-the-floor, guest protocol with leash, consistency rules for the family.
 
-### 17. Are Chow Chows Aggressive? What Their Temperament Really Means
+### 17. Leash Reactivity Training: How to Calm a Reactive Dog on Walks
+
+- Slug: `/blog/leash-reactivity-training`
+- Primary: dog leash reactivity training (1,900/mo, KD 0)
+- Secondary: leash reactive dog (720/mo, KD 0); how to calm a reactive dog on a walk (210/mo, KD 0); leash reactivity training (260/mo, KD 0); training a reactive dog (210/mo, KD 6); aggressive dog on leash (390/mo, KD 0)
+- Angle: Threshold distance, look-at-that, U-turns, choosing walk routes; when to hire a behaviorist.
+
+### 18. How to Stop Your Dog Barking at Other Dogs on Walks
+
+- Slug: `/blog/how-to-stop-dog-barking-at-other-dogs`
+- Primary: how to stop your dog barking at other dogs (720/mo, KD 0)
+- Secondary: dog reactivity to other dogs (210/mo, KD 13); how to stop my dog being aggressive with other dogs (110/mo, KD 0)
+- Angle: Frustrated greeter vs. fearful dog, distance work, engagement games. Link to leash reactivity post.
+
+### 19. How to Teach a Dog to Heel
+
+- Slug: `/blog/how-to-teach-a-dog-to-heel`
+- Primary: how to teach a dog to heel (1,000/mo, KD 4)
+- Secondary: how to teach heel to dog (260/mo, KD 3)
+- Angle: Heel vs. loose leash walking, luring the position, adding steps, using it on walks.
+
+### 20. Are Chow Chows Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-chow-chows-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -263,14 +284,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: chow chow dog aggressive (880/mo, KD 0); chow chow biting (110/mo, KD 0); chow chow puppy training (260/mo, KD 0)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed chow-chow` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/chow-chow early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a Chow Chow may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: aloof and guarding (guarding instinct 80), low tolerance of other dogs and of handling, why socialization before 16 weeks matters so much for this breed. No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
 
-### 18. Dog Barking at Night: Why It Happens and How to Stop It
+### 21. Dog Barking at Night: Why It Happens and How to Stop It
 
 - Slug: `/blog/dog-barking-at-night`
 - Primary: dog barking at night (1,900/mo, KD 0)
 - Secondary: dog won't stop barking at night (320/mo, KD 11); how to stop my dog from barking at night (260/mo, KD 4); why does my dog keep barking at night (170/mo, KD 5)
 - Angle: Causes (noise, potty, boredom, age), bedroom setup, evening exercise, when it's a vet question.
 
-### 19. Chihuahua Barking: Why They Bark So Much and How to Stop It
+### 22. Chihuahua Barking: Why They Bark So Much and How to Stop It
 
 - Slug: `/blog/chihuahua-barking`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -278,14 +299,7 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: are chihuahuas aggressive (1,600/mo, KD 0); are chihuahuas easy to train (320/mo, KD 0); chihuahua separation anxiety (110/mo, KD 9)
 - Angle: Breed post, problem variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed chihuahua`; link /dogs/chihuahua early. Why a small, alert dog barks (alarm, fear of being stepped on or picked up, demand, boredom), a step-by-step plan for each kind, how carrying and handling affect a tiny dog, and an FAQ answer to 'are chihuahuas aggressive'. Link the general barking posts.
 
-### 20. Leash Reactivity Training: How to Calm a Reactive Dog on Walks
-
-- Slug: `/blog/leash-reactivity-training`
-- Primary: dog leash reactivity training (1,900/mo, KD 0)
-- Secondary: leash reactive dog (720/mo, KD 0); how to calm a reactive dog on a walk (210/mo, KD 0); leash reactivity training (260/mo, KD 0); training a reactive dog (210/mo, KD 6); aggressive dog on leash (390/mo, KD 0)
-- Angle: Threshold distance, look-at-that, U-turns, choosing walk routes; when to hire a behaviorist.
-
-### 21. Cane Corso Puppy Training: The First 6 Months
+### 23. Cane Corso Puppy Training: The First 6 Months
 
 - Slug: `/blog/cane-corso-puppy-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -293,14 +307,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: how to train a cane corso puppy (140/mo, KD 5); cane corso biting (590/mo, KD 0); are cane corsos easy to train (260/mo, KD 0); 9 week old cane corso puppy (170/mo, KD 0)
 - Angle: Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed cane-corso`; link /dogs/cane-corso early as the full Cane Corso training guide (it owns the 'cane corso training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: a guardian breed that will weigh 100 lb, so stranger socialization before 16 weeks, handling and vet visits while small, and leash manners before the dog is stronger than you. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.
 
-### 22. How to Teach a Dog to Come When Called (Reliable Recall)
+### 24. How to Teach a Dog to Come When Called (Reliable Recall)
 
 - Slug: `/blog/how-to-teach-a-dog-to-come-when-called`
 - Primary: how to teach a dog to come when called (1,300/mo, KD 6)
 - Secondary: dog recall training (2,900/mo, KD 2); how to teach come to a dog (1,300/mo, KD 11); dog won't come when called (140/mo, KD 1); how to get my dog to come when called (110/mo, KD 2)
 - Angle: Recall games, long line, never call for bad things, proofing with distractions.
 
-### 23. Are Dalmatians Aggressive? What Their Temperament Really Means
+### 25. Are Dalmatians Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-dalmatians-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -308,14 +322,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: dalmatian dog aggressive (590/mo, KD 0); are dalmatians easy to train (110/mo, KD 0); dalmatian barking (170/mo, KD 0)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed dalmatian` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/dalmatian early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a Dalmatian may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: high energy, a coaching-dog past, and congenital deafness, which is common in the breed and can make a startled dog snap (cite a veterinary source on deafness and BAER testing). No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
 
-### 24. Crate Training a Puppy: Schedule for Day and Night
+### 26. Crate Training a Puppy: Schedule for Day and Night
 
 - Slug: `/blog/crate-training-puppy-schedule`
 - Primary: crate training a puppy schedule (1,600/mo, KD 6)
 - Secondary: crate training schedule (260/mo, KD 6); how long to crate train a puppy (590/mo, KD 10); how long does it take to crate train a puppy (880/mo, KD 8); puppy crate training schedule pdf (170/mo, KD 0)
 - Angle: Max crate times by age, day schedule, building duration, night routine.
 
-### 25. English Bulldog Puppy Training: The First 6 Months
+### 27. English Bulldog Puppy Training: The First 6 Months
 
 - Slug: `/blog/bulldog-puppy-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -323,14 +337,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: bulldog puppy training (1,900/mo, KD 0); are bulldogs easy to train (140/mo, KD 0); are english bulldogs stubborn (110/mo, KD 0); bulldog biting (320/mo, KD 0)
 - Angle: Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed english-bulldog`; link /dogs/english-bulldog early as the full English Bulldog training guide (it owns the 'english bulldog training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: short sessions, food motivation (and weight), 'stubborn' reframed, heat and breathing limits on exercise and training (flat-faced breed: cite a veterinary source), potty training. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.
 
-### 26. Potty Training a Puppy With Pee Pads (and Moving Outside Later)
+### 28. Potty Training a Puppy With Pee Pads (and Moving Outside Later)
 
 - Slug: `/blog/potty-training-puppy-with-pee-pads`
 - Primary: potty training a puppy with puppy pads (4,400/mo, KD 6)
 - Secondary: how to train a puppy to use a pee pad (1,000/mo, KD 4); how to train dogs to use pee pads (720/mo, KD 0); how to train puppy to pee on pad (320/mo, KD 3)
 - Angle: Setup, reward timing, shrinking the pad zone, transition from pads to outdoors.
 
-### 27. Are Rottweilers Aggressive? What Their Temperament Really Means
+### 29. Are Rottweilers Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-rottweilers-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -338,14 +352,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: are rottweilers stubborn (50/mo, KD 0); rottweiler biting (50/mo, KD 0)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed rottweiler` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/rottweiler early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a Rottweiler may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: a herding and guarding past, loyalty and wariness of strangers, size and strength, adolescence. No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
 
-### 28. How to Stop a Dog From Digging
+### 30. How to Stop a Dog From Digging
 
 - Slug: `/blog/how-to-stop-a-dog-from-digging`
 - Primary: how to stop a dog from digging (5,400/mo, KD 2)
 - Secondary: how to stop dog from digging under fence (1,000/mo, KD 0); why is my dog digging holes (210/mo, KD 7); dog digging deterrent (1,000/mo, KD 0); how to stop dog from digging in yard (880/mo, KD 0)
 - Angle: Why dogs dig (breed, heat, boredom, escape), digging zone, supervision, fence-line fixes.
 
-### 29. Beagle Barking and Howling: Why It Happens and What Helps
+### 31. Beagle Barking and Howling: Why It Happens and What Helps
 
 - Slug: `/blog/beagle-barking`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -353,14 +367,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: are beagles easy to train (390/mo, KD 0); beagle biting (210/mo, KD 0)
 - Angle: Breed post, problem variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed beagle`; link /dogs/beagle early. Why scent hounds bay and howl (they were bred to call the hunter), the triggers (scents, boredom, being alone), a plan for each, sniffing and nose work as the outlet, and an honest note for apartment neighbors. Link the general barking and alone-time posts.
 
-### 30. How to Stop Resource Guarding in Dogs
+### 32. How to Stop Resource Guarding in Dogs
 
 - Slug: `/blog/how-to-stop-resource-guarding`
 - Primary: how to stop a dog from resource guarding (1,000/mo, KD 4)
 - Secondary: resource guarding dog training (2,400/mo, KD 0); how to fix resource guarding in dogs (320/mo, KD 8); puppy resource guarding (260/mo, KD 17); what is resource guarding in dogs (1,300/mo, KD 18)
 - Angle: Signs ladder (stiffening to bite), trade-up games, approach-and-toss; safety first, never take by force.
 
-### 31. Doberman Puppy Training: The First 6 Months
+### 33. Doberman Puppy Training: The First 6 Months
 
 - Slug: `/blog/doberman-puppy-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -368,14 +382,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: how to train a doberman puppy (140/mo, KD 0); are dobermans easy to train (320/mo, KD 0); doberman barking (1,000/mo, KD 0)
 - Angle: Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed doberman-pinscher`; link /dogs/doberman-pinscher early as the full Doberman training guide (it owns the 'doberman training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: a sensitive, people-focused dog (velcro dog, alone-time training early), mouthiness, guarding instinct and stranger socialization, adolescence. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.
 
-### 32. How to Stop a Dog From Chewing Everything
+### 34. How to Stop a Dog From Chewing Everything
 
 - Slug: `/blog/how-to-stop-dog-chewing-everything`
 - Primary: how to stop a dog from chewing everything (1,000/mo, KD 7)
 - Secondary: how to stop a dog from chewing furniture (480/mo, KD 7); how to stop dog chewing wood (390/mo, KD 7); dog chewing shoes (210/mo, KD 10); how do i stop my dog from chewing on things (210/mo, KD 14)
 - Angle: Teething vs. boredom vs. anxiety, chew rotation, management, taste deterrents honestly.
 
-### 33. Are Huskies Aggressive? What Their Temperament Really Means
+### 35. Are Huskies Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-huskies-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -383,14 +397,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: are siberian huskies aggressive (260/mo, KD 5); are huskies stubborn (140/mo, KD 0); husky separation anxiety (110/mo, KD 9)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed siberian-husky` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/siberian-husky early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a Husky may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: friendly with people but a strong prey drive toward small animals and cats, rough play, escaping and independence (why that is not aggression). No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
 
-### 34. Why Does My Dog Follow Me Everywhere?
+### 36. Why Does My Dog Follow Me Everywhere?
 
 - Slug: `/blog/why-does-my-dog-follow-me-everywhere`
 - Primary: why does my dog follow me everywhere (4,400/mo, KD 9)
 - Secondary: why does my dog follow me to the bathroom (1,300/mo, KD 3); my dog won't leave my side (140/mo, KD 14); dog won't leave me alone (140/mo, KD 3)
 - Angle: Normal attachment vs. anxiety signs, breed velcro tendencies, building independence gently.
 
-### 35. How to Potty Train a Yorkie (Small Bladder, Big Plan)
+### 37. How to Potty Train a Yorkie (Small Bladder, Big Plan)
 
 - Slug: `/blog/how-to-potty-train-a-yorkie`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -398,14 +412,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: how to potty train a yorkie (260/mo, KD 0); how to potty train a yorkie dog (260/mo, KD 0); yorkie puppy training (260/mo, KD 2)
 - Angle: Breed post, problem variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed yorkshire-terrier`; link /dogs/yorkshire-terrier early. Why toy breeds are slower to house train (tiny bladder, cold and rain, accidents that go unnoticed), schedule table by age, indoor options (pads, litter box) and the move outside, cleaning, and regression. Link the general potty posts.
 
-### 36. How to Get Your Dog to Stop Barking: A Trainer's Method
+### 38. How to Get Your Dog to Stop Barking: A Trainer's Method
 
 - Slug: `/blog/how-to-get-my-dog-to-stop-barking`
 - Primary: how to get my dog to stop barking (3,600/mo, KD 7)
 - Secondary: how to make a dog stop barking (2,900/mo, KD 13); how to train a dog to stop barking (1,900/mo, KD 14); stop dog barking (5,400/mo, KD 16); how to stop my dog from barking (1,600/mo, KD 11)
 - Angle: Pillar: identify the barking type (alert, demand, boredom, fear), a fix for each, the quiet cue.
 
-### 37. Labrador Puppy Training: The First 6 Months
+### 39. Labrador Puppy Training: The First 6 Months
 
 - Slug: `/blog/labrador-puppy-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -413,14 +427,7 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: lab puppy training (1,000/mo, KD 0); how to train a lab puppy (320/mo, KD 2); labrador puppy feeding schedule (260/mo, KD 1); labrador retriever for first time owners (480/mo, KD 0)
 - Angle: Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed labrador-retriever`; link /dogs/labrador-retriever early as the full Labrador training guide (it owns the 'labrador training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: food motivation (use it, mind the weight; cite a veterinary source for feeding), jumping, chewing and carrying everything, retrieving games as training. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.
 
-### 38. How to Stop Your Dog Barking at Other Dogs on Walks
-
-- Slug: `/blog/how-to-stop-dog-barking-at-other-dogs`
-- Primary: how to stop your dog barking at other dogs (720/mo, KD 0)
-- Secondary: dog reactivity to other dogs (210/mo, KD 13); how to stop my dog being aggressive with other dogs (110/mo, KD 0)
-- Angle: Frustrated greeter vs. fearful dog, distance work, engagement games. Link to leash reactivity post.
-
-### 39. Are German Shepherds Aggressive? What Their Temperament Really Means
+### 40. Are German Shepherds Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-german-shepherds-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -428,14 +435,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: german shepherd dog aggressive (720/mo, KD 0); german shepherd dog aggressive behaviour (720/mo, KD 0)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed german-shepherd` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/german-shepherd early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a German Shepherd may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: a working and protection breed, attached to its people and wary of strangers, why poor socialization and frustration show up as reactivity on leash. Link the German Shepherd puppy post. No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
 
-### 40. 10-Week-Old Puppy Schedule: Sample Day and What Changes
+### 41. 10-Week-Old Puppy Schedule: Sample Day and What Changes
 
 - Slug: `/blog/10-week-old-puppy-schedule`
 - Primary: 10 week old puppy schedule (320/mo, KD 0)
 - Secondary: 10 week old puppy (1,000/mo, KD 4); puppy schedule 10 weeks (260/mo, KD 0)
 - Angle: What changes from 8 weeks, sample day table, socialization tasks for the week.
 
-### 41. French Bulldog Potty Training: A Schedule That Works
+### 42. French Bulldog Potty Training: A Schedule That Works
 
 - Slug: `/blog/french-bulldog-potty-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -443,14 +450,14 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: frenchie potty training (390/mo, KD 0); how to potty train a french bulldog (320/mo, KD 0); french bulldog crate training (90/mo, KD 0)
 - Angle: Breed post, problem variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed french-bulldog`; link /dogs/french-bulldog early. Why Frenchies are known as slow to house train (small bladder, dislike of rain and cold), schedule table by age, crate and pen setup, accidents and cleaning. Flat-faced breed: avoid long waits outside in heat. Link the general potty and crate posts.
 
-### 42. Puppy Separation Anxiety: How to Prevent It Early
+### 43. Puppy Separation Anxiety: How to Prevent It Early
 
 - Slug: `/blog/puppy-separation-anxiety`
 - Primary: puppy separation anxiety training (880/mo, KD 9)
 - Secondary: how to prevent separation anxiety in dogs (590/mo, KD 7); dog separation anxiety howling (590/mo, KD 19)
 - Angle: Alone-time ladder, departures that don't matter, normal crying vs. panic.
 
-### 43. Golden Retriever Puppy Training: The First 6 Months
+### 44. Golden Retriever Puppy Training: The First 6 Months
 
 - Slug: `/blog/golden-retriever-puppy-training`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
@@ -458,27 +465,20 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 - Secondary: how to train a golden retriever puppy (390/mo, KD 3); are golden retrievers easy to train (720/mo, KD 0); how much exercise does a golden retriever need (320/mo, KD 4)
 - Angle: Breed post, puppy variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed golden-retriever`; link /dogs/golden-retriever early as the full Golden Retriever training guide (it owns the 'golden retriever training' search, so this post stays on the puppy months). Age table from 8 weeks to 6 months with the breed-specific focus at each stage. Breed focus: mouthy and carrying everything (give it a job), jumping and over-friendly greetings, alone time, and not over-exercising a growing puppy. Link the general puppy posts (schedule, biting, potty, crate) instead of repeating them.
 
-### 44. Crate Training a Dog With Separation Anxiety
+### 45. Crate Training a Dog With Separation Anxiety
 
 - Slug: `/blog/crate-training-dog-with-separation-anxiety`
 - Primary: crate training a dog with separation anxiety (390/mo, KD 1)
 - Secondary: separation anxiety dog crate (2,400/mo, KD 3); crate training separation anxiety (260/mo, KD 0); how to crate train a dog with separation anxiety (320/mo, KD 0)
 - Angle: When the crate helps vs. hurts, injury risk signs, alternatives (pen, safe room).
 
-### 45. Are Dobermans Aggressive? What Their Temperament Really Means
+### 46. Are Dobermans Aggressive? What Their Temperament Really Means
 
 - Slug: `/blog/are-dobermans-aggressive`
 - Format: `breed-post` (STYLE-GUIDE.md, "Breed post")
 - Primary: are dobermans aggressive (1,900/mo, KD 0)
 - Secondary: doberman aggressive dog (390/mo, KD 1); doberman dog aggressive (390/mo, KD 0)
 - Angle: Breed post, question variant. Data: `npx tsx --env-file .env.local scripts/blog/breed-scores.ts --breed doberman-pinscher` (guarding instinct, sociability, good with dogs and kids, adolescence warning); link /dogs/doberman-pinscher early. Honest short answer first, then what the breed was bred for, what our scores say, what research says about breed and aggression (AVMA's review on breed and bite risk), the situations where a Doberman may react and the early warning signs, raising one well, and when to see a vet and a qualified behavior professional. Breed focus: the guard-dog reputation against today's sensitive family dog, guarding instinct, stranger socialization. Link the Doberman puppy post. No fear-mongering, no 'dangerous breeds' lists. Link the reactivity and aggression posts.
-
-### 46. How to Teach a Dog to Heel
-
-- Slug: `/blog/how-to-teach-a-dog-to-heel`
-- Primary: how to teach a dog to heel (1,000/mo, KD 4)
-- Secondary: how to teach heel to dog (260/mo, KD 3)
-- Angle: Heel vs. loose leash walking, luring the position, adding steps, using it on walks.
 
 ### 47. How to Potty Train a Dachshund (and Why It Takes Longer)
 

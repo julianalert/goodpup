@@ -178,7 +178,7 @@ If you want a plan built around your own dog, your walks and what sets the pulli
 
 Sometimes pulling is not about getting somewhere faster. Watch what your dog does when they see a trigger:
 
-- **Lunging, barking or growling** at dogs, people, bikes or cars is reactivity. Your dog is either frustrated (they want to get there) or worried (they want it to go away). Distance is your friend: cross the street or turn around before your dog reacts, and reward calm looks at the trigger from far away. For a strong, people-loving dog who gets wild around other dogs, our [pit bull training plan](/blog/pit-bull-training) has a step-by-step way to build up to greetings.
+- **Lunging, barking or growling** at dogs, people, bikes or cars is reactivity. Your dog is either frustrated (they want to get there) or worried (they want it to go away). Distance is your friend: cross the street or turn around before your dog reacts, and reward calm looks at the trigger from far away. Our [leash reactivity training plan](/blog/leash-reactivity-training) shows how to find that distance and shrink it week by week. For a strong, people-loving dog who gets wild around other dogs, our [pit bull training plan](/blog/pit-bull-training) has a step-by-step way to build up to greetings.
 - **Pulling to go home**, freezing or trembling can mean your dog is scared on walks. Try quieter routes and times, and keep walks short and positive.
 - **Sudden pulling or refusing to walk** in a dog that used to walk well can be a sign of pain. Check with your vet.
 

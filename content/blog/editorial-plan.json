@@ -684,7 +684,7 @@
     "publishedOn": "2026-12-16"
   },
   {
-    "order": 17,
+    "order": 20,
     "slug": "are-chow-chows-aggressive",
     "title": "Are Chow Chows Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -716,7 +716,7 @@
     "status": "planned"
   },
   {
-    "order": 18,
+    "order": 21,
     "slug": "dog-barking-at-night",
     "title": "Dog Barking at Night: Why It Happens and How to Stop It",
     "category": "Barking & whining",
@@ -747,7 +747,7 @@
     "status": "planned"
   },
   {
-    "order": 19,
+    "order": 22,
     "slug": "chihuahua-barking",
     "title": "Chihuahua Barking: Why They Bark So Much and How to Stop It",
     "category": "Training by breed",
@@ -779,7 +779,7 @@
     "status": "planned"
   },
   {
-    "order": 20,
+    "order": 17,
     "slug": "leash-reactivity-training",
     "title": "Leash Reactivity Training: How to Calm a Reactive Dog on Walks",
     "category": "Reactivity & aggression",
@@ -817,10 +817,11 @@
       }
     ],
     "brief": "Threshold distance, look-at-that, U-turns, choosing walk routes; when to hire a behaviorist.",
-    "status": "planned"
+    "status": "published",
+    "publishedOn": "2026-12-17"
   },
   {
-    "order": 21,
+    "order": 23,
     "slug": "cane-corso-puppy-training",
     "title": "Cane Corso Puppy Training: The First 6 Months",
     "category": "Training by breed",
@@ -857,7 +858,7 @@
     "status": "planned"
   },
   {
-    "order": 22,
+    "order": 24,
     "slug": "how-to-teach-a-dog-to-come-when-called",
     "title": "How to Teach a Dog to Come When Called (Reliable Recall)",
     "category": "Commands & tricks",
@@ -893,7 +894,7 @@
     "status": "planned"
   },
   {
-    "order": 23,
+    "order": 25,
     "slug": "are-dalmatians-aggressive",
     "title": "Are Dalmatians Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -925,7 +926,7 @@
     "status": "planned"
   },
   {
-    "order": 24,
+    "order": 26,
     "slug": "crate-training-puppy-schedule",
     "title": "Crate Training a Puppy: Schedule for Day and Night",
     "category": "Crate training",
@@ -961,7 +962,7 @@
     "status": "planned"
   },
   {
-    "order": 25,
+    "order": 27,
     "slug": "bulldog-puppy-training",
     "title": "English Bulldog Puppy Training: The First 6 Months",
     "category": "Training by breed",
@@ -998,7 +999,7 @@
     "status": "planned"
   },
   {
-    "order": 26,
+    "order": 28,
     "slug": "potty-training-puppy-with-pee-pads",
     "title": "Potty Training a Puppy With Pee Pads (and Moving Outside Later)",
     "category": "Potty training",
@@ -1029,7 +1030,7 @@
     "status": "planned"
   },
   {
-    "order": 27,
+    "order": 29,
     "slug": "are-rottweilers-aggressive",
     "title": "Are Rottweilers Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -1056,7 +1057,7 @@
     "status": "planned"
   },
   {
-    "order": 28,
+    "order": 30,
     "slug": "how-to-stop-a-dog-from-digging",
     "title": "How to Stop a Dog From Digging",
     "category": "Behavior problems",
@@ -1092,7 +1093,7 @@
     "status": "planned"
   },
   {
-    "order": 29,
+    "order": 31,
     "slug": "beagle-barking",
     "title": "Beagle Barking and Howling: Why It Happens and What Helps",
     "category": "Training by breed",
@@ -1119,7 +1120,7 @@
     "status": "planned"
   },
   {
-    "order": 30,
+    "order": 32,
     "slug": "how-to-stop-resource-guarding",
     "title": "How to Stop Resource Guarding in Dogs",
     "category": "Reactivity & aggression",
@@ -1155,7 +1156,7 @@
     "status": "planned"
   },
   {
-    "order": 31,
+    "order": 33,
     "slug": "doberman-puppy-training",
     "title": "Doberman Puppy Training: The First 6 Months",
     "category": "Training by breed",
@@ -1187,7 +1188,7 @@
     "status": "planned"
   },
   {
-    "order": 32,
+    "order": 34,
     "slug": "how-to-stop-dog-chewing-everything",
     "title": "How to Stop a Dog From Chewing Everything",
     "category": "Behavior problems",
@@ -1223,7 +1224,7 @@
     "status": "planned"
   },
   {
-    "order": 33,
+    "order": 35,
     "slug": "are-huskies-aggressive",
     "title": "Are Huskies Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -1255,7 +1256,7 @@
     "status": "planned"
   },
   {
-    "order": 34,
+    "order": 36,
     "slug": "why-does-my-dog-follow-me-everywhere",
     "title": "Why Does My Dog Follow Me Everywhere?",
     "category": "Behavior problems",
@@ -1286,7 +1287,7 @@
     "status": "planned"
   },
   {
-    "order": 35,
+    "order": 37,
     "slug": "how-to-potty-train-a-yorkie",
     "title": "How to Potty Train a Yorkie (Small Bladder, Big Plan)",
     "category": "Training by breed",
@@ -1318,7 +1319,7 @@
     "status": "planned"
   },
   {
-    "order": 36,
+    "order": 38,
     "slug": "how-to-get-my-dog-to-stop-barking",
     "title": "How to Get Your Dog to Stop Barking: A Trainer's Method",
     "category": "Barking & whining",
@@ -1354,7 +1355,7 @@
     "status": "planned"
   },
   {
-    "order": 37,
+    "order": 39,
     "slug": "labrador-puppy-training",
     "title": "Labrador Puppy Training: The First 6 Months",
     "category": "Training by breed",
@@ -1391,7 +1392,7 @@
     "status": "planned"
   },
   {
-    "order": 38,
+    "order": 18,
     "slug": "how-to-stop-dog-barking-at-other-dogs",
     "title": "How to Stop Your Dog Barking at Other Dogs on Walks",
     "category": "Reactivity & aggression",
@@ -1417,7 +1418,7 @@
     "status": "planned"
   },
   {
-    "order": 39,
+    "order": 40,
     "slug": "are-german-shepherds-aggressive",
     "title": "Are German Shepherds Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -1444,7 +1445,7 @@
     "status": "planned"
   },
   {
-    "order": 40,
+    "order": 41,
     "slug": "10-week-old-puppy-schedule",
     "title": "10-Week-Old Puppy Schedule: Sample Day and What Changes",
     "category": "Puppy training",
@@ -1470,7 +1471,7 @@
     "status": "planned"
   },
   {
-    "order": 41,
+    "order": 42,
     "slug": "french-bulldog-potty-training",
     "title": "French Bulldog Potty Training: A Schedule That Works",
     "category": "Training by breed",
@@ -1502,7 +1503,7 @@
     "status": "planned"
   },
   {
-    "order": 42,
+    "order": 43,
     "slug": "puppy-separation-anxiety",
     "title": "Puppy Separation Anxiety: How to Prevent It Early",
     "category": "Behavior problems",
@@ -1528,7 +1529,7 @@
     "status": "planned"
   },
   {
-    "order": 43,
+    "order": 44,
     "slug": "golden-retriever-puppy-training",
     "title": "Golden Retriever Puppy Training: The First 6 Months",
     "category": "Training by breed",
@@ -1560,7 +1561,7 @@
     "status": "planned"
   },
   {
-    "order": 44,
+    "order": 45,
     "slug": "crate-training-dog-with-separation-anxiety",
     "title": "Crate Training a Dog With Separation Anxiety",
     "category": "Crate training",
@@ -1591,7 +1592,7 @@
     "status": "planned"
   },
   {
-    "order": 45,
+    "order": 46,
     "slug": "are-dobermans-aggressive",
     "title": "Are Dobermans Aggressive? What Their Temperament Really Means",
     "category": "Training by breed",
@@ -1618,7 +1619,7 @@
     "status": "planned"
   },
   {
-    "order": 46,
+    "order": 19,
     "slug": "how-to-teach-a-dog-to-heel",
     "title": "How to Teach a Dog to Heel",
     "category": "Leash & walking",

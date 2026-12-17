@@ -176,9 +176,9 @@ Three of the ten above are small. If you filter our data to dogs that weigh 25 p
 
 | Rank | Breed | Trainability | Energy | For beginners | Exercise per day | Size |
 |------|-------|--------------|--------|---------------|------------------|------|
-| 1 | [Miniature Poodle](/dogs/poodle-miniature) | 94 | 68 | 82 | 45 min | 10 to 15 lbs |
-| 2 | [Toy Poodle](/dogs/poodle-toy) | 92 | 55 | 80 | 30 min | 4 to 6 lbs |
-| 3 | [Papillon](/dogs/papillon) | 92 | 68 | 82 | 30 min | 5 to 10 lbs |
+| 1 | Miniature Poodle | 94 | 68 | 82 | 45 min | 10 to 15 lbs |
+| 2 | Toy Poodle | 92 | 55 | 80 | 30 min | 4 to 6 lbs |
+| 3 | Papillon | 92 | 68 | 82 | 30 min | 5 to 10 lbs |
 | 4 | [Shetland Sheepdog](/dogs/shetland-sheepdog) | 88 | 72 | 72 | 60 min | 15 to 25 lbs |
 | 5 | [Havanese](/dogs/havanese) | 80 | 55 | 82 | 35 min | 7 to 13 lbs |
 
