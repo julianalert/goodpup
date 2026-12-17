@@ -94,6 +94,8 @@
   background: var(--s-brand-tint); color: var(--s-brand);
   display: grid; place-items: center; font-size: 13px; font-weight: 600;
 }
+/* An agent's portrait (_components/avatars.tsx): the one place where colour is identity, not meaning */
+.portrait { flex: none; display: block; border-radius: 50%; object-fit: cover; }
 
 .main {
   max-width: 1280px; margin: 0 auto;
@@ -214,10 +216,17 @@ a.rowTitle:hover { color: var(--s-brand); text-decoration: underline; }
 .rowSub { margin: 0; font-size: 13px; color: var(--s-500); text-wrap: pretty; overflow-wrap: anywhere; }
 .rowNote { margin: 2px 0 0; font-size: 13px; color: var(--s-700); padding-left: 10px; border-left: 2px solid var(--s-line-control); }
 .rowSide { display: flex; gap: 12px; align-items: center; justify-content: flex-end; flex-wrap: wrap; font-size: 13px; color: var(--s-500); white-space: nowrap; font-variant-numeric: tabular-nums; }
+/* A row that starts with the face of whoever wrote it */
+.rowWho { grid-template-columns: auto minmax(0, 1fr) auto; column-gap: 14px; }
+.rowWho > .portrait, .rowWho > .avatar { align-self: start; }
 @media (max-width: 640px) {
   .row { grid-template-columns: minmax(0, 1fr); }
+  .rowWho { grid-template-columns: auto minmax(0, 1fr); }
+  .rowWho > .rowSide { grid-column: 2; }
   .rowSide { justify-content: flex-start; }
 }
+/* A name with its face in front, inside a line of text */
+.byline { display: inline-flex; align-items: center; gap: 8px; vertical-align: middle; }
 
 /* Table: header on the soft surface, 12px rows */
 .tableWrap { overflow-x: auto; }

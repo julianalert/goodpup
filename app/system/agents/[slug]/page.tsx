@@ -60,7 +60,7 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
       {!result.ready && <NotReadyNotice />}
 
       <section className={s.card}>
-        <AgentWho agent={agent} />
+        <AgentWho agent={agent} size={72} />
         <p className={s.body}>{agent.mission}</p>
         <dl className={s.defList}>
           <dt>Rend compte à</dt>

@@ -11,6 +11,7 @@ import { systemPath } from '@/lib/system/auth'
 import { renderMarkdown } from '@/lib/system/markdown'
 import type { SystemItem } from '@/lib/system/store'
 import { addNote, closeItem, decide, logout } from '../actions'
+import { Avatar } from './avatars'
 import s from '../system.module.css'
 
 // ── Formats (fr-FR, the owner's timezone) ──────────────────────────────────
@@ -143,9 +144,7 @@ export function Shell({
               Quitter
             </button>
           </form>
-          <span className={s.avatar} title="Julien">
-            JD
-          </span>
+          <Avatar slug="owner" />
         </div>
       </header>
       <main className={s.main}>{children}</main>
@@ -224,7 +223,8 @@ export function ItemRow({
 }) {
   const href = systemPath(base, `/items/${item.id}`)
   return (
-    <li className={s.row}>
+    <li className={`${s.row} ${s.rowWho}`}>
+      <Avatar slug={item.agent} size={36} />
       <div className={s.rowMain}>
         <div className={s.rowTop}>
           {showType && <TypeChip item={item} />}
@@ -422,11 +422,6 @@ export function agentHealth(agent: AgentDef, lastActivity: string | undefined): 
     : { state: 'ok', label: `À l'heure · ${fmtAgo(lastActivity)}` }
 }
 
-export function initials(name: string): string {
-  const words = name.replace(/[^\p{L}\s]/gu, ' ').split(/\s+/).filter(Boolean)
-  return (words.length > 1 ? words[0][0] + words[1][0] : name.slice(0, 2)).toUpperCase()
-}
-
 export function HealthStatus({ health }: { health: AgentHealth }) {
   return (
     <span className={`${s.status} ${health.state === 'late' ? s.statusBad : ''}`}>
@@ -436,12 +431,10 @@ export function HealthStatus({ health }: { health: AgentHealth }) {
   )
 }
 
-export function AgentWho({ agent }: { agent: AgentDef }) {
+export function AgentWho({ agent, size = 36 }: { agent: AgentDef; size?: number }) {
   return (
     <span className={s.who}>
-      <span className={s.avatar} aria-hidden="true">
-        {initials(agent.name)}
-      </span>
+      <Avatar slug={agent.slug} size={size} />
       <span className={s.whoText}>
         <span className={s.whoName}>{agent.name}</span>
         <span className={s.whoRole}>{agent.role}</span>

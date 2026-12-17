@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { agentName } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
 import { listItems } from '@/lib/system/store'
+import { Avatar } from '../_components/avatars'
 import { trySystem } from '../_components/data'
 import { DecisionForm, ItemRows, ListCard, NotReadyNotice, PageHead, PriorityStatus, Prose, Shell, fmtDateTime } from '../_components/ui'
 import s from '../system.module.css'
@@ -46,7 +47,8 @@ export default async function InboxPage() {
             </h2>
             <span className={s.rowSide}>
               <PriorityStatus item={item} />
-              <span>
+              <span className={s.byline}>
+                <Avatar slug={item.agent} size={24} />
                 {agentName(item.agent)} · {fmtDateTime(item.created_at)}
               </span>
             </span>
