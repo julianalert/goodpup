@@ -6,6 +6,7 @@
  *   - The figure first: big numbers in 600, tabular figures everywhere, the unit in grey beside the value.
  *   - One brand colour: petrol carries the action, the selection and the highlighted data. The rest is warm neutral.
  *   - Colour has a meaning: green = favourable, red = unfavourable, amber = to check. Never decoration.
+ *     Two exceptions, where colour is identity: the kind of an item (one hue per type, on its chip) and an agent's portrait.
  *   - Borders, no shadows: white cards, 1px line, radius 12. The only shadow is the active tab of a segmented control.
  *   - Writing: French, a capital at the start of a label only, " · " between metadata, " → " on action links,
  *     short infinitive verbs on buttons, no emoji. Numbers in fr-FR: thin space for thousands, a real minus sign,
@@ -45,6 +46,22 @@
   --s-warn: #8A4B06;
   --s-warn-dot: #D9822B;
   --s-warn-bg: #FBEFD9;
+  /* Kind of item: one hue per type, so a list is read by colour before it is read by word.
+     Incident keeps the red of "unfavourable"; memory stays neutral. */
+  --s-type-report: #2A4F8F;
+  --s-type-report-bg: #E3ECF9;
+  --s-type-meeting: #0E5A5F;
+  --s-type-meeting-bg: #DCEDEC;
+  --s-type-decision: #5B3A9B;
+  --s-type-decision-bg: #ECE5F8;
+  --s-type-action: #51611A;
+  --s-type-action-bg: #EBF1D3;
+  --s-type-recommendation: #9C2C6B;
+  --s-type-recommendation-bg: #F9E3EF;
+  --s-type-approval: #9A4A12;
+  --s-type-approval-bg: #FCE6D3;
+  --s-type-directive: #2F3B4C;
+  --s-type-directive-bg: #DFE4EB;
 
   --s-font: var(--font-geist), Geist, system-ui, sans-serif;
   --s-mono: var(--font-geist-mono), 'Geist Mono', ui-monospace, monospace;
@@ -161,6 +178,8 @@
 .btnPrimary { background: var(--s-brand); border-color: var(--s-brand); color: #fff; font-weight: 500; padding: 9px 16px; }
 .btnPrimary:hover { background: var(--s-brand-hover); border-color: var(--s-brand-hover); }
 .btnSmall { font-size: 13px; border-radius: 7px; padding: 5px 12px; }
+/* "Retour" above a page title: its own line, as wide as its text, tight to the title below */
+.backLink { align-self: flex-start; margin-bottom: -6px; color: var(--s-700); }
 
 /* ── KPI strip ──────────────────────────────────────────────────────────── */
 .kpis {
@@ -186,6 +205,15 @@
 .chipGood { background: var(--s-good-bg); color: var(--s-good); }
 .chipBad { background: var(--s-bad-bg); color: var(--s-bad); }
 .chipWarn { background: var(--s-warn-bg); color: var(--s-warn); }
+/* The kind of item (TypeChip) */
+.typeReport { background: var(--s-type-report-bg); color: var(--s-type-report); }
+.typeMeeting { background: var(--s-type-meeting-bg); color: var(--s-type-meeting); }
+.typeDecision { background: var(--s-type-decision-bg); color: var(--s-type-decision); }
+.typeAction { background: var(--s-type-action-bg); color: var(--s-type-action); }
+.typeRecommendation { background: var(--s-type-recommendation-bg); color: var(--s-type-recommendation); }
+.typeApproval { background: var(--s-type-approval-bg); color: var(--s-type-approval); }
+.typeIncident { background: var(--s-bad-bg); color: var(--s-bad); }
+.typeDirective { background: var(--s-type-directive-bg); color: var(--s-type-directive); }
 .chipBrand { background: var(--s-brand); color: #fff; font-size: 12px; font-weight: 600; padding: 2px 8px; border-radius: 5px; }
 /* Counter beside a title: "6 ouvertes" */
 .counter {

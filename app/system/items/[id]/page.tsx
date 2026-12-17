@@ -6,6 +6,7 @@ import { countItems, getItem, listItems } from '@/lib/system/store'
 import { trySystem } from '../../_components/data'
 import { CloseButton, DecisionForm, ItemRows, ListCard, NoteForm, PriorityStatus, Prose, ReplyForm, Shell, StatusChip, TypeChip, fmtDateTime } from '../../_components/ui'
 import { Avatar } from '../../_components/avatars'
+import { BackLink } from '../../_components/back'
 import s from '../../system.module.css'
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i
@@ -33,6 +34,7 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
 
   return (
     <Shell base={base} active={item.type === 'approval' ? 'inbox' : 'journal'} pending={pending}>
+      <BackLink href={systemPath(base, item.type === 'approval' ? '/inbox' : '/journal')} />
       <div className={s.pageHead}>
         <div className={s.pageHeadText}>
           <div className={s.rowTop}>

@@ -1,7 +1,7 @@
 'use server'
 
 import { cookies } from 'next/headers'
-import { redirect } from 'next/navigation'
+import { RedirectType, redirect } from 'next/navigation'
 import { SESSION_TTL_SECONDS, createSessionToken, safeEqual } from '@/lib/admin-session'
 import { AGENT_SLUGS, OWNER } from '@/lib/system/agents'
 import { requireSystem, systemBase, systemPath } from '@/lib/system/auth'
@@ -82,7 +82,8 @@ export async function closeItem(formData: FormData) {
   if (item && item.type !== 'approval' && ['done', 'dismissed', 'resolved', 'archived'].includes(status)) {
     await setItemStatus(id, status, { ownerNote: text(formData, 'note', 4000) || undefined, decided: true })
   }
-  redirect(backTo(formData, base, '/'))
+  // Back on the same page: replace, so that "Retour" still leaves it in one click
+  redirect(backTo(formData, base, '/'), RedirectType.replace)
 }
 
 /** The owner adds his note to a recommendation or an incident already closed without one */
@@ -95,7 +96,7 @@ export async function addNote(formData: FormData) {
     // Same status: only the note and its date change, which puts the item back in the agents' brief
     await setItemStatus(id, item.status, { ownerNote: note, decided: true })
   }
-  redirect(backTo(formData, base, '/'))
+  redirect(backTo(formData, base, '/'), RedirectType.replace)
 }
 
 /** The owner writes to the agents: read by the recipient at the start of its next run */

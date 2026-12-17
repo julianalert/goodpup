@@ -203,8 +203,20 @@ export function PriorityStatus({ item }: { item: SystemItem }) {
   )
 }
 
+/** One colour per kind of item (system.module.css, "Kind of item"); memory stays neutral */
+const TYPE_CLASS: Record<string, string> = {
+  report: s.typeReport,
+  meeting: s.typeMeeting,
+  decision: s.typeDecision,
+  action: s.typeAction,
+  recommendation: s.typeRecommendation,
+  approval: s.typeApproval,
+  incident: s.typeIncident,
+  directive: s.typeDirective,
+}
+
 export function TypeChip({ item }: { item: SystemItem }) {
-  return <span className={s.chip}>{TYPE_LABELS[item.type]?.one ?? item.type}</span>
+  return <span className={`${s.chip} ${TYPE_CLASS[item.type] ?? ''}`}>{TYPE_LABELS[item.type]?.one ?? item.type}</span>
 }
 
 // ── Items ──────────────────────────────────────────────────────────────────
