@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { agentName } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
+import { countClipsToReview } from '@/lib/system/shorts'
 import { listItems } from '@/lib/system/store'
 import { Avatar } from '../_components/avatars'
 import { trySystem } from '../_components/data'
@@ -11,19 +12,20 @@ export default async function InboxPage() {
   const base = await requireSystem()
 
   const result = await trySystem(async () => {
-    const [pending, approved, closed] = await Promise.all([
+    const [pending, approved, closed, clips] = await Promise.all([
       listItems({ types: ['approval'], statuses: ['pending'], limit: 50, withBody: true }),
       listItems({ types: ['approval'], statuses: ['approved'], limit: 30 }),
       listItems({ types: ['approval'], statuses: ['rejected', 'done'], limit: 30 }),
+      countClipsToReview(),
     ])
-    return { pending, approved, closed }
+    return { pending, approved, closed, clips }
   })
 
   const here = systemPath(base, '/inbox')
   const pending = result.ready ? result.value.pending : []
 
   return (
-    <Shell base={base} active="inbox" pending={pending.length}>
+    <Shell base={base} active="inbox" pending={pending.length} clips={result.ready ? result.value.clips : 0}>
       <PageHead
         title="To approve"
         lead={`${pending.length} pending · what the agents may not do alone · your answer is read at their next run`}

@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { notFound } from 'next/navigation'
 import { agentName, getAgent } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
+import { countClipsToReview } from '@/lib/system/shorts'
 import { countItems, getItem, listItems } from '@/lib/system/store'
 import { trySystem } from '../../_components/data'
 import { CloseButton, DecisionForm, ItemRows, ListCard, NoteForm, PriorityStatus, Prose, ReplyForm, Shell, StatusChip, TypeChip, fmtDateTime } from '../../_components/ui'
@@ -19,21 +20,22 @@ export default async function ItemPage({ params }: { params: Promise<{ id: strin
   const result = await trySystem(async () => {
     const item = await getItem(id)
     if (!item) return null
-    const [children, parent, pending] = await Promise.all([
+    const [children, parent, pending, clips] = await Promise.all([
       listItems({ parentId: item.id, limit: 60 }),
       item.parent_id ? getItem(item.parent_id) : null,
       countItems('approval', 'pending'),
+      countClipsToReview(),
     ])
-    return { item, children, parent, pending }
+    return { item, children, parent, pending, clips }
   })
   if (!result.ready || !result.value) notFound()
 
-  const { item, children, parent, pending } = result.value
+  const { item, children, parent, pending, clips } = result.value
   const here = systemPath(base, `/items/${item.id}`)
   const author = getAgent(item.agent)
 
   return (
-    <Shell base={base} active={item.type === 'approval' ? 'inbox' : 'journal'} pending={pending}>
+    <Shell base={base} active={item.type === 'approval' ? 'inbox' : 'journal'} pending={pending} clips={clips}>
       <BackLink href={systemPath(base, item.type === 'approval' ? '/inbox' : '/journal')} />
       <div className={s.pageHead}>
         <div className={s.pageHeadText}>

@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // The short-form video pipeline is its own project (own package.json, run by the Short Form Producer).
+    "social/**",
   ]),
 ]);
 

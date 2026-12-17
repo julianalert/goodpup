@@ -1,0 +1,28 @@
+{
+  "name": "pawcraft-shorts",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "The Short Form Producer's clip pipeline: voice, pictures, a retention check and a Remotion render",
+  "scripts": {
+    "voice": "node scripts/voice.mjs",
+    "images": "node scripts/images.mjs",
+    "look": "node scripts/look.mjs",
+    "sound": "node scripts/sound.mjs",
+    "check": "node scripts/check.mjs",
+    "render": "node scripts/render.mjs",
+    "studio": "remotion studio src/index.ts"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.545",
+    "@remotion/fonts": "4.0.545",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "remotion": "4.0.545"
+  },
+  "devDependencies": {
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "typescript": "5.9.3"
+  }
+}

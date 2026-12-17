@@ -21,6 +21,7 @@ import { emailsMarkdown, opensMarkdown } from './activity'
 import { AdsError, adsMarkdown, queueOps } from './ads'
 import { funnelMarkdown } from './funnel'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
+import { SHORTS_GATE, ShortsError, approvedCount, createUpload, listClips, recordNumbers, saveClip, shortsMarkdown } from './shorts'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
 
 /** A mistake in what the agent asked: shown to it as is, never a server fault */
@@ -35,6 +36,8 @@ export interface CommandAttachment {
 interface Run {
   lines: string[]
   attachment?: CommandAttachment
+  /** Something the command line needs and that is not text to print (an upload address) */
+  data?: Record<string, unknown>
 }
 
 // One output buffer per request: a server instance can run several commands at once
@@ -576,9 +579,32 @@ async function mailMeeting(args: string[]) {
   print(`emailed to the owner (${maskEmail(to)}): ${email.subject}`)
 }
 
+// ── shorts: the Short Form Producer's review queue (lib/system/shorts.ts) ───
+
+async function shortsUpload(args: string[]) {
+  const [clipId, filename, size] = args
+  if (!clipId || !filename) die('usage: shorts-upload <clipId> <file>')
+  const slot = await createUpload(clipId, filename, Number(size))
+  // The address is a right to write one file for 2 hours: it goes to the command line, never into the printed text
+  const run = runs.getStore()
+  if (run) run.data = { ...slot }
+  print(`upload address issued for ${slot.path}: scripts/system/sys.mjs sends the file and prints its public address`)
+}
+
+async function shortsClip(input: unknown) {
+  const { clip, outcome } = await saveClip(input)
+  const approved = approvedCount(await listClips({ limit: 400 }))
+  print(`${outcome} clip ${clip.id} (version ${clip.version}): it waits for the owner's review in the dashboard  ${clip.title}`)
+  print(
+    approved >= SHORTS_GATE
+      ? `Approval gate: passed (${approved} approved).`
+      : `Approval gate: ${approved} of ${SHORTS_GATE} approved.`,
+  )
+}
+
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'shorts', 'shorts-upload', 'shorts-clip', 'shorts-numbers', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -621,6 +647,20 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
         if (err instanceof AdsError) die(`${command}: ${err.message}`)
         throw err
       }
+    case 'shorts':
+    case 'shorts-upload':
+    case 'shorts-clip':
+    case 'shorts-numbers':
+      // The clips of the Short Form Producer: only that agent writes here; the owner decides in the dashboard
+      try {
+        if (command === 'shorts') return print(await shortsMarkdown(args))
+        if (command === 'shorts-upload') return await shortsUpload(args)
+        if (command === 'shorts-clip') return await shortsClip(input)
+        return print((await recordNumbers(input)).join('\n'))
+      } catch (err) {
+        if (err instanceof ShortsError) die(`${command}: ${err.message}`)
+        throw err
+      }
     case 'post':
       return post(input)
     case 'set':
@@ -643,8 +683,8 @@ export async function runCommand(
   command: string,
   args: string[] = [],
   input?: unknown,
-): Promise<{ output: string; attachment?: CommandAttachment }> {
+): Promise<{ output: string; attachment?: CommandAttachment; data?: Record<string, unknown> }> {
   const run: Run = { lines: [] }
   await runs.run(run, () => dispatch(command, args, input))
-  return { output: run.lines.join('\n'), attachment: run.attachment }
+  return { output: run.lines.join('\n'), attachment: run.attachment, data: run.data }
 }

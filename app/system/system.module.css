@@ -352,6 +352,29 @@ a.rowTitle:hover { color: var(--s-brand); text-decoration: underline; }
 .defList dt { color: var(--s-500); font-size: 13px; }
 .defList dd { margin: 0; }
 
+/* ── Short-form clips: the video on the left, what to read and decide on the right ── */
+.clip { display: grid; grid-template-columns: 252px minmax(0, 1fr); gap: 24px; align-items: start; }
+.clipMedia { display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
+.clipVideo { display: block; width: 100%; aspect-ratio: 9 / 16; background: var(--s-ink); border-radius: 12px; object-fit: contain; }
+.clipSide { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.clipBlock { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.clipHook { margin: 0; font-size: 20px; font-weight: 600; letter-spacing: -0.01em; line-height: 1.3; text-wrap: balance; overflow-wrap: anywhere; }
+.captions { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 12px; }
+.caption { border: 1px solid var(--s-line); border-radius: 8px; background: var(--s-soft); display: flex; flex-direction: column; min-width: 0; }
+.captionBar { display: flex; justify-content: space-between; align-items: center; gap: 8px; padding: 8px 8px 8px 12px; border-bottom: 1px solid var(--s-line); }
+.captionName { font-size: 13px; font-weight: 600; }
+.captionMeta { font-size: 12px; font-weight: 400; color: var(--s-500); font-variant-numeric: tabular-nums; }
+.captionText { margin: 0; padding: 10px 12px; font: inherit; font-size: 13px; color: var(--s-700); white-space: pre-wrap; overflow-wrap: anywhere; max-height: 190px; overflow-y: auto; }
+.captionText + .captionBar { border-top: 1px solid var(--s-line); }
+.more > summary { cursor: pointer; width: fit-content; }
+.more[open] > summary { margin-bottom: 12px; }
+.inputSmall { width: 96px; padding: 6px 8px; font-size: 13px; text-align: right; font-variant-numeric: tabular-nums; }
+.inputUrl { min-width: 220px; padding: 6px 8px; font-size: 13px; }
+@media (max-width: 720px) {
+  .clip { grid-template-columns: minmax(0, 1fr); }
+  .clipMedia { max-width: 252px; }
+}
+
 /* ── Markdown written by the agents ─────────────────────────────────────── */
 .prose { font-size: 14px; line-height: 1.6; color: var(--s-ink); overflow-wrap: anywhere; }
 .prose > *:first-child { margin-top: 0; }

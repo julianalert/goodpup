@@ -6,6 +6,7 @@ import { SESSION_TTL_SECONDS, createSessionToken, safeEqual } from '@/lib/admin-
 import { AGENT_SLUGS, OWNER } from '@/lib/system/agents'
 import { requireSystem, systemBase, systemPath } from '@/lib/system/auth'
 import { SYSTEM_COOKIE } from '@/lib/system/host'
+import { NUMBER_FIELDS, SHORTS_PLATFORMS, ShortsError, decideClip, saveClipPosts, type PostInput } from '@/lib/system/shorts'
 import { createItems, getItem, setItemStatus } from '@/lib/system/store'
 
 // Same password as /admin (ADMIN_PASSWORD), a separate cookie: the dashboard lives
@@ -118,4 +119,49 @@ export async function sendDirective(formData: FormData) {
     ])
   }
   redirect(backTo(formData, base, '/'))
+}
+
+// ── Short-form clips (lib/system/shorts.ts) ────────────────────────────────
+
+/** The page of one clip, with a reason shown above it when the form could not be saved */
+function clipPage(base: string, id: string, error?: string): string {
+  return `${systemPath(base, `/shorts/${id}`)}${error ? `?error=${error}` : ''}`
+}
+
+/** The owner approves a clip, sends it back with a note, or declines it */
+export async function reviewClip(formData: FormData) {
+  const base = await requireSystem()
+  const id = text(formData, 'id', 60)
+  const decision = formData.get('decision')
+  if (!/^[a-z0-9-]{3,60}$/.test(id) || (decision !== 'approved' && decision !== 'changes' && decision !== 'declined')) {
+    redirect(systemPath(base, '/shorts'))
+  }
+  const note = text(formData, 'note', 2000)
+  // The agent can only fix what it is told
+  if (decision !== 'approved' && !note) redirect(clipPage(base, id, 'note'), RedirectType.replace)
+
+  await decideClip(id, decision, note)
+  redirect(backTo(formData, base, '/shorts'), RedirectType.replace)
+}
+
+/** The owner posted a clip by hand: where it is on each platform, and the numbers he reads there */
+export async function saveClipPostsAction(formData: FormData) {
+  const base = await requireSystem()
+  const id = text(formData, 'id', 60)
+  if (!/^[a-z0-9-]{3,60}$/.test(id)) redirect(systemPath(base, '/shorts'))
+
+  const input: PostInput = {}
+  for (const platform of SHORTS_PLATFORMS) {
+    const line: NonNullable<PostInput[typeof platform]> = { url: text(formData, `url_${platform}`, 500) }
+    for (const field of NUMBER_FIELDS) line[field] = text(formData, `${field}_${platform}`, 20)
+    input[platform] = line
+  }
+
+  try {
+    await saveClipPosts(id, input)
+  } catch (err) {
+    if (err instanceof ShortsError) redirect(clipPage(base, id, 'post'), RedirectType.replace)
+    throw err
+  }
+  redirect(backTo(formData, base, `/shorts/${id}`), RedirectType.replace)
 }

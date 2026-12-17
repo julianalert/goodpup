@@ -26,6 +26,16 @@
  *                             raw <table>, cancel <op id>
  *   ads-do <file.json>        SEA agent only: queue changes to the campaign (one operation or an
  *                             array). The script applies them at its next run (agents/sea/SKILL.md)
+ *   shorts [--days 21]        Short Form Producer: the approval gate, the clips of the last days with
+ *                             the owner's notes, where each was posted and its numbers
+ *   shorts <clipId> [--recipe]
+ *                             one clip in full: script, captions, sources, history
+ *   shorts-upload <clipId> <file>
+ *                             send a clip's file (.mp4, .jpg, .png, .webp, 50 MB at most) to the storage
+ *                             and print its public address
+ *   shorts-clip <file.json>   put a clip in the owner's review queue, or send again one he sent back
+ *   shorts-numbers <file.json>
+ *                             record the numbers read for clips that are posted (agents/shorts/SKILL.md)
  *   post <file.json>          write one item or an array of items (agents/company/OPERATING-SYSTEM.md)
  *   set <id> <status>         change an item's status (an agent can never approve or reject)
  *   show <id>                 print one item in full
@@ -42,8 +52,8 @@
  * from .env.local on the owner's computer), and prints the answer.
  */
 import { createHmac } from 'node:crypto'
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs'
-import { dirname, isAbsolute, resolve } from 'node:path'
+import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync } from 'node:fs'
+import { basename, dirname, isAbsolute, resolve } from 'node:path'
 
 const SITE = 'https://www.pawcraftplan.com'
 const API = process.env.SYSTEM_API_URL || `${SITE}/api/system/agent`
@@ -138,6 +148,45 @@ async function post(file, command = 'post') {
   console.log(output)
 }
 
+// ── shorts-upload: the file goes straight to the storage, not through the site ──
+
+async function shortsUpload(args) {
+  const [clipId, file] = args
+  if (!clipId || !file) die('usage: shorts-upload <clipId> <file>')
+  let size
+  try {
+    size = statSync(file).size
+  } catch {
+    die(`cannot read ${file}`)
+  }
+  // The site checks the name and the size, and answers with an address to send the bytes to
+  const { data } = await call('shorts-upload', [clipId, basename(file), String(size)])
+  if (!data?.uploadUrl || !data?.publicUrl) die('the site did not return an upload address')
+
+  let response
+  try {
+    response = await fetch(data.uploadUrl, {
+      method: 'PUT',
+      headers: { 'content-type': data.contentType, 'cache-control': 'max-age=3600', 'x-upsert': 'true' },
+      body: readFileSync(file),
+      signal: AbortSignal.timeout(600_000),
+    })
+  } catch (err) {
+    die(`the storage did not take the file: ${err instanceof Error ? err.message : err}`)
+  }
+  if (!response.ok) {
+    const answer = await response.text().catch(() => '')
+    die(`the storage refused the file (${response.status}): ${answer.slice(0, 300)}`)
+  }
+
+  // Proof that what the owner will open is there
+  const check = await fetch(data.publicUrl, { method: 'HEAD', signal: AbortSignal.timeout(30_000) }).catch(() => null)
+  if (!check?.ok) die(`the file was sent but its public address answers ${check ? check.status : 'nothing'}: ${data.publicUrl}`)
+
+  console.log(`uploaded ${data.path} · ${(size / 1_048_576).toFixed(1)} MB`)
+  console.log(data.publicUrl)
+}
+
 // ── health: the pages are fetched from here, not from the site itself ──────
 
 const HEALTH_PATHS = [
@@ -200,11 +249,13 @@ async function health() {
 async function main() {
   const [command, ...args] = process.argv.slice(2)
   if (!command || command === 'help' || command === '--help') {
-    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | ads [view] | ads-do <file.json> | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
+    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | ads [view] | ads-do <file.json> | shorts [clipId] | shorts-upload <clipId> <file> | shorts-clip <file.json> | shorts-numbers <file.json> | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
     return
   }
   if (command === 'post') return post(args[0])
   if (command === 'ads-do') return post(args[0], 'ads-do')
+  if (command === 'shorts-clip' || command === 'shorts-numbers') return post(args[0], command)
+  if (command === 'shorts-upload') return shortsUpload(args)
   if (command === 'health') return health()
 
   const { output, attachment } = await call(command, args)

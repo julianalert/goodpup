@@ -3,6 +3,7 @@ import path from 'node:path'
 import { notFound } from 'next/navigation'
 import { AGENTS, agentName, directReports, getAgent } from '@/lib/system/agents'
 import { requireSystem } from '@/lib/system/auth'
+import { countClipsToReview } from '@/lib/system/shorts'
 import { countItems, lastActivityByAgent, listItems } from '@/lib/system/store'
 import { trySystem } from '../../_components/data'
 import { AgentWho, HealthStatus, ItemRows, ListCard, NotReadyNotice, Prose, Shell, agentHealth } from '../../_components/ui'
@@ -30,13 +31,14 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
   const [skill, result] = await Promise.all([
     readSkill(agent.slug),
     trySystem(async () => {
-      const [items, notes, lastActivity, pending] = await Promise.all([
+      const [items, notes, lastActivity, pending, clips] = await Promise.all([
         listItems({ agent: agent.slug, limit: 40 }),
         listItems({ agent: agent.slug, types: ['note'], statuses: ['active'], limit: 60, withBody: true }),
         lastActivityByAgent(),
         countItems('approval', 'pending'),
+        countClipsToReview(),
       ])
-      return { items: items.filter((i) => i.type !== 'note'), notes, lastActivity, pending }
+      return { items: items.filter((i) => i.type !== 'note'), notes, lastActivity, pending, clips }
     }),
   ])
 
@@ -44,7 +46,7 @@ export default async function AgentPage({ params }: { params: Promise<{ slug: st
   const reports = directReports(agent.slug)
 
   return (
-    <Shell base={base} active="agents" pending={result.ready ? result.value.pending : 0}>
+    <Shell base={base} active="agents" pending={result.ready ? result.value.pending : 0} clips={result.ready ? result.value.clips : 0}>
       <div className={s.pageHead}>
         <div className={s.pageHeadText}>
           <h1 className={s.pageTitle}>{agent.name}</h1>

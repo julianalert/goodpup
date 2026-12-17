@@ -1,0 +1,57 @@
+{
+  "note": "Words and phrases that never appear in a clip's voice, on-screen text or caption. scripts/check.mjs refuses a reel that uses one. The owner sets this list.",
+  "banned": [
+    "alpha",
+    "dominance",
+    "dominant",
+    "pack leader",
+    "correction",
+    "show him who's boss",
+    "show her who's boss",
+    "cure",
+    "guaranteed",
+    "guarantee",
+    "bad dog",
+    "lazy owner",
+    "just exercise him more",
+    "stubborn",
+    "disobedient",
+    "instantly",
+    "overnight",
+    "money back",
+    "refund",
+    "artificial intelligence",
+    "chatgpt",
+    "ai-generated",
+    "ai generated"
+  ],
+  "bannedWords": [
+    "ai",
+    "fix",
+    "fixed",
+    "fixes"
+  ],
+  "pace": {
+    "maxGap": 3,
+    "warnGap": 2.5,
+    "firstChangeBy": 1.6
+  },
+  "hook": {
+    "maxWords": 12,
+    "voiceStartsBy": 0.3,
+    "soundBy": 0.15
+  },
+  "duration": {
+    "min": 12,
+    "max": 50,
+    "warnMin": 18,
+    "warnMax": 38
+  },
+  "voice": {
+    "name": "Emma - Warm, Clear and Engaging",
+    "id": "acUcAvXTzBtehWKIqyw9",
+    "model": "eleven_multilingual_v2",
+    "speed": 1.15,
+    "maxPause": 0.3
+  }
+}

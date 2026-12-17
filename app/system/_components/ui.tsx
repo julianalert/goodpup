@@ -80,11 +80,12 @@ export function change(now: number, before: number): { label: string; tone: 'goo
 
 // ── Frame ──────────────────────────────────────────────────────────────────
 
-export type NavKey = 'situation' | 'inbox' | 'journal' | 'agents'
+export type NavKey = 'situation' | 'inbox' | 'shorts' | 'journal' | 'agents'
 
 const NAV: { key: NavKey; label: string; path: string }[] = [
   { key: 'situation', label: 'Situation', path: '/' },
   { key: 'inbox', label: 'To approve', path: '/inbox' },
+  { key: 'shorts', label: 'Shorts', path: '/shorts' },
   { key: 'journal', label: 'Journal', path: '/journal' },
   { key: 'agents', label: 'Agents', path: '/agents' },
 ]
@@ -107,12 +108,15 @@ export function Shell({
   base,
   active,
   pending = 0,
+  clips = 0,
   children,
 }: {
   base: string
   active: NavKey | null
   /** Approvals waiting for the owner */
   pending?: number
+  /** Short-form clips waiting for the owner's review */
+  clips?: number
   children: React.ReactNode
 }) {
   return (
@@ -133,6 +137,11 @@ export function Shell({
               {item.key === 'inbox' && pending > 0 && (
                 <span className={s.counter} aria-label={`${pending} pending`}>
                   {pending}
+                </span>
+              )}
+              {item.key === 'shorts' && clips > 0 && (
+                <span className={s.counter} aria-label={`${clips} to review`}>
+                  {clips}
                 </span>
               )}
             </Link>

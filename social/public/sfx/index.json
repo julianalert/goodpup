@@ -1,0 +1,32 @@
+{
+  "pop": {
+    "src": "sfx/pop.mp3",
+    "onset": 0,
+    "duration": 0.48,
+    "gain": 0.52
+  },
+  "whoosh": {
+    "src": "sfx/whoosh.mp3",
+    "onset": 0,
+    "duration": 0.68,
+    "gain": 0.62
+  },
+  "thud": {
+    "src": "sfx/thud.mp3",
+    "onset": 0,
+    "duration": 0.8,
+    "gain": 0.55
+  },
+  "stamp": {
+    "src": "sfx/stamp.mp3",
+    "onset": 0,
+    "duration": 0.68,
+    "gain": 0.74
+  },
+  "tick": {
+    "src": "sfx/tick.mp3",
+    "onset": 0,
+    "duration": 0.48,
+    "gain": 1.36
+  }
+}

@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { AGENTS, ITEM_TYPES, OWNER, TYPE_LABELS, getAgent, isItemType, type ItemType } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
+import { countClipsToReview } from '@/lib/system/shorts'
 import { countItems, listItems } from '@/lib/system/store'
 import { trySystem } from '../_components/data'
 import { ItemRows, ListCard, NotReadyNotice, PageHead, Shell } from '../_components/ui'
@@ -26,11 +27,12 @@ export default async function JournalPage({
   const agent = agentParam === OWNER || (agentParam && getAgent(agentParam)) ? (agentParam as string) : null
 
   const result = await trySystem(async () => {
-    const [items, pending] = await Promise.all([
+    const [items, pending, clips] = await Promise.all([
       listItems({ types: type ? [type] : JOURNAL_TYPES, agent: agent ?? undefined, limit: PAGE_SIZE }),
       countItems('approval', 'pending'),
+      countClipsToReview(),
     ])
-    return { items, pending }
+    return { items, pending, clips }
   })
 
   const href = (next: { type?: string | null; agent?: string | null }) => {
@@ -45,7 +47,7 @@ export default async function JournalPage({
   const seg = (active: boolean) => `${s.segItem} ${active ? s.segActive : ''}`
 
   return (
-    <Shell base={base} active="journal" pending={result.ready ? result.value.pending : 0}>
+    <Shell base={base} active="journal" pending={result.ready ? result.value.pending : 0} clips={result.ready ? result.value.clips : 0}>
       <PageHead title="Journal" lead="Everything the agents wrote, newest first · meetings, reports, decisions, actions, incidents" />
 
       {!result.ready && <NotReadyNotice />}

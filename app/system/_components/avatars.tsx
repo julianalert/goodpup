@@ -8,6 +8,7 @@ import cto from './portraits/cto.webp'
 import researcher from './portraits/researcher.webp'
 import sea from './portraits/sea.webp'
 import seo from './portraits/seo.webp'
+import shorts from './portraits/shorts.webp'
 
 // One portrait per agent: a cartoon character on its own background colour, so an
 // agent is recognised at 24px by colour alone. The files are 192px squares, shown as
@@ -20,6 +21,7 @@ const PORTRAITS: Record<string, StaticImageData> = {
   seo,
   cro,
   sea,
+  shorts,
   researcher,
 }
 

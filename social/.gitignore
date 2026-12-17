@@ -1,0 +1,6 @@
+node_modules
+out
+# Working files of a reel (generated pictures, clips, voice): rebuilt on each run, never committed.
+work
+public/work
+*.tsbuildinfo

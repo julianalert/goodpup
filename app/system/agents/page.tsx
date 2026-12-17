@@ -1,6 +1,7 @@
 import Link from 'next/link'
 import { AGENTS, OWNER, directReports, type AgentDef } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
+import { countClipsToReview } from '@/lib/system/shorts'
 import { countItems, lastActivityByAgent } from '@/lib/system/store'
 import { trySystem } from '../_components/data'
 import { AgentsTable, ListCard, NotReadyNotice, PageHead, Shell } from '../_components/ui'
@@ -25,15 +26,15 @@ function OrgBranch({ agent, base }: { agent: AgentDef; base: string }) {
 export default async function AgentsPage() {
   const base = await requireSystem()
   const result = await trySystem(async () => {
-    const [lastActivity, pending] = await Promise.all([lastActivityByAgent(), countItems('approval', 'pending')])
-    return { lastActivity, pending }
+    const [lastActivity, pending, clips] = await Promise.all([lastActivityByAgent(), countItems('approval', 'pending'), countClipsToReview()])
+    return { lastActivity, pending, clips }
   })
   const lastActivity = result.ready ? result.value.lastActivity : {}
   const direction = AGENTS.filter((a) => a.tier === 'direction')
   const specialists = AGENTS.filter((a) => a.tier === 'specialiste')
 
   return (
-    <Shell base={base} active="agents" pending={result.ready ? result.value.pending : 0}>
+    <Shell base={base} active="agents" pending={result.ready ? result.value.pending : 0} clips={result.ready ? result.value.clips : 0}>
       <PageHead
         title="Agents"
         lead={`${AGENTS.length} agents · ${direction.length} in leadership, ${specialists.length} specialists · each has its own skill and shares the company's common knowledge`}

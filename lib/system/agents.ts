@@ -98,6 +98,22 @@ export const AGENTS: AgentDef[] = [
     tasks: ['PawCraft · Monday Google Ads audit (SEA)', 'PawCraft · Daily Google Ads check (SEA)'],
   },
   {
+    slug: 'shorts',
+    name: 'Short Form Producer',
+    role: 'TikTok and Instagram Reels',
+    tier: 'specialiste',
+    reportsTo: 'cmo',
+    mission:
+      "Makes one short vertical clip every day and gets it seen: studies what travels in the dog niche each week, writes the hook, the on-screen text and a caption per platform, builds the clip, and reviews every Sunday what worked. The first 7 clips need the owner's approval; posting stays by hand until a posting service is chosen.",
+    cadence: 'Trend study on Monday at 3:30, one clip every day at 5:00, weekly review on Sunday at 17:00',
+    maxSilenceHours: 30,
+    tasks: [
+      'PawCraft · Monday trend study (Shorts)',
+      'PawCraft · Daily short-form clip (Shorts)',
+      'PawCraft · Sunday short-form review (Shorts)',
+    ],
+  },
+  {
     slug: 'researcher',
     name: 'Researcher',
     role: 'User research and product opportunities',

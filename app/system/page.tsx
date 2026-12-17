@@ -2,8 +2,10 @@ import Link from 'next/link'
 import { AGENTS, OWNER } from '@/lib/system/agents'
 import { requireSystem, systemPath } from '@/lib/system/auth'
 import { getSystemMetrics, type SystemMetrics } from '@/lib/system/metrics'
+import { listClips } from '@/lib/system/shorts'
 import { lastActivityByAgent, listItems } from '@/lib/system/store'
 import { sendDirective } from './actions'
+import { Avatar } from './_components/avatars'
 import { trySystem } from './_components/data'
 import {
   AgentsTable,
@@ -20,6 +22,7 @@ import {
   change,
   fmtAmount,
   fmtDateTime,
+  fmtDay,
   fmtInt,
   fmtMoney,
   fmtPct,
@@ -32,7 +35,7 @@ const CHART_DAYS = 14
 
 async function loadSystem() {
   const since48h = new Date(Date.now() - 48 * HOUR_MS).toISOString()
-  const [pending, lastActivity, meetings, reports, actions, recommendations, incidents, ownerDirectives] = await Promise.all([
+  const [pending, lastActivity, meetings, reports, actions, recommendations, incidents, ownerDirectives, clips] = await Promise.all([
     listItems({ types: ['approval'], statuses: ['pending'], limit: 20 }),
     lastActivityByAgent(),
     listItems({ types: ['meeting'], limit: 1 }),
@@ -41,10 +44,12 @@ async function loadSystem() {
     listItems({ types: ['recommendation'], statuses: ['open'], limit: 8 }),
     listItems({ types: ['incident'], statuses: ['open'], limit: 10 }),
     listItems({ types: ['directive'], agent: OWNER, statuses: ['open'], limit: 6 }),
+    // Short-form clips the owner has not reviewed yet; a failed read never hides the rest of the page
+    listClips({ limit: 60 }).then((all) => all.filter((clip) => clip.status === 'review'), () => []),
   ])
   const meeting = meetings[0] ?? null
   const decisions = meeting ? await listItems({ types: ['decision'], parentId: meeting.id, limit: 20 }) : []
-  return { pending, lastActivity, meeting, decisions, report: reports[0] ?? null, actions, recommendations, incidents, ownerDirectives }
+  return { pending, lastActivity, meeting, decisions, report: reports[0] ?? null, actions, recommendations, incidents, ownerDirectives, clips }
 }
 
 type SystemData = Awaited<ReturnType<typeof loadSystem>>
@@ -65,7 +70,7 @@ export default async function SituationPage() {
   const journal = (type: string) => `${systemPath(base, '/journal')}?type=${type}`
 
   return (
-    <Shell base={base} active="situation" pending={data?.pending.length ?? 0}>
+    <Shell base={base} active="situation" pending={data?.pending.length ?? 0} clips={data?.clips.length ?? 0}>
       <PageHead title="Situation" lead={`${fmtToday()} · ${teamLine(data)} · live figures, UTC days`}>
         <Link href={systemPath(base, '/journal')} className={s.btn}>
           Open the journal
@@ -90,6 +95,37 @@ export default async function SituationPage() {
         >
           <ItemRows items={data.pending.slice(0, 5)} base={base} empty="Nothing is waiting for your decision." showType={false} action="Decide" />
           {data.pending.length > 5 && <p className={s.cardFoot}>+ {data.pending.length - 5} more requests</p>}
+        </ListCard>
+      )}
+
+      {data && data.clips.length > 0 && (
+        <ListCard
+          title="Clips to review"
+          counter={`${data.clips.length} waiting`}
+          link={{ href: systemPath(base, '/shorts'), label: 'Review all' }}
+        >
+          <ul className={s.rows}>
+            {data.clips.slice(0, 5).map((clip) => (
+              <li key={clip.id} className={`${s.row} ${s.rowWho}`}>
+                <Avatar slug="shorts" size={36} />
+                <div className={s.rowMain}>
+                  <Link href={systemPath(base, `/shorts/${clip.id}`)} className={s.rowTitle}>
+                    {clip.title}
+                  </Link>
+                  <p className={s.rowSub}>{clip.hook.text}</p>
+                </div>
+                <div className={s.rowSide}>
+                  <span>
+                    {fmtDay(clip.date)} · {clip.duration} s
+                  </span>
+                  <Link href={systemPath(base, `/shorts/${clip.id}`)} className={`${s.btn} ${s.btnSmall}`}>
+                    Watch
+                  </Link>
+                </div>
+              </li>
+            ))}
+          </ul>
+          {data.clips.length > 5 && <p className={s.cardFoot}>+ {data.clips.length - 5} more clips</p>}
         </ListCard>
       )}
 

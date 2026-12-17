@@ -1,0 +1,667 @@
+{
+ "id": "2026-12-18-doorbell",
+ "duration": 28.9,
+ "cover": 1.9,
+ "series": "PawCraft · Dog's-eye view",
+ "shots": [
+  {
+   "src": "work/2026-12-18-doorbell/press.mp4",
+   "half": "top",
+   "from": 0,
+   "to": 1.37,
+   "clipFrom": 0.3,
+   "zoom": [
+    1.02,
+    1.12
+   ],
+   "origin": "50% 30%",
+   "focus": "50% 18%"
+  },
+  {
+   "src": "work/2026-12-18-doorbell/on-bed.png",
+   "half": "bottom",
+   "from": 0,
+   "to": 1.37,
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "origin": "30% 60%",
+   "focus": "50% 92%"
+  },
+  {
+   "src": "work/2026-12-18-doorbell/dog-alarm.mp4",
+   "from": 1.37,
+   "to": 5.43,
+   "enter": "slam",
+   "zoom": [
+    1,
+    1.05
+   ],
+   "shake": [
+    1.37
+   ],
+   "punch": [
+    2.12,
+    3.02,
+    3.82
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/alarm.mp4",
+   "from": 5.43,
+   "to": 6.54,
+   "zoom": [
+    1.06,
+    1.14
+   ],
+   "shake": [
+    5.43
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/stranger.png",
+   "from": 6.54,
+   "to": 9.0,
+   "enter": "flash",
+   "zoom": [
+    1.04,
+    1.22
+   ],
+   "origin": "50% 35%",
+   "shake": [
+    6.69
+   ],
+   "punch": [
+    8.05
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/dog-alert.png",
+   "from": 9.0,
+   "to": 12.02,
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "origin": "46% 72%",
+   "dim": 0.28,
+   "punch": [
+    10.51
+   ],
+   "shake": [
+    11.17
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/shout.png",
+   "from": 12.02,
+   "to": 15.42,
+   "enter": "whip",
+   "zoom": [
+    1.05,
+    1.18
+   ],
+   "origin": "50% 30%",
+   "shake": [
+    12.5,
+    14.32
+   ],
+   "punch": [
+    13.27
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/hall-calm.png",
+   "from": 15.42,
+   "to": 17.02,
+   "enter": "flash",
+   "zoom": [
+    1.2,
+    1.04
+   ],
+   "punch": [
+    16.27
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/porch.png",
+   "from": 17.02,
+   "to": 18.12,
+   "enter": "slam",
+   "zoom": [
+    1.1,
+    1.2
+   ],
+   "origin": "50% 38%"
+  },
+  {
+   "src": "work/2026-12-18-doorbell/treat-bed.png",
+   "from": 18.12,
+   "to": 19.7,
+   "enter": "whip",
+   "zoom": [
+    1.04,
+    1.14
+   ],
+   "punch": [
+    19.03
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/on-bed.png",
+   "from": 19.7,
+   "to": 21.15,
+   "zoom": [
+    1.1,
+    1.25
+   ],
+   "origin": "28% 64%",
+   "dim": 0.32,
+   "punch": [
+    20.46
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/alarm.mp4",
+   "from": 21.15,
+   "to": 23.77,
+   "clipFrom": 1.5,
+   "zoom": [
+    1.1,
+    1.02
+   ],
+   "dim": 0.15,
+   "punch": [
+    22.07,
+    23.0
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/hall-calm.png",
+   "from": 23.77,
+   "to": 25.01,
+   "enter": "flash",
+   "zoom": [
+    1.04,
+    1.16
+   ],
+   "origin": "30% 70%",
+   "punch": [
+    24.54
+   ]
+  },
+  {
+   "src": "work/2026-12-18-doorbell/on-bed.png",
+   "from": 25.01,
+   "to": 28.9,
+   "enter": "slam",
+   "zoom": [
+    1.08,
+    1.3
+   ],
+   "origin": "28% 64%",
+   "punch": [
+    25.75,
+    27.33
+   ],
+   "dim": 0.24
+  }
+ ],
+ "elements": [
+  {
+   "type": "hook",
+   "from": 0,
+   "to": 1.37,
+   "lines": [
+    "Your",
+    "doorbell"
+   ],
+   "y": 560,
+   "size": 160
+  },
+  {
+   "type": "tag",
+   "from": 0.3,
+   "to": 1.37,
+   "x": 360,
+   "y": 1330,
+   "text": "Your dog",
+   "sub": "calm, for now",
+   "tone": "lime"
+  },
+  {
+   "type": "label",
+   "from": 1.37,
+   "to": 3.02,
+   "text": "Your dog's",
+   "x": 540,
+   "y": 300,
+   "size": 124,
+   "bg": "lime",
+   "rotate": -3
+  },
+  {
+   "type": "label",
+   "from": 2.12,
+   "to": 3.02,
+   "text": "doorbell",
+   "x": 540,
+   "y": 452,
+   "size": 124,
+   "bg": "lime",
+   "rotate": -3
+  },
+  {
+   "type": "tag",
+   "from": 3.82,
+   "to": 5.43,
+   "x": 640,
+   "y": 430,
+   "text": "That sound",
+   "sub": "same thing, every time",
+   "tone": "coral",
+   "side": "left"
+  },
+  {
+   "type": "word",
+   "from": 5.43,
+   "to": 6.54,
+   "text": "One thing",
+   "y": 900,
+   "size": 170,
+   "bg": "coral",
+   "rotate": -3
+  },
+  {
+   "type": "label",
+   "from": 6.69,
+   "to": 9.0,
+   "text": "A stranger",
+   "x": 540,
+   "y": 400,
+   "size": 120,
+   "bg": "coral",
+   "rotate": -3
+  },
+  {
+   "type": "meter",
+   "from": 7.19,
+   "to": 9.0,
+   "y": 1010,
+   "label": "Alarm",
+   "fromPct": 12,
+   "toPct": 100,
+   "at": 7.3,
+   "dur": 1.1,
+   "note": "walking into his home",
+   "rising": "bad"
+  },
+  {
+   "type": "headline",
+   "from": 9.0,
+   "to": 12.02,
+   "y": 400,
+   "size": 96,
+   "lines": [
+    "He isn't being *rude.*",
+    "He's sounding the *alarm.*"
+   ],
+   "at": [
+    9.18,
+    10.51
+   ]
+  },
+  {
+   "type": "stamp",
+   "from": 11.17,
+   "to": 12.02,
+   "text": "On duty",
+   "x": 540,
+   "y": 990,
+   "size": 116,
+   "tone": "lime",
+   "rotate": -7
+  },
+  {
+   "type": "label",
+   "from": 12.5,
+   "to": 14.09,
+   "text": "“Quiet!!”",
+   "x": 540,
+   "y": 860,
+   "size": 150,
+   "bg": "coral",
+   "rotate": 4
+  },
+  {
+   "type": "stamp",
+   "from": 14.09,
+   "to": 15.42,
+   "text": "Barking too",
+   "x": 540,
+   "y": 1130,
+   "size": 104,
+   "tone": "amber",
+   "rotate": -6
+  },
+  {
+   "type": "flash",
+   "from": 15.42,
+   "to": 15.66,
+   "tone": "lime"
+  },
+  {
+   "type": "headline",
+   "from": 15.42,
+   "to": 17.02,
+   "y": 520,
+   "size": 150,
+   "lines": [
+    "A *new* meaning"
+   ],
+   "at": [
+    15.59
+   ]
+  },
+  {
+   "type": "chips",
+   "from": 17.02,
+   "to": 21.15,
+   "y": 350,
+   "items": [
+    "Ring it",
+    "Treat on his bed",
+    "5 min a day"
+   ],
+   "at": [
+    17.02,
+    18.12,
+    19.7
+   ]
+  },
+  {
+   "type": "tag",
+   "from": 18.54,
+   "to": 19.7,
+   "x": 230,
+   "y": 1230,
+   "text": "On his bed",
+   "sub": "every single ring",
+   "tone": "lime"
+  },
+  {
+   "type": "counter",
+   "from": 19.7,
+   "to": 21.15,
+   "x": 740,
+   "y": 640,
+   "fromN": 1,
+   "toN": 5,
+   "at": 19.75,
+   "dur": 0.6,
+   "suffix": " min",
+   "label": "a day",
+   "size": 170,
+   "steps": true,
+   "tone": "white"
+  },
+  {
+   "type": "label",
+   "from": 22.07,
+   "to": 23.6,
+   "text": "Stranger",
+   "x": 540,
+   "y": 620,
+   "size": 150,
+   "tone": "white"
+  },
+  {
+   "type": "stamp",
+   "from": 23.0,
+   "to": 23.77,
+   "text": "Not any more",
+   "x": 540,
+   "y": 900,
+   "size": 104,
+   "tone": "coral",
+   "rotate": -8
+  },
+  {
+   "type": "flash",
+   "from": 23.77,
+   "to": 23.99,
+   "tone": "lime"
+  },
+  {
+   "type": "headline",
+   "from": 23.77,
+   "to": 25.01,
+   "y": 400,
+   "size": 124,
+   "lines": [
+    "Bell means:",
+    "*run to my bed*"
+   ],
+   "at": [
+    23.94,
+    24.54
+   ]
+  },
+  {
+   "type": "label",
+   "from": 25.01,
+   "to": 25.75,
+   "text": "Run to my bed",
+   "x": 540,
+   "y": 430,
+   "size": 124,
+   "bg": "lime",
+   "rotate": -3
+  },
+  {
+   "type": "cta",
+   "from": 25.75,
+   "to": 28.9,
+   "y": 560,
+   "text": "Send this to a friend",
+   "sub": "whose dog loses it at the door"
+  }
+ ],
+ "captions": {
+  "from": 3.02,
+  "to": 25.7,
+  "y": 1340,
+  "skip": [
+   [
+    9.0,
+    12.02
+   ],
+   [
+    15.42,
+    17.02
+   ],
+   [
+    18.5,
+    19.7
+   ],
+   [
+    23.77,
+    25.75
+   ]
+  ]
+ },
+ "voice": {
+  "src": "work/2026-12-18-doorbell/voice.mp3"
+ },
+ "music": {
+  "src": "music/neon-pulse-01.mp3",
+  "volume": 0.09
+ },
+ "sounds": [
+  {
+   "name": "pop",
+   "at": 0,
+   "volume": 0.3
+  },
+  {
+   "src": "work/2026-12-18-doorbell/bell.mp3",
+   "at": 0.1,
+   "volume": 0.55,
+   "onset": 0,
+   "gain": 0.66
+  },
+  {
+   "src": "work/2026-12-18-doorbell/alarm.mp3",
+   "at": 1.37,
+   "volume": 0.45,
+   "onset": 0,
+   "gain": 0.89
+  },
+  {
+   "name": "thud",
+   "at": 1.37,
+   "volume": 0.45
+  },
+  {
+   "src": "work/2026-12-18-doorbell/bark.mp3",
+   "at": 1.5,
+   "volume": 0.34,
+   "onset": 0.009,
+   "gain": 0.52
+  },
+  {
+   "name": "pop",
+   "at": 2.12,
+   "volume": 0.22
+  },
+  {
+   "name": "pop",
+   "at": 3.82,
+   "volume": 0.22
+  },
+  {
+   "name": "stamp",
+   "at": 5.43,
+   "volume": 0.32
+  },
+  {
+   "name": "thud",
+   "at": 6.54,
+   "volume": 0.42
+  },
+  {
+   "name": "tick",
+   "at": 7.3,
+   "volume": 0.2
+  },
+  {
+   "name": "whoosh",
+   "at": 8.92,
+   "volume": 0.26
+  },
+  {
+   "name": "pop",
+   "at": 10.51,
+   "volume": 0.22
+  },
+  {
+   "src": "work/2026-12-18-doorbell/bark.mp3",
+   "at": 11.1,
+   "volume": 0.3,
+   "onset": 0.009,
+   "gain": 0.52
+  },
+  {
+   "name": "stamp",
+   "at": 11.17,
+   "volume": 0.3
+  },
+  {
+   "name": "whoosh",
+   "at": 11.94,
+   "volume": 0.26
+  },
+  {
+   "name": "thud",
+   "at": 12.5,
+   "volume": 0.4
+  },
+  {
+   "name": "stamp",
+   "at": 14.09,
+   "volume": 0.32
+  },
+  {
+   "name": "whoosh",
+   "at": 15.36,
+   "volume": 0.22
+  },
+  {
+   "src": "work/2026-12-18-doorbell/chime.mp3",
+   "at": 15.42,
+   "volume": 0.45,
+   "onset": 0,
+   "gain": 0.61
+  },
+  {
+   "src": "work/2026-12-18-doorbell/bell.mp3",
+   "at": 17.02,
+   "volume": 0.3,
+   "onset": 0,
+   "gain": 0.66
+  },
+  {
+   "name": "pop",
+   "at": 17.02,
+   "volume": 0.2
+  },
+  {
+   "name": "whoosh",
+   "at": 18.05,
+   "volume": 0.22
+  },
+  {
+   "name": "pop",
+   "at": 18.12,
+   "volume": 0.2
+  },
+  {
+   "name": "pop",
+   "at": 19.7,
+   "volume": 0.2
+  },
+  {
+   "name": "whoosh",
+   "at": 21.08,
+   "volume": 0.22
+  },
+  {
+   "name": "stamp",
+   "at": 23.0,
+   "volume": 0.3
+  },
+  {
+   "src": "work/2026-12-18-doorbell/chime.mp3",
+   "at": 23.77,
+   "volume": 0.45,
+   "onset": 0,
+   "gain": 0.61
+  },
+  {
+   "name": "pop",
+   "at": 24.54,
+   "volume": 0.22
+  },
+  {
+   "name": "thud",
+   "at": 25.01,
+   "volume": 0.3
+  },
+  {
+   "name": "pop",
+   "at": 25.75,
+   "volume": 0.22
+  }
+ ]
+}

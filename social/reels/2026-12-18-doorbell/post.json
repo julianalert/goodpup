@@ -1,0 +1,62 @@
+{
+  "id": "2026-12-18-doorbell",
+  "date": "2026-12-18",
+  "title": "What the doorbell means to your dog",
+  "series": "Dog's-eye view",
+  "pillar": "Barking",
+  "hook": {
+    "text": "Your doorbell",
+    "spoken": "This is your doorbell. This is your dog's.",
+    "visual": "A finger presses a doorbell above a dog asleep on his bed; at 1.4 seconds the same dog is barking at the front door, which blazes like an alarm."
+  },
+  "duration": 28.9,
+  "captions": {
+    "tiktok": "Why your dog barks at the doorbell (and what to do instead of shouting).\n\nTo him that sound has only ever meant one thing: a stranger is walking into his home. So give the bell a new meaning. Ring it yourself, toss a treat on his bed, five minutes a day.\n\nDoes yours lose it at the door? 👇\n\n#dogtraining #dogbarking #doorbell #positivereinforcement #dogtok",
+    "instagram": "Dog barks at the doorbell? He isn't being rude. He's sounding the alarm.\n\nTo him, that sound has only ever meant one thing: a stranger is about to walk into his home. And when you shout, it sounds like you're barking too.\n\nGive the bell a new meaning instead:\n1. Ring it yourself (or play the sound on your phone)\n2. Toss a treat on his bed\n3. Five minutes a day\n\nWith practice, the bell stops meaning \"stranger\" and starts meaning \"run to my bed\".\n\nSend this to someone whose dog loses it at the door.\n\n#dogtraining #dogbarking #forcefreetraining",
+    "x": "Your dog isn't being rude when the doorbell rings. That sound has only ever meant one thing to him: a stranger is walking into his home.\n\nGive it a new meaning. Ring it yourself, toss a treat on his bed, five minutes a day."
+  },
+  "script": [
+    "This is your doorbell.",
+    "This is your dog's.",
+    "To him, that sound has only ever meant one thing:",
+    "a stranger is about to walk into his home.",
+    "So he isn't being rude. He's sounding the alarm.",
+    "And when you shout? To him, you're barking too.",
+    "So give the bell a new meaning.",
+    "Ring it yourself. Toss a treat on his bed. Five minutes a day.",
+    "With practice, the bell stops meaning stranger. It means: run to my bed.",
+    "Send this to someone whose dog loses it at the door."
+  ],
+  "onScreenText": [
+    "Your doorbell",
+    "Your dog's doorbell",
+    "One thing",
+    "A stranger",
+    "He isn't being rude. He's sounding the alarm.",
+    "\"Quiet!!\"",
+    "Barking too",
+    "A new meaning",
+    "Ring it / Treat on his bed / 5 min a day",
+    "Bell means: run to my bed",
+    "Send this to a friend whose dog loses it at the door"
+  ],
+  "aiLabel": true,
+  "sources": [
+    {
+      "claim": "The doorbell can become the cue to go to a place and get a treat there",
+      "url": "https://www.akc.org/expert-advice/training/virtual-home-manners-doorbell-door-knocking-manners/"
+    },
+    {
+      "claim": "Yelling can reinforce barking, because the dog still gets attention",
+      "url": "https://www.akc.org/expert-advice/training/stop-dog-barking-doorbell/"
+    }
+  ],
+  "why": "Second episode of the one series the owner called great, on the second biggest demand topic (barking), with a hook built on a sound every owner's dog reacts to.",
+  "cost": {
+    "higgsfieldCredits": 21,
+    "pictures": 10,
+    "voiceCharacters": 899,
+    "sounds": 4,
+    "note": "One of the three generated clips replaced the first opening after the owner's review."
+  }
+}

@@ -8,7 +8,8 @@ Julian (owner)
     ├── CMO               revenue and growth
     │   ├── SEO / GEO     one post a day, organic growth
     │   ├── CRO           the conversion funnel every morning, recommendations
-    │   └── SEA Manager   the Google Ads campaign: daily check, Monday audit
+    │   ├── SEA Manager   the Google Ads campaign: daily check, Monday audit
+    │   └── Short Form    one clip a day for TikTok and Instagram Reels
     ├── CTO               the platform works, customers get what they paid for
     └── Researcher        one deep research a week
 ```
@@ -22,6 +23,8 @@ Julian (owner)
 | `company/MEETING.md` | The two daily leadership meetings, the record, the email to the owner | Chief of Staff, CMO, CTO |
 | `<slug>/SKILL.md` | One agent's own job and expertise | That agent. Shown on its page in the dashboard |
 | `sea/PLAYBOOK.md` | The research behind the SEA manager's rules: low-budget Google Ads, with sources (December 2026) | The SEA manager, on Mondays |
+| `shorts/PLAYBOOK.md` | The research behind the Short Form Producer's rules: what travelled in the dog niche, hooks, pacing, each platform's rules, with sources (December 2026) | The Short Form Producer, on Mondays |
+| `../social/README.md` | The manual of the clip pipeline (`social/`) | The Short Form Producer |
 
 An agent keeps its own memory as `note` items in the dashboard, given back to it at the start of each run.
 
@@ -31,12 +34,15 @@ Each agent is a **cloud scheduled task** (claude.ai/code/routines, environment "
 
 | Task | When | Who |
 |---|---|---|
+| PawCraft · Monday trend study (Shorts) | Monday, 3:30 | Short Form Producer |
+| PawCraft · Daily short-form clip (Shorts) | Every day, 5:00 | Short Form Producer |
 | PawCraft · Monday Google Ads audit (SEA) | Monday, 6:00 | SEA Manager |
 | PawCraft · Daily Google Ads check (SEA) | Tuesday to Sunday, 6:00 | SEA Manager |
 | PawCraft · Funnel analysis (CRO) | Every day, 7:30 | CRO |
 | PawCraft · Morning leadership meeting | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
 | PawCraft daily blog post | Every day, 10:00 | SEO / GEO |
 | PawCraft · Weekly research | Monday, 14:00 | Researcher |
+| PawCraft · Sunday short-form review (Shorts) | Sunday, 17:00 | Short Form Producer |
 | PawCraft · Evening leadership meeting | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
 
 After each meeting the Chief of Staff emails the minutes to the owner. The address is not in the repository: it is the `SYSTEM_OWNER_EMAIL` variable of the site, or the `owner_email` setting stored with the dashboard's data.
@@ -52,6 +58,14 @@ The agents have no login and no API access to Google Ads. A Google Ads script, `
 Three guard rails, in three places: the site refuses an operation that is not on its list or is out of bounds; the script touches one campaign only (`BOFU`) and holds the ceiling of the daily budget, which no agent can edit; the SEA manager's skill says what stays the owner's (raising the budget needs his approval; he switches a campaign he paused back on himself).
 
 To install or update it, on the owner's computer: `node scripts/system/ads-bridge-install.mjs` writes `scripts/system/google-ads-bridge.local.js`, the script with its token filled in (ignored by git: it holds a secret). Paste it into a new script in Google Ads, authorize it, run Preview once (it reads and reports, and changes nothing), then set its frequency to Hourly. To stop the agents from changing anything, set `APPLY_CHANGES: false` in the script, or disable it in Google Ads.
+
+## The short-form pipeline
+
+The Short Form Producer makes its clips with the project in `social/` (its own `package.json`, kept out of the site's build; manual in `social/README.md`): an ElevenLabs voice with the time of every word, pictures from OpenAI (no stock footage), up to two generated clips a day through the Higgsfield connector attached to its daily task, sounds, then a Remotion render driven by one recipe file per clip. `social/scripts/check.mjs` refuses a clip whose hook is not complete at the first frame or where nothing changes on screen for 3 seconds.
+
+A finished clip is not committed: its files go to the public `shorts` storage bucket and its record (captions, script, sources, recipe) to the dashboard's own table, through `sys.mjs shorts-upload` and `shorts-clip` (`lib/system/shorts.ts`). The owner reviews it at `/system/shorts`, approves or sends it back, then posts it by hand and enters where it was posted. No agent holds a login to a social account.
+
+The task's sandbox needs one variable more than the other agents, in the "PawCraft" environment: `ELEVENLABS_API_KEY`. `OPENAI_API_KEY` is already there. The voice and its model are not secrets: they are in `social/rules.json`.
 
 ## Adding an agent
 

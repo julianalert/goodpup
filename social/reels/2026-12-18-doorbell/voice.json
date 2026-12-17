@@ -1,0 +1,45 @@
+{
+  "speed": 1.15,
+  "lines": [
+    {
+      "id": "yours",
+      "text": "This is your doorbell."
+    },
+    {
+      "id": "his",
+      "text": "This is your dog's."
+    },
+    {
+      "id": "means",
+      "text": "To him, that sound has only ever meant one thing:"
+    },
+    {
+      "id": "stranger",
+      "text": "a stranger is about to walk into his home."
+    },
+    {
+      "id": "alarm",
+      "text": "So he isn't being rude. He's sounding the alarm."
+    },
+    {
+      "id": "shout",
+      "text": "And when you shout? To him, you're barking too."
+    },
+    {
+      "id": "flip",
+      "text": "So give the bell a new meaning."
+    },
+    {
+      "id": "steps",
+      "text": "Ring it yourself. Toss a treat on his bed. Five minutes a day."
+    },
+    {
+      "id": "payoff",
+      "text": "With practice, the bell stops meaning stranger. It means: run to my bed."
+    },
+    {
+      "id": "cta",
+      "text": "Send this to someone whose dog loses it at the door."
+    }
+  ]
+}

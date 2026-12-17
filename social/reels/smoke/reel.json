@@ -1,0 +1,28 @@
+{
+ "id": "smoke",
+ "duration": 12,
+ "cover": 0.6,
+ "series": "PawCraft · Smoke test",
+ "shots": [
+  { "src": "smoke/hall.jpg", "from": 0, "to": 4.2, "zoom": [1.04, 1.2], "origin": "50% 40%", "punch": [1.6, 3.0], "dim": 0.2 },
+  { "src": "smoke/hall.jpg", "from": 4.2, "to": 8.2, "zoom": [1.25, 1.4], "origin": "25% 62%", "enter": "whip", "punch": [6.2], "grade": "night" },
+  { "src": "smoke/hall.jpg", "from": 8.2, "to": 12, "zoom": [1.05, 1.22], "origin": "50% 45%", "enter": "flash", "punch": [10.2, 11.2], "dim": 0.25 }
+ ],
+ "elements": [
+  { "type": "hook", "from": 0, "to": 3.0, "lines": ["This is only", "a *test*"], "y": 780, "size": 130 },
+  { "type": "stamp", "from": 3.0, "to": 4.2, "text": "Engine check", "x": 540, "y": 1000, "size": 100, "tone": "lime", "rotate": -6 },
+  { "type": "tag", "from": 4.6, "to": 8.2, "x": 330, "y": 1040, "text": "His bed", "sub": "a pin on the picture", "tone": "lime" },
+  { "type": "meter", "from": 5.4, "to": 8.2, "y": 420, "label": "Render", "fromPct": 10, "toPct": 100, "at": 5.6, "dur": 1.6, "note": "fonts, pictures, sound" },
+  { "type": "chips", "from": 8.2, "to": 12, "y": 360, "items": ["Fonts", "Pictures", "Sound"], "at": [8.3, 9.0, 9.7] },
+  { "type": "cta", "from": 9.6, "to": 12, "y": 760, "text": "It renders", "sub": "nothing here is meant to be posted" }
+ ],
+ "music": { "src": "music/bright-pluck-01.mp3", "volume": 0.5 },
+ "sounds": [
+  { "name": "pop", "at": 0, "volume": 0.5 },
+  { "name": "stamp", "at": 3.0, "volume": 0.5 },
+  { "name": "whoosh", "at": 4.1, "volume": 0.4 },
+  { "name": "tick", "at": 5.6, "volume": 0.4 },
+  { "name": "thud", "at": 8.2, "volume": 0.4 },
+  { "name": "pop", "at": 9.6, "volume": 0.4 }
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "style": "Vertical 9:16. No text, no letters, no logos, no watermark.",
+ "images": [
+  {
+   "file": "hall.png",
+   "prompt": "Casual unedited phone snapshot taken by a home owner, standing height. The entry hallway of an ordinary American house seen from inside, looking straight at the closed front door: a white panelled front door with a small frosted window near the top and a brass handle, light oak floorboards, a low shoe rack with a few pairs of shoes on the right, coats on wall hooks, and on the left against the wall a round grey dog bed with a chewed rope toy next to it. Flat natural daylight, everything in focus, slightly off-centre framing, a little everyday clutter, no people, no dog, no colour grading."
+  },
+  {
+   "file": "porch.png",
+   "prompt": "Casual unedited phone snapshot, close-up from the visitor's side on a front porch: a hand reaching in from the right, index finger one centimetre from a round doorbell button with a softly glowing white ring, mounted on the wall beside a white panelled front door with a brass handle. Late afternoon daylight, everything in focus, no face visible, no colour grading. The doorbell button sits in the centre of the picture, in the upper half."
+  },
+  {
+   "file": "hall-night.png",
+   "ref": "hall.png",
+   "refNote": "Keep the same hallway as in the reference picture (same white front door, floorboards, shoe rack, coat hooks and round grey dog bed), re-seen in the look described.",
+   "prompt": "A dog's-eye view from about 30 cm above the floor of the hallway in the reference picture, looking up at the front door. The real world is dark and desaturated, like dusk seen through night vision, in deep blue-grey tones. The front door blazes with intense red and hot-pink neon light around its whole frame, and thick glowing neon shockwave rings, red and magenta, radiate from the door across the walls and the floor toward the camera, like a visible alarm filling the hallway. The rings are bright, soft-edged and by far the most vivid things in the picture. Cinematic but believable, sharp detail. No dog and no people visible."
+  },
+  {
+   "file": "stranger.png",
+   "ref": "hall-night.png",
+   "refNote": "Keep the same dark hallway and the same dog's-eye view as in the reference picture.",
+   "prompt": "The same dog's-eye view from the floor of the same dark, desaturated blue-grey hallway. The front door now stands half open and white light pours in. In the doorway stands the tall dark silhouette of an adult stepping inside, seen from the floor so it towers over the camera, no face visible, only a black shape outlined with a thin glowing red neon edge. Red neon rings still pulse on the floor around the doorway. Cinematic but believable, sharp detail."
+  },
+  {
+   "file": "dog-alert.png",
+   "ref": "hall.png",
+   "refNote": "Keep the same hallway as in the reference picture (same door, floor, shoe rack, coats and grey dog bed). The dog is new.",
+   "prompt": "Casual unedited phone snapshot taken by the dog's owner from standing height, a step behind the dog, in the hallway of the reference picture. A 4-year-old scruffy terrier mix with a wiry tan coat, a white chest, dark eyes, one folded ear and a red collar stands stiff on the floorboards facing the closed front door, weight forward, tail up, mouth open in the middle of a bark. Flat natural light, everything in focus, slightly off-centre, no colour grading, no people."
+  },
+  {
+   "file": "shout.png",
+   "ref": "hall-night.png",
+   "refNote": "Keep the same dark hallway and the same dog's-eye view as in the reference picture.",
+   "prompt": "The same dog's-eye view from the floor of the same dark, desaturated blue-grey hallway, now looking steeply up at the dog's owner standing over the camera, seen from the knees up to the chest only, no face in the picture, in jeans and a grey sweater, one arm stretched down pointing a finger toward the camera. The person is dim and grey. From above the person, jagged orange and amber neon sound waves burst downward toward the camera, as bright as the red neon rings that still glow from the door behind. Cinematic but believable, sharp detail."
+  },
+  {
+   "file": "treat-bed.png",
+   "ref": "dog-alert.png",
+   "refNote": "Keep exactly the same dog (same wiry tan coat, white chest, folded ear, red collar) and the same hallway as in the reference picture. This is a new, different photo.",
+   "prompt": "Casual unedited phone snapshot, first-person view from the owner looking down: the owner's hand in the lower right corner has just tossed a small brown treat, which lies on the round grey dog bed on the left of the hallway. The scruffy tan terrier mix trots toward the bed, nose down toward the treat, tail up, relaxed. The white front door is visible in the background. Flat natural light, everything in focus, no colour grading, no face visible."
+  },
+  {
+   "file": "on-bed.png",
+   "ref": "treat-bed.png",
+   "refNote": "Keep exactly the same dog, the same grey dog bed and the same hallway as in the reference picture. This is a new, different photo.",
+   "prompt": "Casual unedited phone snapshot from the owner's standing height: the scruffy tan terrier mix lies relaxed on the round grey dog bed, front paws out, looking up at the camera with soft eyes and mouth slightly open, a small treat between his paws. The closed white front door is visible behind him. Flat natural light, everything in focus, slightly off-centre, no colour grading, no people."
+  },
+  {
+   "file": "hall-calm.png",
+   "ref": "hall-night.png",
+   "refNote": "Keep the same dark hallway and the same dog's-eye view as in the reference picture, with the new colours described.",
+   "prompt": "The same dog's-eye view from the floor of the same dark, desaturated blue-grey hallway, but calm: the red alarm is gone. The front door now glows with a soft lime-green neon outline, and one smooth glowing lime-green neon trail runs along the floor from the door to the round grey dog bed on the left, which is ringed with a warm lime-green halo, the brightest and most inviting thing in the picture. Cinematic but believable, sharp detail. No dog and no people visible."
+  },
+  {
+   "file": "dog-alarm.png",
+   "ref": "hall-night.png",
+   "refNote": "Keep the same dark hallway, the same front door blazing with red and hot-pink neon, and the same glowing neon shockwave rings as in the reference picture. Add the dog described.",
+   "prompt": "Low camera, about 30 cm above the floor, just behind a dog and slightly to his left, in the dark neon hallway of the reference picture. In the foreground, large in the lower half of the frame and seen from behind in three-quarter view, a 4-year-old scruffy terrier mix with a wiry tan coat, a white chest, one folded ear and a red collar stands rigid on the floorboards facing the glowing front door, weight forward, ears up, tail up, mouth open in the middle of a bark. His wiry coat is rim-lit red and pink by the neon, his head and ears clearly outlined against the bright door. The neon shockwave rings radiate from the door past him. The dog is alert and loud, not frightened. Dark desaturated blue-grey world, the neon by far the most vivid thing. Cinematic but believable, sharp detail. No people."
+  }
+ ]
+}
