@@ -8,6 +8,12 @@
 // is connected. The first SHORTS_GATE clips need his approval; the count is shown
 // to him and to the agent.
 //
+// Once clips are out, the agent reads the two accounts' public pages every day
+// (`sys.mjs shorts-read`, run from its sandbox): the followers, the latest posts, and
+// each post's numbers. A post is tied to its clip by its caption, so the owner does not
+// have to paste its address. Every reading is kept, one a day, so that a clip can be
+// judged at the same age as the others.
+//
 // One row of system_items per clip, of type 'setting' so that it stays out of the
 // journal: title = 'shorts_clip:<id>', data = the clip, status = the clip's status,
 // body = the reel's recipe (JSON, kept out of the lists).
@@ -28,6 +34,15 @@ export const PLATFORM_LABELS: Record<ShortsPlatform, string> = {
   x: 'X',
 }
 
+/**
+ * The accounts the clips go out on. Only their public pages are read, logged out: the
+ * profile as the platform itself offers it for embedding, then each post's own page.
+ */
+export const SHORTS_ACCOUNTS: Partial<Record<ShortsPlatform, { handle: string; url: string }>> = {
+  tiktok: { handle: 'trypawcraft', url: 'https://www.tiktok.com/@trypawcraft' },
+  instagram: { handle: 'trypawcraft', url: 'https://www.instagram.com/trypawcraft/' },
+}
+
 export const CLIP_STATUSES = ['review', 'changes', 'approved', 'declined', 'posted'] as const
 export type ClipStatus = (typeof CLIP_STATUSES)[number]
 export const CLIP_STATUS_LABELS: Record<ClipStatus, string> = {
@@ -44,6 +59,12 @@ export type NumberField = (typeof NUMBER_FIELDS)[number]
 /** A mistake in what was asked: shown as is to the agent, never a server fault */
 export class ShortsError extends Error {}
 
+/** What a post showed on one day */
+export interface PostRead extends Partial<Record<NumberField, number>> {
+  at: string
+  by: 'owner' | 'agent'
+}
+
 export interface ClipPost {
   url?: string
   postedAt?: string
@@ -55,7 +76,22 @@ export interface ClipPost {
   /** When the numbers were read, and by whom */
   readAt?: string
   readBy?: 'owner' | 'agent'
+  /** Day by day, oldest first: one reading a day per reader */
+  reads?: PostRead[]
 }
+
+/** What an account showed on one day (UTC) */
+export interface AccountDay {
+  date: string
+  at: string
+  followers?: number
+  /** Likes on all its posts together (TikTok shows it, Instagram does not) */
+  likes?: number
+  /** Posts on the account, whoever made them */
+  posts?: number
+}
+
+export type AccountsLog = Partial<Record<ShortsPlatform, AccountDay[]>>
 
 export interface ClipEvent {
   at: string
@@ -518,9 +554,55 @@ function anyPosted(posts: Clip['posts']): boolean {
   return SHORTS_PLATFORMS.some((p) => Boolean(posts[p]?.url))
 }
 
+const READS_KEPT = 90
+
+/** Adds a reading to a post's day-by-day series: one a day (UTC) per reader, a later one that day completes the earlier */
+function withRead(reads: PostRead[] | undefined, read: PostRead): PostRead[] {
+  const day = read.at.slice(0, 10)
+  const same = (reads ?? []).find((r) => r.at.slice(0, 10) === day && r.by === read.by)
+  const others = (reads ?? []).filter((r) => r !== same)
+  return [...others, { ...same, ...read }].sort((a, b) => a.at.localeCompare(b.at)).slice(-READS_KEPT)
+}
+
+/** A post's readings of one number, oldest first, from the reader who read it last (the app and the public page do not count alike) */
+export function series(post: ClipPost, field: NumberField): { at: string; n: number }[] {
+  const reads = (post.reads ?? []).filter((r) => r[field] !== undefined)
+  if (reads.length === 0) return []
+  const by = reads[reads.length - 1].by
+  return reads.filter((r) => r.by === by).map((r) => ({ at: r.at, n: r[field] as number }))
+}
+
+/** What a number gained between the two latest readings */
+export function gained(post: ClipPost, field: NumberField): { n: number; since: string } | null {
+  const points = series(post, field)
+  if (points.length < 2) return null
+  return { n: points[points.length - 1].n - points[points.length - 2].n, since: points[points.length - 2].at }
+}
+
+function signed(n: number): string {
+  return n > 0 ? `+${n.toLocaleString('en-US')}` : n.toLocaleString('en-US')
+}
+
+/** The part of a post's address that names the post: the last piece of its path */
+function lastPart(url: string): string {
+  try {
+    return new URL(url).pathname.split('/').filter(Boolean).pop() ?? url
+  } catch {
+    return url
+  }
+}
+
+function isoDate(value: unknown, where: string): string | undefined {
+  if (value == null || value === '') return undefined
+  const t = typeof value === 'string' ? Date.parse(value) : NaN
+  if (Number.isNaN(t)) throw new ShortsError(`${where} is a date and time (ISO 8601)`)
+  return new Date(t).toISOString()
+}
+
 /**
  * The agent records what it could read for clips that are out: numbers per platform,
- * and the post's address when the owner has not entered it yet (never over his).
+ * the post's address when the owner has not entered it yet (never over his), and the
+ * time the platform says it was posted. Each reading is kept, one a day.
  */
 export async function recordNumbers(raw: unknown): Promise<string[]> {
   const entries = Array.isArray(raw) ? raw : raw == null ? [] : [raw]
@@ -532,7 +614,7 @@ export async function recordNumbers(raw: unknown): Promise<string[]> {
     const where = `line ${i + 1}: `
     if (!isObject(entry)) throw new ShortsError(`${where}an object { id, platform, ... }`)
     for (const key of Object.keys(entry)) {
-      if (!['id', 'platform', 'url', 'readAt', ...NUMBER_FIELDS].includes(key)) throw new ShortsError(`${where}unknown field "${key}"`)
+      if (!['id', 'platform', 'url', 'readAt', 'postedAt', ...NUMBER_FIELDS].includes(key)) throw new ShortsError(`${where}unknown field "${key}"`)
     }
     if (typeof entry.id !== 'string' || !ID_PATTERN.test(entry.id)) throw new ShortsError(`${where}"id" is the clip's id`)
     if (!isPlatform(entry.platform)) throw new ShortsError(`${where}"platform" is one of ${SHORTS_PLATFORMS.join(', ')}`)
@@ -543,13 +625,9 @@ export async function recordNumbers(raw: unknown): Promise<string[]> {
     }
     const url = entry.url == null || entry.url === '' ? undefined : httpsUrl(entry.url, `${where}"url"`)
     if (Object.keys(numbers).length === 0 && !url) throw new ShortsError(`${where}nothing to record: give at least one number`)
-    let readAt = new Date().toISOString()
-    if (entry.readAt != null) {
-      const t = typeof entry.readAt === 'string' ? Date.parse(entry.readAt) : NaN
-      if (Number.isNaN(t)) throw new ShortsError(`${where}"readAt" is a date and time (ISO 8601)`)
-      readAt = new Date(t).toISOString()
-    }
-    return { id: entry.id, platform: entry.platform, numbers, url, readAt }
+    const readAt = isoDate(entry.readAt, `${where}"readAt"`) ?? new Date().toISOString()
+    const postedAt = isoDate(entry.postedAt, `${where}"postedAt"`)
+    return { id: entry.id, platform: entry.platform, numbers, url, readAt, postedAt }
   })
 
   const out: string[] = []
@@ -568,18 +646,38 @@ export async function recordNumbers(raw: unknown): Promise<string[]> {
     if (!before.url && !entry.url) {
       throw new ShortsError(`clip ${entry.id} has no ${PLATFORM_LABELS[entry.platform]} post recorded: give its "url", or wait for the owner to enter it`)
     }
-    const post: ClipPost = { ...before, ...entry.numbers }
-    if (Object.keys(entry.numbers).length > 0) {
+    if (before.url && entry.url && lastPart(before.url) !== lastPart(entry.url)) {
+      throw new ShortsError(`clip ${entry.id} already has a ${PLATFORM_LABELS[entry.platform]} post on record (${before.url}): leave "url" out to record its numbers, or ask the owner to change the address`)
+    }
+    const post: ClipPost = { ...before }
+    let raised = false
+    for (const field of NUMBER_FIELDS) {
+      const n = entry.numbers[field]
+      if (n === undefined) continue
+      // These counters only go up. A public page that shows less than the figure on
+      // record (the owner's own, read in his app) never lowers it.
+      const was = before[field]
+      if (was !== undefined && was > n) continue
+      post[field] = n
+      raised = true
+    }
+    if (raised) {
       post.readAt = entry.readAt
       post.readBy = 'agent'
     }
+    if (Object.keys(entry.numbers).length > 0) post.reads = withRead(before.reads, { at: entry.readAt, by: 'agent', ...entry.numbers })
     if (!before.url && entry.url) {
       post.url = entry.url
-      post.postedAt = entry.readAt
+      post.postedAt = entry.postedAt ?? entry.readAt
+    } else if (entry.postedAt) {
+      post.postedAt = entry.postedAt
     }
     clip.posts = { ...clip.posts, [entry.platform]: post }
-    const read = NUMBER_FIELDS.filter((f) => entry.numbers[f] !== undefined).map((f) => `${entry.numbers[f]} ${f}`)
-    out.push(`recorded ${entry.id} · ${entry.platform}: ${read.join(', ') || 'post address'}`)
+    const read = NUMBER_FIELDS.filter((f) => entry.numbers[f] !== undefined).map((f) => {
+      const gain = gained(post, f)
+      return `${entry.numbers[f]} ${f}${gain ? ` (${signed(gain.n)} since ${gain.since.slice(0, 10)})` : ''}`
+    })
+    out.push(`recorded ${entry.id} · ${entry.platform}: ${read.join(', ') || 'post address'}${!before.url && entry.url ? ` · post found: ${entry.url}` : ''}`)
   }
   const now = new Date().toISOString()
   for (const { row, clip } of rows.values()) {
@@ -591,6 +689,111 @@ export async function recordNumbers(raw: unknown): Promise<string[]> {
     await writeClip(row.id, clip)
   }
   return out
+}
+
+// ── The accounts, day by day ───────────────────────────────────────────────
+
+const ACCOUNTS_KEY = 'shorts_accounts'
+const ACCOUNT_DAYS_KEPT = 200
+export const ACCOUNT_FIELDS = ['followers', 'likes', 'posts'] as const
+const ACCOUNT_LABELS: Record<(typeof ACCOUNT_FIELDS)[number], string> = { followers: 'followers', likes: 'likes in all', posts: 'posts' }
+
+async function readAccountsRow(): Promise<{ id: string; log: AccountsLog } | null> {
+  const supabase = createServerClient()
+  const { data, error } = await supabase
+    .from('system_items')
+    .select('id, data')
+    .eq('type', SETTING_TYPE)
+    .eq('title', ACCOUNTS_KEY)
+    .order('created_at', { ascending: false })
+    .limit(1)
+    .maybeSingle()
+  if (error) fail(error)
+  if (!data) return null
+  const row = data as unknown as { id: string; data: unknown }
+  return { id: row.id, log: isObject(row.data) ? (row.data as AccountsLog) : {} }
+}
+
+/** What each account showed, one line a day, oldest first */
+export async function getAccounts(): Promise<AccountsLog> {
+  return (await readAccountsRow())?.log ?? {}
+}
+
+/** The day to compare with: the latest one at least `days` before `day` */
+export function accountDayBefore(days: AccountDay[], day: AccountDay, daysBack: number): AccountDay | undefined {
+  const limit = new Date(Date.parse(`${day.date}T00:00:00Z`) - daysBack * 86_400_000).toISOString().slice(0, 10)
+  return [...days].reverse().find((d) => d.date <= limit)
+}
+
+function accountLine(day: AccountDay, before?: AccountDay): string {
+  const parts: string[] = []
+  for (const field of ACCOUNT_FIELDS) {
+    const n = day[field]
+    if (n === undefined) continue
+    const was = before?.[field]
+    parts.push(`${n.toLocaleString('en-US')} ${ACCOUNT_LABELS[field]}${before && was !== undefined ? ` (${signed(n - was)} since ${before.date})` : ''}`)
+  }
+  return parts.join(', ')
+}
+
+/**
+ * The agent records what the accounts' public pages show today:
+ * { tiktok?: { followers?, likes?, posts? }, instagram?: { followers?, posts? } }.
+ * One line a day per account; a second reading the same day replaces the first.
+ */
+export async function recordAccounts(raw: unknown): Promise<string[]> {
+  if (!isObject(raw)) throw new ShortsError('shorts-accounts needs an object { tiktok?: { followers?, likes?, posts? }, instagram?: { followers?, posts? } }')
+  const now = new Date().toISOString()
+  const today: Partial<Record<ShortsPlatform, AccountDay>> = {}
+  for (const [key, value] of Object.entries(raw)) {
+    if (!isPlatform(key) || !SHORTS_ACCOUNTS[key]) throw new ShortsError(`unknown account "${key}": the accounts are ${Object.keys(SHORTS_ACCOUNTS).join(', ')}`)
+    if (!isObject(value)) throw new ShortsError(`"${key}" is an object { followers?, likes?, posts? }`)
+    for (const field of Object.keys(value)) {
+      if (!(ACCOUNT_FIELDS as readonly string[]).includes(field)) throw new ShortsError(`${key}: unknown field "${field}"`)
+    }
+    const day: AccountDay = { date: now.slice(0, 10), at: now }
+    for (const field of ACCOUNT_FIELDS) {
+      const n = count(value[field], `${key}: "${field}"`)
+      if (n !== undefined) day[field] = n
+    }
+    if (ACCOUNT_FIELDS.every((field) => day[field] === undefined)) throw new ShortsError(`${key}: nothing to record`)
+    today[key] = day
+  }
+  if (Object.keys(today).length === 0) throw new ShortsError('shorts-accounts: nothing to record')
+
+  const row = await readAccountsRow()
+  const log: AccountsLog = { ...(row?.log ?? {}) }
+  const out: string[] = []
+  for (const platform of SHORTS_PLATFORMS) {
+    const day = today[platform]
+    if (!day) continue
+    const days = (log[platform] ?? []).filter((d) => d.date !== day.date)
+    log[platform] = [...days, day].slice(-ACCOUNT_DAYS_KEPT)
+    out.push(`recorded the ${PLATFORM_LABELS[platform]} account: ${accountLine(day, days[days.length - 1])}`)
+  }
+  const supabase = createServerClient()
+  const { error } = row
+    ? await supabase.from('system_items').update({ data: log }).eq('id', row.id)
+    : await supabase.from('system_items').insert({ type: SETTING_TYPE, agent: SHORTS_AGENT, title: ACCOUNTS_KEY, data: log, status: 'active', summary: 'The social accounts, day by day' })
+  if (error) fail(error)
+  return out
+}
+
+/** What the command line needs to read the accounts: where they are, and the clips that can be out */
+export async function watchList(): Promise<Record<string, unknown>> {
+  const clips = (await listClips({ sinceDays: 120, limit: 400 })).filter((c) => c.status === 'approved' || c.status === 'posted')
+  return {
+    accounts: SHORTS_ACCOUNTS,
+    clips: clips.map((clip) => ({
+      id: clip.id,
+      date: clip.date,
+      title: clip.title,
+      hook: clip.hook.text,
+      createdAt: clip.createdAt,
+      captions: clip.captions,
+      posts: Object.fromEntries(SHORTS_PLATFORMS.filter((p) => clip.posts[p]?.url).map((p) => [p, { url: clip.posts[p]?.url }])),
+    })),
+  }
 }
 
 // ── What the owner does in the dashboard ───────────────────────────────────
@@ -642,17 +845,20 @@ export async function saveClipPosts(id: string, input: PostInput): Promise<boole
       continue
     }
     const post: ClipPost = { ...before, url, postedAt: before.url === url ? (before.postedAt ?? now) : now }
-    let changed = false
+    // Another address is another post: its day-by-day readings start again
+    if (before.url && before.url !== url) delete post.reads
+    const typed: Partial<Record<NumberField, number>> = {}
     for (const field of NUMBER_FIELDS) {
       const n = count(given[field], `${PLATFORM_LABELS[platform]}: ${field}`)
       if (n !== undefined && n !== before[field]) {
         post[field] = n
-        changed = true
+        typed[field] = n
       }
     }
-    if (changed) {
+    if (Object.keys(typed).length > 0) {
       post.readAt = now
       post.readBy = 'owner'
+      post.reads = withRead(post.reads, { at: now, by: 'owner', ...typed })
     }
     posts[platform] = post
   }
@@ -693,6 +899,8 @@ function clipBlock(clip: Clip): string[] {
     for (const platform of SHORTS_PLATFORMS) {
       const post = clip.posts[platform]
       out.push(`- ${PLATFORM_LABELS[platform]}: ${post?.url ? `${post.url} · posted ${post.postedAt ? when(post.postedAt) : 'at an unknown time'} · ${numbersLine(post)}` : 'not posted'}`)
+      const days = post?.url ? series(post, 'views') : []
+      if (days.length > 1) out.push(`  - Views day by day: ${days.slice(-10).map((d) => `${d.at.slice(5, 10)} ${d.n.toLocaleString('en-US')}`).join(' · ')}`)
     }
   }
   out.push(`- Video: ${clip.videoUrl}`)
@@ -745,10 +953,27 @@ export async function shortsMarkdown(args: string[]): Promise<string> {
       ? `Approval gate: passed (${approved} clips approved, ${SHORTS_GATE} were needed).`
       : `Approval gate: ${approved} of ${SHORTS_GATE} approved. Until ${SHORTS_GATE} clips are approved, every clip waits for the owner's review in the dashboard.`,
   )
-  out.push('Posting: by hand. No posting service is connected: the owner posts each approved clip himself and enters the address of the post.')
+  out.push('Posting: by hand. No posting service is connected: the owner posts each approved clip himself. `shorts-read` finds each post on the accounts by its caption and records its numbers; he can also paste a post\'s address in the dashboard.')
   out.push(`Waiting for the owner's review: ${waiting.length}${waiting.length ? ` (${waiting.map((c) => c.id).join(', ')})` : ''}.`)
   out.push(`Sent back for changes: ${sentBack.length}${sentBack.length ? ` (${sentBack.map((c) => c.id).join(', ')}): fix and send again with the same id` : ''}.`)
   out.push(`Approved, not posted yet: ${toPost.length}${toPost.length ? ` (${toPost.map((c) => c.id).join(', ')})` : ''}.`)
+  out.push('')
+  out.push('## The accounts')
+  out.push('')
+  const accounts = await getAccounts()
+  for (const platform of SHORTS_PLATFORMS) {
+    const account = SHORTS_ACCOUNTS[platform]
+    if (!account) continue
+    const log = accounts[platform] ?? []
+    const last = log[log.length - 1]
+    if (!last) {
+      out.push(`- ${PLATFORM_LABELS[platform]} (${account.url}): never read. Run \`shorts-read\`.`)
+      continue
+    }
+    const week = accountDayBefore(log, last, 7)
+    const weekGain = week && last.followers !== undefined && week.followers !== undefined ? ` · ${signed(last.followers - week.followers)} followers since ${week.date}` : ''
+    out.push(`- ${PLATFORM_LABELS[platform]} (${account.url}): ${accountLine(last, log[log.length - 2])}${weekGain} · read ${when(last.at)}`)
+  }
   out.push('')
   out.push(`## Clips of the last ${days} days`)
   out.push('')
@@ -760,11 +985,15 @@ export async function shortsMarkdown(args: string[]): Promise<string> {
     const cell = (n: number | undefined) => (n === undefined ? '–' : n.toLocaleString('en-US'))
     out.push('## Numbers, one line per post')
     out.push('')
-    out.push('| Day | Clip | Platform | Views | Likes | Comments | Shares | Saves | Read |')
-    out.push('|---|---|---|---:|---:|---:|---:|---:|---|')
+    out.push('| Clip | Platform | Days out | Views | Since the reading before | Likes | Comments | Shares | Saves | Read |')
+    out.push('|---|---|---:|---:|---:|---:|---:|---:|---:|---|')
     for (const { clip, platform, post } of posted) {
-      out.push(`| ${clip.date} | ${clip.id} | ${platform} | ${cell(post.views)} | ${cell(post.likes)} | ${cell(post.comments)} | ${cell(post.shares)} | ${cell(post.saves)} | ${post.readAt ? when(post.readAt) : 'never'} |`)
+      const age = post.postedAt ? ((Date.now() - Date.parse(post.postedAt)) / 86_400_000).toFixed(1) : '–'
+      const gain = gained(post, 'views')
+      out.push(`| ${clip.id} | ${platform} | ${age} | ${cell(post.views)} | ${gain ? `${signed(gain.n)} since ${gain.since.slice(5, 10)}` : '–'} | ${cell(post.likes)} | ${cell(post.comments)} | ${cell(post.shares)} | ${cell(post.saves)} | ${post.readAt ? when(post.readAt) : 'never'} |`)
     }
+    out.push('')
+    out.push('Instagram shows no shares or saves in public, and its public view count runs below the one in the app: compare a post with the other posts of the same platform, at the same age.')
     out.push('')
   }
   out.push('`shorts <id>` prints one clip in full (script, captions, sources, history); add `--recipe` for its recipe.')

@@ -12,7 +12,7 @@ Rules shared by every agent. Read after `COMPANY.md`, before your own skill. You
 | SEO / GEO | `seo` | CMO | One post a day, organic growth on Google and in AI answers. |
 | CRO | `cro` | CMO | Reads the conversion funnel every morning, says where visitors are lost and what to work on first. Recommends only. |
 | SEA Manager | `sea` | CMO | Runs the Google Ads campaign inside the daily budget the owner set: a check every morning, a full audit on Monday. Goal: a paid order under $27. |
-| Short Form Producer | `shorts` | CMO | One vertical clip a day for TikTok and Instagram Reels, with a caption per platform. Studies on Monday what travelled, reviews its own numbers on Sunday. Goal: millions of views that become quiz starts. |
+| Short Form Producer | `shorts` | CMO | One vertical clip a day for TikTok and Instagram Reels, with a caption per platform. Reads the two accounts every morning (followers, each post's numbers), studies on Monday what travelled, reviews its own numbers on Sunday. Goal: millions of views that become quiz starts. |
 | Researcher | `researcher` | Chief of Staff | One deep research a week on what users need. |
 
 Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): Short Form Producer at 5:00 (after its trend study on Monday at 3:30; its weekly review is on Sunday at 17:00), SEA manager at 6:00 (a full audit on Monday), CRO at 7:30, leadership meeting at 8:30, SEO at 10:00, leadership meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
@@ -54,8 +54,8 @@ node scripts/system/sys.mjs <command>
 | `health` | Key pages of the live site (status, speed), fetched from where you run, and the delivery queue |
 | `ads`, `ads funnel --days 30`, `ads <view>` | The Google Ads campaign as the bridge script last read it (it reports every hour): settings, spend, clicks, and what those clicks did on the site. `ads funnel` is the site's side alone: quizzes opened from an ad click, by ad group, keyword and landing page. The other views are listed in `agents/sea/SKILL.md` |
 | `ads-do <file.json>` | SEA manager only: queues changes to the Google Ads campaign (see its skill) |
-| `shorts`, `shorts <clipId>` | The short-form clips: how many of the first 7 the owner approved, each clip's state, his notes, where it was posted and its numbers |
-| `shorts-upload`, `shorts-clip`, `shorts-numbers` | Short Form Producer only: uploads a clip's files, puts a clip in the owner's review queue, records a posted clip's numbers (see its skill) |
+| `shorts`, `shorts <clipId>` | The short-form clips: how many of the first 7 the owner approved, each clip's state, his notes, the two accounts (followers, day by day), where each clip was posted and its numbers day by day |
+| `shorts-upload`, `shorts-clip`, `shorts-read`, `shorts-numbers` | Short Form Producer only: uploads a clip's files, puts a clip in the owner's review queue, reads the two accounts' public pages every day (followers, each post's numbers) and records them (see its skill) |
 | `list --type <type> --agent <slug> --status <status> --days <n>` | Search what has been posted |
 | `show <id>` | One item in full |
 | `post <file.json>` | Write items |

@@ -5,13 +5,14 @@ import {
   NUMBER_FIELDS,
   PLATFORM_LABELS,
   SHORTS_PLATFORMS,
+  series,
   type Clip,
   type ClipStatus,
 } from '@/lib/system/shorts'
 import { reviewClip, saveClipPostsAction } from '../actions'
 import { Avatar } from '../_components/avatars'
 import { CopyButton } from '../_components/copy'
-import { fmtDateTime, fmtDay } from '../_components/ui'
+import { fmtDateTime, fmtDay, fmtInt } from '../_components/ui'
 import s from '../system.module.css'
 
 const STATUS_TONE: Record<ClipStatus, string> = {
@@ -88,7 +89,10 @@ function PostsForm({ clip, back }: { clip: Clip; back: string }) {
     <form action={saveClipPostsAction} className={s.form}>
       <input type="hidden" name="id" value={clip.id} />
       <input type="hidden" name="back" value={back} />
-      <span className={s.label}>Posted by hand · paste the address of each post, and the numbers when you read them</span>
+      <span className={s.label}>
+        Posted by hand · the agent finds each post on the accounts by its caption and reads its numbers every morning. You can paste an address yourself, or type
+        the figures from the app: a figure of yours is never lowered.
+      </span>
       <div className={s.tableWrap}>
         <table className={s.table}>
           <thead>
@@ -144,6 +148,16 @@ function PostsForm({ clip, back }: { clip: Clip; back: string }) {
           </tbody>
         </table>
       </div>
+      {SHORTS_PLATFORMS.map((platform) => {
+        const post = clip.posts[platform]
+        const days = post ? series(post, 'views') : []
+        if (days.length < 2) return null
+        return (
+          <p key={platform} className={s.rowSub}>
+            {PLATFORM_LABELS[platform]} · views day by day · {days.slice(-14).map((day) => `${fmtDay(day.at.slice(0, 10))} ${fmtInt(day.n)}`).join(' · ')}
+          </p>
+        )
+      })}
       <div className={s.formRow}>
         <button type="submit" className={`${s.btn} ${s.btnPrimary}`}>
           Save

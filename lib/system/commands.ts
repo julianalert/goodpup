@@ -21,7 +21,7 @@ import { emailsMarkdown, opensMarkdown } from './activity'
 import { AdsError, adsMarkdown, queueOps } from './ads'
 import { funnelMarkdown } from './funnel'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
-import { SHORTS_GATE, ShortsError, approvedCount, createUpload, listClips, recordNumbers, saveClip, shortsMarkdown } from './shorts'
+import { SHORTS_GATE, ShortsError, approvedCount, createUpload, listClips, recordAccounts, recordNumbers, saveClip, shortsMarkdown, watchList } from './shorts'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
 
 /** A mistake in what the agent asked: shown to it as is, never a server fault */
@@ -602,9 +602,17 @@ async function shortsClip(input: unknown) {
   )
 }
 
+/** What `sys.mjs shorts-read` asks for before it reads the accounts' public pages from the agent's sandbox */
+async function shortsWatch() {
+  const list = await watchList()
+  const run = runs.getStore()
+  if (run) run.data = list
+  print(`${(list.clips as unknown[]).length} clip(s) approved or posted in the last 120 days`)
+}
+
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'shorts', 'shorts-upload', 'shorts-clip', 'shorts-numbers', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'shorts', 'shorts-upload', 'shorts-clip', 'shorts-numbers', 'shorts-watch', 'shorts-accounts', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -651,11 +659,15 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
     case 'shorts-upload':
     case 'shorts-clip':
     case 'shorts-numbers':
+    case 'shorts-watch':
+    case 'shorts-accounts':
       // The clips of the Short Form Producer: only that agent writes here; the owner decides in the dashboard
       try {
         if (command === 'shorts') return print(await shortsMarkdown(args))
         if (command === 'shorts-upload') return await shortsUpload(args)
         if (command === 'shorts-clip') return await shortsClip(input)
+        if (command === 'shorts-watch') return await shortsWatch()
+        if (command === 'shorts-accounts') return print((await recordAccounts(input)).join('\n'))
         return print((await recordNumbers(input)).join('\n'))
       } catch (err) {
         if (err instanceof ShortsError) die(`${command}: ${err.message}`)

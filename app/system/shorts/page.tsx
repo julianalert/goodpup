@@ -1,14 +1,87 @@
 import Link from 'next/link'
 import { requireSystem, systemPath } from '@/lib/system/auth'
-import { PLATFORM_LABELS, SHORTS_GATE, SHORTS_PLATFORMS, approvedCount, listClips, type Clip } from '@/lib/system/shorts'
+import {
+  PLATFORM_LABELS,
+  SHORTS_ACCOUNTS,
+  SHORTS_GATE,
+  SHORTS_PLATFORMS,
+  accountDayBefore,
+  approvedCount,
+  gained,
+  getAccounts,
+  listClips,
+  type AccountsLog,
+  type Clip,
+} from '@/lib/system/shorts'
 import { countItems } from '@/lib/system/store'
 import { trySystem } from '../_components/data'
-import { Kpi, ListCard, MISSING, NotReadyNotice, PageHead, Shell, fmtDay, fmtInt } from '../_components/ui'
+import { Kpi, ListCard, MISSING, NotReadyNotice, PageHead, Shell, fmtDateTime, fmtDay, fmtInt } from '../_components/ui'
 import { ClipCard, ClipStatusChip } from './clip'
 import s from '../system.module.css'
 
 // The Short Form Producer's clips: what waits for the owner's review, what is approved
 // and still to post by hand, and what is out with its numbers (lib/system/shorts.ts).
+// The agent reads the two accounts every morning: their followers, and each post.
+
+const signed = (n: number) => (n > 0 ? `+${fmtInt(n)}` : fmtInt(n))
+
+/** The two accounts as the agent last read them, with what a week changed */
+function AccountsCard({ accounts }: { accounts: AccountsLog }) {
+  const read = SHORTS_PLATFORMS.some((platform) => (accounts[platform] ?? []).length > 0)
+  return (
+    <ListCard title="The accounts" meta="read every morning by the agent, on the public pages">
+      {!read && <p className={s.empty}>Not read yet · the agent reads both accounts at its next run.</p>}
+      {read && (
+        <div className={s.tableWrap}>
+          <table className={s.table}>
+            <thead>
+              <tr>
+                <th scope="col">Account</th>
+                <th scope="col" className={s.num}>
+                  Followers
+                </th>
+                <th scope="col" className={s.num}>
+                  In 7 days
+                </th>
+                <th scope="col" className={s.num}>
+                  Posts
+                </th>
+                <th scope="col" className={s.num}>
+                  Likes in all
+                </th>
+                <th scope="col">Read</th>
+              </tr>
+            </thead>
+            <tbody>
+              {SHORTS_PLATFORMS.map((platform) => {
+                const account = SHORTS_ACCOUNTS[platform]
+                if (!account) return null
+                const days = accounts[platform] ?? []
+                const last = days[days.length - 1]
+                const week = last ? accountDayBefore(days, last, 7) : undefined
+                const missing = <span className={s.missing}>{MISSING}</span>
+                return (
+                  <tr key={platform}>
+                    <td className={s.strong}>
+                      <a href={account.url} target="_blank" rel="noreferrer">
+                        {PLATFORM_LABELS[platform]} · @{account.handle}
+                      </a>
+                    </td>
+                    <td className={s.num}>{last?.followers !== undefined ? fmtInt(last.followers) : missing}</td>
+                    <td className={s.num}>{last?.followers !== undefined && week?.followers !== undefined ? signed(last.followers - week.followers) : missing}</td>
+                    <td className={s.num}>{last?.posts !== undefined ? fmtInt(last.posts) : missing}</td>
+                    <td className={s.num}>{last?.likes !== undefined ? fmtInt(last.likes) : missing}</td>
+                    <td>{last ? fmtDateTime(last.at) : missing}</td>
+                  </tr>
+                )
+              })}
+            </tbody>
+          </table>
+        </div>
+      )}
+    </ListCard>
+  )
+}
 
 function lastNote(clip: Clip): string | null {
   return clip.ownerNote ?? null
@@ -49,8 +122,8 @@ export default async function ShortsPage() {
   const base = await requireSystem()
 
   const result = await trySystem(async () => {
-    const [clips, pending] = await Promise.all([listClips({ limit: 200 }), countItems('approval', 'pending')])
-    return { clips, pending }
+    const [clips, pending, accounts] = await Promise.all([listClips({ limit: 200 }), countItems('approval', 'pending'), getAccounts()])
+    return { clips, pending, accounts }
   })
 
   const clips = result.ready ? result.value.clips : []
@@ -66,7 +139,7 @@ export default async function ShortsPage() {
     <Shell base={base} active="shorts" pending={result.ready ? result.value.pending : 0} clips={review.length}>
       <PageHead
         title="Shorts"
-        lead={`${review.length} to review · ${Math.min(approved, SHORTS_GATE)} of the first ${SHORTS_GATE} approved · you post each clip by hand, no posting service is connected`}
+        lead={`${review.length} to review · ${Math.min(approved, SHORTS_GATE)} of the first ${SHORTS_GATE} approved · you post each clip by hand · the agent finds each post on the accounts and reads its numbers every morning`}
       />
 
       {!result.ready && <NotReadyNotice />}
@@ -112,10 +185,16 @@ export default async function ShortsPage() {
         </>
       )}
 
-      {posted.length > 0 && (
+      {result.ready && (posted.length > 0 || toPost.length > 0) && (
         <>
           <h2 className={s.sectionLabel}>Posted</h2>
-          <ListCard title="Out, with their views" counter={`${posted.length}`} counterQuiet meta="views per platform · open a clip to enter its numbers">
+          <AccountsCard accounts={result.value.accounts} />
+        </>
+      )}
+
+      {posted.length > 0 && (
+        <>
+          <ListCard title="Out, with their views" counter={`${posted.length}`} counterQuiet meta="views per platform, read on the public pages · open a clip for the other numbers, or to type the ones from the app">
             <div className={s.tableWrap}>
               <table className={s.table}>
                 <thead>
@@ -130,6 +209,9 @@ export default async function ShortsPage() {
                     <th scope="col" className={s.num}>
                       All
                     </th>
+                    <th scope="col" className={s.num}>
+                      Since the reading before
+                    </th>
                     <th scope="col" aria-label="Open" />
                   </tr>
                 </thead>
@@ -137,6 +219,11 @@ export default async function ShortsPage() {
                   {posted.map((clip) => {
                     const total = SHORTS_PLATFORMS.reduce((sum, p) => sum + (clip.posts[p]?.views ?? 0), 0)
                     const anyViews = SHORTS_PLATFORMS.some((p) => clip.posts[p]?.views !== undefined)
+                    const gains = SHORTS_PLATFORMS.flatMap((p) => {
+                      const post = clip.posts[p]
+                      const gain = post ? gained(post, 'views') : null
+                      return gain ? [gain.n] : []
+                    })
                     return (
                       <tr key={clip.id}>
                         <td>{fmtDay(clip.date)}</td>
@@ -152,6 +239,7 @@ export default async function ShortsPage() {
                           )
                         })}
                         <td className={`${s.num} ${s.strong}`}>{anyViews ? fmtInt(total) : <span className={s.missing}>{MISSING}</span>}</td>
+                        <td className={s.num}>{gains.length > 0 ? signed(gains.reduce((sum, n) => sum + n, 0)) : <span className={s.missing}>{MISSING}</span>}</td>
                         <td className={s.num}>
                           <Link href={systemPath(base, `/shorts/${clip.id}`)} className={`${s.btn} ${s.btnSmall}`}>
                             Open
