@@ -421,7 +421,7 @@ export default function OrderPage() {
           {/* HERO CARD */}
           <div className={`${s.heroCard} ${s.secHero}`}>
             <div className={s.heroTag}><span className={s.heroTagDot} />Almost there</div>
-            <h1>Your plan is being <em>built for {name}.</em></h1>
+            <h1>{name.charAt(0).toUpperCase() + name.slice(1)}&apos;s plan is <em>one step away.</em></h1>
           </div>
 
           {/* WHAT'S INSIDE */}

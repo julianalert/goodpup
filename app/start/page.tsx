@@ -702,7 +702,7 @@ export default function FormPage({ searchParams }: { searchParams: SearchParams 
             <div className={s.step}>
               <div className={s.stepIndicator}>Step 5 of 5</div>
               <div className={s.stepTitle}>Where to send your plan?</div>
-              <div className={s.stepSub}>Your personalized plan will be ready in a few minutes.</div>
+              <div className={s.stepSub}>After checkout, your plan is ready in a few minutes.</div>
 
               <div className={s.field}>
                 <label className={s.fieldLabel}>Email address <span className={s.required}>*</span></label>
@@ -774,7 +774,7 @@ export default function FormPage({ searchParams }: { searchParams: SearchParams 
                 <button type="button" className={s.btnBack} onClick={goBack} disabled={saving}>← Back</button>
               )}
               <button type="button" className={s.btnNext} onClick={goNext} disabled={saving}>
-                {saving ? 'Saving…' : step === 5 ? 'Generate my plan' : 'Continue'}
+                {saving ? 'Saving…' : step === 5 ? 'Get my plan' : 'Continue'}
                 {!saving && <span>→</span>}
               </button>
             </div>

@@ -706,7 +706,7 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
             <div key="email" className={s.step}>
               <div className={s.stepIndicator}>{indicator}</div>
               <h2 className={`${s.stepTitle} ${q.question}`}>Where should we send {dogName ? `${dogName}’s` : 'your'} plan?</h2>
-              <div className={`${s.stepSub} ${q.questionSub}`}>Your personalized plan will be ready in a few minutes.</div>
+              <div className={`${s.stepSub} ${q.questionSub}`}>After checkout, your plan is ready in a few minutes.</div>
 
               <div className={s.field}>
                 <label className={s.fieldLabel} htmlFor="quiz-email">Email address <span className={s.required}>*</span></label>
@@ -763,7 +763,7 @@ export default function FocusQuizForm({ quizId }: { quizId: FocusQuizId }) {
                 <button type="button" className={s.btnBack} onClick={goBack} disabled={saving}>← Back</button>
               )}
               <button type="button" className={s.btnNext} onClick={goNext} disabled={saving}>
-                {saving ? 'Saving…' : slot.kind === 'email' ? 'Build my plan' : 'Continue'}
+                {saving ? 'Saving…' : slot.kind === 'email' ? 'Get my plan' : 'Continue'}
                 {!saving && <span>→</span>}
               </button>
             </div>
