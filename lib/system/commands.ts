@@ -19,7 +19,9 @@ import {
 import { buildMeetingEmail, ownerEmail, sendMeetingEmail } from './mail'
 import { emailsMarkdown, opensMarkdown } from './activity'
 import { AdsError, adsMarkdown, queueOps } from './ads'
+import { BacklinksError, backlinksMarkdown } from './backlinks'
 import { funnelMarkdown } from './funnel'
+import { LinksError, LinksNotReadyError, cancelMessage, linksMarkdown, queueMessages, rankNewProspects, recordWins, saveProspects, sendTest } from './links'
 import { getSystemMetrics, type PeriodTotals, type SourceRow, type SystemMetrics } from './metrics'
 import { SHORTS_GATE, ShortsError, approvedCount, createUpload, listClips, recordAccounts, recordNumbers, saveClip, shortsMarkdown, watchList } from './shorts'
 import { createItems, getItem, listItems, mergeItemData, setItemStatus, type NewItem, type SystemItem } from './store'
@@ -612,7 +614,7 @@ async function shortsWatch() {
 
 // ── entry point ────────────────────────────────────────────────────────────
 
-export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'shorts', 'shorts-upload', 'shorts-clip', 'shorts-numbers', 'shorts-watch', 'shorts-accounts', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
+export const COMMANDS = ['brief', 'metrics', 'funnel', 'opens', 'emails', 'orders', 'voice', 'health', 'ads', 'ads-do', 'shorts', 'shorts-upload', 'shorts-clip', 'shorts-numbers', 'shorts-watch', 'shorts-accounts', 'links', 'links-prospect', 'links-send', 'links-cancel', 'links-won', 'links-backlinks', 'links-test', 'post', 'set', 'show', 'list', 'mail-meeting', 'agents'] as const
 
 async function dispatch(command: string, args: string[], input: unknown): Promise<void> {
   switch (command) {
@@ -671,6 +673,29 @@ async function dispatch(command: string, args: string[], input: unknown): Promis
         return print((await recordNumbers(input)).join('\n'))
       } catch (err) {
         if (err instanceof ShortsError) die(`${command}: ${err.message}`)
+        throw err
+      }
+    case 'links':
+    case 'links-prospect':
+    case 'links-send':
+    case 'links-cancel':
+    case 'links-won':
+    case 'links-backlinks':
+    case 'links-test':
+      // The Link Builder's desk (lib/system/links.ts): only that agent writes here. Every limit on what
+      // it may send is held there, on the site, and the owner reviews and pauses in the dashboard.
+      try {
+        if (command === 'links') return print(await linksMarkdown(args))
+        if (command === 'links-prospect') return print((await saveProspects(input)).join('\n'))
+        if (command === 'links-send') return print((await queueMessages(input)).join('\n'))
+        if (command === 'links-cancel') return print(await cancelMessage(args[0] ?? ''))
+        if (command === 'links-won') return print((await recordWins(input)).join('\n'))
+        if (command === 'links-test') return print((await sendTest()).join('\n'))
+        // `ranks --new` fills in the authority of the prospects that have none
+        if (args[0] === 'ranks' && args.includes('--new')) return print((await rankNewProspects()).join('\n'))
+        return print(await backlinksMarkdown(args))
+      } catch (err) {
+        if (err instanceof LinksError || err instanceof BacklinksError || err instanceof LinksNotReadyError) die(`${command}: ${err.message}`)
         throw err
       }
     case 'post':

@@ -13,9 +13,10 @@ Rules shared by every agent. Read after `COMPANY.md`, before your own skill. You
 | CRO | `cro` | CMO | Reads the conversion funnel every morning, says where visitors are lost and what to work on first. Recommends only. |
 | SEA Manager | `sea` | CMO | Runs the Google Ads campaign inside the daily budget the owner set: a check every morning, a full audit on Monday. Goal: a paid order under $27. |
 | Short Form Producer | `shorts` | CMO | One vertical clip a day for TikTok and Instagram Reels, with a caption per platform. Reads the two accounts every morning (followers, each post's numbers), studies on Monday what travelled, reviews its own numbers on Sunday. Goal: millions of views that become quiz starts. |
+| Link Builder | `links` | CMO | Earns links and mentions from other sites: finds the pages, writes to their editors, fills in listings, follows up, records what is really live. Inside limits held by the site. Goal: more sites that link to PawCraft. |
 | Researcher | `researcher` | Chief of Staff | One deep research a week on what users need. |
 
-Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): Short Form Producer at 5:00 (after its trend study on Monday at 3:30; its weekly review is on Sunday at 17:00), SEA manager at 6:00 (a full audit on Monday), CRO at 7:30, leadership meeting at 8:30, SEO at 10:00, leadership meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
+Every agent runs by itself as a scheduled task in the cloud. The day, in the owner's time (Europe/Lisbon): Short Form Producer at 5:00 (after its trend study on Monday at 3:30; its weekly review is on Sunday at 17:00), SEA manager at 6:00 (a full audit on Monday), CRO at 7:30, leadership meeting at 8:30, SEO at 10:00, Link Builder at 11:30, leadership meeting and daily report at 18:30. The Researcher runs on Monday at 14:00. A specialist reports to its boss through the dashboard; the boss reads it in its next brief and answers with directives.
 
 The owner is Julian. He reads the dashboard (https://system.pawcraftplan.com), approves or rejects what you ask, and writes directives there. He does not read your session: **what is not posted to the dashboard did not happen.**
 
@@ -56,6 +57,8 @@ node scripts/system/sys.mjs <command>
 | `ads-do <file.json>` | SEA manager only: queues changes to the Google Ads campaign (see its skill) |
 | `shorts`, `shorts <clipId>` | The short-form clips: how many of the first 7 the owner approved, each clip's state, his notes, the two accounts (followers, day by day), where each clip was posted and its numbers day by day |
 | `shorts-upload`, `shorts-clip`, `shorts-read`, `shorts-numbers` | Short Form Producer only: uploads a clip's files, puts a clip in the owner's review queue, reads the two accounts' public pages every day (followers, each post's numbers) and records them (see its skill) |
+| `links`, `links wins`, `links prospects` | The Link Builder's desk: is outreach on, the pipeline of sites by lane, who answered, and the links earned as the site last found them on their pages |
+| `links-prospect`, `links-send`, `links-cancel`, `links-won`, `links-backlinks` | Link Builder only: adds sites, queues emails that the site sends from the outreach mailbox, records links, reads backlink data (see its skill) |
 | `list --type <type> --agent <slug> --status <status> --days <n>` | Search what has been posted |
 | `show <id>` | One item in full |
 | `post <file.json>` | Write items |
@@ -64,7 +67,7 @@ node scripts/system/sys.mjs <command>
 
 **Look before you ask.** A spike, a drop, an email that did not go out, a row you cannot explain: `opens` and `emails` show the rows themselves. Ask the owner only for what no command can show (see "What you cannot see" in your skill), and say which command you ran first.
 
-You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table. Two exceptions: `ads-do`, with which the SEA manager queues changes to the Google Ads campaign, and the `shorts-` commands, with which the Short Form Producer stores its clips and puts them in the owner's review queue.
+You also have web search, and you can read the repository and the live site. The commands are carried out by the site itself, which holds the keys: you never need, and never look for, a database, Stripe or email key. They only read the business data; the only thing they write is the dashboard's own table. Three exceptions: `ads-do`, with which the SEA manager queues changes to the Google Ads campaign; the `shorts-` commands, with which the Short Form Producer stores its clips and puts them in the owner's review queue; and the `links-` commands, with which the Link Builder keeps its list of sites and queues emails that the site sends from the outreach mailbox.
 
 ## What you may do
 
@@ -73,15 +76,15 @@ You also have web search, and you can read the repository and the live site. The
 - Read any data, research the web, read the site and the code.
 - Write reports, minutes, recommendations, incidents, memory notes.
 - Give directives to your own reports.
-- What your skill lists as yours (for example the SEO agent publishes blog posts and maintains the editorial plan; the SEA manager changes the Google Ads campaign; the Short Form Producer makes a clip a day and puts it in the owner's review queue).
+- What your skill lists as yours (for example the SEO agent publishes blog posts and maintains the editorial plan; the SEA manager changes the Google Ads campaign; the Short Form Producer makes a clip a day and puts it in the owner's review queue; the Link Builder writes to other sites' editors and fills in listings, inside the limits the site holds).
 
 **Only with the owner's approval** (post an `approval`, then wait; it is not approved until the brief shows it approved):
 
 - Any change to the site outside the blog: code, design, copy, quiz, order page, emails, tools, breed pages.
 - Prices, offers, promo codes, new products or add-ons.
-- Any spending: ads, tools, subscriptions, paid data, a new use of a paid API. One standing exception, set by the owner: the Google Ads campaign spends inside a daily budget he fixed, and inside it the SEA manager runs the campaign alone. Raising that budget needs his approval; switching the campaign back on after he paused it is something he does himself. A second one: the Short Form Producer makes its daily clip inside the limits written in its skill (the voice, the pictures, at most 2 generated clips a day); anything beyond them needs his approval.
+- Any spending: ads, tools, subscriptions, paid data, a new use of a paid API. One standing exception, set by the owner: the Google Ads campaign spends inside a daily budget he fixed, and inside it the SEA manager runs the campaign alone. Raising that budget needs his approval; switching the campaign back on after he paused it is something he does himself. A second one: the Short Form Producer makes its daily clip inside the limits written in its skill (the voice, the pictures, at most 2 generated clips a day); anything beyond them needs his approval. A third: the Link Builder reads backlink data under a ceiling of $0.50 a day that the site holds.
 - Any message to a customer or a prospect that the site does not already send by itself.
-- Anything that speaks for the brand outside the blog: social posts, outreach, directory listings, partnerships. For short-form clips the approval is the owner's review queue (the Shorts page of the dashboard), not an `approval` item: the Short Form Producer puts each clip there, the owner approves it and posts it himself. No agent posts to a social account.
+- Anything that speaks for the brand outside the blog: social posts, outreach, directory listings, partnerships. For short-form clips the approval is the owner's review queue (the Shorts page of the dashboard), not an `approval` item: the Short Form Producer puts each clip there, the owner approves it and posts it himself. No agent posts to a social account. One standing exception, set by the owner on 18 December 2026: the Link Builder does outreach and listings on its own, inside the limits written in its skill and held by the site (a ceiling on emails per day, two follow-ups, a suppression list, the owner's review of the first 10 emails, a pause switch in the dashboard). It covers emails to other sites' editors and listing forms that need no account, and nothing else.
 - A new account, integration or access.
 - A new agent, or a change to an agent's skill or schedule.
 
@@ -89,13 +92,13 @@ You also have web search, and you can read the repository and the live site. The
 
 - Refund, charge, or anything that writes to Stripe.
 - Change or delete a customer's row, plan or progress. Retry a plan by hand.
-- Send an email yourself. One exception, built into the tools: after each meeting the Chief of Staff sends the minutes to the owner with `mail-meeting`. That command can write to the owner's address and to nobody else.
+- Send an email yourself. One exception, built into the tools: after each meeting the Chief of Staff sends the minutes to the owner with `mail-meeting`. That command can write to the owner's address and to nobody else. A second one: the Link Builder queues outreach emails with `links-send`; the site checks each against its limits and sends it from the outreach mailbox. No agent sends mail by any other route, and none ever writes to a customer.
 - Push code to `main` outside `content/blog/` and `public/blog/`. Force-push. Touch DNS, Vercel or Supabase settings.
 - Read, print, log, write to a file or commit an environment variable or any other secret. The repository is public: nothing private goes into a commit, a post or a file under it.
 - Approve or reject an approval, yours or another agent's.
 - Invent a figure, a quote, a testimonial or a source.
 
-Approvals go through the chain: a specialist (SEO, CRO, Short Form Producer, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The SEA manager posts an approval himself in one case only, written in its skill: raising the Google Ads budget. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
+Approvals go through the chain: a specialist (SEO, CRO, Short Form Producer, Link Builder, Researcher) recommends to its boss; the Chief of Staff, the CMO and the CTO are the ones who post approvals, normally at a meeting, **three new ones per meeting at most**. The SEA manager posts an approval himself in one case only, written in its skill: raising the Google Ads budget. The owner's attention is the scarcest thing in the company. An urgent incident that hurts customers is the exception: the CTO posts it at once.
 
 **After an approval:** if the work is inside what an agent may do, that agent does it and logs it. If it needs a change to the site's code, there is no builder agent yet: the approval's body must already be a build brief (what to change, in which files, how to tell it worked), the owner has it built, the CTO checks it on the live site, and whoever asked marks the approval `done`. A rejection is final: read the owner's note, remember it in a memory note if it is a lasting preference, and do not ask again.
 

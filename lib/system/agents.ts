@@ -114,6 +114,18 @@ export const AGENTS: AgentDef[] = [
     ],
   },
   {
+    slug: 'links',
+    name: 'Link Builder',
+    role: 'Links and mentions from other sites',
+    tier: 'specialiste',
+    reportsTo: 'cmo',
+    mission:
+      "Earns links and mentions from sites that dog owners already trust: finds the pages, writes to their editors from the outreach mailbox, fills in the listings that need no account, follows up twice at most, and records only the links the site itself found on the page. The limits are held by the site; the owner reviews the first 10 emails and can pause everything.",
+    cadence: 'Every day at 11:30; the weekly review on Monday',
+    maxSilenceHours: 30,
+    tasks: ['PawCraft · Daily link building (Links)'],
+  },
+  {
     slug: 'researcher',
     name: 'Researcher',
     role: 'User research and product opportunities',

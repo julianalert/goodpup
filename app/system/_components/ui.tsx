@@ -8,6 +8,7 @@ import {
   type Priority,
 } from '@/lib/system/agents'
 import { systemPath } from '@/lib/system/auth'
+import { countLinksForOwner } from '@/lib/system/links'
 import { renderMarkdown } from '@/lib/system/markdown'
 import type { SystemItem } from '@/lib/system/store'
 import { addNote, closeItem, decide, logout } from '../actions'
@@ -80,15 +81,27 @@ export function change(now: number, before: number): { label: string; tone: 'goo
 
 // ── Frame ──────────────────────────────────────────────────────────────────
 
-export type NavKey = 'situation' | 'inbox' | 'shorts' | 'journal' | 'agents'
+export type NavKey = 'situation' | 'inbox' | 'shorts' | 'links' | 'journal' | 'agents'
 
 const NAV: { key: NavKey; label: string; path: string }[] = [
   { key: 'situation', label: 'Situation', path: '/' },
   { key: 'inbox', label: 'To approve', path: '/inbox' },
   { key: 'shorts', label: 'Shorts', path: '/shorts' },
+  { key: 'links', label: 'Links', path: '/links' },
   { key: 'journal', label: 'Journal', path: '/journal' },
   { key: 'agents', label: 'Agents', path: '/agents' },
 ]
+
+/** Emails and tasks of the Link Builder that wait for the owner: read here, so no page has to pass it */
+async function LinksCounter() {
+  const n = await countLinksForOwner()
+  if (n <= 0) return null
+  return (
+    <span className={s.counter} aria-label={`${n} waiting for you`}>
+      {n}
+    </span>
+  )
+}
 
 export function Brand() {
   return (
@@ -139,6 +152,7 @@ export function Shell({
                   {pending}
                 </span>
               )}
+              {item.key === 'links' && <LinksCounter />}
               {item.key === 'shorts' && clips > 0 && (
                 <span className={s.counter} aria-label={`${clips} to review`}>
                   {clips}

@@ -9,7 +9,8 @@ Julian (owner)
     │   ├── SEO / GEO     one post a day, organic growth
     │   ├── CRO           the conversion funnel every morning, recommendations
     │   ├── SEA Manager   the Google Ads campaign: daily check, Monday audit
-    │   └── Short Form    one clip a day for TikTok and Instagram Reels
+    │   ├── Short Form    one clip a day for TikTok and Instagram Reels
+    │   └── Link Builder  links and mentions from other sites, every day
     ├── CTO               the platform works, customers get what they paid for
     └── Researcher        one deep research a week
 ```
@@ -24,6 +25,8 @@ Julian (owner)
 | `<slug>/SKILL.md` | One agent's own job and expertise | That agent. Shown on its page in the dashboard |
 | `sea/PLAYBOOK.md` | The research behind the SEA manager's rules: low-budget Google Ads, with sources (December 2026) | The SEA manager, on Mondays |
 | `shorts/PLAYBOOK.md` | The research behind the Short Form Producer's rules: what travelled in the dog niche, hooks, pacing, each platform's rules, with sources (December 2026) | The Short Form Producer, on Mondays |
+| `links/PLAYBOOK.md` | The research behind the Link Builder's rules: what Google allows, what AI answers cite, what each tactic yields, the legal floor for outreach email, with sources (December 2026) | The Link Builder, on Mondays |
+| `links/LISTING-KIT.md` | The only words that go into a directory listing or a profile | The Link Builder |
 | `../social/README.md` | The manual of the clip pipeline (`social/`) | The Short Form Producer |
 
 An agent keeps its own memory as `note` items in the dashboard, given back to it at the start of each run.
@@ -41,6 +44,7 @@ Each agent is a **cloud scheduled task** (claude.ai/code/routines, environment "
 | PawCraft · Funnel analysis (CRO) | Every day, 7:30 | CRO |
 | PawCraft · Morning leadership meeting | Every day, 8:30 | Chief of Staff chairs; CMO and CTO take part |
 | PawCraft daily blog post | Every day, 10:00 | SEO / GEO |
+| PawCraft · Daily link building (Links) | Every day, 11:30 | Link Builder |
 | PawCraft · Weekly research | Monday, 14:00 | Researcher |
 | PawCraft · Sunday short-form review (Shorts) | Sunday, 17:00 | Short Form Producer |
 | PawCraft · Evening leadership meeting | Every day, 18:30 | Chief of Staff chairs; CMO and CTO take part; daily report |
@@ -68,6 +72,27 @@ A finished clip is not committed: its files go to the public `shorts` storage bu
 Every morning the agent reads the two accounts with `sys.mjs shorts-read` (the accounts are in `SHORTS_ACCOUNTS`, `lib/system/shorts.ts`). The pages are fetched from the agent's sandbox, like `health`, and only what a visitor who is not signed in can open: each profile as the platform offers it for embedding (followers, latest posts), then each post's own page (views, likes, comments; on TikTok also shares and saves). A post is tied to its clip by its caption, so the owner does not have to paste its address. One reading a day is kept per post and per account. What the platforms do not show in public (watch time, Instagram's sends and saves) the owner can type in the dashboard; a figure of his is never lowered. If a platform changes its page, `shorts-read` says which page it could not read and goes on: the parsing is in `scripts/system/sys.mjs`, under "shorts-read".
 
 The task's sandbox needs one variable more than the other agents, in the "PawCraft" environment: `ELEVENLABS_API_KEY`. `OPENAI_API_KEY` is already there. The voice and its model are not secrets: they are in `social/rules.json`.
+
+## The outreach mailbox
+
+The Link Builder writes to other sites' editors, and no agent holds a mailbox. It queues an email with `sys.mjs links-send`; the site checks it and sends it (`lib/system/links.ts`, `lib/system/outreach-mail.ts`). Outreach never goes through Resend, whose rules forbid cold email: it goes through a real mailbox, by SMTP, and the answers are read by IMAP. The inbox is opened read-only and only the messages that belong to a site on the agent's list are read: the rest of the mailbox is the owner's.
+
+The limits are in the code, not in the skill: one row per site, a ceiling on first emails per day (5, rising by 5 a week to 20), two follow-ups, a suppression list fed by bounces and by "no thanks", a lint on every email, the owner's review of the first 10 emails on `/system/links`, and a pause switch there. A link counts as earned only when the site has fetched the page and found it; every Monday it fetches them all again.
+
+To check the mailbox, `node scripts/system/sys.mjs links-test` sends one sample email, with the real signature, to the owner's own test addresses (the `links_test_to` row of the settings table, comma-separated) and to nobody else, six a day at most; it also checks that the inbox opens.
+
+Two scheduled jobs of the site (`vercel.json`): `/api/cron/links-mail` every 15 minutes (reads the answers, sends two queued emails during United States office hours) and `/api/cron/links-verify` on Monday (re-checks the links). Tables: `supabase/migrations/013_links.sql`.
+
+Variables of the site, in Vercel (none is needed in the agents' sandbox):
+
+| Variable | What |
+|---|---|
+| `OUTREACH_MAIL_USER`, `OUTREACH_MAIL_PASSWORD` | The outreach mailbox. Without them emails wait in the queue and nothing is sent |
+| `OUTREACH_SMTP_HOST`, `OUTREACH_IMAP_HOST` | Only if the mailbox is not at OVH (default `ssl0.ovh.net`) |
+| `OUTREACH_FROM_NAME` | Default "Julian from PawCraft" |
+| `OUTREACH_POSTAL` | The postal line under the signature. Default "Miami, Florida" |
+| `DATAFORSEO_LOGIN`, `DATAFORSEO_PASSWORD` | Backlink data, paid per request |
+| `LINKS_BACKLINKS_DAILY_USD` | The ceiling on that spending per day. Default 0.50 |
 
 ## Adding an agent
 

@@ -40,6 +40,22 @@
  *                             read the two accounts' public pages from here: followers, the latest posts,
  *                             and the numbers of every posted clip (the last 30 days; --all for 120). A post
  *                             is tied to its clip by its caption. Records everything; --dry only prints.
+ *   links                     Link Builder: the desk. Is outreach on, the approval gate, today's limits,
+ *                             who answered, what waits for the owner, the pipeline, follow-ups that are due
+ *   links prospects [--lane l] [--status s] [--limit n] | links inbox | links wins | links sent | links <site>
+ *                             the sites on the list, the answers to deal with, the links earned, the
+ *                             emails written, or one site with its whole thread
+ *   links-prospect <file.json>
+ *                             add sites to the list or update them (one or an array, 50 at most)
+ *   links-send <file.json>    queue emails (first, followup, reply, quote). The site checks every limit
+ *                             and sends them itself from the outreach mailbox (agents/links/SKILL.md)
+ *   links-cancel <message id> take back an email that has not gone out
+ *   links-won <file.json>     record links earned: the site opens each page and keeps only what it finds
+ *   links-test                maintenance, not an agent's command: one sample email to the owner's own test
+ *                             addresses (a settings row), to check the outreach mailbox. Nobody else can be written to
+ *   links-backlinks summary <domain|page> | links <domain|page> | domains <domain> | ranks <domain…> |
+ *                   ranks --new | budget
+ *                             backlink data (paid per request, under a daily ceiling held by the site)
  *   post <file.json>          write one item or an array of items (agents/company/OPERATING-SYSTEM.md)
  *   set <id> <status>         change an item's status (an agent can never approve or reject)
  *   show <id>                 print one item in full
@@ -564,12 +580,13 @@ async function health() {
 async function main() {
   const [command, ...args] = process.argv.slice(2)
   if (!command || command === 'help' || command === '--help') {
-    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | ads [view] | ads-do <file.json> | shorts [clipId] | shorts-upload <clipId> <file> | shorts-clip <file.json> | shorts-numbers <file.json> | shorts-read [--all] [--dry] | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
+    console.log('commands: brief <agent> | metrics | funnel | opens | emails | orders | voice | health | ads [view] | ads-do <file.json> | shorts [clipId] | shorts-upload <clipId> <file> | shorts-clip <file.json> | shorts-numbers <file.json> | shorts-read [--all] [--dry] | links [view] | links-prospect <file.json> | links-send <file.json> | links-cancel <id> | links-won <file.json> | links-backlinks <view> | post <file.json> | set <id> <status> | show <id> | list | mail-meeting <id> | agents')
     return
   }
   if (command === 'post') return post(args[0])
   if (command === 'ads-do') return post(args[0], 'ads-do')
   if (command === 'shorts-clip' || command === 'shorts-numbers') return post(args[0], command)
+  if (command === 'links-prospect' || command === 'links-send' || command === 'links-won') return post(args[0], command)
   if (command === 'shorts-upload') return shortsUpload(args)
   if (command === 'shorts-read') return shortsRead(args)
   if (command === 'health') return health()

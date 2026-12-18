@@ -5,6 +5,7 @@ import chiefOfStaff from './portraits/chief-of-staff.webp'
 import cmo from './portraits/cmo.webp'
 import cro from './portraits/cro.webp'
 import cto from './portraits/cto.webp'
+import links from './portraits/links.webp'
 import researcher from './portraits/researcher.webp'
 import sea from './portraits/sea.webp'
 import seo from './portraits/seo.webp'
@@ -22,6 +23,7 @@ const PORTRAITS: Record<string, StaticImageData> = {
   cro,
   sea,
   shorts,
+  links,
   researcher,
 }
 

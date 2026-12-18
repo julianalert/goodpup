@@ -21,6 +21,7 @@ const PEOPLE = {
   cro: 'A woman in her late twenties, sharp attentive look, long red hair in a ponytail, freckles, light skin, white shirt under a coral cardigan. Background colour: soft coral pink #F6D5CE.',
   sea: 'A man in his forties, confident relaxed smile, shaved head, dark brown skin, short black beard with a little grey, light blue oxford shirt with the top button open. Background colour: soft apricot orange #F8CFA6.',
   shorts: 'A man in his early twenties, big excited grin, messy dark brown hair under a backwards cap, light olive skin, wireless earbuds, oversized lime green hoodie. Background colour: soft mint green #D3F0D0.',
+  links: 'A woman in her forties, warm open smile, shoulder-length wavy auburn hair with a few grey strands, light skin, tortoiseshell glasses pushed up on her head, denim shirt over a cream t-shirt. Background colour: soft sky blue #CFE4F5.',
   researcher: 'A man in his thirties, curious thoughtful smile, wavy dark blond hair, light stubble, round thin glasses, plum turtleneck. Background colour: soft lavender #E2D8F0.',
 }
 
