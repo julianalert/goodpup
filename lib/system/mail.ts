@@ -138,7 +138,7 @@ export function buildMeetingEmail(
   if (pending.length > 0) {
     parts.push(
       card(
-        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.warn};">To approve · ${pending.length}</p>` +
+        `<p style="margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:0.06em;text-transform:uppercase;color:${C.warn};">For review · ${pending.length}</p>` +
           itemList(pending) +
           `<p style="margin:16px 0 0;">${button('Answer', inbox)}</p>`,
         C.warnBg,
@@ -207,7 +207,7 @@ ${parts.join('\n')}
     for (const item of items) lines.push(`- ${item.title}${item.summary ? `: ${item.summary}` : ''}`)
     lines.push('')
   }
-  plain('To approve', pending)
+  plain('For review', pending)
   if (pending.length) lines.push(`Answer: ${inbox}`, '')
   plain('Open incidents', incidents)
   plain('Decisions', decisions)
@@ -218,7 +218,7 @@ ${parts.join('\n')}
   lines.push(`Dashboard: ${page}`)
 
   const count = pending.length
-  const subject = `${meeting.title}${count ? ` · ${count} to approve` : ''}`
+  const subject = `${meeting.title}${count ? ` · ${count} for review` : ''}`
   return { subject: subject.slice(0, 180), html, text: lines.join('\n') }
 }
 

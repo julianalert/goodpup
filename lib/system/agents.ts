@@ -183,7 +183,7 @@ export const TYPE_LABELS: Record<ItemType, { one: string; many: string }> = {
   decision: { one: 'Decision', many: 'Decisions' },
   action: { one: 'Autonomous action', many: 'Autonomous actions' },
   recommendation: { one: 'Recommendation', many: 'Recommendations' },
-  approval: { one: 'To approve', many: 'Approvals' },
+  approval: { one: 'For review', many: 'Approvals' },
   incident: { one: 'Incident', many: 'Incidents' },
   directive: { one: 'Directive', many: 'Directives' },
   note: { one: 'Memory', many: 'Memory' },

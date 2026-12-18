@@ -54,7 +54,7 @@ async function loadSystem() {
 
 type SystemData = Awaited<ReturnType<typeof loadSystem>>
 
-export default async function SituationPage() {
+export default async function DashboardPage() {
   const base = await requireSystem()
 
   const [metricsResult, system] = await Promise.all([
@@ -70,8 +70,8 @@ export default async function SituationPage() {
   const journal = (type: string) => `${systemPath(base, '/journal')}?type=${type}`
 
   return (
-    <Shell base={base} active="situation" pending={data?.pending.length ?? 0} clips={data?.clips.length ?? 0}>
-      <PageHead title="Situation" lead={`${fmtToday()} · ${teamLine(data)} · live figures, UTC days`}>
+    <Shell base={base} active="dashboard" pending={data?.pending.length ?? 0} clips={data?.clips.length ?? 0}>
+      <PageHead title="Dashboard" lead={`${fmtToday()} · ${teamLine(data)} · live figures, UTC days`}>
         <Link href={systemPath(base, '/journal')} className={s.btn}>
           Open the journal
         </Link>
@@ -89,7 +89,7 @@ export default async function SituationPage() {
 
       {data && (
         <ListCard
-          title="To approve"
+          title="For review"
           counter={data.pending.length > 0 ? `${data.pending.length} pending` : undefined}
           link={{ href: systemPath(base, '/inbox'), label: 'Manage all' }}
         >

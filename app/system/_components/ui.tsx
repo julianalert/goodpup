@@ -1,5 +1,6 @@
 import Link from 'next/link'
 import {
+  OWNER,
   PRIORITY_LABELS,
   STATUS_LABELS,
   TYPE_LABELS,
@@ -13,6 +14,7 @@ import { renderMarkdown } from '@/lib/system/markdown'
 import type { SystemItem } from '@/lib/system/store'
 import { addNote, closeItem, decide, logout } from '../actions'
 import { Avatar } from './avatars'
+import { HeaderMenu } from './menu'
 import s from '../system.module.css'
 
 // ── Formats (en-US, a 24-hour clock, the owner's timezone) ─────────────────
@@ -47,10 +49,6 @@ export function fmtDateTime(iso: string): string {
   return new Date(iso).toLocaleString(LOCALE, { timeZone: TZ, day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
 }
 
-export function fmtTime(date: Date = new Date()): string {
-  return date.toLocaleTimeString(LOCALE, { timeZone: TZ, hour: '2-digit', minute: '2-digit', hourCycle: 'h23' })
-}
-
 export function fmtDay(isoDate: string): string {
   return new Date(`${isoDate}T12:00:00Z`).toLocaleDateString(LOCALE, { timeZone: 'UTC', day: 'numeric', month: 'short' })
 }
@@ -81,25 +79,28 @@ export function change(now: number, before: number): { label: string; tone: 'goo
 
 // ── Frame ──────────────────────────────────────────────────────────────────
 
-export type NavKey = 'situation' | 'inbox' | 'shorts' | 'links' | 'journal' | 'agents'
+export type NavKey = 'dashboard' | 'journal' | 'inbox' | 'shorts' | 'links' | 'agents'
 
-const NAV: { key: NavKey; label: string; path: string }[] = [
-  { key: 'situation', label: 'Situation', path: '/' },
-  { key: 'inbox', label: 'To approve', path: '/inbox' },
-  { key: 'shorts', label: 'Shorts', path: '/shorts' },
-  { key: 'links', label: 'Links', path: '/links' },
-  { key: 'journal', label: 'Journal', path: '/journal' },
-  { key: 'agents', label: 'Agents', path: '/agents' },
+/** The agents' work that comes back to the owner, under "Tasks" in the header */
+const TASKS: { key: NavKey; label: string; sub: string; path: string }[] = [
+  { key: 'shorts', label: 'Shorts', sub: 'Clips for TikTok and Instagram', path: '/shorts' },
+  { key: 'links', label: 'Links', sub: 'Link building: emails and tasks', path: '/links' },
 ]
 
-/** Emails and tasks of the Link Builder that wait for the owner: read here, so no page has to pass it */
-async function LinksCounter() {
-  const n = await countLinksForOwner()
+function Waiting({ n, label }: { n: number; label: string }) {
   if (n <= 0) return null
   return (
-    <span className={s.counter} aria-label={`${n} waiting for you`}>
+    <span className={s.counter} aria-label={`${n} ${label}`}>
       {n}
     </span>
+  )
+}
+
+function Caret() {
+  return (
+    <svg className={s.caret} viewBox="0 0 10 10" aria-hidden="true">
+      <path d="M2 3.5 5 6.5 8 3.5" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+    </svg>
   )
 }
 
@@ -117,7 +118,7 @@ export function Brand() {
   )
 }
 
-export function Shell({
+export async function Shell({
   base,
   active,
   pending = 0,
@@ -132,6 +133,23 @@ export function Shell({
   clips?: number
   children: React.ReactNode
 }) {
+  // Emails and tasks of the Link Builder that wait for the owner: read here, so no page has to pass it
+  const links = await countLinksForOwner()
+  const waiting: Partial<Record<NavKey, number>> = { shorts: clips, links }
+  const tasksActive = TASKS.some((task) => task.key === active)
+  const tasksWaiting = TASKS.reduce((sum, task) => sum + (waiting[task.key] ?? 0), 0)
+
+  const navLink = (key: NavKey, label: string, path: string, counter?: React.ReactNode) => (
+    <Link
+      href={systemPath(base, path)}
+      className={`${s.navLink} ${key === active ? s.navActive : ''}`}
+      aria-current={key === active ? 'page' : undefined}
+    >
+      {label}
+      {counter}
+    </Link>
+  )
+
   return (
     <div className={s.page}>
       <header className={s.header}>
@@ -139,36 +157,69 @@ export function Shell({
           <Brand />
         </Link>
         <nav className={s.nav} aria-label="Sections">
-          {NAV.map((item) => (
-            <Link
-              key={item.key}
-              href={systemPath(base, item.path)}
-              className={`${s.navLink} ${item.key === active ? s.navActive : ''}`}
-              aria-current={item.key === active ? 'page' : undefined}
-            >
-              {item.label}
-              {item.key === 'inbox' && pending > 0 && (
-                <span className={s.counter} aria-label={`${pending} pending`}>
-                  {pending}
+          {navLink('dashboard', 'Dashboard', '/')}
+          {navLink('journal', 'Journal', '/journal')}
+          {navLink('inbox', 'For review', '/inbox', <Waiting n={pending} label="pending" />)}
+          <HeaderMenu
+            triggerClass={`${s.navLink} ${s.navButton} ${tasksActive ? s.navActive : ''}`}
+            trigger={
+              <>
+                Tasks
+                <Waiting n={tasksWaiting} label="waiting for you" />
+                <Caret />
+              </>
+            }
+          >
+            {TASKS.map((task) => (
+              <Link
+                key={task.key}
+                href={systemPath(base, task.path)}
+                className={`${s.menuItem} ${task.key === active ? s.menuItemActive : ''}`}
+                aria-current={task.key === active ? 'page' : undefined}
+              >
+                <span className={s.menuItemText}>
+                  {task.label}
+                  <span className={s.menuItemSub}>{task.sub}</span>
                 </span>
-              )}
-              {item.key === 'links' && <LinksCounter />}
-              {item.key === 'shorts' && clips > 0 && (
-                <span className={s.counter} aria-label={`${clips} to review`}>
-                  {clips}
-                </span>
-              )}
-            </Link>
-          ))}
+                <Waiting n={waiting[task.key] ?? 0} label="waiting for you" />
+              </Link>
+            ))}
+          </HeaderMenu>
         </nav>
         <div className={s.headerRight}>
-          <span className={s.control}>Updated at {fmtTime()}</span>
-          <form action={logout}>
-            <button type="submit" className={`${s.btn} ${s.btnSmall}`}>
-              Sign out
-            </button>
-          </form>
-          <Avatar slug="owner" />
+          <HeaderMenu
+            align="right"
+            label="Your menu"
+            triggerClass={`${s.userTrigger} ${active === 'agents' ? s.userTriggerActive : ''}`}
+            trigger={
+              <>
+                <Avatar slug="owner" size={34} />
+                <Caret />
+              </>
+            }
+          >
+            <div className={s.menuHead}>
+              <Avatar slug="owner" size={40} />
+              <span className={s.menuItemText}>
+                <strong>{agentName(OWNER)}</strong>
+                <span className={s.menuItemSub}>Founder</span>
+              </span>
+            </div>
+            <div className={s.menuSep} />
+            <Link
+              href={systemPath(base, '/agents')}
+              className={`${s.menuItem} ${active === 'agents' ? s.menuItemActive : ''}`}
+              aria-current={active === 'agents' ? 'page' : undefined}
+            >
+              Agents
+            </Link>
+            <div className={s.menuSep} />
+            <form action={logout}>
+              <button type="submit" className={s.menuItem}>
+                Sign out
+              </button>
+            </form>
+          </HeaderMenu>
         </div>
       </header>
       <main className={s.main}>{children}</main>

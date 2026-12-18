@@ -27,7 +27,7 @@ export default async function InboxPage() {
   return (
     <Shell base={base} active="inbox" pending={pending.length} clips={result.ready ? result.value.clips : 0}>
       <PageHead
-        title="To approve"
+        title="For review"
         lead={`${pending.length} pending · what the agents may not do alone · your answer is read at their next run`}
       />
 

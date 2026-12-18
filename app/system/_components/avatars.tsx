@@ -6,16 +6,18 @@ import cmo from './portraits/cmo.webp'
 import cro from './portraits/cro.webp'
 import cto from './portraits/cto.webp'
 import links from './portraits/links.webp'
+import owner from './portraits/owner.webp'
 import researcher from './portraits/researcher.webp'
 import sea from './portraits/sea.webp'
 import seo from './portraits/seo.webp'
 import shorts from './portraits/shorts.webp'
 
 // One portrait per agent: a cartoon character on its own background colour, so an
-// agent is recognised at 24px by colour alone. The files are 192px squares, shown as
-// circles. To add an agent, add portraits/<slug>.webp and its line here; an author
-// without a portrait (the owner, an unknown slug) keeps initials.
+// agent is recognised at 24px by colour alone. The owner's is his photo. The files are
+// 192px squares, shown as circles. To add an agent, add portraits/<slug>.webp and its
+// line here; an author without a portrait (an unknown slug) keeps initials.
 const PORTRAITS: Record<string, StaticImageData> = {
+  owner,
   'chief-of-staff': chiefOfStaff,
   cmo,
   cto,
@@ -32,7 +34,7 @@ function initials(name: string): string {
   return (words.length > 1 ? words[0][0] + words[1][0] : name.slice(0, 2)).toUpperCase()
 }
 
-/** The face of whoever wrote something: an agent's portrait, or initials (the owner) */
+/** The face of whoever wrote something: an agent's portrait, the owner's photo, or initials */
 export function Avatar({ slug, size = 34 }: { slug: string; size?: number }) {
   const portrait = PORTRAITS[slug]
   const name = slug === 'owner' ? 'Julien' : (getAgent(slug)?.name ?? slug)
