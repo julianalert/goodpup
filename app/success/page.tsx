@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { trackEvent } from '@/lib/mixpanel-client'
 import { measureOrderCreated } from '@/lib/oaiq'
-import { trackPurchaseConversion } from '@/lib/gtag'
+import { purchaseValue, trackPurchaseConversion } from '@/lib/gtag'
 import { QUIZZES, isQuizId } from '@/lib/quizzes'
 import s from './page.module.css'
 
@@ -91,11 +91,21 @@ export default function SuccessPage() {
     if (!checkoutId) return
 
     const email = storedEmail()
-    const stops = [
-      reportOnce(`pawcraft_oai_order_${checkoutId}`, measureOrderCreated),
-      reportOnce(`pawcraft_gads_purchase_${checkoutId}`, () => trackPurchaseConversion(checkoutId, email)),
-    ]
-    return () => stops.forEach(stop => stop())
+    const stops = [reportOnce(`pawcraft_oai_order_${checkoutId}`, measureOrderCreated)]
+
+    // Google Ads gets the amount actually paid, so the server is asked first
+    let left = false
+    purchaseValue(checkoutId).then((order) => {
+      if (left || !order) return
+      stops.push(
+        reportOnce(`pawcraft_gads_purchase_${checkoutId}`, () => trackPurchaseConversion(checkoutId, order, email)),
+      )
+    })
+
+    return () => {
+      left = true
+      stops.forEach(stop => stop())
+    }
   }, [])
 
   useEffect(() => {
