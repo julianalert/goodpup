@@ -18,6 +18,7 @@
 // journal: title = 'shorts_clip:<id>', data = the clip, status = the clip's status,
 // body = the reel's recipe (JSON, kept out of the lists).
 import { createServerClient } from '../supabase'
+import { getSetting } from './store'
 
 export const SHORTS_AGENT = 'shorts'
 export const SHORTS_BUCKET = 'shorts'
@@ -34,13 +35,24 @@ export const PLATFORM_LABELS: Record<ShortsPlatform, string> = {
   x: 'X',
 }
 
+export type ShortsAccounts = Partial<Record<ShortsPlatform, { handle: string; url: string }>>
+
+/** The setting that holds the TikTok account's handle (the stored settings of lib/system/store.ts) */
+export const TIKTOK_HANDLE_SETTING = 'shorts_tiktok_handle'
+
 /**
  * The accounts the clips go out on. Only their public pages are read, logged out: the
  * profile as the platform itself offers it for embedding, then each post's own page.
+ * The Instagram account is the brand's, the one the site links to. The TikTok account
+ * is the owner's own: its handle is a stored setting, not written in this repository.
+ * Without that setting, TikTok is not read.
  */
-export const SHORTS_ACCOUNTS: Partial<Record<ShortsPlatform, { handle: string; url: string }>> = {
-  tiktok: { handle: 'trypawcraft', url: 'https://www.tiktok.com/@trypawcraft' },
-  instagram: { handle: 'trypawcraft', url: 'https://www.instagram.com/trypawcraft/' },
+export async function getShortsAccounts(): Promise<ShortsAccounts> {
+  const handle = ((await getSetting(TIKTOK_HANDLE_SETTING)) ?? '').trim().replace(/^@/, '')
+  return {
+    ...(/^[\w.]{2,24}$/.test(handle) ? { tiktok: { handle, url: `https://www.tiktok.com/@${handle}` } } : {}),
+    instagram: { handle: 'trypawcraft', url: 'https://www.instagram.com/trypawcraft/' },
+  }
 }
 
 export const CLIP_STATUSES = ['review', 'changes', 'approved', 'declined', 'posted'] as const
@@ -744,9 +756,10 @@ function accountLine(day: AccountDay, before?: AccountDay): string {
 export async function recordAccounts(raw: unknown): Promise<string[]> {
   if (!isObject(raw)) throw new ShortsError('shorts-accounts needs an object { tiktok?: { followers?, likes?, posts? }, instagram?: { followers?, posts? } }')
   const now = new Date().toISOString()
+  const known = await getShortsAccounts()
   const today: Partial<Record<ShortsPlatform, AccountDay>> = {}
   for (const [key, value] of Object.entries(raw)) {
-    if (!isPlatform(key) || !SHORTS_ACCOUNTS[key]) throw new ShortsError(`unknown account "${key}": the accounts are ${Object.keys(SHORTS_ACCOUNTS).join(', ')}`)
+    if (!isPlatform(key) || !known[key]) throw new ShortsError(`unknown account "${key}": the accounts are ${Object.keys(known).join(', ')}`)
     if (!isObject(value)) throw new ShortsError(`"${key}" is an object { followers?, likes?, posts? }`)
     for (const field of Object.keys(value)) {
       if (!(ACCOUNT_FIELDS as readonly string[]).includes(field)) throw new ShortsError(`${key}: unknown field "${field}"`)
@@ -783,7 +796,7 @@ export async function recordAccounts(raw: unknown): Promise<string[]> {
 export async function watchList(): Promise<Record<string, unknown>> {
   const clips = (await listClips({ sinceDays: 120, limit: 400 })).filter((c) => c.status === 'approved' || c.status === 'posted')
   return {
-    accounts: SHORTS_ACCOUNTS,
+    accounts: await getShortsAccounts(),
     clips: clips.map((clip) => ({
       id: clip.id,
       date: clip.date,
@@ -960,9 +973,9 @@ export async function shortsMarkdown(args: string[]): Promise<string> {
   out.push('')
   out.push('## The accounts')
   out.push('')
-  const accounts = await getAccounts()
+  const [accounts, known] = await Promise.all([getAccounts(), getShortsAccounts()])
   for (const platform of SHORTS_PLATFORMS) {
-    const account = SHORTS_ACCOUNTS[platform]
+    const account = known[platform]
     if (!account) continue
     const log = accounts[platform] ?? []
     const last = log[log.length - 1]

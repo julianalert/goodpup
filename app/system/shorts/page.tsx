@@ -2,15 +2,16 @@ import Link from 'next/link'
 import { requireSystem, systemPath } from '@/lib/system/auth'
 import {
   PLATFORM_LABELS,
-  SHORTS_ACCOUNTS,
   SHORTS_GATE,
   SHORTS_PLATFORMS,
   accountDayBefore,
   approvedCount,
   gained,
   getAccounts,
+  getShortsAccounts,
   listClips,
   type AccountsLog,
+  type ShortsAccounts,
   type Clip,
 } from '@/lib/system/shorts'
 import { countItems } from '@/lib/system/store'
@@ -26,7 +27,7 @@ import s from '../system.module.css'
 const signed = (n: number) => (n > 0 ? `+${fmtInt(n)}` : fmtInt(n))
 
 /** The two accounts as the agent last read them, with what a week changed */
-function AccountsCard({ accounts }: { accounts: AccountsLog }) {
+function AccountsCard({ accounts, known }: { accounts: AccountsLog; known: ShortsAccounts }) {
   const read = SHORTS_PLATFORMS.some((platform) => (accounts[platform] ?? []).length > 0)
   return (
     <ListCard title="The accounts" meta="read every morning by the agent, on the public pages">
@@ -54,7 +55,7 @@ function AccountsCard({ accounts }: { accounts: AccountsLog }) {
             </thead>
             <tbody>
               {SHORTS_PLATFORMS.map((platform) => {
-                const account = SHORTS_ACCOUNTS[platform]
+                const account = known[platform]
                 if (!account) return null
                 const days = accounts[platform] ?? []
                 const last = days[days.length - 1]
@@ -122,8 +123,8 @@ export default async function ShortsPage() {
   const base = await requireSystem()
 
   const result = await trySystem(async () => {
-    const [clips, pending, accounts] = await Promise.all([listClips({ limit: 200 }), countItems('approval', 'pending'), getAccounts()])
-    return { clips, pending, accounts }
+    const [clips, pending, accounts, known] = await Promise.all([listClips({ limit: 200 }), countItems('approval', 'pending'), getAccounts(), getShortsAccounts()])
+    return { clips, pending, accounts, known }
   })
 
   const clips = result.ready ? result.value.clips : []
@@ -188,7 +189,7 @@ export default async function ShortsPage() {
       {result.ready && (posted.length > 0 || toPost.length > 0) && (
         <>
           <h2 className={s.sectionLabel}>Posted</h2>
-          <AccountsCard accounts={result.value.accounts} />
+          <AccountsCard accounts={result.value.accounts} known={result.value.known} />
         </>
       )}
 

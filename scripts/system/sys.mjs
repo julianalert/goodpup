@@ -480,7 +480,10 @@ async function shortsRead(args) {
   console.log('## Accounts\n')
   for (const [platform, reader] of Object.entries(READERS)) {
     const where = data.accounts[platform]
-    if (!where) continue
+    if (!where) {
+      console.log(`- ${reader.label}: no account set in the dashboard's settings, so it is not read. Say so in your report.`)
+      continue
+    }
     const account = accounts[platform]
     console.log(`- ${reader.label} (${where.url}): ${account ? Object.entries(account).map(([field, n]) => `${cell(n)} ${field === 'likes' ? 'likes in all' : field}`).join(', ') : 'could not be read'}`)
   }
