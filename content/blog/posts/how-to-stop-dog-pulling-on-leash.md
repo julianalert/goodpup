@@ -168,7 +168,7 @@ Other habits that slow progress down:
 
 ## How long does it take to stop leash pulling?
 
-Be honest with yourself about the timeline. With daily practice, most dogs show a clear change in one to two weeks: fewer stops, more time near you, and a dog that checks in with you. Walking on a loose leash past real distractions, like other dogs or squirrels, usually takes one to three months.
+Be honest with yourself about the timeline. With daily practice, most dogs show a clear change in one to two weeks: fewer stops, more time near you, and a dog that checks in with you. Walking on a loose leash past real distractions, like other dogs or squirrels, usually takes one to three months. If other dogs make your dog bark rather than just pull, work through [how to stop your dog barking at other dogs](/blog/how-to-stop-dog-barking-at-other-dogs) alongside this plan.
 
 A few things make it take longer: a dog that has pulled for years, a teenage dog between 6 and 18 months old (expect some setbacks), strong breeds with a lot of drive, and a household where not everyone follows the same rules. Puppies who learn it from the start often pick it up fastest, and our guide to [leash training a puppy](/blog/leash-training-a-puppy) shows the first steps. If you have a young dog, our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) shows where short leash games fit into the day. If your puppy nips at your ankles as you walk, our guide to [stopping puppy biting](/blog/how-to-stop-puppy-biting) uses the same stop-and-reward idea.
 

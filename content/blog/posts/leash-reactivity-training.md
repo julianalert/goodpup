@@ -74,7 +74,7 @@ A leash reactive dog overreacts on leash to something specific: other dogs, stra
 | Off leash | Avoids or freezes | Usually plays nicely |
 | What helps most | Distance, predictability, a calm exit | Impulse control, loose-leash skills, play with dog friends elsewhere |
 
-Many dogs are a mix, and the plan below works for both. The difference changes the details: a fearful dog needs more distance and slower steps, while a frustrated dog needs patience and a lot of practice walking past.
+Many dogs are a mix, and the plan below works for both. The difference changes the details: a fearful dog needs more distance and slower steps, while a frustrated dog needs patience and a lot of practice walking past. If other dogs are your dog's main trigger, our plan to [stop your dog barking at other dogs](/blog/how-to-stop-dog-barking-at-other-dogs) adds a helper-dog setup and a script for loose dogs that run up to you.
 
 Reactivity is not the same as aggression, but it can tip into it. If your dog has bitten, or reacts the same way off leash, read the last section before you start.
 
