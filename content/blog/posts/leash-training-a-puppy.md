@@ -3,6 +3,7 @@ title: "Leash Training a Puppy: Step by Step (Even if They Won't Walk)"
 seoTitle: "Leash Training a Puppy: Step-by-Step Plan for First Walks"
 description: "Leash training a puppy step by step: when to start, how to introduce the collar or harness, first walks, and what to do when your puppy plants and won't move."
 date: 2026-12-12
+updated: 2026-12-19
 category: Leash & walking
 quiz: leash
 keyword: leash training a puppy
@@ -111,7 +112,7 @@ Take the same game outside to the quietest place you have. Expect your puppy to 
 
 ### Rung 4: A quiet sidewalk (when your vet says it is safe)
 
-Make the first outings short, 5 to 10 minutes, on a quiet street at a calm time. Do not think of them as training; the [AKC suggests](https://www.akc.org/expert-advice/training/puppy-refuse-go-on-walks/) letting the puppy sniff and explore, not rushing the bathroom break and skipping heeling until the puppy is comfortable moving forward.
+Make the first outings short, 5 to 10 minutes, on a quiet street at a calm time. Do not think of them as training; the [AKC suggests](https://www.akc.org/expert-advice/training/puppy-refuse-go-on-walks/) letting the puppy sniff and explore, not rushing the bathroom break and skipping heeling until the puppy is comfortable moving forward. Formal heelwork can wait for later; when your puppy is ready, our guide on [how to teach a dog to heel](/blog/how-to-teach-a-dog-to-heel) takes it one step at a time.
 
 Use this table to track progress:
 

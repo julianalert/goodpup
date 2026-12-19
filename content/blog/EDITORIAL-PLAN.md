@@ -17,7 +17,7 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 4. **General posts** (puppy schedules, biting, crate, potty, barking, reactivity, commands) fill every other day; the two pillar pages (potty training and crate training, complete guides) stay last so they can link every post of their cluster.
 5. **Not in the plan, worth doing on the breed guides**: "are <breed>s easy to train" (Golden Retriever 720/mo, German Shepherd 590, Beagle 390, Rottweiler, Dachshund, Doberman, Chihuahua, Shih Tzu 320 each) and "how much exercise does a <breed> need" are best answered by a FAQ on each breed guide, from its scores.
 
-**97 topics** (18 published, 79 planned), about 221,540 searches a month on the primary keywords alone. At one post a day from December 8, the queue lasts until about March 8, 2027.
+**97 topics** (19 published, 78 planned), about 221,540 searches a month on the primary keywords alone. At one post a day from December 8, the queue lasts until about March 8, 2027.
 
 ## Topics by category
 
@@ -54,7 +54,7 @@ Researched on 2026-12-07 with DataForSEO (Google US, English). The live queue th
 | 16 | How to Stop a Dog From Jumping on People | how to stop a dog from jumping on people (1,600/mo, KD 2) | Behavior problems | How-to | published 2026-12-16 |
 | 17 | Leash Reactivity Training: How to Calm a Reactive Dog on Walks | dog leash reactivity training (1,900/mo, KD 0) | Reactivity & aggression | How-to | published 2026-12-17 |
 | 18 | How to Stop Your Dog Barking at Other Dogs on Walks | how to stop your dog barking at other dogs (720/mo, KD 0) | Reactivity & aggression | How-to | published 2026-12-18 |
-| 19 | How to Teach a Dog to Heel | how to teach a dog to heel (1,000/mo, KD 4) | Leash & walking | How-to | planned |
+| 19 | How to Teach a Dog to Heel | how to teach a dog to heel (1,000/mo, KD 4) | Leash & walking | How-to | published 2026-12-19 |
 | 20 | Are Chow Chows Aggressive? What Their Temperament Really Means | are chow chows aggressive (2,400/mo, KD 0) | Training by breed | Breed post | planned |
 | 21 | Dog Barking at Night: Why It Happens and How to Stop It | dog barking at night (1,900/mo, KD 0) | Barking & whining | How-to | planned |
 | 22 | Chihuahua Barking: Why They Bark So Much and How to Stop It | chihuahua barking (2,900/mo, KD 0) | Training by breed | Breed post | planned |

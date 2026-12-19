@@ -3,6 +3,7 @@ title: "How to Stop a Dog From Jumping on People"
 seoTitle: "How to Stop a Dog From Jumping on People: Step-by-Step"
 description: "How to stop a dog from jumping on people: why dogs jump, a four-on-the-floor greeting method, a guest plan with a leash, and rules the whole family can follow."
 date: 2026-12-16
+updated: 2026-12-19
 category: Behavior problems
 quiz: general
 keyword: how to stop a dog from jumping on people
@@ -162,7 +163,7 @@ Most jumping is friendly. Get help when you see more:
 - **Jumping with stiff posture, mouthing hard or snapping.** This is not a greeting. Keep your distance and talk to a qualified behavior professional.
 - **Jumping from anxiety.** If your dog jumps, then backs away, pants or trembles around strangers, forcing greetings makes it worse. Let them choose their pace.
 - **Sudden new jumping or restlessness** in an adult dog, especially with other changes, can have a medical cause. Check with your vet.
-- **Risk to others.** A big dog can knock over a child or a frail adult. Use a leash and a gate until the habit is solid.
+- **Risk to others.** A big dog can knock over a child or a frail adult. Use a leash and a gate until the habit is solid. Strong, bouncy greeters such as pit bulls need calm greetings taught early, and our [pit bull training guide](/blog/pit-bull-training) covers them from puppyhood on.
 
 A certified trainer who uses reward-based methods, or a veterinary behaviorist, can help in person.
 

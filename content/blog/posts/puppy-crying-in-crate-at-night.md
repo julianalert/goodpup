@@ -3,6 +3,7 @@ title: "Puppy Crying in the Crate at Night: What It Means and What to Do"
 seoTitle: "Puppy Crying in the Crate at Night: What to Do"
 description: "Puppy crying at night in the crate? How to tell a potty need from protest, where to put the crate, night potty breaks by age, and what not to do."
 date: 2026-12-04
+updated: 2026-12-19
 category: Crate training
 quiz: puppy
 keyword: puppy crying at night in crate
@@ -73,7 +74,7 @@ Until a few days ago, your puppy slept in a warm pile of littermates, with their
 
 The usual reasons, from most to least common:
 
-- **They need to pee or poop.** Young puppies cannot hold it all night. This is the most likely reason when a sleeping puppy wakes up crying.
+- **They need to pee or poop.** Young puppies cannot hold it all night (see [how long it takes to potty train a puppy](/blog/how-long-does-it-take-to-potty-train-a-puppy) for when that changes). This is the most likely reason when a sleeping puppy wakes up crying.
 - **They feel alone.** Being able to smell and hear a person is often enough to settle them.
 - **The crate is new.** A puppy who has never spent calm time in a crate during the day will find it strange at night.
 - **They are not tired, or they are overtired.** A puppy who napped all evening is not ready for bed, and one who skipped naps can be too wound up to settle (the [dog sleep calculator](/tools/dog-sleep-calculator) shows how much sleep a puppy needs at each age).

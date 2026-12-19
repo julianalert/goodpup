@@ -3,6 +3,7 @@ title: "German Shepherd Puppy Training: The First 6 Months"
 seoTitle: "German Shepherd Puppy Training: First 6 Months Plan"
 description: "German shepherd puppy training from 8 weeks to 6 months: an age-by-age plan for biting, socialization, alone time and exercise, built around this breed."
 date: 2026-12-15
+updated: 2026-12-19
 category: Training by breed
 quiz: puppy
 keyword: german shepherd puppy training
@@ -98,7 +99,7 @@ The [AKC's German Shepherd timeline](https://www.akc.org/expert-advice/dog-breed
 
 Keep each training session to two to five minutes at first, several times a day, and end while the puppy is still keen. Our focus data shows outdoor focus at only 40 out of 100, so start every skill in a quiet room and move outside in small steps.
 
-For the daily rhythm of sleep, meals and potty breaks in the first weeks, use the [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) rather than a stricter plan. The [puppy sleep calculator](/tools/dog-sleep-calculator) shows how much rest your puppy needs, and tired puppies bite more.
+For the daily rhythm of sleep, meals and potty breaks in the first weeks, use the [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule) rather than a stricter plan, and read [how long it takes to potty train a puppy](/blog/how-long-does-it-take-to-potty-train-a-puppy) to set realistic expectations. The [puppy sleep calculator](/tools/dog-sleep-calculator) shows how much rest your puppy needs, and tired puppies bite more.
 
 ## How do you stop a German Shepherd puppy from biting?
 

@@ -3,6 +3,7 @@ title: "How to Stop a Dog From Pulling on the Leash"
 seoTitle: "How to Stop a Dog From Pulling on the Leash: 2-Week Plan"
 description: "Why dogs pull, and a 2-week plan to stop it: the stop-and-wait method, direction changes, where to reward, and which harness actually helps."
 date: 2026-12-01
+updated: 2026-12-19
 category: Leash & walking
 quiz: leash
 keyword: how to stop dog from pulling on leash
@@ -97,7 +98,7 @@ Pick a side, left or right, and keep it. The reward zone is the space right next
 2. Take two steps, treat at your leg. Then three.
 3. Do this for 3 to 5 minutes, two or three times a day.
 
-You are not asking for a perfect heel. You are teaching one idea: good things happen next to you.
+You are not asking for a perfect heel (that comes later, if you want it: see [how to teach a dog to heel](/blog/how-to-teach-a-dog-to-heel)). You are teaching one idea: good things happen next to you.
 
 ### Step 2: Stop when the leash goes tight (days 3 to 5)
 

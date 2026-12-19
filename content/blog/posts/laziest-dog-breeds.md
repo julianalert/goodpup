@@ -3,6 +3,7 @@ title: "The Laziest Dog Breeds: 10 Low-Energy Dogs, Ranked"
 seoTitle: "Lazy Dog Breeds: The 10 Laziest, Ranked by Energy"
 description: "Lazy dog breeds ranked by our own energy scores: the 10 laziest, the best large and small couch potatoes, daily exercise minutes and training tips."
 date: 2026-12-07
+updated: 2026-12-19
 category: Training by breed
 quiz: general
 keyword: lazy dog breeds
@@ -233,7 +234,7 @@ Whatever the breed, train the same way:
 1. Keep sessions to 3 to 5 minutes, two or three times a day.
 2. Use small, soft treats and count them in the daily food.
 3. Reward the behavior you want straight away, and end while the dog is still interested.
-4. Never use force, intimidation or punishment. The [AVSAB](https://avsab.org/resources/position-statements/) recommends reward-based training for every dog, and stubborn breeds in particular tend to dig in when pushed.
+4. Never use force, intimidation or punishment. The [AVSAB](https://avsab.org/resources/position-statements/) recommends reward-based training for every dog, and stubborn breeds in particular tend to dig in when pushed (our ranking of the [most stubborn dog breeds](/blog/most-stubborn-dog-breeds) explains what motivates them instead).
 
 Puppies are not lazy, whatever the breed. A young Pug or Shih Tzu sleeps most of the day but has bursts of energy and a mouth full of needle teeth, so start with our [8-week-old puppy schedule](/blog/8-week-old-puppy-schedule).
 
